@@ -1,0 +1,164 @@
+{
+  "report_idx": "643795",
+  "company": "Hyundai",
+  "date": "2025-09-19",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) CID takeaways: 불확실성 해소 필요",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:10:48+00:00",
+  "input_chars": {
+    "raw": 17045,
+    "cleaned": 2483,
+    "sent": 2483
+  },
+  "usage": {
+    "completion_tokens": 2519,
+    "prompt_tokens": 3515,
+    "total_tokens": 6034,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1409,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1471,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "mixed",
+  "summary": "2025년 YTD 판매는 정체됐지만 미국 대형 SUV·픽업의 성장 기회는 긍정적인 반면, 스마트카 수요 이동으로 HEV 중심 장기 판매 성장의 불확실성이 커졌다.",
+  "chains": [
+    {
+      "claim": "스마트카 수요 이동으로 HEV 중심 장기 판매 성장 전망의 신뢰도가 낮다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "장기",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소비자 수요가 수동차에서 스마트카로 이전할 것으로 예상된다.",
+          "quote": "“수동차”에서 “자동차”로의 소비자 수요 이전이 선명하게 예상되기 시작했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "HEV는 스마트카 기술 적용이 어렵다.",
+          "quote": "스마트카 기술 적용이 어려운 HEV 중심의 장기 판매성장 계획과 전망은 미래 성장에 대한 확신을 얻기 어렵다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 수요의 스마트카 이전 → HEV에 스마트카 기술 적용이 어려움 → HEV 중심 장기 판매 성장 전망의 신뢰도 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "확신을 얻기 어렵다",
+      "quote": "“수동차”에서 “자동차”로의 소비자 수요 이전이 선명하게 예상되기 시작했다. 스마트카 기술 적용이 어려운 HEV 중심의 장기 판매성장 계획과 전망은 미래 성장에 대한 확신을 얻기 어렵다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 대형 SUV·픽업 세그먼트의 포지션 확대가 가능하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "앞으로",
+      "region": "미국",
+      "segment": "대형 SUV·Pick-up",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 시장에 더 큰 성장 기회가 존재한다.",
+          "quote": "미국에서 더 큰 성장 기회가 있다고 믿는다. 대형 SUV, Pick-up 세그먼트에서포지션 확대가 가능하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 시장의 성장 기회 → 대형 SUV·픽업 세그먼트 공략 → 해당 세그먼트 포지션 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능하다",
+      "quote": "미국에서 더 큰 성장 기회가 있다고 믿는다. 대형 SUV, Pick-up 세그먼트에서포지션 확대가 가능하다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 관세에 대응해 현금·금융 인센티브를 축소할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "향후",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 수입차 관세 25%가 지속되고 있다.",
+          "quote": "안타깝게도 25% 관세가 계속되고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "가격 인상이 어려운 가운데 인센티브 축소를 대응 수단으로 검토할 수 있다.",
+          "quote": "향후 새로운 모델을 출시하거나 새로운 기능을 추가하는 방법을 통해 가격 대응이 가능할 수 있다. 현금및 금융 인센티브를 축소하는 방법도 검토할 수 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 수입차 관세 25% 지속 → 가격 인상만으로 대응하기 어려움 → 현금·금융 인센티브 축소 검토",
+      "conditions_risks": [
+        {
+          "text": "한국과 미국 정부의 관세 합의 여부가 불확실하다.",
+          "quote": "한국과 미국 정부가 긍정적 합의에 이르기를 기대한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "검토할 수 있다",
+      "quote": "현재 현대차를 포함해 대부분 브랜드들이 관세 부과에도 불구하고판매가격 인상을 통한 실적 방어를 도모하지 못하고 있다. 향후 새로운 모델을 출시하거나 새로운 기능을 추가하는 방법을 통해 가격 대응이 가능할 수 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2025년 YTD",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 0.2,
+      "is_forecast": false,
+      "quote": "판매량 증가가 없다 (2025년 YTD 도매판매 +0.2% YoY/ 출고판매 -0.2% YoY).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 출고판매",
+      "period": "2025년 YTD",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -0.2,
+      "is_forecast": false,
+      "quote": "판매량 증가가 없다 (2025년 YTD 도매판매 +0.2% YoY/ 출고판매 -0.2% YoY).",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,220 @@
+{
+  "report_idx": "646183",
+  "company": "Kia",
+  "date": "2026-01-29",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 형님 뒤 따라갑니다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646183",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:27+00:00",
+  "input_chars": {
+    "raw": 10608,
+    "cleaned": 1299,
+    "sent": 1299
+  },
+  "usage": {
+    "completion_tokens": 2635,
+    "prompt_tokens": 2915,
+    "total_tokens": 5550,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1166,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 871,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "도매판매는 2026~2027년 증가할 것으로 전망되지만 원인은 명시하지 않았으며, 4Q25에는 HEV 판매 호조가 HEV 믹스 확대를, 산업 정상화가 인센티브 증가를 이끌었다.",
+  "chains": [
+    {
+      "claim": "HEV 판매 호조로 HEV 비중이 19.0%까지 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q25",
+      "region": "미명시",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 판매 호조",
+          "quote": "HEV 판매 호조에 따라 HEV 비중이 10.5%에서 19.0%로 +8.5%p 확대되었으며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 판매 호조 → HEV 판매 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대되었으며",
+      "quote": "HEV 판매 호조에 따라 HEV 비중이 10.5%에서 19.0%로 +8.5%p 확대되었으며",
+      "quote_verified": true
+    },
+    {
+      "claim": "산업 정상화로 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q25",
+      "region": "미명시",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "산업 정상화",
+          "quote": "산업 정상화에 따른 인센티브가 증가하며 - 3,420억원",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산업 정상화 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가하며",
+      "quote": "산업 정상화에 따른 인센티브가 증가하며 - 3,420억원",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "1Q26F",
+      "units": 810,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  773  815  785  763  810  818  826  835  3,136  3,289  3,391",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2Q26F",
+      "units": 818,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  773  815  785  763  810  818  826  835  3,136  3,289  3,391",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "3Q26F",
+      "units": 826,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  773  815  785  763  810  818  826  835  3,136  3,289  3,391",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q26F",
+      "units": 835,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  773  815  785  763  810  818  826  835  3,136  3,289  3,391",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2026F",
+      "units": 3289,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  773  815  785  763  810  818  826  835  3,136  3,289  3,391",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2027F",
+      "units": 3391,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  773  815  785  763  810  818  826  835  3,136  3,289  3,391",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "1Q26F",
+      "units": 789,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  755  794  764  741  789  797  806  814  3,054  3,206  3,308",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2Q26F",
+      "units": 797,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  755  794  764  741  789  797  806  814  3,054  3,206  3,308",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "3Q26F",
+      "units": 806,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  755  794  764  741  789  797  806  814  3,054  3,206  3,308",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q26F",
+      "units": 814,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  755  794  764  741  789  797  806  814  3,054  3,206  3,308",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2026F",
+      "units": 3206,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  755  794  764  741  789  797  806  814  3,054  3,206  3,308",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2027F",
+      "units": 3308,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  755  794  764  741  789  797  806  814  3,054  3,206  3,308",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

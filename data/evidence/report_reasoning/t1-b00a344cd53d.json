@@ -1,0 +1,447 @@
+{
+  "report_idx": "t1-b00a344cd53d",
+  "company": "미국 시장",
+  "date": "2021-08-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive U.S. Automotive Forecast for August 2021",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-8-26-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:50+00:00",
+  "input_chars": {
+    "raw": 11598,
+    "cleaned": 11598,
+    "sent": 11598
+  },
+  "usage": {
+    "completion_tokens": 6327,
+    "prompt_tokens": 4748,
+    "total_tokens": 11075,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1765,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2712,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 35,
+    "verified": 35
+  },
+  "volume_stance": "mixed",
+  "summary": "미국과 글로벌의 단기 판매는 생산·재고 부족과 코로나19 델타 변이로 감소하지만, 글로벌 판매는 2022년에 팬데믹 이전 수준으로 회복할 전망이다.",
+  "chains": [
+    {
+      "claim": "2021년 8월 미국 신차 소매 판매 속도는 재고 부족으로 억제된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 8월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "딜러 재고가 강한 소비자 수요를 충족하기에 부족하다.",
+          "quote": "This year, however, the industry has insufficient inventory at dealerships to meet strong consumer demand. The consequence is that the retail sales pace is depressed, but transaction prices are elevated.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "소매 판매 가능 재고가 약 94만2,000대로 2년 전 약 300만대보다 적다.",
+          "quote": "Similar to last month, dealers currently have approximately 942,000 vehicles in inventory available for retail sale, compared with roughly 3.0 million in inventory two years ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 부족 → 딜러 재고 부족 → 강한 수요를 충족하지 못함 → 소매 판매 속도 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is depressed",
+      "quote": "This means the sales pace is being dictated by production levels rather than actual consumer demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 8월 미국 딜러 재고는 입고 물량이 판매분을 대체하는 데 그쳐 늘어나지 못한다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "2021년 8월",
+      "region": "미국",
+      "segment": "신차 딜러 재고",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "매일 들어오는 차량이 판매된 차량을 대체하는 수준에 그친다.",
+          "quote": "Although inventory is arriving at dealers daily, it is simply replacing the vehicles being sold, preventing dealers from increasing inventories to a level necessary to support a higher sales pace.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제한된 차량 입고 → 판매된 차량만 대체 → 재고 축적 불가 → 더 높은 판매 속도를 지원하지 못함",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "preventing",
+      "quote": "Although inventory is arriving at dealers daily, it is simply replacing the vehicles being sold, preventing dealers from increasing inventories to a level necessary to support a higher sales pace.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 8월 소매 판매가 2019년 수준에 도달하면 미국 딜러 재고가 51만9,000대 미만으로 급감해 해당 판매 속도를 유지할 수 없다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2021년 8월",
+      "region": "미국",
+      "segment": "신차 딜러 재고",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "소매 판매가 140만대이면 딜러 재고는 42만3,000대 감소한다.",
+          "quote": "For context, if August 2021 retail sales were to be at August 2019 levels of 1.4 million units (instead of the 987,000 retail sales forecast), dealer inventory would fall by 423,000 units to less than 519,000 units by month end.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소매 판매 140만대 가정 → 판매량이 가용 재고를 빠르게 소진 → 월말 재고 51만9,000대 미만 → 팬데믹 이전 판매 속도 달성 불가",
+      "conditions_risks": [
+        {
+          "text": "2021년 8월 소매 판매가 2019년 8월 수준인 140만대에 도달한다는 가정이다.",
+          "quote": "For context, if August 2021 retail sales were to be at August 2019 levels of 1.4 million units (instead of the 987,000 retail sales forecast), dealer inventory would fall by 423,000 units to less than 519,000 units by month end.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "if August 2021 retail sales were to be",
+      "quote": "In other words, it is simply not feasible to achieve the sales rate observed for August in pre-pandemic years.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 9월 미국 신차 판매는 가용 재고에 의해 계속 제약된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 9월",
+      "region": "미국",
+      "segment": "신차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "가용 재고가 판매를 제한한다.",
+          "quote": "Looking forward to September, the dynamics observed in August are expected to continue with sales being constrained by available inventory.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가용 재고 부족 → 소비자가 구매할 수 있는 차량 부족 → 판매 제약 지속",
+      "conditions_risks": [
+        {
+          "text": "제조업체가 재고를 유지하는 수준을 넘어 늘릴 만큼 충분히 생산할 수 있는지가 핵심 변수다.",
+          "quote": "The key question is the extent to which manufacturers can produce enough vehicles to increase—rather than maintain—inventory levels.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to continue",
+      "quote": "Looking forward to September, the dynamics observed in August are expected to continue with sales being constrained by available inventory.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 9월 미국 신차 재고는 유의미하게 개선되기 어렵고 일부 제조업체에서는 악화될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2021년 9월",
+      "region": "미국",
+      "segment": "신차 재고",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "지속적인 공급망 문제와 여러 제조업체의 추가 감산이 재고 회복을 막는다.",
+          "quote": "Ongoing supply chain issues and recent announcements of further production cuts by several manufacturers mean that the aggregate inventory situation is unlikely to meaningfully improve in September.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 문제·추가 감산 → 생산 및 딜러 입고 제한 → 전체 재고 개선 실패 또는 악화",
+      "conditions_risks": [
+        {
+          "text": "일부 제조업체의 재고 상황은 더 악화될 수 있다.",
+          "quote": "In some instances, it will deteriorate.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is unlikely to meaningfully improve",
+      "quote": "Ongoing supply chain issues and recent announcements of further production cuts by several manufacturers mean that the aggregate inventory situation is unlikely to meaningfully improve in September.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 8월 미국 신차 소매 판매의 비조정 전년 대비 감소율은 판매일 감소로 조정 기준보다 커진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 8월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "판매일이 2020년보다 하루, 2019년보다 사흘 적다.",
+          "quote": "August 2021 has one fewer selling day than August 2020 and three fewer selling days than August 2019.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 감소 → 차량 판매 기회 감소 → 비조정 소매 판매 감소율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 17.6% from 2020 and a decrease of 30.0% from 2019.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 8월 미국 전체 신차 판매의 비조정 전년 대비 감소율은 판매일 감소로 조정 기준보다 커진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 8월",
+      "region": "미국",
+      "segment": "신차 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "판매일이 2020년보다 하루, 2019년보다 사흘 적다.",
+          "quote": "August 2021 has one fewer selling day than August 2020 and three fewer selling days than August 2019.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 감소 → 차량 판매 기회 감소 → 비조정 전체 판매 감소율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 17.0% from 2020 and a decrease of 33.3% from 2019.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 7월 글로벌 경량차 판매는 반도체 부족에 따른 재고 제약과 코로나19 델타 변이로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 7월",
+      "region": "글로벌",
+      "segment": "경량차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족이 심각한 재고 제약을 초래했고 델타 변이도 시장을 교란했다.",
+          "quote": "Global light vehicle demand remains under pressure from the severe inventory constraints caused by the semiconductor shortage, as well as disruption from the COVID-19 Delta variant.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족·델타 변이 → 생산 및 재고 제약·시장 교란 → 글로벌 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remains under pressure",
+      "quote": "Global volume in July was off 5% from July 2020 and down 9% from July 2019.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 8월 글로벌 경량차 판매량은 반도체발 재고 부족과 델타 변이의 압력 속에 전년 대비 7% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 8월",
+      "region": "글로벌",
+      "segment": "경량차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족에 따른 재고 제약과 코로나19 델타 변이가 글로벌 수요를 압박한다.",
+          "quote": "Global light vehicle demand remains under pressure from the severe inventory constraints caused by the semiconductor shortage, as well as disruption from the COVID-19 Delta variant.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족·델타 변이 → 생산·재고 제약 및 수요 압박 → 8월 글로벌 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we expect",
+      "quote": "Looking at August, we expect volume to slip another 7% from August 2020, and the selling rate is expected to come in at 82 million units, down 7 million units from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산량 부족으로 2021년 글로벌 경량차 판매 전망이 200만대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "경량차 전체 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "충분한 생산량 부족이 전망 하향의 주요 원인이다.",
+          "quote": "The lack of sufficient production volume is the major reason we forecast a 2-million-unit reduction to 83.8 million units in global light-vehicle sales for 2021.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "충분한 생산량 부족 → 판매 가능한 차량 감소 → 2021년 글로벌 판매 전망 200만대 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is the major reason",
+      "quote": "The lack of sufficient production volume is the major reason we forecast a 2-million-unit reduction to 83.8 million units in global light-vehicle sales for 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족과 팬데믹 영향의 장기화로 2022년 글로벌 경량차 판매 전망도 소폭 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "경량차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "재고 부족과 팬데믹이 글로벌 회복을 억제하며 그 영향이 2022년까지 지속될 전망이다.",
+          "quote": "The one-two punch of inventory shortages and the pandemic are holding back the pace of the global recovery and may lead to permanently lost recovery volume as the effect is expected to last into 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족·팬데믹 지속 → 글로벌 회복 속도 둔화 및 회복 물량 상실 → 2022년 전망 소폭 하향",
+      "conditions_risks": [
+        {
+          "text": "2022년 전망에는 추가 하방 위험이 여전히 크다.",
+          "quote": "The year 2022 has been pulled down slightly, as well, but is still expected to recover to 91.7 million units—which is back to the pre-pandemic level—but further downside risk remains high.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "may lead to",
+      "quote": "The year 2022 has been pulled down slightly, as well, but is still expected to recover to 91.7 million units—which is back to the pre-pandemic level—but further downside risk remains high.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2021년 8월",
+      "units": 987067,
+      "unit_label": "대",
+      "yoy_pct": -14.3,
+      "is_forecast": true,
+      "quote": "Retail Sales 987,067 units (-14.3% lower than August 2020; -21.6% lower than August 2019)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 전체 판매",
+      "period": "2021년 8월",
+      "units": 1094453,
+      "unit_label": "대",
+      "yoy_pct": -13.7,
+      "is_forecast": true,
+      "quote": "Total Sales 1,094,453 units (-13.7% lower than August 2020; -25.3% lower than August 2019)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2021년 8월",
+      "units": 11.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 11.1 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 전체 SAAR",
+      "period": "2021년 8월",
+      "units": 13.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR 13.1 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2021년 8월",
+      "units": 107387,
+      "unit_label": "대",
+      "yoy_pct": -7.4,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 107,387 units in August, down 7.4% from August 2020 and down 48.0% from August 2019 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2021년 8월",
+      "units": 82,
+      "unit_label": "백만 대",
+      "yoy_pct": -7,
+      "is_forecast": true,
+      "quote": "Looking at August, we expect volume to slip another 7% from August 2020, and the selling rate is expected to come in at 82 million units, down 7 million units from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2021년",
+      "units": 83.8,
+      "unit_label": "백만 대",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "The lack of sufficient production volume is the major reason we forecast a 2-million-unit reduction to 83.8 million units in global light-vehicle sales for 2021. Volume is expected to increase just 8% from 2020.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2022년",
+      "units": 91.7,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The year 2022 has been pulled down slightly, as well, but is still expected to recover to 91.7 million units—which is back to the pre-pandemic level—but further downside risk remains high.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,449 @@
+{
+  "report_idx": "t1-d46f2a0e4d66",
+  "company": "미국 시장",
+  "date": "2024-05-23",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast for May 2024",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2024-5-23-jd-power-globaldata-us-automotive-forecast-for-may-2024",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:37+00:00",
+  "input_chars": {
+    "raw": 9885,
+    "cleaned": 9885,
+    "sent": 9885
+  },
+  "usage": {
+    "completion_tokens": 5923,
+    "prompt_tokens": 4430,
+    "total_tokens": 10353,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2610,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2394,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 35,
+    "verified": 35
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 5월 미국 신차 판매와 글로벌 판매 속도는 증가할 전망이지만, 생산이 판매를 웃돌아 미국 재고·할인이 늘고 EV 관심 약화로 EV 점유율은 하락할 것으로 예상된다.",
+  "chains": [
+    {
+      "claim": "생산이 판매를 웃돌면서 미국 신차 재고가 증가하고 연중 할인 확대 가능성이 커진다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 진행 기간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "업계가 판매량보다 많은 차량을 생산하고 있다.",
+          "quote": "However, the industry continues to produce more vehicles than are being sold, leading to rising inventories and increasing the likelihood of elevated discounts as the year progresses.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산량이 판매량 상회 → 미판매 차량 누적 → 재고 증가 → 할인 확대 가능성 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "increasing the likelihood",
+      "quote": "However, the industry continues to produce more vehicles than are being sold, leading to rising inventories and increasing the likelihood of elevated discounts as the year progresses.",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스 거래 비중이 전년보다 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 5월",
+      "region": "미국",
+      "segment": "리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 상품의 이용 가능성이 확대됐다.",
+          "quote": "One of the drivers of higher incentive spending from a year ago is the increased availability of lease deals, and leasing is growing accordingly.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 상품 확대 → 리스 이용 증가 → 소매판매 중 리스 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to account for",
+      "quote": "This month, leasing is expected to account for 23.9% of retail sales, up 3.3 percentage points from 20.6% in May 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 시장점유율은 2024년 5월 전월보다 0.4%포인트 하락할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2024년 5월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 구매를 적극 고려하는 소비자 비중이 26%에서 24%로 하락했다.",
+          "quote": "This year, 24% of shoppers say they are ‘very likely’ to consider purchasing an EV, which is down from 26% a year ago.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "충전소 부족, 가격, 주행거리, 충전시간과 가정·직장 충전 불가가 EV 거부 요인이다.",
+          "quote": "Shoppers who are rejecting EVs point to lack of charging station availability, purchase price, limited driving distance per charge, time required to charge and inability to charge at home or work.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "충전·가격·주행거리 장벽 → EV 구매 고려 의향 하락 → EV 점유율 하락",
+      "conditions_risks": [
+        {
+          "text": "EV 약세가 얼마나 지속될지는 불확실하다.",
+          "quote": "We’re seeing a ‘low tide moment’ for EVs right now, but it’s unclear how long it will last.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "expected to be down",
+      "quote": "EV market share peaked at 8.8% in April, with May expected to be down 0.4 percentage points.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 공급 확대보다 소매점유율 증가가 느려 EV 고객 전환 판매 프로그램이 공격적으로 확대되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 소매점유율 증가 속도가 EV 공급 확대 속도에 미치지 못한다.",
+          "quote": "EV retail share, while having some bright spots when it comes to certain models, is not growing at the same pace as EV availability.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 공급 확대 대비 점유율 부진 → 재고 판매 압력 → 공격적인 고객 전환 판매 프로그램 확대",
+      "conditions_risks": [
+        {
+          "text": "프로그램이 소비자에게 충분히 매력적일지는 불확실하다.",
+          "quote": "This is bringing aggressive conquest sales programs to the EV segment, so we’ll see if shoppers find them attractive enough.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we’ll see if",
+      "quote": "This is bringing aggressive conquest sales programs to the EV segment, so we’ll see if shoppers find them attractive enough.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년이 진행되면서 글로벌 경차량 판매 속도가 계속 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 진행 기간",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "1분기의 통상적인 왜곡이 기간 경과와 함께 평균화된다.",
+          "quote": "After a slower start to 2024, the April year-to-date selling rate has risen to 83.9 million units and is expected to continue to climb as the year progresses and the typical distortions in the first quarter are averaged out.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "1분기 왜곡 완화·평균화 → 연초 부진 영향 축소 → 글로벌 판매 속도 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to continue to climb",
+      "quote": "After a slower start to 2024, the April year-to-date selling rate has risen to 83.9 million units and is expected to continue to climb as the year progresses and the typical distortions in the first quarter are averaged out.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 2024년 4월 내수 판매 증가율은 소비자 여건 악화로 3%에 그쳤다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 4월",
+      "region": "중국",
+      "segment": "중국 내수 경차량 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "소비자들이 가중되는 어려움에 직면했고 가격 인하도 이를 상쇄하지 못했다.",
+          "quote": "China’s domestic sales increased just 3% as consumers face mounting challenges that the price cuts did not override.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 여건 악화 → 가격 인하 효과 제약 → 내수 판매 증가 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "just 3%",
+      "quote": "China’s domestic sales increased just 3% as consumers face mounting challenges that the price cuts did not override.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미·한국·일본의 2024년 4월 판매량은 전년 대비 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 4월",
+      "region": "북미·한국·일본",
+      "segment": "경차량 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "기저효과와 판매일수 감소가 판매 위축에 일부 영향을 줬다.",
+          "quote": "North America, Korea and Japan all contracted in April, due in part to base effect and fewer selling days.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 비교기저·판매일수 감소 → 판매 기회 및 전년 대비 성장률 축소 → 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "due in part",
+      "quote": "North America, Korea and Japan all contracted in April, due in part to base effect and fewer selling days.",
+      "quote_verified": true
+    },
+    {
+      "claim": "도요타와 다이하쓰의 생산 재개로 일본의 판매 속도가 회복됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 4월",
+      "region": "일본",
+      "segment": "일본 경차량 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "도요타와 다이하쓰에서 중단됐던 생산이 재개됐다.",
+          "quote": "Japan’s selling rate recovered as previously suspended production at Toyota and Daihatsu restarted.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "도요타·다이하쓰 생산 재개 → 차량 공급 회복 → 일본 판매 속도 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "recovered",
+      "quote": "Japan’s selling rate recovered as previously suspended production at Toyota and Daihatsu restarted.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미니차 생산 강화로 일본의 2024년 5월 판매가 전년 대비 두 자릿수에 가까운 증가율을 기록할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "일본",
+      "segment": "일본 경차량 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미니차 생산이 강화될 전망이다.",
+          "quote": "Japan is expected to post a near double-digit increase in May, fueled by stronger mini-vehicle production.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미니차 생산 증가 → 차량 공급 확대 → 일본 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to post",
+      "quote": "Japan is expected to post a near double-digit increase in May, fueled by stronger mini-vehicle production.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 시장이 최근 약세에서 반등하면 2024년 5월 글로벌 판매 증가율이 더 높아질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 시장은 5월 0.4% 감소할 것으로 예상돼 글로벌 전망의 핵심 변수다.",
+          "quote": "The wildcard this month is expected to be China, which is currently projected to contract 0.4%.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 시장 반등 → 중국 판매 감소 전망 상회 → 글로벌 판매 성장률 상승",
+      "conditions_risks": [
+        {
+          "text": "중국 시장이 최근 약세에서 반등해야 한다.",
+          "quote": "If the Chinese market can rebound off recent weakness, global growth will be driven higher.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "If",
+      "quote": "If the Chinese market can rebound off recent weakness, global growth will be driven higher.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아시아 시장의 하방 압력으로 2024년 글로벌 판매가 현재 전망보다 소폭 낮아질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "아시아 전역의 시장이 글로벌 전망에 하방 압력을 가하고 있다.",
+          "quote": "There is some downward pressure from markets across Asia that could pull the global market down slightly as we progress through 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아시아 시장 약세 → 글로벌 판매 성장 기여 축소 → 글로벌 판매 전망 하방 압력",
+      "conditions_risks": [
+        {
+          "text": "가격 추세, 지정학적 위험과 세계 경제 성과가 단기 자동차 시장의 주요 변수다.",
+          "quote": "Pricing trends, geopolitical risk and the overall performance of economies around the world continue to be key drivers in the near-term auto market.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could pull",
+      "quote": "There is some downward pressure from markets across Asia that could pull the global market down slightly as we progress through 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2024년 5월",
+      "units": 1446800,
+      "unit_label": "대",
+      "yoy_pct": 2.9,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for May 2024, including retail and non-retail transactions, are projected to reach 1,446,800 units, a 2.9% increase from May 2023 on a selling day adjusted basis, according to a joint forecast from J.D. Power and GlobalData.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2024년 5월",
+      "units": 1187000,
+      "unit_label": "대",
+      "yoy_pct": 4.4,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles are expected to reach 1,187,000 units, a 4.4% increase on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2024년 5월",
+      "units": 16.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 16.1 million units, up 0.5 million units from May 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2024년 5월",
+      "units": 13.3,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.3 million units\t13.3 million units\t12.5 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2024년 5월",
+      "units": 259723,
+      "unit_label": "대",
+      "yoy_pct": -3.4,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 259,723 units in May, down 3.4% from May 2023 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매 속도",
+      "period": "2024년 5월",
+      "units": 89,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": 2,
+      "is_forecast": true,
+      "quote": "The global selling rate in May is expected to increase significantly to 89 million units on volume growth of 2%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매",
+      "period": "2024년",
+      "units": 89.1,
+      "unit_label": "백만 대",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "Given the higher volatility and inconsistent performance across markets, the outlook for 2024 is virtually unchanged at 89.1 million units, a 3% increase from 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 경차량 판매",
+      "period": "2024년 5월",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -0.4,
+      "is_forecast": true,
+      "quote": "The wildcard this month is expected to be China, which is currently projected to contract 0.4%.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

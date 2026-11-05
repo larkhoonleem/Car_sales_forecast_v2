@@ -1,0 +1,329 @@
+{
+  "report_idx": "t1-e192c00db2dc",
+  "company": "미국 시장",
+  "date": "2022-11-23",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive: U.S. Automotive Forecast for November 2022",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2022-11-23-jd-power-and-lmc-automotive-us-automotive-forecast-for-november-2022",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:55+00:00",
+  "input_chars": {
+    "raw": 8230,
+    "cleaned": 8230,
+    "sent": 8230
+  },
+  "usage": {
+    "completion_tokens": 3206,
+    "prompt_tokens": 4009,
+    "total_tokens": 7215,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 940,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1973,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 25,
+    "verified": 25
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 11월 총판매와 향후 판매 속도는 생산·재고 개선으로 증가하지만, 소매판매는 거의 보합이고 글로벌 2023년 전망은 경기 약화로 하향 조정됐다.",
+  "chains": [
+    {
+      "claim": "미국 11월 총 신차 판매가 전년 대비 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 11월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "차량 생산이 계속 개선되고 소매 재고가 2개월 연속 100만 대를 웃돌았다.",
+          "quote": "November results demonstrate that vehicle production is continuing to improve, with available retail inventory exceeding one million units for a second consecutive month",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "생산 증가가 11월 총판매의 전년 대비 9.9% 증가를 가능하게 한다.",
+          "quote": "The increased production is enabling a 9.9% increase in total vehicle sales (non-selling day adjusted) for the month of November.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 개선 → 판매 가능한 물량 증가 → 총 신차 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is enabling",
+      "quote": "The increased production is enabling a 9.9% increase in total vehicle sales (non-selling day adjusted) for the month of November.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일수 비조정 기준 미국 11월 소매판매가 전년 대비 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 11월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2022년 11월의 판매일수가 전년보다 하루 많다.",
+          "quote": "November 2022 has one additional selling day than November 2021. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 3.8% from 2021.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년보다 하루 많은 판매일수 → 판매일수 비조정 소매판매량 증가율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expected to be",
+      "quote": "November 2022 has one additional selling day than November 2021. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 3.8% from 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 차량이 딜러 재고로 머무는 기간이 늘어난다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 11월",
+      "region": "미국",
+      "segment": "딜러 재고",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산 증가로 차량의 딜러 체류일수가 소폭 늘어난다.",
+          "quote": "Dealerships are continuing to pre-sell a significant portion of their available inventory, but increased production means vehicles are spending slightly more days at dealerships.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 증가 → 딜러 입고 차량 증가 → 판매 전 재고 체류기간 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "means",
+      "quote": "Dealerships are continuing to pre-sell a significant portion of their available inventory, but increased production means vehicles are spending slightly more days at dealerships.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 제조사 인센티브 지출이 낮은 수준을 유지한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 11월",
+      "region": "미국",
+      "segment": "신차 인센티브",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 차량에 대한 할인이 부재한 점이 낮은 인센티브 지출에 기여한다.",
+          "quote": "One of the factors contributing to the low level of spending is the absence of discounts on vehicles that are leased.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 차량 할인 부재 → 평균 할인 지출 축소 → 차량당 인센티브 지출 저조",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributing",
+      "quote": "One of the factors contributing to the low level of spending is the absence of discounts on vehicles that are leased.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 판매 속도가 점진적으로 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 12월 및 2023년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "차량 가용성의 점진적 개선이 신차 판매 속도 개선으로 이어진다.",
+          "quote": "Gradual improvements in vehicle availability will lead to improvements in the new-vehicle sales pace, but per-unit prices and profitability will moderate.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 가용성 개선 → 판매 가능한 신차 공급 증가 → 신차 판매 속도 개선",
+      "conditions_risks": [
+        {
+          "text": "금리 상승과 중고차 가치 하락이 가격·판매량 재균형을 심화한다.",
+          "quote": "Rising interest rates and falling used-vehicle values will compound this rebalancing of the industry price-volume equation.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to persist",
+      "quote": "Looking at December and into 2023, the dynamics observed in November are expected to persist. Gradual improvements in vehicle availability will lead to improvements in the new-vehicle sales pace",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 11월 판매 속도가 소폭 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 11월",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전반적인 재고가 개선되고 있다.",
+          "quote": "The potential for new lockdowns in China and a rail strike in the United States add some risk to the outlook for November and December, but inventory is generally improving.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 개선 → 판매 가능한 차량 증가 → 글로벌 판매 속도 소폭 상승",
+      "conditions_risks": [
+        {
+          "text": "중국의 신규 봉쇄 가능성과 미국 철도 파업이 11월과 12월 전망의 하방 위험이다.",
+          "quote": "The potential for new lockdowns in China and a rail strike in the United States add some risk to the outlook for November and December, but inventory is generally improving.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is expected to increase slightly",
+      "quote": "The selling rate is expected to increase slightly in November to 86.5 million units but volume growth from November 2021 is expected to be moderate at 8%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 2023년 판매 전망이 종전 전망보다 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경제 여건 약화로 2023년 전망이 8,460만 대로 낮아졌다.",
+          "quote": "The 2023 outlook is tempered slightly by weakening economic conditions, down to 84.6 million units from our previous forecast.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경제 여건 약화 → 차량 수요 전망 약화 → 2023년 글로벌 판매 전망 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "tempered slightly",
+      "quote": "The 2023 outlook is tempered slightly by weakening economic conditions, down to 84.6 million units from our previous forecast.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2022년 11월",
+      "units": 933402,
+      "unit_label": "대",
+      "yoy_pct": -0.3,
+      "is_forecast": true,
+      "quote": "Retail Sales 933,402 units (-0.3% lower than November 2021)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2022년 11월",
+      "units": 1102266,
+      "unit_label": "대",
+      "yoy_pct": 5.6,
+      "is_forecast": true,
+      "quote": "Total Sales 1,102,266 units (5.6% higher November 2021)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2022년 11월",
+      "units": 11.3,
+      "unit_label": "백만대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 11.3 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2022년 11월",
+      "units": 13.9,
+      "unit_label": "백만대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR 13.9 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2022년 11월",
+      "units": 168900,
+      "unit_label": "대",
+      "yoy_pct": 56.8,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 168,900 units in November, up 56.8% from November 2021 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 속도",
+      "period": "2022년 11월",
+      "units": 86.5,
+      "unit_label": "백만대(연율)",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "The selling rate is expected to increase slightly in November to 86.5 million units but volume growth from November 2021 is expected to be moderate at 8%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 신차 판매",
+      "period": "2022년",
+      "units": 81.5,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The full-year outlook for 2022 has slipped to 81.5 million units, which is just 70,000 units higher than 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 신차 판매",
+      "period": "2023년",
+      "units": 84.6,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The 2023 outlook is tempered slightly by weakening economic conditions, down to 84.6 million units from our previous forecast.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

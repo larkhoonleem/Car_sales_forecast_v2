@@ -1,0 +1,226 @@
+{
+  "report_idx": "604332",
+  "company": "Hyundai",
+  "date": "2022-01-26",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380)[ 4 Q2 1 Review] 4 분기 부진보다는 올해 긍정적 가이던스 주목",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604332",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:27+00:00",
+  "input_chars": {
+    "raw": 6371,
+    "cleaned": 2244,
+    "sent": 2244
+  },
+  "usage": {
+    "completion_tokens": 2579,
+    "prompt_tokens": 3467,
+    "total_tokens": 6046,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1047,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1423,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "2022년 선진시장 생산 정상화, 신흥국 코로나 기저 효과, 반도체 부족 완화와 전기차 라인업 확대를 바탕으로 글로벌 도매·친환경차 판매와 전기차 시장점유율 상승을 전망한다.",
+  "chains": [
+    {
+      "claim": "선진시장 생산이 정상화되며 판매 물량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2H22",
+      "region": "선진시장",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "2022년 하반기 차량용 반도체 문제가 해소될 것으로 예상",
+          "quote": "①선진시장 생산 정상화(2H22 반도체 문제 해소), 신흥국 코로나 기저 효과, 전동화 전환 가속화를 통한 물량 증가",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2H22 반도체 문제 해소 → 선진시장 생산 정상화 → 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "물량 증가",
+      "quote": "①선진시장 생산 정상화(2H22 반도체 문제 해소), 신흥국 코로나 기저 효과, 전동화 전환 가속화를 통한 물량 증가",
+      "quote_verified": true
+    },
+    {
+      "claim": "신흥국 판매 물량이 코로나19의 낮은 기저를 바탕으로 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "신흥국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "신흥국의 코로나19 기저 효과",
+          "quote": "①선진시장 생산 정상화(2H22 반도체 문제 해소), 신흥국 코로나 기저 효과, 전동화 전환 가속화를 통한 물량 증가",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신흥국 코로나 기저 효과 → 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "물량 증가",
+      "quote": "①선진시장 생산 정상화(2H22 반도체 문제 해소), 신흥국 코로나 기저 효과, 전동화 전환 가속화를 통한 물량 증가",
+      "quote_verified": true
+    },
+    {
+      "claim": "전동화 전환 가속화로 친환경차 판매 물량이 증가하며 56.4만대를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전동화 전환 가속화",
+          "quote": "신흥국 코로나 기저 효과, 전동화 전환 가속화를 통한 물량 증가",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "친환경차 판매 목표 56.4만대, 전년 대비 33.8% 증가",
+          "quote": "친환경차도 高 성장세 지속 기대. 판매 목표는 56.4만대(+33.8%)로그중 전기차는 22만대(+54.6%)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동화 전환 가속화 → 친환경차 물량 증가 → 판매 56.4만대 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "高 성장세 지속 기대",
+      "quote": "친환경차도 高 성장세 지속 기대. 판매 목표는 56.4만대(+33.8%)로그중 전기차는 22만대(+54.6%)",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도네시아 공장 가동과 차량용 반도체 부족 완화로 생산이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "인도네시아 공장 가동",
+          "quote": "인도네시아 공장 가동, 차량용 반도체 부족 완화에 따른 증산",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족 완화",
+          "quote": "인도네시아 공장 가동, 차량용 반도체 부족 완화에 따른 증산",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도네시아 공장 가동 및 차량용 반도체 부족 완화 → 생산 제약 완화와 생산능력 확대 → 증산",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증산",
+      "quote": "인도네시아 공장 가동, 차량용 반도체 부족 완화에 따른 증산",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉5 판매 본격화와 아이오닉6 등 라인업 확대로 글로벌 전기차 시장점유율이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉5 판매 본격화",
+          "quote": "②글로벌 전기차 시장점유율 상승→아이오닉5 판매 본격화, `22년 아이오닉6 등 전기차 라인업 확대",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2022년 아이오닉6 등 전기차 라인업 확대",
+          "quote": "②글로벌 전기차 시장점유율 상승→아이오닉5 판매 본격화, `22년 아이오닉6 등 전기차 라인업 확대",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉5 판매 본격화 및 아이오닉6 등 전기차 라인업 확대 → 전기차 판매 기반 강화 → 글로벌 전기차 시장점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시장점유율 상승",
+      "quote": "②글로벌 전기차 시장점유율 상승→아이오닉5 판매 본격화, `22년 아이오닉6 등 전기차 라인업 확대",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2022년",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": 10.1,
+      "is_forecast": true,
+      "quote": "①글로벌 도매 판매 목표→432만대(+10.1%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차 판매",
+      "period": "2022년",
+      "units": 56.4,
+      "unit_label": "만대",
+      "yoy_pct": 33.8,
+      "is_forecast": true,
+      "quote": "친환경차도 高 성장세 지속 기대. 판매 목표는 56.4만대(+33.8%)로그중 전기차는 22만대(+54.6%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매",
+      "period": "2022년",
+      "units": 22,
+      "unit_label": "만대",
+      "yoy_pct": 54.6,
+      "is_forecast": true,
+      "quote": "친환경차도 高 성장세 지속 기대. 판매 목표는 56.4만대(+33.8%)로그중 전기차는 22만대(+54.6%)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

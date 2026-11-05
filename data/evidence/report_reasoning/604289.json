@@ -1,0 +1,109 @@
+{
+  "report_idx": "604289",
+  "company": "Hyundai",
+  "date": "2022-01-26",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380)4Q21Review: 실적 쇼크는 피했다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604289",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:04+00:00",
+  "input_chars": {
+    "raw": 13869,
+    "cleaned": 1028,
+    "sent": 1028
+  },
+  "usage": {
+    "completion_tokens": 1214,
+    "prompt_tokens": 2741,
+    "total_tokens": 3955,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 451,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 697,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 5,
+    "verified": 5
+  },
+  "volume_stance": "mixed",
+  "summary": "2022년 도매 판매는 432만대로 증가할 전망이나, 하반기 반도체 수급 정상화 기대와 오미크론·해외 생산 차질 우려가 병존한다.",
+  "chains": [
+    {
+      "claim": "2분기부터 생산이 회복되고 하반기에는 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2분기~하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "하반기 차량용 반도체 수급 차질이 해소될 가능성",
+          "quote": "동사는 2 분기부터 생산 회복세가 나타나기 시작해 하반기에는 정상화가될 것으로 전망해 하반기 반도체 수급 차질 해소 가능성을 낙관적으로 제시",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 차질 해소 → 생산 회복 → 하반기 생산 정상화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망해",
+      "quote": "동사는 2 분기부터 생산 회복세가 나타나기 시작해 하반기에는 정상화가될 것으로 전망해 하반기 반도체 수급 차질 해소 가능성을 낙관적으로 제시",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 차질 우려가 쉽게 해소되지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "오미크론 변이의 빠른 글로벌 확산과 일본·미국의 생산 차질 재발",
+          "quote": "오미크론 변이 바이러스의 글로벌 확산 속도가 매우 빠르고 일본과 미국에서 생산 차질 이슈가 또 다시 발생함에 따라 동사의 낙관적인전망에도 불구하고 생산 차질 우려가 쉽게 해소되지는 않을 것으로 보임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "오미크론 확산 및 일본·미국 생산 차질 재발 → 생산 불확실성 지속 → 생산 차질 우려 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "쉽게 해소되지는 않을 것으로 보임",
+      "quote": "오미크론 변이 바이러스의 글로벌 확산 속도가 매우 빠르고 일본과 미국에서 생산 차질 이슈가 또 다시 발생함에 따라 동사의 낙관적인전망에도 불구하고 생산 차질 우려가 쉽게 해소되지는 않을 것으로 보임.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매 판매",
+      "period": "2022년",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": 11.1,
+      "is_forecast": true,
+      "quote": "동사는 2022년 실적 가이던스로 도매 판매 432만대(+11.1%yoy), 매출액 성장률 13~14%, 영업이익률 5.5~6.5%(2021 년 영업이익률 5.7%), 투자 계획 9.2 조원(+1.2 조원yoy), 주주환원책 전년 동등 수준 이상(2021 년 중간 배당 1,000 원, 기말배당 4,000 원, 자사주 매입 1%)을 제시하였음.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

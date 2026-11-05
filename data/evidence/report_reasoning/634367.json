@@ -1,0 +1,45 @@
+{
+  "report_idx": "634367",
+  "company": "Hyundai",
+  "date": "2024-08-29",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) CID Takeaways, 합격",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=634367",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:41+00:00",
+  "input_chars": {
+    "raw": 10456,
+    "cleaned": 1307,
+    "sent": 1307
+  },
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 2885,
+    "total_tokens": 3099,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 148,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 841,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "mixed",
+  "summary": "전기차 단기 목표는 축소하고 장기 목표는 유지했으나, 판매량 변화의 원인과 경로는 명시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

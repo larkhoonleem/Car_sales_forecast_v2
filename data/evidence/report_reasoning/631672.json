@@ -1,0 +1,146 @@
+{
+  "report_idx": "631672",
+  "company": "Hyundai",
+  "date": "2024-05-30",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 2H24: 견조한 실적에 주주환원을 더해서",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=631672",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:02+00:00",
+  "input_chars": {
+    "raw": 10116,
+    "cleaned": 1100,
+    "sent": 1100
+  },
+  "usage": {
+    "completion_tokens": 2291,
+    "prompt_tokens": 2764,
+    "total_tokens": 5055,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 783,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 720,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "up",
+  "summary": "중국 포함·제외 판매량이 2024년과 2025년에 점진적으로 증가할 것으로 전망하지만, 판매 증가의 명시적인 인과 논리는 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2Q24E",
+      "units": 1105593,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "3Q24E",
+      "units": 1036339,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "4Q24E",
+      "units": 1091671,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2024E",
+      "units": 4249409,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2025E",
+      "units": 4310370,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2Q24E",
+      "units": 1042737,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q24E",
+      "units": 974392,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q24E",
+      "units": 1026679,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2024E",
+      "units": 3998985,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2025E",
+      "units": 4059946,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

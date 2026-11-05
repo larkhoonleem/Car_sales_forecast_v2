@@ -1,0 +1,297 @@
+{
+  "report_idx": "640703",
+  "company": "Kia",
+  "date": "2025-04-28",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 관세 영향권, 불확실성 증대 구간",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:10:33+00:00",
+  "input_chars": {
+    "raw": 10972,
+    "cleaned": 1302,
+    "sent": 1302
+  },
+  "usage": {
+    "completion_tokens": 3628,
+    "prompt_tokens": 2915,
+    "total_tokens": 6543,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1452,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 871,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "mixed",
+  "summary": "HEV 호조와 2분기 미국 선수요는 판매를 지지하지만, 3분기부터 관세에 따른 가격 상승과 수요 둔화가 예상돼 판매 전망은 혼재한다.",
+  "chains": [
+    {
+      "claim": "HEV 판매 호조로 1Q25 연결 판매대수가 1.6% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 판매 호조",
+          "quote": "HEV 판매 호조에따라 연결 매출 대수가 +1.6% 증가하며 판매 효과 +210억원",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 판매 호조 → 연결 판매대수 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가하며",
+      "quote": "HEV 판매 호조에따라 연결 매출 대수가 +1.6% 증가하며 판매 효과 +210억원",
+      "quote_verified": true
+    },
+    {
+      "claim": "산업 정상화에 따른 판촉 경쟁 심화로 1Q25 인센티브가 큰 폭으로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "산업 정상화에 따른 판촉 경쟁 심화",
+          "quote": "산업 정상화에 따른 판촉 경쟁 심화로 인해인센티브가 큰 폭으로 증가하며 -4,440억원",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산업 정상화 → 판촉 경쟁 심화 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "큰 폭으로 증가하며",
+      "quote": "산업 정상화에 따른 판촉 경쟁 심화로 인해인센티브가 큰 폭으로 증가하며 -4,440억원",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 Syros와 EV3 판매 확대로 파워트레인 믹스가 악화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "Syros·EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인도 Syros와 EV3 판매 확대",
+          "quote": "인도 Syros와 EV3 판매 확대에 따른파워트레인 믹스 악화로 -3,690억원",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 Syros·EV3 판매 확대 → 파워트레인 구성 변화 → 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "악화로",
+      "quote": "인도 Syros와 EV3 판매 확대에 따른파워트레인 믹스 악화로 -3,690억원",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 가격 상승을 앞둔 미국 소비자의 선수요로 2Q25 인센티브가 하락할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2Q25",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "3분기부터 미국 자동차 가격 상승 사이클이 시작될 것으로 예상돼 2분기 선수요가 발생",
+          "quote": "미국 내 본격적인 자동차 가격 상승사이클은 3분기부터 시작될 것으로 예상되는 만큼 2분기 미국 소비자들의 선수요 발생으로 인센티브가 하락할 것으로 전망된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3분기 자동차 가격 상승 예상 → 2분기 소비자 선수요 발생 → 인센티브 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망된다",
+      "quote": "미국 내 본격적인 자동차 가격 상승사이클은 3분기부터 시작될 것으로 예상되는 만큼 2분기 미국 소비자들의 선수요 발생으로 인센티브가 하락할 것으로 전망된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "6월 이후 관세 영향과 자동차 가격 상승으로 3Q25부터 미국 수요가 둔화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q25부터",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "6월 이후 미국 판매 차량에 관세 영향이 발생",
+          "quote": "미국 재고는 3개월 수준이며 6월 이후 판매 차량에 대한 관세 영향이 불가피하다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "3분기부터 자동차 가격 상승 사이클과 수요 둔화가 예상",
+          "quote": "2분기는 일시적인 수익성 개선이 발생될 것으로 예상되지만 3분기부터는 수요 둔화 등 불확실성이 확대될 것으로 전망된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "6월 이후 관세 영향 → 3분기 자동차 가격 상승 → 소비자 수요 둔화",
+      "conditions_risks": [
+        {
+          "text": "미국 재고는 3개월 수준",
+          "quote": "미국 재고는 3개월 수준이며 6월 이후 판매 차량에 대한 관세 영향이 불가피하다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망된다",
+      "quote": "미국 내 본격적인 자동차 가격 상승사이클은 3분기부터 시작될 것으로 예상되는 만큼 2분기 미국 소비자들의 선수요 발생으로 인센티브가 하락할 것으로 전망된다. 2분기는 일시적인 수익성 개선이 발생될 것으로 예상되지만 3분기부터는 수요 둔화 등 불확실성이 확대될 것으로 전망된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "산업환경 정상화로 미국 내 인센티브가 증가하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "산업환경 정상화",
+          "quote": "산업환경 정상화에 따라 미국 내 인센티브가 증가하고 있으며 관세에 대한 영향도 본격적으로 반영되는 구간으로 보수적인 접근이 필요하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산업환경 정상화 → 미국 판촉 경쟁 확대 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가하고 있으며",
+      "quote": "산업환경 정상화에 따라 미국 내 인센티브가 증가하고 있으며 관세에 대한 영향도 본격적으로 반영되는 구간으로 보수적인 접근이 필요하다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2Q25F",
+      "units": 792,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  761  795  764  770  773  792  775  788  3,090  3,128  3,250",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "3Q25F",
+      "units": 775,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  761  795  764  770  773  792  775  788  3,090  3,128  3,250",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q25F",
+      "units": 788,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  761  795  764  770  773  792  775  788  3,090  3,128  3,250",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2025F",
+      "units": 3250,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  761  795  764  770  773  792  775  788  3,090  3,128  3,250",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2Q25F",
+      "units": 772,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  741  777  745  749  755  772  755  769  3,012  3,051  3,172",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "3Q25F",
+      "units": 755,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  741  777  745  749  755  772  755  769  3,012  3,051  3,172",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q25F",
+      "units": 769,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  741  777  745  749  755  772  755  769  3,012  3,051  3,172",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2025F",
+      "units": 3172,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국 제외)  741  777  745  749  755  772  755  769  3,012  3,051  3,172",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

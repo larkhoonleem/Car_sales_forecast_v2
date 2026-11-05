@@ -1,0 +1,136 @@
+{
+  "report_idx": "603444",
+  "company": "Hyundai",
+  "date": "2022-01-10",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380)모빌리티시장의변곡점이될2022년, 적극적기술전략기대",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=603444",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:18:27+00:00",
+  "input_chars": {
+    "raw": 27322,
+    "cleaned": 3271,
+    "sent": 3271
+  },
+  "usage": {
+    "completion_tokens": 2825,
+    "prompt_tokens": 4565,
+    "total_tokens": 7390,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1849,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2521,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "mixed",
+  "summary": "2022년 Tesla 등 신규 모빌리티 업체의 판매 확대와 BEV 시장 성장으로 기존 완성차의 수요가 축소되며, BEV 점유율이 낮은 업체는 판매 감소가 불가피하다고 전망한다.",
+  "chains": [
+    {
+      "claim": "신규 모빌리티 업체의 판매 증가로 기존 완성차 업체의 판매 수요가 축소된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "기존 완성차 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Tesla의 2022년 판매량이 160만대로 전망되는 등 신규 모빌리티 업체의 판매가 가파르게 증가한다.",
+          "quote": "새로운모빌리티업체들의가파른판매증가(Tesla 2022년160만대전망) 기존업체들의수요환경축소",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 모빌리티 업체 판매 증가 → 기존 업체의 수요환경 축소 → 기존 완성차 판매 감소 압력",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "새로운모빌리티업체들의가파른판매증가(Tesla 2022년160만대전망) 기존업체들의수요환경축소",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 시장점유율이 낮은 기존 완성차 업체는 판매량 감소가 불가피하다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "BEV 점유율이 낮은 기존 완성차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2022년 BEV 시장이 연간 13% 성장할 전망이다.",
+          "quote": "BEV 시장의빠른성장(2022년연간13% 전망) ICE 시장대비BEV 시장점유율낮을시판매량감소불가피",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 시장의 빠른 성장 → ICE 대비 낮은 BEV 시장점유율 → 판매량 감소",
+      "conditions_risks": [
+        {
+          "text": "ICE 시장 대비 BEV 시장점유율이 낮을 경우 판매량이 감소한다.",
+          "quote": "BEV 시장의빠른성장(2022년연간13% 전망) ICE 시장대비BEV 시장점유율낮을시판매량감소불가피",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불가피",
+      "quote": "BEV 시장의빠른성장(2022년연간13% 전망) ICE 시장대비BEV 시장점유율낮을시판매량감소불가피",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "Tesla 글로벌 판매",
+      "period": "2022년",
+      "units": 1600,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "새로운모빌리티업체들의가파른판매증가(Tesla 2022년160만대전망) 기존업체들의수요환경축소",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 글로벌 판매볼륨",
+      "period": "2021E",
+      "units": 3885.4,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌판매볼륨(천대)  858.3  703.8  976.8  1,145.1  988.2  967.5  866.4  1,048.2  3,684.0  3,885.4  4,160.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 글로벌 판매볼륨",
+      "period": "2022E",
+      "units": 4160.0,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌판매볼륨(천대)  858.3  703.8  976.8  1,145.1  988.2  967.5  866.4  1,048.2  3,684.0  3,885.4  4,160.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

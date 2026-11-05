@@ -1,0 +1,245 @@
+{
+  "report_idx": "626976",
+  "company": "Hyundai",
+  "date": "2024-01-10",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 4Q23Preview: 무난한 호실적이지만…",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:25+00:00",
+  "input_chars": {
+    "raw": 14922,
+    "cleaned": 2239,
+    "sent": 2239
+  },
+  "usage": {
+    "completion_tokens": 4019,
+    "prompt_tokens": 3662,
+    "total_tokens": 7681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1618,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "flat",
+  "summary": "2024년 판매는 424만대로 사실상 정체되지만, 하이브리드 물량 증가와 신흥국 판매 회복이 계획 달성을 뒷받침하고 신흥국 비중 확대는 지역 믹스를 악화시킬 전망이다.",
+  "chains": [
+    {
+      "claim": "계절적 성수기로 4분기 도매 판매가 108.9만대로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "4분기가 계절적 성수기였다.",
+          "quote": "①\u0001 Quantity(판매량\u0001 증가):\u0001 계절적\u0001 성수기인\u0001 4분기\u0001 도매\u0001 판매\u0001 대수는\u0001 판매대수\u0001 108.9만\u0001 대(YoY\u0001+4.6%)를\u0001 기록했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "계절적 성수기 → 차량 수요 증가 → 4분기 도매 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록했다",
+      "quote": "①\u0001 Quantity(판매량\u0001 증가):\u0001 계절적\u0001 성수기인\u0001 4분기\u0001 도매\u0001 판매\u0001 대수는\u0001 판매대수\u0001 108.9만\u0001 대(YoY\u0001+4.6%)를\u0001 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 물량 증가가 2024년 424만대 판매 계획 달성을 뒷받침한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "하이브리드 물량이 증가세를 보이고 있다.",
+          "quote": "하이브리드\u0001 물량\u0001 증가세와\u0001 23년\u0001 하반기부터\u0001 더해진\u0001 신흥국의\u0001 판매\u0001 회복세를\u0001 감안했을\u0001 때\u0001 사업\u0001 계획\u0001 달성\u0001 자체는\u0001 무리가\u0001 없어\u0001 보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하이브리드 물량 증가 → 전체 판매량 보강 → 2024년 판매 계획 달성",
+      "conditions_risks": [
+        {
+          "text": "2024년 연간 판매 계획은 424만대로 전년 대비 0.3% 증가에 그친다.",
+          "quote": "24년\u0001 연간\u0001 판매\u0001 대수\u0001 계획은\u0001 424만\u0001 대(YoY\u0001 +0.3%)로\u0001 상당히\u0001 보수적이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "무리가\u0001 없어\u0001 보인다",
+      "quote": "하이브리드\u0001 물량\u0001 증가세와\u0001 23년\u0001 하반기부터\u0001 더해진\u0001 신흥국의\u0001 판매\u0001 회복세를\u0001 감안했을\u0001 때\u0001 사업\u0001 계획\u0001 달성\u0001 자체는\u0001 무리가\u0001 없어\u0001 보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신흥국 판매 회복이 2024년 424만대 판매 계획 달성을 뒷받침한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "신흥국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2023년 하반기부터 신흥국 판매가 회복되고 있다.",
+          "quote": "하이브리드\u0001 물량\u0001 증가세와\u0001 23년\u0001 하반기부터\u0001 더해진\u0001 신흥국의\u0001 판매\u0001 회복세를\u0001 감안했을\u0001 때\u0001 사업\u0001 계획\u0001 달성\u0001 자체는\u0001 무리가\u0001 없어\u0001 보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신흥국 판매 회복 → 글로벌 판매량 증가 → 2024년 판매 계획 달성",
+      "conditions_risks": [
+        {
+          "text": "2024년 판매 계획은 보수적인 수준이다.",
+          "quote": "24년\u0001 연간\u0001 판매\u0001 대수\u0001 계획은\u0001 424만\u0001 대(YoY\u0001 +0.3%)로\u0001 상당히\u0001 보수적이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "무리가\u0001 없어\u0001 보인다",
+      "quote": "하이브리드\u0001 물량\u0001 증가세와\u0001 23년\u0001 하반기부터\u0001 더해진\u0001 신흥국의\u0001 판매\u0001 회복세를\u0001 감안했을\u0001 때\u0001 사업\u0001 계획\u0001 달성\u0001 자체는\u0001 무리가\u0001 없어\u0001 보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신흥국 판매 회복으로 신흥국 비중이 높아져 지역 믹스가 악화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "지역 믹스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신흥국 판매가 회복된다.",
+          "quote": "인센티브는\u0001 차량\u0001 가격의\u0001 9%인\u0001 $3,300까지의\u0001 상승이\u0001 예상되며,\u0001 신흥국\u0001 판매\u0001 회복으로\u0001 인한\u0001 지역\u0001 믹스\u0001 악화는\u0001 불가피하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신흥국 판매 회복 → 신흥국 판매 비중 확대 → 지역 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불가피하다",
+      "quote": "인센티브는\u0001 차량\u0001 가격의\u0001 9%인\u0001 $3,300까지의\u0001 상승이\u0001 예상되며,\u0001 신흥국\u0001 판매\u0001 회복으로\u0001 인한\u0001 지역\u0001 믹스\u0001 악화는\u0001 불가피하다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높아진 브랜드력을 기반으로 옵션 선택률과 고부가가치 차종 비중이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "고부가가치 차종",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "현대차의 브랜드력이 높아졌다.",
+          "quote": "그러나\u0001 높아진\u0001 브랜드력을\u0001 기반으로\u0001 판매량\u0001 뿐만\u0001 아니라\u0001 옵션\u0001 선택율,\u0001 고부가가치차종\u0001 비중을\u0001 높여나가고\u0001 있기\u0001 때문에\u0001 ASP의\u0001 상승\u0001 폭은\u0001 둔화되더라도\u0001 상승세는\u0001 지속될\u0001 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "브랜드력 상승 → 옵션 선택 확대·고부가가치 차종 선호 강화 → 고부가가치 믹스 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높여나가고\u0001 있기",
+      "quote": "그러나\u0001 높아진\u0001 브랜드력을\u0001 기반으로\u0001 판매량\u0001 뿐만\u0001 아니라\u0001 옵션\u0001 선택율,\u0001 고부가가치차종\u0001 비중을\u0001 높여나가고\u0001 있기\u0001 때문에\u0001 ASP의\u0001 상승\u0001 폭은\u0001 둔화되더라도\u0001 상승세는\u0001 지속될\u0001 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 조지아 공장과 신흥국·전기차 중심의 증설이 2025년부터 시작된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년부터",
+      "region": "미국·신흥국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미국 조지아 공장과 신흥국·전기차 중심으로 생산설비가 확충된다.",
+          "quote": "25년부터\u0001 미국\u0001 조지아\u0001 공장과\u0001 신흥국,\u0001 전기차\u0001 중심의\u0001 증설이\u0001 시작된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 조지아 공장 및 신흥국·전기차 설비 확충 → 생산능력 증대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시작된다",
+      "quote": "25년부터\u0001 미국\u0001 조지아\u0001 공장과\u0001 신흥국,\u0001 전기차\u0001 중심의\u0001 증설이\u0001 시작된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q23",
+      "units": 108.9,
+      "unit_label": "만대",
+      "yoy_pct": 4.6,
+      "is_forecast": false,
+      "quote": "4분기 도매 판매량은 108.9만대(YoY +4.6%) 기록",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2023년",
+      "units": 424,
+      "unit_label": "만대",
+      "yoy_pct": 7.6,
+      "is_forecast": false,
+      "quote": "판매량\u0001 424만대(YoY\u0001 +7.6%)을\u0001 기록하며,\u0001 높아진\u0001 컨센서스를\u0001 무난히\u0001 부합했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 계획",
+      "period": "2024년",
+      "units": 424,
+      "unit_label": "만대",
+      "yoy_pct": 0.3,
+      "is_forecast": true,
+      "quote": "24년\u0001 연간\u0001 판매\u0001 대수\u0001 계획은\u0001 424만\u0001 대(YoY\u0001 +0.3%)로\u0001 상당히\u0001 보수적이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

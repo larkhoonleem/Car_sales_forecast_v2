@@ -1,0 +1,273 @@
+{
+  "report_idx": "653013",
+  "company": "Hyundai",
+  "date": "2026-10-16",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 4분기 반등 기대",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653013",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:38:01+00:00",
+  "input_chars": {
+    "raw": 14031,
+    "cleaned": 1217,
+    "sent": 1217
+  },
+  "usage": {
+    "completion_tokens": 3665,
+    "prompt_tokens": 2884,
+    "total_tokens": 6549,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 755,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 840,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 14
+  },
+  "volume_stance": "mixed",
+  "summary": "3분기 파업으로 생산과 HEV 판매·믹스가 부진했으나, 4분기 생산 회복과 아이오닉3·현지 생산 HEV·제네시스 HEV 확대를 통해 유럽 판매 및 북미 믹스가 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "3분기 생산이 약 5.5만대 차질을 빚었다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "7~8월 파업 발생",
+          "quote": "7~8월에 발생한 파업 영향으로 약 5.5만대 규모의 생산 차질이 발생했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "7~8월 파업 → 생산 중단·지연 → 약 5.5만대 생산 차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "발생했다",
+      "quote": "7~8월에 발생한 파업 영향으로 약 5.5만대 규모의 생산 차질이 발생했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "파업 영향으로 HEV 판매 증가율이 1%에 그쳤다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업이 HEV 판매 확대를 제약",
+          "quote": "파업 영향으로 HEV 판매 증가율이 1%에 그치면서, HEV 판매 확대에따른 믹스 개선 효과도 시장 기대에 미치지 못했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "파업 → HEV 공급·판매 확대 제약 → HEV 판매 증가율 1%에 그침",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "그치면서",
+      "quote": "파업 영향으로 HEV 판매 증가율이 1%에 그치면서, HEV 판매 확대에따른 믹스 개선 효과도 시장 기대에 미치지 못했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 판매 확대에 따른 믹스 개선 효과가 시장 기대에 미치지 못했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업으로 HEV 판매 증가율이 1%에 그침",
+          "quote": "파업 영향으로 HEV 판매 증가율이 1%에 그치면서, HEV 판매 확대에따른 믹스 개선 효과도 시장 기대에 미치지 못했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "파업 → HEV 판매 증가율 둔화 → HEV 판매 확대에 따른 믹스 개선 효과가 기대 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시장 기대에 미치지 못했다",
+      "quote": "파업 영향으로 HEV 판매 증가율이 1%에 그치면서, HEV 판매 확대에따른 믹스 개선 효과도 시장 기대에 미치지 못했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 파업으로 지연된 생산량이 4분기부터 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "3분기 파업으로 생산이 지연됨",
+          "quote": "4분기부터는 3분기 파업 영향으로 지연된 생산량 회복 및 신차 확대가 본격화되면서, 전분기 대비 매출 및 수익성 개선이 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3분기 파업으로 생산 지연 → 4분기 정상화·이연 물량 회복 → 생산량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격화되면서",
+      "quote": "4분기부터는 3분기 파업 영향으로 지연된 생산량 회복 및 신차 확대가 본격화되면서, 전분기 대비 매출 및 수익성 개선이 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉3 생산을 통해 유럽 판매량이 점차 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "EV·아이오닉3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "보급형 전기차 아이오닉3의 튀르키예 생산을 9월부터 시작",
+          "quote": "동사는 보급형 전기차 아이오닉3의 튀르키예 생산을 9월부터 시작했으며, 이를 통해 유럽 시장 판매량은 점차 회복될 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉3 튀르키예 생산 시작 → 유럽 내 보급형 EV 공급 확대 → 유럽 판매량 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "점차 회복될 전망이다",
+      "quote": "동사는 보급형 전기차 아이오닉3의 튀르키예 생산을 9월부터 시작했으며, 이를 통해 유럽 시장 판매량은 점차 회복될 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 현지 HEV 생산 확대를 통해 내년부터 북미 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2027",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "HMGMA를 통한 HEV 미국 현지 생산 확대",
+          "quote": "또한, 1) HMGMA를 통한 HEV 미국 현지 생산 확대, 2) 제네시스 HEV 모델 순차적 출시를 통해 내년부터 북미를 중심으로 믹스 개선이 본격화될 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA의 HEV 미국 현지 생산 확대 → 북미 HEV 공급·판매 비중 확대 → 북미 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격화될 전망이다",
+      "quote": "또한, 1) HMGMA를 통한 HEV 미국 현지 생산 확대, 2) 제네시스 HEV 모델 순차적 출시를 통해 내년부터 북미를 중심으로 믹스 개선이 본격화될 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 HEV 출시를 통해 내년부터 북미 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2027",
+      "region": "북미",
+      "segment": "제네시스 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "제네시스 HEV 모델 순차 출시",
+          "quote": "또한, 1) HMGMA를 통한 HEV 미국 현지 생산 확대, 2) 제네시스 HEV 모델 순차적 출시를 통해 내년부터 북미를 중심으로 믹스 개선이 본격화될 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 HEV 모델 순차 출시 → 고급 HEV 판매 비중 확대 → 북미 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격화될 전망이다",
+      "quote": "또한, 1) HMGMA를 통한 HEV 미국 현지 생산 확대, 2) 제네시스 HEV 모델 순차적 출시를 통해 내년부터 북미를 중심으로 믹스 개선이 본격화될 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2026E",
+      "units": 3883,
+      "unit_label": "천대",
+      "yoy_pct": -4.2,
+      "is_forecast": true,
+      "quote": "판매량  4,054  3,883  3,912  971  1,035  1,006  1,042  949  972  909  1,052\n\nyoy  1.0%  -4.2%  0.8%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.1%  -9.6%  1.0%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2027E",
+      "units": 3912,
+      "unit_label": "천대",
+      "yoy_pct": 0.8,
+      "is_forecast": true,
+      "quote": "판매량  4,054  3,883  3,912  971  1,035  1,006  1,042  949  972  909  1,052\n\nyoy  1.0%  -4.2%  0.8%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.1%  -9.6%  1.0%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q26E",
+      "units": 909,
+      "unit_label": "천대",
+      "yoy_pct": -9.6,
+      "is_forecast": true,
+      "quote": "판매량  4,054  3,883  3,912  971  1,035  1,006  1,042  949  972  909  1,052\n\nyoy  1.0%  -4.2%  0.8%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.1%  -9.6%  1.0%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q26E",
+      "units": 1052,
+      "unit_label": "천대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "판매량  4,054  3,883  3,912  971  1,035  1,006  1,042  949  972  909  1,052\n\nyoy  1.0%  -4.2%  0.8%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.1%  -9.6%  1.0%",
+      "quote_verified": false
+    }
+  ],
+  "dropped_chains": []
+}

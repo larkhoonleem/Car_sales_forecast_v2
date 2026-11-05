@@ -1,0 +1,135 @@
+{
+  "report_idx": "603723",
+  "company": "Hyundai",
+  "date": "2022-01-13",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380)YoY로 보고, QoQ로 봐도 증익",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=603723",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:18:49+00:00",
+  "input_chars": {
+    "raw": 10172,
+    "cleaned": 1565,
+    "sent": 1565
+  },
+  "usage": {
+    "completion_tokens": 2025,
+    "prompt_tokens": 2980,
+    "total_tokens": 5005,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 936,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "mixed",
+  "summary": "4Q21 글로벌 도매판매는 반도체 쇼티지로 증가가 제한됐지만 제네시스 판매 확대로 믹스가 개선됐고, 2022년에는 아이오닉6 출시를 통한 BEV 모멘텀이 기대된다.",
+  "chains": [
+    {
+      "claim": "4Q21 중국 제외 글로벌 도매판매의 전분기 대비 성장이 소폭에 그쳤다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌(중국 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지가 완전히 해소되지 않아 판매량 성장이 제한됐다.",
+          "quote": "비록완전히 해소되지 못한 차량용 반도체 쇼티지로 인해 Q 성장은 제한적이었으나, 제네시스라인업의 판매 확대를 중심으로 Mix 개선 트렌드가 지속되며 동사 자동차 부문의 실적은 전년동기 대비 소폭 개선되는 흐름을 보일 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 미해소 → 차량 공급 제약 → 글로벌 도매판매 성장 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Q 성장은 제한적이었으나",
+      "quote": "4 분기는 통상적으로 계절적 성수기임에도 불구하고 4Q21 글로벌 도매판매(중국 제외)는 86 만 대를 기록하며 계절적 비수기였던 3Q21 대비 +3.6%로 소폭 성장하며 마감했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 판매 확대로 차종 믹스 개선이 지속됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제네시스 라인업의 판매가 확대됐다.",
+          "quote": "비록완전히 해소되지 못한 차량용 반도체 쇼티지로 인해 Q 성장은 제한적이었으나, 제네시스라인업의 판매 확대를 중심으로 Mix 개선 트렌드가 지속되며 동사 자동차 부문의 실적은 전년동기 대비 소폭 개선되는 흐름을 보일 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 라인업 판매 확대 → 고급차 판매 비중 상승 → 차종 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속되며",
+      "quote": "비록완전히 해소되지 못한 차량용 반도체 쇼티지로 인해 Q 성장은 제한적이었으나, 제네시스라인업의 판매 확대를 중심으로 Mix 개선 트렌드가 지속되며 동사 자동차 부문의 실적은 전년동기 대비 소폭 개선되는 흐름을 보일 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉6 출시로 BEV 판매 모멘텀이 강화될 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉6가 2022년 상반기 중 출시될 예정이다.",
+          "quote": "아산공장에서 생산될 것으로 알려진 아이오닉6 가 올해 상반기 중 출시될 예정이다. 아이오닉6 는 아이오닉5, GV60 에 이은 E-GMP 기반의 동사 세 번째 BEV 다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉6 출시 → E-GMP 기반 BEV 라인업 확대 → BEV 판매 모멘텀 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "2022 년, 아이오닉6 출시에 따른 BEV 모멘텀 기대",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매(중국 제외)",
+      "period": "4Q21",
+      "units": 860000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "4 분기는 통상적으로 계절적 성수기임에도 불구하고 4Q21 글로벌 도매판매(중국 제외)는 86 만 대를 기록하며 계절적 비수기였던 3Q21 대비 +3.6%로 소폭 성장하며 마감했다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

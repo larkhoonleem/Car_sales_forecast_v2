@@ -1,0 +1,868 @@
+{
+  "report_idx": "600730",
+  "company": "Hyundai",
+  "date": "2021-11-10",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380)수소 상용차, 경쟁 상대가 없다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=600730",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:18:36+00:00",
+  "input_chars": {
+    "raw": 111701,
+    "cleaned": 27173,
+    "sent": 27173
+  },
+  "usage": {
+    "completion_tokens": 8632,
+    "prompt_tokens": 18741,
+    "total_tokens": 27373,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 16697,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 77,
+    "verified": 76
+  },
+  "volume_stance": "up",
+  "summary": "글로벌 수소차 판매는 생산 확대, 신규 모델 진입, 각국 보조금·충전 인프라·무공해 상용차 정책에 힘입어 고성장하고, 현대차는 제한적인 경쟁과 조기 양산 체제를 바탕으로 수소상용차 판매를 확대할 전망이다.",
+  "chains": [
+    {
+      "claim": "2021년 글로벌 수소차 판매는 전년 대비 112% 증가한 2만대로 회복할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "현대 넥소와 토요타 미라이2 생산이 증가한다.",
+          "quote": "올 해에는 현대 넥소와 토요타 미라이2 의 생산증대 효과로 전년 대비 판매가 112% 증가한 2만대를 기록할 것으로 추정된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "넥소·미라이2 생산 증대 → 공급 물량 확대 → 글로벌 수소차 판매 112% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "추정된다",
+      "quote": "올 해에는 현대 넥소와 토요타 미라이2 의 생산증대 효과로 전년 대비 판매가 112% 증가한 2만대를 기록할 것으로 추정된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2020년 글로벌 수소차 판매가 역성장했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2020년",
+      "region": "글로벌",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "토요타 미라이2 출시가 지연됐다.",
+          "quote": "지난해 토요타 미라이2의 출시 지연으로 역성장했으나, 올 해에는 현대 넥소와 토요타 미라이2 의 생산증대 효과로 전년 대비 판매가 112% 증가한 2만대를 기록할 것으로 추정된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미라이2 출시 지연 → 신차 판매 기회 축소 → 글로벌 수소차 판매 역성장",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "역성장했으나",
+      "quote": "지난해 토요타 미라이2의 출시 지연으로 역성장했으나, 올 해에는 현대 넥소와 토요타 미라이2 의 생산증대 효과로 전년 대비 판매가 112% 증가한 2만대를 기록할 것으로 추정된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 수소차 판매는 2025년 19.2만대, 2030년 86.6만대로 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021~2030년",
+      "region": "글로벌",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "중국·유럽의 완성차 및 수소차 업체들이 수소 SUV·트럭·버스·밴 시장에 진입한다.",
+          "quote": "내년부터는 중국의 FAW, 상하이기차등의 수소SUV, 트럭, 버스, 유럽의 스텔란티스, 플러그파워/르노의 수소밴, HYZON Motors 등 중소 수소차업체들의 시장진입도 시작된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "미국 클린트럭 의무화가 다른 주로 확산된다.",
+          "quote": "특히, 2024 년부터 시작될 미국 캘리포니아의 클린트럭 의무화제도가 뉴욕, 뉴저지 등 여타 주들로 확산되고 있어 수소차 확산의 촉매제가 될 것이",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 업체·차종 진입 및 클린트럭 의무화 확산 → 수소차 공급 라인업과 정책 수요 확대 → 글로벌 판매 고성장",
+      "conditions_risks": [
+        {
+          "text": "수소 생산과 충전 인프라 확보가 시장 성장의 선결과제다.",
+          "quote": "수소차 시장 성장의 가장 큰 걸림돌은 수소생산과 충전 인프라의 확보이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상한다",
+      "quote": "2021~2030 년 글로벌 수소차 시장은 연평균 57% 성장할 것으로 추정된다. 2025년 19.2만대, 2030년 86.6 만대의 수소차 판매를 예상한다.",
+      "quote_verified": false
+    },
+    {
+      "claim": "글로벌 수소차 판매는 보고서의 보수적 전망치를 상회할 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년까지",
+      "region": "글로벌",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "IEA는 2030년 누적 수소차 판매 1,500만대를 제시해 보고서 추정치 315만대보다 훨씬 높다.",
+          "quote": "당사의 2030 년까지의 누적 수소차 판매대수 추정치가 315 만대 수준인 것을 감안하면 IEA 의 눈높이가 얼마나 높은지 알 수 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "그린산업 전망에 보수적이었던 IEA도 높은 수소차 전망을 제시했다.",
+          "quote": "OECD 국가들의 에너지정책을 주도하는 IEA 는 그동안 그린산업 관련한 추정은 언제나 보수적이었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "보수적 성향의 IEA가 더 높은 판매 경로 제시 → 수소차 성장 잠재력 확인 → 보고서 전망치 상회 가능성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상회할 가능성이 매우 높다",
+      "quote": "따라서 글로벌 수소차 시장의 고성장은 당사의 보수적인 전망치를 상회할 가능성이 매우 높다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수소 생산·충전 인프라 개선이 글로벌 수소차 판매 확대를 뒷받침할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "EU는 주요 도로 150km마다 수소충전소 설치를 의무화했다.",
+          "quote": "EU 는최근에 탄소감축 목표를 상향하면서, 2030 년까지 역내 국가들의 주요 도로 150km 마다 수소충전소 설치를 의무화한 바 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "미국 인프라 부양안에 수소충전소 예산 25억달러가 배정됐다.",
+          "quote": "미국도 최근 통과된 인프라 부양안에 25 억달의 예산이 수소충전소 설치에 사용할 수 있도록 배정되었다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "대규모 그린수소 프로젝트와 수전해 설비 설치가 확대된다.",
+          "quote": "수소생산은 대규모 그린수소 프로젝트들이 유럽, 중동, 호주, 미국, 남미 등에서 동시다발적으로 발표되고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "정책 지원과 그린수소 투자 → 수소 생산·충전 인프라 확충 → 수소차 운용 제약 완화 → 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "충전 인프라는 전기차보다 투자비가 많이 들어 정책 지원이 필요하다.",
+          "quote": "전기차 대비 투자 비용이 월등히 많이 들기 때문에 주요 국가들이 정책으로 지원하는 것이 필요하다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "활성화될 요건이 마련되고 있는 것이다",
+      "quote": "수소차 산업이 활성화될 요건이 마련되고 있는 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 수소차 판매는 2020년 0.5만대에서 2030년 18만대로 연평균 41% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2020~2030년",
+      "region": "국내",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "정부의 강력하고 지속 가능한 수소차 지원정책이 시장 성장을 견인한다.",
+          "quote": "정부의 수소차 육성을 위한 지원정책이 강력하고, 지속가능하기 때문에 대한민국은 글로벌 수소차시장의 초기 성장국면을 견인하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "수소법에 따라 보조금과 충전소 확대 정책의 지속성이 확보된다.",
+          "quote": "수소법에 의해서 보조금, 충전소 등의 수소차 관련 지원정책들이 정해지기 때문에 국내 수소차 시장의 성장 가시성은 매우 높다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수소법 기반 보조금·충전소 지원 → 구매 및 운용 여건 개선 → 국내 수소차 판매 연평균 41% 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단된다",
+      "quote": "국내 수소차 판매는 2020 년 0.5 만대에서 2030 년 18 만대로 연평균 41% 증가할 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 수소차 판매 성장의 지속 가능성이 확보됐다고 판단한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "국내",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "정부가 수소법을 제정했고 자동차산업 고용 유지를 위해 수소차 성장이 필요하다.",
+          "quote": "수소법이 제정되었고, 자동차부문 인력의 고용 유지를 위해 일정부분의 수소차 성장이 필수적이어서 대한민국의 수소차 산업의 지속성장 가능성은 확보된 것으로 판단된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "수소차는 내연기관차와 고용계수가 유사하고 생산·충전 인프라의 신규 고용 효과가 크다.",
+          "quote": "수소차는 고용인력 계수가 내연기관차와유사하고, 생산과 충전인프라까지 신규 고용 유발 효과가 뛰어나기 때문이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "자동차 고용 유지 필요 → 정부의 수소차 산업 육성 지속 → 국내 판매 성장 지속성 확보",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확보된 것으로 판단된다",
+      "quote": "수소법이 제정되었고, 자동차부문 인력의 고용 유지를 위해 일정부분의 수소차 성장이 필수적이어서 대한민국의 수소차 산업의 지속성장 가능성은 확보된 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2030년 국내 연간 수소차 판매 추정치는 18만대로 제시됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "국내",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "정부가 2030년 누적 판매 목표를 66만대에서 88만대로 상향했다.",
+          "quote": "정부는 최근 탄소감축목표를 상향하면서 2030 년 국내의 수소차 누적 판매대수를 기존의 66 만대에서 88 만대로 상향했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "목표 달성을 위해 2020~2030년 판매가 연평균 41% 성장해야 한다.",
+          "quote": "목표 달성을 위해서는 2020~2030 년 국내 수소차 판매가 연평균 41% 성장해야한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "탄소감축 목표 강화 → 정부 누적 판매 목표 상향 → 보급 확대 필요 → 2030년 연간 판매 18만대 추정",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상된다",
+      "quote": "연간 판매대수로 보면 지난해 0.5만대에서 2030 년에는 18만대가 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일본 수소차 보급이 당초 계획보다 부진했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "일본",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "주력 모델 미라이2 출시가 약 1년 연기됐다.",
+          "quote": "특히 시장을 주도하는 토요타의 주력 모델인 미라이2 의 출시가 약 1 년 가까이 연기된 여파가 컸다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미라이2 출시 약 1년 지연 → 주력 신차 공급 차질 → 일본 수소차 보급 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "여파가 컸다",
+      "quote": "일본은 2030 년 누적 80 만대의 수소차를 공급한다는 계획이었지만, 부진한 성과를 기록해왔다. 특히 시장을 주도하는 토요타의 주력 모델인 미라이2 의 출시가 약 1 년 가까이 연기된 여파가 컸다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일본과 미국에서 미라이2 판매가 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "일본·미국",
+      "segment": "토요타 미라이2",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미라이2 판매가 시작됐고 토요타가 수소차 생산설비를 3만대 수준으로 증산한다.",
+          "quote": "하지만 올 해 초부터 미라이 2 의 판매가 일본과 미국에서 본격화되고 있고, 토요타는 3 만대 수준으로 수소차 생산설비를 증산할 것으로 파악된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미라이2 출시 정상화 및 생산능력 증설 → 공급 확대 → 일본·미국 판매 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격화되고 있고",
+      "quote": "하지만 올 해 초부터 미라이 2 의 판매가 일본과 미국에서 본격화되고 있고, 토요타는 3 만대 수준으로 수소차 생산설비를 증산할 것으로 파악된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 수소차 판매는 2030년 66만대에 이를 것으로 추정되며 추가 상향 여지도 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "중국",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 정부가 2025년까지 10개 지역의 수소차 산업에 3조원을 지원한다.",
+          "quote": "중국 정부는 2025 년까지 3 조원을 10 개의 지역에 수소차 산업 육성을 위해 지원한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "FAW·Great Wall·SAIC 등이 수소 SUV·상용차 생산과 출시를 추진한다.",
+          "quote": "Great Wall Motors 도 자회사 FTXT Energy Technology 를 통해 수소상용차 생산을시작했고, 수소 SUV 의 출시도 계획하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지역 보조금과 업체 투자 → 신규 수소차 모델·생산 확대 → 중국 판매 66만대 도달 및 추정치 상향 가능",
+      "conditions_risks": [
+        {
+          "text": "신규 모델 출시와 정책 효과가 본격화돼야 추가 상향이 가능하다.",
+          "quote": "신규 모델들의 출시가 본격화되고 정책효과가 가시화되면 추정치 상향의 여지가 높다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "보수적으로 추정하고 있다",
+      "quote": "당사는 중국의 수소차 판매가 2030년까지 66만대로 달할 것을 보수적으로 추정하고 있다. 신규 모델들의 출시가 본격화되고 정책효과가 가시화되면 추정치 상향의 여지가 높다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 수소차 판매 추정치는 신규 모델 출시와 정책 효과가 가시화되면 상향될 수 있다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년까지",
+      "region": "중국",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신규 수소차 모델 출시가 본격화될 수 있다.",
+          "quote": "신규 모델들의 출시가 본격화되고 정책효과가 가시화되면 추정치 상향의 여지가 높다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "정부 지원 정책의 효과가 판매에 반영될 수 있다.",
+          "quote": "신규 모델들의 출시가 본격화되고 정책효과가 가시화되면 추정치 상향의 여지가 높다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 모델 출시 및 정책 효과 가시화 → 실제 시장 확대 확인 → 중국 판매 추정치 상향",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상향의 여지가 높다",
+      "quote": "신규 모델들의 출시가 본격화되고 정책효과가 가시화되면 추정치 상향의 여지가 높다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 수소 밴·트럭 등 상용 수소차 판매 라인업이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년부터",
+      "region": "유럽",
+      "segment": "수소 밴·트럭",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "버스와 트럭의 탄소배출 감축 목표가 상향될 예정이다.",
+          "quote": "2022 년에는 버스와 트럭에 대한 탄소배출 감축 목표치가 상향될 예정이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "주요 완성차 업체들이 수소밴 출시와 수소트럭 개발에 진입했다.",
+          "quote": "이에 따라 주요 완성차업체들이 내년부터 수소밴을 출시하고, 수소트럭 개발에 진입했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상용차 탄소감축 목표 강화 → 완성차업체의 수소밴 출시·수소트럭 개발 → 유럽 상용 수소차 라인업 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "출시를 앞두고 있고",
+      "quote": "이에 따라 주요 완성차업체들이 내년부터 수소밴을 출시하고, 수소트럭 개발에 진입했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 수소차 시장은 2024년 전후 본격 성장하고 상용차 중심으로 판매 차종이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 전후",
+      "region": "미국",
+      "segment": "헤비트럭·라이트트럭·밴·버스",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "캘리포니아 클린트럭 의무판매제도가 다른 주로 확대될 가능성이 높다.",
+          "quote": "클린트럭 의무판매제도는 캘리포니아에서 뉴욕, 뉴저지, 오레건, 콜로라도, 매사츄세츠, 워싱턴 등으로 확대 시행될 가능성이 높아지고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "중량 차량은 충전과 주행거리 측면에서 수소차 선호도가 높다.",
+          "quote": "중량이 큰 차량일수록 충전과 주행거리에 유리한 수소차에 대한 선호도가 높을 수밖에 없다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "RE100 가입 화주가 클린트럭 사용을 원한다.",
+          "quote": "대형 화물을 운송하는 대기업들이 RE100 에 가입된 곳이 점점 늘어나기 때문에 화주들이 스스로 클린트럭을 사용하기를 원하게 되는 추세이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "클린트럭 의무판매 확대와 화주 수요 증가 → 수소 상용차 채택 확대 → 미국 수소차 시장 개화 및 상용차 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단되는 이유이다",
+      "quote": "2024 년 전후로 미국 수소차 시장이 본격 개화될것으로 판단되는 이유이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 이후 미국 수소차 판매 차종은 승용차에서 트럭·밴·버스로 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2024년 이후",
+      "region": "미국",
+      "segment": "수소 상용차",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "클린트럭 의무판매제도가 2024년부터 시행된다.",
+          "quote": "특히 2024 년부터 클린트럭 의무판매제도가 캘리포니아에 도입된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "클린트럭 의무판매 도입 → 상용 수소차 수요 및 모델 공급 확대 → 판매 믹스가 승용차에서 트럭·밴·버스로 다변화",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대될것으로 판단된다",
+      "quote": "2024 년 이후부터는 헤비트럭, 라이트 트럭, 밴, 버스 등으로 수소차 판매 라인업이 확대될것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수소 상용차 보급이 전체 수소차 대중화와 판매 확대의 시작점이 될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "수소차 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "상용차는 정해진 경로를 운행해 적은 충전소로도 운용할 수 있고 운용 효율성이 중요하다.",
+          "quote": "하지만, 상용차는 정해진 경로를 이동하기 때문에 적은 수의 충전소 만으로도 운용이 가능하고 초기 비용보다 운용 효율성이 더 중요한 특성이 있어 수소차의 장점이 크게 발휘된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "EU와 캘리포니아가 수소 상용차 보급에 맞춰 핵심 루트 충전망을 구축할 계획이다.",
+          "quote": "EU 와 캘리포니아주는 수소 상용차가 보급에 맞춰 핵심 루트에 수소 충전망을만들 계획이기 때문에 수소 상용차 확산은 수소차 대중화의 시작점이 될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수소 상용차 보급 → 핵심 도로 충전망 확충·연료전지 대량생산 → 인프라 및 가격 제약 완화 → 전체 수소차 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "초기 충전 인프라 구축비와 소량 생산에 따른 높은 시스템 가격이 제약이다.",
+          "quote": "수소차는 초기 충전 인프라 구축에 큰 비용이 들어가고 소량 생산으로 시스템 가격이 비싸다는 단점이 있음.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시작점이 될 것으로 판단됨",
+      "quote": "수소 상용차 보급으로 주요 도로에 수소 충전망이확충되고 연료전지시스템의 대량 생산이 가능해 진다는 점에서 수소 상용차는 수소차 대중화의 시작점이 될 것으로 판단됨",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차 수소트럭은 전 세계적으로 보급될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "현대차 수소트럭",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "각국 정부가 운송 탈탄소화를 위해 전기·수소트럭을 함께 도입할 가능성이 높다.",
+          "quote": "운송 시스템의 탈탄소화 필요성이매우 높기 때문에 각 국 정부는 전기 트럭/수소 트럭을 투 트랙으로 도입할 가능성이 높다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "수소트럭 생산이 가능한 업체가 매우 제한적이다.",
+          "quote": "현재수소 트럭을 생산할 수 있는 메이커는 매우 제한적이기 때문에 현대차 수소 트럭이 전 세계적으로보급될 날이 멀지 않은 것으로 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "무공해 트럭 정책 수요 확대 + 제한적인 공급 경쟁 → 현대차 수소트럭의 보급 대상 선정 → 글로벌 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "초기 도입비와 연료비가 높고 보조금 정책에 경제성이 좌우된다.",
+          "quote": "각 국 정부의 보조금 정책에 따라 경제성이 좌우되는 점은 수소 트럭 도입의 걸림돌이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "멀지 않은 것으로 판단된다",
+      "quote": "현재수소 트럭을 생산할 수 있는 메이커는 매우 제한적이기 때문에 현대차 수소 트럭이 전 세계적으로보급될 날이 멀지 않은 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차 수소상용차는 경쟁 부족과 조기 양산 체제를 바탕으로 주요국 보급 대상이 될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "현대차 수소상용차",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "높은 기술 수준과 대규모 양산 능력이 필요해 신규 진입이 어렵다.",
+          "quote": "많은 업체들이 수소 상용차 시장에 진입하려 시도하고 있지만 요구되는 기술 수준이 높고 대규모 양산 능력도 필요하기 때문에 진입이 쉽지 않은 시장임.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "도요타 대형 수소트럭이 아직 상용화되지 않아 실질적 경쟁자가 없다.",
+          "quote": "주요 경쟁사 중 도요타의 수소 대형 트럭이 아직 상용화가 안됐기 때문에 현재 실질적으로 경쟁 상대가 없는 상황임.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "주요국이 무공해 트럭 도입 사업을 준비하고 있다.",
+          "quote": "글로벌 주요국은 탈탄소화 계획의 일환으로 무공해 트럭 도입 사업을 본격적으로 준비하고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 진입장벽과 경쟁사 상용화 지연 → 현대차의 선점 및 조기 양산 → 무공해 트럭 보급사업 수주·판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주요 보급 대상이 될 전망",
+      "quote": "현대차 수소 트럭도 주요 보급 대상이 될 전망",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차는 유럽 수소트럭 공급과 미국·국내 실증을 통해 본격적인 양산 단계에 진입한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년까지",
+      "region": "유럽·미국·국내",
+      "segment": "현대차 수소트럭",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "2025년까지 유럽에 수소트럭 1,600대를 공급하는 계약을 체결했다.",
+          "quote": "현대차는 2025년까지 총 1,600대의 수소 트럭을 유럽 시장에 공급하기로 계약을 체결하였으며 지난 해 첫 스위스 수출을 시작한 이후로 지난 9 월까지 누적 46 대의 엑시언트 FCEV 를 수출했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "미국과 국내에서 수소트럭 실증 운행을 시작한다.",
+          "quote": "지난 7 월에는 캘리포니아 항만 친환경 트럭 도입 프로젝트 공급사로 선정돼 미국 내 수소 트럭 실증 사업에 돌입하였으며, 오는 11월부터는 현대글로비스, CJ대한통운에 각 2 대씩 10 톤급 수소 트럭을 투입해 운용할 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 공급계약 및 미국·국내 실증 → 운행 실적과 수요 기반 확보 → 수소트럭 본격 양산·공급 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격적인 양산 단계로 접어들고 있다",
+      "quote": "현대차는 유럽향 수소 트럭 수출을 확대하고 미국과 국내에서도 실증 사업에 돌입함에 따라 본격적인 양산 단계로 접어들고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차 수소차 생산능력은 2022년 4만대, 2025년 13만대, 2030년 50만대로 확대될 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022~2030년",
+      "region": "글로벌",
+      "segment": "현대차 수소차",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "원가를 50% 절감하고 출력·내구성을 개선한 3세대 연료전지를 2023년부터 양산한다.",
+          "quote": "3 세대 수소연료전지는 2 세대 모델 대비 원가는 50% 절감된 반면 출력과 내구성은 대폭 개선됐다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "현대모비스가 1.3조원을 투자해 울산·인천 신공장을 건설한다.",
+          "quote": "현대모비스는 3 세대 수소연료전지 양산을 위해 1.3조원을 투자해 울산, 인천에 신공장을 세울 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3세대 연료전지 원가 절감·성능 개선 및 신공장 투자 → 연료전지 양산능력 확대 → 현대차 수소차 생산체제 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "구축할계획이다",
+      "quote": "현대차는 2022 년 연 4 만대, 2025 년 연 13 만대, 2030 년 연 50 만대의 수소차 생산 체제를 구축할계획이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연료전지 10만대 규모 대량생산 시 단위 생산비가 100달러 이하로 하락할 것으로 추정된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "pricing",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "수소차 연료전지",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "현대차그룹 전속 수요를 기반으로 규모의 경제를 빠르게 확보할 수 있다.",
+          "quote": "동사는 현대차 그룹의전속 수요를 기반으로 연료전지 규모의 경제를 빠르게 달성할 수 있으며 수소 얼라이언스 확장으로 외부 고객사 확보도 가능할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "현대차그룹 전속 수요 및 외부 고객 확보 → 연료전지 생산량 확대 → 규모의 경제 → kW당 원가 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "하락할 것으로 추정됨",
+      "quote": "현재 수소차 스택의 kW 당 코스트는 180 달러 수준으로 알려져 있으며 10 만대 수준으로 대량 생산 시 100 달러 이하로 하락할 것으로 추정됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 자동차 생산 차질은 2021년 11월부터 완화되고 2022년 하반기 재고 확충용 생산 증가가 나타날 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2021년 11월~2022년 하반기",
+      "region": "글로벌",
+      "segment": "자동차 전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "글로벌 공급망 교란이 생산 차질을 일으켰다.",
+          "quote": "최근 글로벌 공급망 교란에 따른 생산 차질이 실적의 발목을 잡고 있음.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "재고 확충을 위한 글로벌 생산 증가가 예상된다.",
+          "quote": "늦어도 2022 년 하반기 시점에는 재고 확충을 위한글로벌 생산량 증가가 나타날 것으로 기대돼 2022 년 연간 실적 개선을 기대할 수 있을 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 교란 완화 → 생산 차질 강도 약화 → 재고 확충 수요 반영 → 글로벌 생산량 증가",
+      "conditions_risks": [
+        {
+          "text": "정상화 시점은 늦어도 2022년 하반기로 제시됐다.",
+          "quote": "늦어도 2022 년 하반기 시점에는 재고 확충을 위한글로벌 생산량 증가가 나타날 것으로 기대돼 2022 년 연간 실적 개선을 기대할 수 있을 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대돼",
+      "quote": "오는 11 월부터 생산차질 강도는 점차 약화될 것으로 전망됨.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 수소차 판매",
+      "period": "2021년",
+      "units": 2,
+      "unit_label": "만대",
+      "yoy_pct": 112,
+      "is_forecast": true,
+      "quote": "전년 대비 판매가 112% 증가한 2만대를 기록할 것으로 추정된다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 수소차 판매",
+      "period": "2025년",
+      "units": 19.2,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2025년 19.2만대, 2030년 86.6 만대의 수소차 판매를 예상한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 수소차 판매",
+      "period": "2030년",
+      "units": 86.6,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2025년 19.2만대, 2030년 86.6 만대의 수소차 판매를 예상한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 누적 수소차 판매",
+      "period": "2030년까지",
+      "units": 315,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "당사의 2030 년까지의 누적 수소차 판매대수 추정치가 315 만대 수준인 것을 감안하면 IEA 의 눈높이가 얼마나 높은지 알 수 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 수소차 연간 판매",
+      "period": "2030년",
+      "units": 18,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "국내 수소차 판매는 2020 년 0.5 만대에서 2030 년 18 만대로 연평균 41% 증가할 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 수소차 판매",
+      "period": "2030년",
+      "units": 66,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "당사는 중국의 수소차 판매가 2030년까지 66만대로 달할 것을 보수적으로 추정하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 유럽 수소트럭 공급",
+      "period": "2025년까지",
+      "units": 1600,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "현대차는 2025년까지 총 1,600대의 수소 트럭을 유럽 시장에 공급하기로 계약을 체결하였으며 지난 해 첫 스위스 수출을 시작한 이후로 지난 9 월까지 누적 46 대의 엑시언트 FCEV 를 수출했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "BMW 유럽 수소차 판매·출시",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "약 100~200대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "BMW 는 수소차 버전 X5 의 출시를 내년에 약 100~200 대 수준으로 할 예정이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

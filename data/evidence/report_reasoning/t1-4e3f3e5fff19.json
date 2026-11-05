@@ -1,0 +1,393 @@
+{
+  "report_idx": "t1-4e3f3e5fff19",
+  "company": "미국 시장",
+  "date": "2024-03-21",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast for March 2024",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2024-3-21-jd-power-globaldata-us-automotive-forecast-for-march-2024",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:09+00:00",
+  "input_chars": {
+    "raw": 10317,
+    "cleaned": 10317,
+    "sent": 10317
+  },
+  "usage": {
+    "completion_tokens": 5540,
+    "prompt_tokens": 4527,
+    "total_tokens": 10067,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2521,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2491,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 30,
+    "verified": 30
+  },
+  "volume_stance": "up",
+  "summary": "미국 3월과 1분기 판매 및 2024년 글로벌 판매는 증가 전망이며, 재고 확대에 따른 플릿 판매 집중과 개선된 공급이 핵심 동인인 반면 일부 시장은 휴일·생산 차질의 영향을 받는다.",
+  "chains": [
+    {
+      "claim": "미국 플릿 판매량이 전년 대비 18.4% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 3월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "여러 제조사가 초과 재고를 해소하기 위해 플릿 판매에 대한 집중도를 높이고 있다.",
+          "quote": "Fleet mix is projected at 19.7%, up 1 percentage point from March 2023 and up 18.4% on a volume basis, as several manufacturers increase their focus on fleet sales as a mechanism to address excess inventory.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "초과 재고 확대 → 제조사의 플릿 판매 집중 → 플릿 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is projected",
+      "quote": "Fleet mix is projected at 19.7%, up 1 percentage point from March 2023 and up 18.4% on a volume basis, as several manufacturers increase their focus on fleet sales as a mechanism to address excess inventory.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 플릿 비중이 전년 대비 1%포인트 상승한 19.7%로 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 3월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제조사들이 초과 재고를 처리하기 위한 수단으로 플릿 판매를 확대하고 있다.",
+          "quote": "Fleet mix is projected at 19.7%, up 1 percentage point from March 2023 and up 18.4% on a volume basis, as several manufacturers increase their focus on fleet sales as a mechanism to address excess inventory.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "초과 재고 → 플릿 채널 활용 확대 → 플릿 판매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is projected",
+      "quote": "Fleet mix is projected at 19.7%, up 1 percentage point from March 2023 and up 18.4% on a volume basis, as several manufacturers increase their focus on fleet sales as a mechanism to address excess inventory.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량당 제조사 인센티브 지출이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 거래의 가용성이 확대되고 있다.",
+          "quote": "One of the drivers of higher incentive spending is the increased availability of lease deals, and leasing is growing accordingly.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 거래 가용성 확대 → 관련 할인·지원 확대 → 제조사 인센티브 지출 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "One of the drivers",
+      "quote": "One of the drivers of higher incentive spending is the increased availability of lease deals, and leasing is growing accordingly.",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스 비중이 소매 판매의 24.8%로 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 3월",
+      "region": "미국",
+      "segment": "리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 거래 가용성이 확대돼 리스 이용이 증가하고 있다.",
+          "quote": "One of the drivers of higher incentive spending is the increased availability of lease deals, and leasing is growing accordingly.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "리스 비중은 전년 19.6%에서 24.8%로 상승할 전망이다.",
+          "quote": "This month, leasing is expected to account for 24.8% of retail sales, up 5.3 percentage points from 19.6% in March 2023.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 거래 가용성 확대 → 리스 이용 증가 → 소매 판매 내 리스 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to account for",
+      "quote": "One of the drivers of higher incentive spending is the increased availability of lease deals, and leasing is growing accordingly.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 경차 판매량이 전년 대비 24.9% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 2월",
+      "region": "중국",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "춘절 시점의 영향이 판매 감소의 주된 원인이었다.",
+          "quote": "Global sales volume was down 2.8% year over year, although this was heavily influenced by a 24.9% year-over-year decline in China which can be attributed largely to the timing of Lunar New Year celebrations.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "춘절 시점 → 영업·구매 활동 감소 → 중국 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "can be attributed largely",
+      "quote": "Global sales volume was down 2.8% year over year, although this was heavily influenced by a 24.9% year-over-year decline in China which can be attributed largely to the timing of Lunar New Year celebrations.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일본 경차 판매량이 전년 대비 19.1% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 2월",
+      "region": "일본",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전 시험 및 인증 문제와 관련된 생산 중단이 발생했다.",
+          "quote": "Japan also saw a 19.1% year-over-year decline in February, although this was probably caused by stoppages in production related to safety testing and certification issues.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안전 시험·인증 문제 → 생산 중단 → 차량 공급 감소 → 일본 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "was probably caused",
+      "quote": "Japan also saw a 19.1% year-over-year decline in February, although this was probably caused by stoppages in production related to safety testing and certification issues.",
+      "quote_verified": true
+    },
+    {
+      "claim": "서유럽 경차 판매량이 전년 대비 9.4% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 2월",
+      "region": "서유럽",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 가용성이 개선됐다.",
+          "quote": "Other regions performed much more strongly, with U.S. sales expanding 9.2% and Western Europe enjoying growth of 9.4% on the back of improved vehicle availability.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 가용성 개선 → 판매 가능한 공급 확대 → 서유럽 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "on the back of",
+      "quote": "Other regions performed much more strongly, with U.S. sales expanding 9.2% and Western Europe enjoying growth of 9.4% on the back of improved vehicle availability.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일부 시장의 3월 판매 활동이 제약될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 3월",
+      "region": "일부 시장",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "부활절 시점이 앞당겨져 영업일수가 줄어든다.",
+          "quote": "The United States, China and Europe are projected to see a year-over-year increase in March, although in some markets, the earlier timing of Easter will reduce the number of selling days and keep market activity in check.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부활절 조기 도래 → 영업일수 감소 → 시장 판매 활동 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will reduce",
+      "quote": "The United States, China and Europe are projected to see a year-over-year increase in March, although in some markets, the earlier timing of Easter will reduce the number of selling days and keep market activity in check.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 글로벌 경차 판매량이 전년 대비 3.2% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 개선으로 누적 대기수요를 충족할 수 있게 됐다.",
+          "quote": "A large proportion of the easy gains have now been achieved due to improved inventory levels enabling pent-up demand to be met.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 수준 개선 → 누적 대기수요 충족 → 글로벌 판매량 증가",
+      "conditions_risks": [
+        {
+          "text": "인플레이션과 생계비 부담이 소비자 수요의 제약 요인이다.",
+          "quote": "In addition, inflation and the cost of living remain challenges facing consumers, while a slowdown in economic growth is still on the cards, even if recent data suggests that the global outlook is improving.",
+          "quote_verified": true
+        },
+        {
+          "text": "경제성장 둔화 가능성이 남아 있다.",
+          "quote": "In addition, inflation and the cost of living remain challenges facing consumers, while a slowdown in economic growth is still on the cards, even if recent data suggests that the global outlook is improving.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we see",
+      "quote": "For 2024, we see total light-vehicle sales at 89.3 million units (adjusted for China exports), for a 3.2% increase and up about 200,000 units from our forecast a month ago.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2024년 3월",
+      "units": 1525741,
+      "unit_label": "대",
+      "yoy_pct": 12.1,
+      "is_forecast": true,
+      "quote": "Total Sales\t1,525,741 units (12.1% higher than March 2023)2\t1,246,963 units\t1,360,665 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2024년 3월",
+      "units": 16.4,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR\t16.4 million units\t15.8 million units\t14.8 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2024년 1분기",
+      "units": 3830500,
+      "unit_label": "대",
+      "yoy_pct": 4.5,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for Q1 2024 are projected to reach 3,830,500 units, a 4.5% increase from Q1 2023 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2024년 3월",
+      "units": 1225039,
+      "unit_label": "대",
+      "yoy_pct": 10.7,
+      "is_forecast": true,
+      "quote": "Retail Sales\t1,225,039 units (10.7% higher than March 2023)2\t986,272 units\t1,106,774 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2024년 3월",
+      "units": 13.3,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.3 million units\t12.8 million units\t12.1 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2024년 1분기",
+      "units": 3066500,
+      "unit_label": "대",
+      "yoy_pct": 4.5,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for Q1 2024 are projected to reach 3,066,500 units, a 4.5% increase from Q1 2023 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2024년 3월",
+      "units": 300702,
+      "unit_label": "대",
+      "yoy_pct": 18.4,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 300,702 units in March, up 18.4% from March 2023 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2024년 3월",
+      "units": 86.8,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": 6.7,
+      "is_forecast": true,
+      "quote": "Global light-vehicle volume is expected to grow 6.7% year over year in March, while a selling rate of 86.8 million units would represent a modest improvement over February.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매(중국 수출 조정)",
+      "period": "2024년",
+      "units": 89.3,
+      "unit_label": "백만 대",
+      "yoy_pct": 3.2,
+      "is_forecast": true,
+      "quote": "For 2024, we see total light-vehicle sales at 89.3 million units (adjusted for China exports), for a 3.2% increase and up about 200,000 units from our forecast a month ago.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

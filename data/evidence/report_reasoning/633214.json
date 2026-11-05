@@ -1,0 +1,204 @@
+{
+  "report_idx": "633214",
+  "company": "Hyundai",
+  "date": "2024-07-26",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 주가는 낮아졌으나, 모멘텀은 여전",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=633214",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:27+00:00",
+  "input_chars": {
+    "raw": 18699,
+    "cleaned": 3705,
+    "sent": 3705
+  },
+  "usage": {
+    "completion_tokens": 3215,
+    "prompt_tokens": 4410,
+    "total_tokens": 7625,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1839,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2366,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "mixed",
+  "summary": "하반기 전반의 수요 둔화 우려는 있으나, 미국에서는 싼타페 HEV 출시와 유연생산을 통한 HEV 물량 확대가 판매·믹스를 지지할 전망이다.",
+  "chains": [
+    {
+      "claim": "미국 HEV 판매 호조가 하반기에도 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2H24",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "싼타페 HEV 출시",
+          "quote": "- 미국 시장 내 HEV 침투율 2Q24 15%(YoY +4%pt) - 싼타페 HEV 출시로 하반기에도 판매 호조 지속될 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "싼타페 HEV 출시 → 미국 HEV 수요 흡수 → 하반기 HEV 판매 호조 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것",
+      "quote": "- 미국 시장 내 HEV 침투율 2Q24 15%(YoY +4%pt) - 싼타페 HEV 출시로 하반기에도 판매 호조 지속될 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미에서 HEV 물량을 대폭 확대하는 방안을 검토 중이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 캐즘과 유연한 생산능력",
+          "quote": "- EV 캐즘과 맞물리며 유연한 생산능력을 바탕으로 HEV 물량 대폭 확대 계획도검토중.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 캐즘 → 유연한 생산능력 활용 → HEV 물량 대폭 확대 검토",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "low",
+      "hedge_wording": "검토중",
+      "quote": "- EV 캐즘과 맞물리며 유연한 생산능력을 바탕으로 HEV 물량 대폭 확대 계획도검토중.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 6월 판매가 CDK 사태의 부정적 영향을 받았다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "6월",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "미국 CDK 사태",
+          "quote": "Q. 미국 CDK 사태에 따른 7월 판매 영향 - 6월 관련 영향 있었고, 7월에 8월 예정된 써머 이벤트 조기 시행해서 만회 노력",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "CDK 사태 → 미국 판매 채널 차질 → 6월 판매 영향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "영향 있었고",
+      "quote": "Q. 미국 CDK 사태에 따른 7월 판매 영향 - 6월 관련 영향 있었고, 7월에 8월 예정된 써머 이벤트 조기 시행해서 만회 노력",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 써머 이벤트를 조기 시행해 7월 판매를 만회하려 했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "7월",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "8월 예정 써머 이벤트의 7월 조기 시행",
+          "quote": "Q. 미국 CDK 사태에 따른 7월 판매 영향 - 6월 관련 영향 있었고, 7월에 8월 예정된 써머 이벤트 조기 시행해서 만회 노력",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "써머 이벤트 조기 시행 → 판촉 강화 → CDK 사태로 인한 판매 차질 만회 노력",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "만회 노력",
+      "quote": "Q. 미국 CDK 사태에 따른 7월 판매 영향 - 6월 관련 영향 있었고, 7월에 8월 예정된 써머 이벤트 조기 시행해서 만회 노력",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 인센티브는 하반기에 현재 수준을 유지할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "2H24",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "업황을 사업계획에 반영하고 인센티브를 관리",
+          "quote": "- 현재 업황 상당부분이 사업계획에 반영돼있으며, 사업계획 하에서 관리중 - 2H24 현재 수준에서 인센 올라가지 않을 것으로 예상하며, 관리 노력 지속할 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "현재 업황의 사업계획 반영 → 인센티브 관리 지속 → 하반기 인센티브 추가 상승 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "올라가지 않을 것으로 예상하며",
+      "quote": "- 현재 업황 상당부분이 사업계획에 반영돼있으며, 사업계획 하에서 관리중 - 2H24 현재 수준에서 인센 올라가지 않을 것으로 예상하며, 관리 노력 지속할 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도에서 GM 공장 인수를 통해 생산능력 증설을 진행 중이다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "GM 공장 인수",
+          "quote": "- GM 공장 인수 통한 증설 진행하고 있는 상황에서 제2의 도약 위한 방안으로 상장 진행하게된 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GM 공장 인수 → 인도 생산능력 증설 진행",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "진행하고 있는 상황",
+      "quote": "- GM 공장 인수 통한 증설 진행하고 있는 상황에서 제2의 도약 위한 방안으로 상장 진행하게된 것",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

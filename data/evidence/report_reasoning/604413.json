@@ -1,0 +1,83 @@
+{
+  "report_idx": "604413",
+  "company": "Kia",
+  "date": "2022-01-27",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270)부진한 실적과 공격적 가이던스의 공존",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604413",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:42+00:00",
+  "input_chars": {
+    "raw": 15077,
+    "cleaned": 1378,
+    "sent": 1378
+  },
+  "usage": {
+    "completion_tokens": 1299,
+    "prompt_tokens": 2956,
+    "total_tokens": 4255,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 885,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 912,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "up",
+  "summary": "2022년 글로벌 판매볼륨은 전년보다 증가할 것으로 전망하지만, 4Q21에는 반도체 공급 부족에 따른 생산 가동률 하락이 중국 제외 글로벌 도매 판매 부진으로 이어졌다.",
+  "chains": [
+    {
+      "claim": "중국 제외 글로벌 도매 판매가 10% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "중국 제외 글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 부족으로 생산 가동률이 하락했다.",
+          "quote": "반도체 공급 부족에 따른 생산 가동률 하락이 판매 부진 (중국 제외 글로벌 도매 판매 -10%)으로 이어진 점이 아쉬웠다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족 → 생산 가동률 하락 → 중국 제외 글로벌 도매 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어진 점이 아쉬웠다",
+      "quote": "반도체 공급 부족에 따른 생산 가동률 하락이 판매 부진 (중국 제외 글로벌 도매 판매 -10%)으로 이어진 점이 아쉬웠다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "2022E",
+      "units": 2875.0,
+      "unit_label": "미명시",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  676.7  683.3  592.1  624.9  674.0  712.0  692.0  733.0  2,577.0  2,811.0  2,875.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

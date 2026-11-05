@@ -1,0 +1,506 @@
+{
+  "report_idx": "621650",
+  "company": "Hyundai",
+  "date": "2023-05-26",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 낮은재고 인센티브견인한반도체공급부족과저금리환경에서의부의효과해제",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=621650",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:18+00:00",
+  "input_chars": {
+    "raw": 31341,
+    "cleaned": 3654,
+    "sent": 3654
+  },
+  "usage": {
+    "completion_tokens": 5985,
+    "prompt_tokens": 4907,
+    "total_tokens": 10892,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1649,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2863,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 39,
+    "verified": 33
+  },
+  "volume_stance": "up",
+  "summary": "정체된 Retail 수요에도 이동성 회복에 따른 Fleet 수요 확대와 SUV·BEV 경쟁력을 바탕으로 현대·기아의 판매량과 글로벌 점유율이 성장할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "소비환경이 악화되면 판매가 감소할 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소비환경 악화",
+          "quote": "Peak-out우려의본질은소비환경악화에따른판매감소와재고증가가능성",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비환경 악화 → 자동차 수요 위축 → 판매 감소 가능성",
+      "conditions_risks": [
+        {
+          "text": "Peak-out 우려로 제시된 가능성이다.",
+          "quote": "Peak-out우려의본질은소비환경악화에따른판매감소와재고증가가능성",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "low",
+      "hedge_wording": "가능성",
+      "quote": "Peak-out우려의본질은소비환경악화에따른판매감소와재고증가가능성",
+      "quote_verified": true
+    },
+    {
+      "claim": "소비환경이 악화되면 재고가 증가할 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소비환경 악화에 따른 판매 감소",
+          "quote": "Peak-out우려의본질은소비환경악화에따른판매감소와재고증가가능성",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비환경 악화 → 판매 감소 → 재고 증가 가능성",
+      "conditions_risks": [
+        {
+          "text": "Peak-out 우려로 제시된 가능성이다.",
+          "quote": "Peak-out우려의본질은소비환경악화에따른판매감소와재고증가가능성",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "low",
+      "hedge_wording": "가능성",
+      "quote": "Peak-out우려의본질은소비환경악화에따른판매감소와재고증가가능성",
+      "quote_verified": true
+    },
+    {
+      "claim": "Fleet 수요 회복이 더해지며 총 자동차 수요가 유의미하게 개선되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "정체된 Retail 수요에 Fleet 수요가 가파르게 회복됐다.",
+          "quote": "러나Fleet 수요의가파른회복이더해지면, 총수요는유의미한개선지속중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Fleet 수요의 가파른 회복 → 지지부진한 Retail 수요 보완 → 총수요 개선",
+      "conditions_risks": [
+        {
+          "text": "Retail 수요의 성장은 지지부진하다.",
+          "quote": "시장의우려와같이실제로Retail 수요는지지부진한성장이이어지고있음.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "유의미한개선지속중",
+      "quote": "러나Fleet 수요의가파른회복이더해지면, 총수요는유의미한개선지속중",
+      "quote_verified": true
+    },
+    {
+      "claim": "Fleet 운용대수 회복을 위한 판매 팽창으로 현대·기아 판매가 2024년까지 양적 성장을 이어갈 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년까지",
+      "region": "글로벌",
+      "segment": "Fleet",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Fleet 사업자들이 영업실적 확대를 위해 운용대수를 빠르게 늘리고 있다.",
+          "quote": "Fleet 사업자들은영업실적확장을위해Fleet 운용대수의빠른증대를추구\n\n이에따라현대기아의판매실적또한양적성장을이어갈수있다고판단",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "Fleet 운용대수 회복을 위한 가파른 Fleet 판매 팽창이 2024년까지 이어질 전망이다.",
+          "quote": "운용대수의회복을위한가파른Fleet 판매팽창이2024년까지이어질것이며,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "이동성 회복 → Fleet 사업자의 운용대수 증대 → Fleet 판매 팽창 → 현대·기아 판매량 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어갈수있다고판단",
+      "quote": "Fleet 사업자들은영업실적확장을위해Fleet 운용대수의빠른증대를추구\n\n이에따라현대기아의판매실적또한양적성장을이어갈수있다고판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "정체된 Retail 수요에도 Fleet 수요 부상으로 판매 볼륨이 7.5% 성장할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Fleet 수요가 부상해 정체된 Retail 수요를 보완한다.",
+          "quote": "Fleet 수요부상을통해정체된Retail 수요환경지속에도불구, 판매볼륨성장실현전망(+7.5% YoY)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Fleet 수요 부상 → 정체된 Retail 수요 상쇄 → 판매 볼륨 7.5% 성장",
+      "conditions_risks": [
+        {
+          "text": "Retail 수요 환경은 정체돼 있다.",
+          "quote": "Fleet 수요부상을통해정체된Retail 수요환경지속에도불구, 판매볼륨성장실현전망(+7.5% YoY)",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장실현전망",
+      "quote": "Fleet 수요부상을통해정체된Retail 수요환경지속에도불구, 판매볼륨성장실현전망(+7.5% YoY)",
+      "quote_verified": true
+    },
+    {
+      "claim": "산업 재고량이 늘어도 판매량 대비 재고 비율은 낮은 수준을 유지하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "절대 재고량 증가와 함께 시장 수요도 증가했다.",
+          "quote": "산업내절대재고량증가중이나, 이와동행한시장수요증가로월간판매량대비재고의비율은낮은수준을유지중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "절대 재고량 증가와 시장 수요 증가 동행 → 월간 판매량 확대 → 판매량 대비 재고 비율을 낮게 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "낮은수준을유지중",
+      "quote": "산업내절대재고량증가중이나, 이와동행한시장수요증가로월간판매량대비재고의비율은낮은수준을유지중",
+      "quote_verified": true
+    },
+    {
+      "claim": "Legacy OEM의 BEV 대응력 부재와 Tesla·중국 브랜드의 가격 인하로 기존 업체의 점유율 훼손이 지속되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "기존 업체는 BEV 시장 확대에 맞춘 역량 개선이 부족했다.",
+          "quote": "BEV 시장확장과동행한역량개선부재했으며, Tesla 및중국브랜드가원가\n\n경쟁력강화에근거한판매가격인하를지속하며점유율훼손지속중",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "Tesla와 중국 브랜드가 원가 경쟁력을 바탕으로 판매가격을 계속 낮췄다.",
+          "quote": "경쟁력강화에근거한판매가격인하를지속하며점유율훼손지속중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Legacy OEM의 BEV 역량 개선 부재 + Tesla·중국 브랜드의 가격 인하 → 경쟁력 격차 확대 → 기존 업체 점유율 훼손",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속중",
+      "quote": "BEV 시장확장과동행한역량개선부재했으며, Tesla 및중국브랜드가원가\n\n경쟁력강화에근거한판매가격인하를지속하며점유율훼손지속중",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 업체의 공세로 유럽 브랜드의 자국 시장 점유율이 하락하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국 업체들이 유럽 브랜드의 자국 시장을 공략하고 있다.",
+          "quote": "유럽브랜드의중국업체들의공세에따른자국시장내점유율하락",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 업체의 공세 → 유럽 자국 시장 내 경쟁 심화 → 유럽 브랜드 점유율 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "유럽브랜드의중국업체들의공세에따른자국시장내점유율하락",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 중심의 Fleet 수요 성장으로 현대차의 판매 점유율이 2024년까지 추가 개선될 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2024년까지",
+      "region": "글로벌",
+      "segment": "BEV·Fleet",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Fleet 수요가 BEV 중심으로 성장한다.",
+          "quote": "BEV 중심의Fleet 수요성장으로현대차판매점유율은2024년까지추가개선가시성높다고판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 중심 Fleet 수요 성장 → 현대차 BEV 판매 확대 → 판매 점유율 추가 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가시성높다고판단",
+      "quote": "BEV 중심의Fleet 수요성장으로현대차판매점유율은2024년까지추가개선가시성높다고판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "기아는 높은 판매 성장으로 미국 자동차 업종 내 가장 낮은 재고 수준을 기록하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023년YTD",
+      "region": "미국",
+      "segment": "기아 전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "기아의 2023년 YTD 판매 성장률은 20.0%로 Toyota의 -6.5%를 크게 웃돌았다.",
+          "quote": "다만두업체의영업성과는판이. 2023년YTD YoY 판매성장률의경우, Toyota -6.5% vs. 기아+20.0%\n높은판매성장을이루며업종내가장낮은재고를보유한기아의실적호조는자연스러운결과",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기아 판매 20.0% 성장 → 차량 소진 확대 → 업종 내 가장 낮은 재고 보유",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "다만두업체의영업성과는판이. 2023년YTD YoY 판매성장률의경우, Toyota -6.5% vs. 기아+20.0%\n높은판매성장을이루며업종내가장낮은재고를보유한기아의실적호조는자연스러운결과",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 수요 성장과 BEV 판매 호조로 기아의 글로벌 판매 점유율 개선이 지속되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2023년YTD",
+      "region": "글로벌",
+      "segment": "SUV·BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "SUV 중심의 수요가 성장하고 BEV 판매가 호조를 보였다.",
+          "quote": "SUV 중심수요성장과BEV 판매호조로글로벌Legacy OEM 중가장두드러지는판매점유율개선지속중",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "기아의 글로벌 판매 점유율은 2022년 3.6%에서 2023년 YTD 4.1%로 상승했다.",
+          "quote": "기아글로벌판매점유율, 2017년3.0%, 2018년3.0%, 2019년3.2%, 2020년3.4%, 2021년3.5%, 2022년 3.6%, 2023년YTD 4.1%로추세적상승세이어지고있는모습",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 수요 성장 + BEV 판매 호조 → 기아 판매 확대 → 글로벌 판매 점유율 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "개선지속중",
+      "quote": "SUV 중심수요성장과BEV 판매호조로글로벌Legacy OEM 중가장두드러지는판매점유율개선지속중",
+      "quote_verified": true
+    },
+    {
+      "claim": "상품성 높은 SUV와 차별화된 BEV 양산 역량으로 현대·기아의 글로벌 판매 점유율 상승세가 이어지고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "SUV·BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "상품성 높은 SUV를 출시했다.",
+          "quote": "현대/기아는상품성높은SUV 출시및차별화된BEV 양산역량확보로글로벌OEM 중유일하게판매점유율상승세가이어지고있음.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "차별화된 BEV 양산 역량을 확보했다.",
+          "quote": "현대/기아는상품성높은SUV 출시및차별화된BEV 양산역량확보로글로벌OEM 중유일하게판매점유율상승세가이어지고있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상품성 높은 SUV 출시 + 차별화된 BEV 양산 역량 → 제품·공급 경쟁력 강화 → 글로벌 판매 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승세가이어지고있음",
+      "quote": "현대/기아는상품성높은SUV 출시및차별화된BEV 양산역량확보로글로벌OEM 중유일하게판매점유율상승세가이어지고있음.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "현대차 글로벌 판매 볼륨",
+      "period": "미명시",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 7.5,
+      "is_forecast": true,
+      "quote": "Fleet 수요부상을통해정체된Retail 수요환경지속에도불구, 판매볼륨성장실현전망(+7.5% YoY)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": [
+    {
+      "claim": "C19 기간 Fleet 신차 구매 보류로 글로벌 Fleet 운용대수가 빠르게 축소됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "지난C19 기간",
+      "region": "글로벌",
+      "segment": "Fleet",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "C19 기간 이동성 붕괴로 Fleet 사업자들이 신차 구매를 보류했다.",
+          "quote": "지난C19 기간중무너진이동성으로Fleet 사업자들은신차구매를보류했으\n\n며, 이에따라글로벌Fleet 운용대수는빠르게축소",
+          "quote_verified": false
+        }
+      ],
+      "mechanism": "C19로 이동성 붕괴 → Fleet 사업자의 신차 구매 보류 → 글로벌 Fleet 운용대수 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "지난C19 기간중무너진이동성으로Fleet 사업자들은신차구매를보류했으\n\n며, 이에따라글로벌Fleet 운용대수는빠르게축소",
+      "quote_verified": false,
+      "drop_reason": "원문 인용 확인 불가"
+    },
+    {
+      "claim": "미국 브랜드의 BEV 양산 지연과 Cybertruck 출시가 미국 브랜드의 Pick-up 시장 점유율을 낮출 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "가까운시기",
+      "region": "미국",
+      "segment": "BEV·Pick-up",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미국 브랜드의 BEV 양산이 지연되고 Cybertruck 출시가 예정돼 있다.",
+          "quote": "미국브랜드의BEV 양산지연및Cybertruck 출시이후의잠재적Pick-up 시\n\n장점유율하락",
+          "quote_verified": false
+        }
+      ],
+      "mechanism": "미국 브랜드의 BEV 양산 지연 + Cybertruck 출시 → Pick-up 시장 경쟁 심화 → 미국 브랜드 점유율 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "잠재적",
+      "quote": "미국브랜드의BEV 양산지연및Cybertruck 출시이후의잠재적Pick-up 시\n\n장점유율하락",
+      "quote_verified": false,
+      "drop_reason": "원문 인용 확인 불가"
+    },
+    {
+      "claim": "경쟁력 있는 BEV의 대량 양산 능력으로 현대·기아의 글로벌 점유율이 최근 3년간 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "최근3년간",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "현대·기아는 경쟁력 있는 BEV 모델의 대량 양산 능력을 확보했다.",
+          "quote": "현대기아는미국유럽일본브랜드와달리이들이점유율을잃어왔던지난\n\n3년간지속적으로글로벌점유율을증대시켰왔음\n\n경쟁력있는BEV 모델의대량양산능력확보가차이를만들었다고판단",
+          "quote_verified": false
+        }
+      ],
+      "mechanism": "경쟁력 있는 BEV 대량 양산 능력 확보 → Legacy OEM 대비 제품·공급 경쟁력 강화 → 글로벌 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "차이를만들었다고판단",
+      "quote": "현대기아는미국유럽일본브랜드와달리이들이점유율을잃어왔던지난\n\n3년간지속적으로글로벌점유율을증대시켰왔음\n\n경쟁력있는BEV 모델의대량양산능력확보가차이를만들었다고판단",
+      "quote_verified": false,
+      "drop_reason": "원문 인용 확인 불가"
+    }
+  ]
+}

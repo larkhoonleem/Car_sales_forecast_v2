@@ -1,0 +1,543 @@
+{
+  "report_idx": "608318",
+  "company": "Kia",
+  "date": "2022-04-29",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 재고 restocking cycle 시작",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=608318",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:52+00:00",
+  "input_chars": {
+    "raw": 17135,
+    "cleaned": 3856,
+    "sent": 3856
+  },
+  "usage": {
+    "completion_tokens": 5291,
+    "prompt_tokens": 4286,
+    "total_tokens": 9577,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1198,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2242,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 43,
+    "verified": 43
+  },
+  "volume_stance": "mixed",
+  "summary": "반도체 공급 완화와 누적 대기수요로 생산·고가차종 믹스가 개선되지만, 러시아 생산 차질과 중국 봉쇄로 일부 지역 판매·생산은 제약될 전망이다.",
+  "chains": [
+    {
+      "claim": "재고 재축적 국면에서 생산량이 늘고 판매 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "지난 1년 반의 반도체 부족으로 대기수요가 길어지고 판매 가능 재고가 최적 수준을 밑돌았다.",
+          "quote": "지난 1년반 동안의 반도체 공급 부족은 긴 대기수요와 극단적으로 낮은 재고를 만들었다. 거의 모든 브랜드의 판매 가능 재고가 최적 규모인 70-80일하회한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "기아 재고는 19일로 브랜드 중 가장 낮다.",
+          "quote": "기아는 브랜드 중 가장 낮은 19일을 기록하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "반도체 공급이 완화되면서 재고 재축적이 시작된다.",
+          "quote": "이제 자동차 업종은반도체 공급 완화와 더불어 재고 restocking 국면을 시작한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 완화 → 낮은 재고의 재축적 → 생산의 양적 증가 및 판매 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "재고 restocking 기간 중 생산의 양적 증가와 판매의 질적 개선이 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q22 생산이 전분기보다 7~8만대 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "낮은 재고 환경에서 반도체 공급이 완화된다.",
+          "quote": "2Q22, 낮은 재고 환경 속 반도체 공급 완화로 역대 최대 이익 실현 전망",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "4월 초보다 말의 생산 차질 대수가 감소했고 5월부터 반도체 선점 물량 효과가 나타난다.",
+          "quote": "● 4월 초와 말을 비교했을 때 생산 차질 대수 감소. 반도체 수급 개선 현재 진행형 ● 5월부터는 작년부터 노력했던 반도체 물량 선점 효과 나타나며, 회복세 강화 예정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 개선 및 신규 물량 확보 → 생산 차질 감소·가동률 상승 → 2Q22 생산 7~8만대 증가",
+      "conditions_risks": [
+        {
+          "text": "원자재 가격 상승과 시장 수요 둔화 등 외부 요인의 변화는 불확실하다.",
+          "quote": "● 외부적 요인: 원자재 가격 상승, 환율 약세, 시장 수요 둔화 ● 내부적 요인과 반도체 요인 고려했을 때, 2분기 긍정적 전망 가능. 다만 외부적 요인 변화는 미지수의 영역",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘어난다",
+      "quote": "당장 2Q22 기아의 생산은 전 분기 대비 7-8만대 늘어난다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 판매는 기존 계획 315만대보다 낮은 약 305만대로 예상된다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아 현지 공장의 생산 차질로 기존 계획 물량을 달성하기 어렵다.",
+          "quote": "● 기존 계획 315만대 중 러시아 현지 공장 생산 차질 제외한 305만대 수준 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아 현지 공장 생산 차질 → 기존 판매계획 물량 감소 → 2022년 약 305만대 예상",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상",
+      "quote": "● 기존 계획 315만대 중 러시아 현지 공장 생산 차질 제외한 305만대 수준 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족 해소와 함께 고가차종 판매 믹스가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "고가차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족이 해소되며 고가차종 공급 여력이 개선된다.",
+          "quote": "● 반도체 부족 해소와 더불어 고가 차종 믹스 또한 지속 확대. ASP 추가 상승 가능",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 해소 → 고가차종 생산·공급 확대 → 고가차종 판매 믹스 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 확대",
+      "quote": "● 반도체 부족 해소와 더불어 고가 차종 믹스 또한 지속 확대. ASP 추가 상승 가능",
+      "quote_verified": true
+    },
+    {
+      "claim": "스포티지 판매 비중이 2Q22 15%로 상승하고 이후에도 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q22 이후",
+      "region": "글로벌",
+      "segment": "스포티지",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2021년 7월 출시된 스포티지의 판매가 2022년에 연간 온기로 반영된다.",
+          "quote": "● 믹스 개선 중심은 스포티지. 2021년 7월 출시했으며, 올해 연간 온기 반영",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "스포티지 신차 출시의 연간 온기 반영 → 스포티지 판매 비중 상승 → 전체 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "● 2021년 스포티지 글로벌 판매 비중 12%. 1분기도 12%로 전년과 유사하나, 2분기 15% 전망. 이후 판매 비중 더 상승하며 믹스 개선 확대될 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 SUV 판매 믹스는 65%를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "스포티지 출시 효과가 연간 온기로 반영되며 믹스 개선을 주도한다.",
+          "quote": "● 믹스 개선 중심은 스포티지. 2021년 7월 출시했으며, 올해 연간 온기 반영",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "스포티지 판매 비중 확대 → SUV 중심 믹스 개선 → 2022년 SUV 믹스 65% 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표",
+      "quote": "5. SUV 믹스: 2021년 연간 58%  1Q22 60%  2022년 연간 65% 목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산이 정상화돼도 누적 대기수요 소화와 적정 재고 확보에는 상당 기간이 필요하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 자동차 대기수요는 약 3,000만대이고 기아는 약 100만대다.",
+          "quote": "● 현재 글로벌 자동차 시장 총 대기수요, 약 3,000만대로 계산 가능 ● 기아의 글로벌 대기수요는 약 100만대 수준. 내수 40만대 중반, 인도 10만대 이상",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "미국 재고는 적정 수준 3개월보다 낮은 0.9개월이다.",
+          "quote": "● 미국 적정 재고 수준은 약 3개월. 현재 재고는 0.9개월",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "큰 대기수요와 낮은 재고 → 생산 정상화 물량이 대기수요 충족에 우선 투입 → 적정 재고 회복 장기화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상당 기간 필요",
+      "quote": "● 반도체 공급 완화로 생산 정상화되더라도 대기 수요 소화에 상당 기간 필요",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 인센티브 지급액은 기존 계획보다 적을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "누적 대기수요가 크고 모든 업체가 적정 재고를 확보하기까지 상당 기간이 걸린다.",
+          "quote": "● 반도체 공급 정상화로 업계 전반의 생산 정상화 시, 인센티브 추이 변화 가능 ● 그러나 모든 업체가 적정 재고를 확보하기까지는 상당 기간이 소요될 것",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "1Q22 인센티브 지급액은 사업계획보다 20~30% 적었다.",
+          "quote": "● 지난 1Q22 인센티브 지급액은 사업계획 대비 약 20-30% 적게 사용",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고와 대기수요 지속 → 판매 촉진 필요성 제한 → 연간 인센티브 지급액이 계획 하회",
+      "conditions_risks": [
+        {
+          "text": "업계 생산 정상화 시 인센티브 추이는 변할 수 있다.",
+          "quote": "● 반도체 공급 정상화로 업계 전반의 생산 정상화 시, 인센티브 추이 변화 가능",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "● 2022년 연간 예상 인센티브 지급액, 계획 대비 적게 사용할 것으로 전망",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도에서는 EV6를 출시하지만 판매 확대 계획은 없다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "인도",
+      "segment": "EV6",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "현지 전기차 인프라가 좋지 않다.",
+          "quote": "● 인도: 올해 중 EV6 출시. 현지 인프라가 좋지 않아 판매 확장 계획은 부재.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 전기차 인프라 부족 → EV6 수요 확대 제약 → 판매 확장 계획 부재",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획은 부재",
+      "quote": "● 인도: 올해 중 EV6 출시. 현지 인프라가 좋지 않아 판매 확장 계획은 부재.",
+      "quote_verified": true
+    },
+    {
+      "claim": "러시아 판매목표 18만대 중 13~14만대를 다른 지역으로 전환해 실질 판매 타격을 제한할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "러시아",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아 가동 중단으로 현지 판매 예정 물량을 다른 지역에 배분한다.",
+          "quote": "● 국내 공장 및 슬로바키아 공장에서의 수출 물량, 국내, 북미, 아중동 시장으로 전환.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아 가동 중단·판매 차질 → 러시아향 물량의 타 지역 전환 → 러시아 판매 감소와 글로벌 타격 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능",
+      "quote": "● 2022년 판매 목표 18만대 중 13-14만대 타 지역 전환 가능. 실질 타격 제한적",
+      "quote_verified": true
+    },
+    {
+      "claim": "러시아향 수출 물량 일부가 국내 판매로 전환될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아 판매 차질 물량을 국내로 전환한다.",
+          "quote": "● 국내 공장 및 슬로바키아 공장에서의 수출 물량, 국내, 북미, 아중동 시장으로 전환.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아 판매 차질 → 러시아향 수출 물량 재배분 → 국내 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전환",
+      "quote": "● 국내 공장 및 슬로바키아 공장에서의 수출 물량, 국내, 북미, 아중동 시장으로 전환.",
+      "quote_verified": true
+    },
+    {
+      "claim": "러시아향 수출 물량 일부가 북미 판매로 전환될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아 판매 차질 물량을 북미로 전환한다.",
+          "quote": "● 국내 공장 및 슬로바키아 공장에서의 수출 물량, 국내, 북미, 아중동 시장으로 전환.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아 판매 차질 → 러시아향 수출 물량 재배분 → 북미 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전환",
+      "quote": "● 국내 공장 및 슬로바키아 공장에서의 수출 물량, 국내, 북미, 아중동 시장으로 전환.",
+      "quote_verified": true
+    },
+    {
+      "claim": "러시아향 수출 물량 일부가 아중동 판매로 전환될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "아중동",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아 판매 차질 물량을 아중동으로 전환한다.",
+          "quote": "● 국내 공장 및 슬로바키아 공장에서의 수출 물량, 국내, 북미, 아중동 시장으로 전환.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아 판매 차질 → 러시아향 수출 물량 재배분 → 아중동 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전환",
+      "quote": "● 국내 공장 및 슬로바키아 공장에서의 수출 물량, 국내, 북미, 아중동 시장으로 전환.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 봉쇄로 단기 생산 및 판매 환경이 어려워졌다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "단기",
+      "region": "중국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "최근 중국의 봉쇄 조치가 생산과 판매를 제약한다.",
+          "quote": "● 최근 봉쇄 조치로 생산 및 판매 환경 어려움 존재",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 봉쇄 → 공장 운영·판매 활동 제약 → 생산 및 판매 환경 악화",
+      "conditions_risks": [
+        {
+          "text": "봉쇄 영향은 단기 이슈이며 장기화 가능성은 낮다고 판단한다.",
+          "quote": "● 중국 공장의 경우 락다운 영향 존재. 단기적 이슈로, 장기화 가능성 낮다고 판단",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "어려움 존재",
+      "quote": "● 최근 봉쇄 조치로 생산 및 판매 환경 어려움 존재",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 안정적인 재고를 바탕으로 판매 호조를 기록하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2021년 유럽 봉쇄 중에도 생산을 지속해 재고를 비축했다.",
+          "quote": "● 2021년 유럽 락다운으로 판매 활동 제한됐으나, 생산 지속하면서 재고 비축",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "유럽 경쟁 OEM은 생산이 감소했고 우크라이나 사태로 추가 차질이 발생했다.",
+          "quote": "● 유럽 OEM은 당시에도 생산 감소했고, 우크라이나 사태로 추가 생산차질 발생",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "봉쇄 기간 생산 지속·재고 비축 → 경쟁사 대비 판매 가능 재고 확보 → 유럽 판매 호조",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 호조 기록 중",
+      "quote": "● 기아는 안정적 재고에 기반해 유럽 판매 호조 기록 중",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2022년",
+      "units": 305,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "● 기존 계획 315만대 중 러시아 현지 공장 생산 차질 제외한 305만대 수준 예상",
+      "quote_verified": true
+    },
+    {
+      "scope": "러시아 판매 목표",
+      "period": "2022년",
+      "units": 18,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "● 2022년 판매 목표 18만대 중 13-14만대 타 지역 전환 가능. 실질 타격 제한적",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "2022년",
+      "units": 30,
+      "unit_label": "만대 이상",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "● 인도: 올해 중 EV6 출시. 현지 인프라가 좋지 않아 판매 확장 계획은 부재. 인도 공장은 내연기관 중심. 2021년 25만대, 2022년 30만대 상회 전망",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 판매 목표",
+      "period": "2022년",
+      "units": 16,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "● 기아 글로벌 BEV 판매목표 올해 16만대 수준",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

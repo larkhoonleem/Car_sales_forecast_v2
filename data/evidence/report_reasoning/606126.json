@@ -1,0 +1,72 @@
+{
+  "report_idx": "606126",
+  "company": "Hyundai",
+  "date": "2022-03-04",
+  "brokerage": "유진투자증권",
+  "title": "현대오토에버(307950) 현대차 그룹 미래차 전략의 숨은 주역",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=606126",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:10+00:00",
+  "input_chars": {
+    "raw": 4167,
+    "cleaned": 1309,
+    "sent": 1309
+  },
+  "usage": {
+    "completion_tokens": 567,
+    "prompt_tokens": 2805,
+    "total_tokens": 3372,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 273,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 761,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 2,
+    "verified": 2
+  },
+  "volume_stance": "not_discussed",
+  "summary": "차량 판매 전망은 다루지 않았으나, 차량당 ECU 증가가 반도체 수급 불균형을 통해 생산 병목을 일으킨 원인 중 하나라고 설명한다.",
+  "chains": [
+    {
+      "claim": "차량용 반도체 수급 불균형으로 생산 병목이 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "최근",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "차량용 소프트웨어 복잡성 증가로 차량 한 대에 채용되는 ECU 숫자가 증가했다.",
+          "quote": "차량용 소프트웨어의 복잡성이 증가하고 차량 한대에 채용되는 제어기(ECU:Electric Control Unit)의 숫자가 증가하고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 소프트웨어 복잡성 증가 → 차량당 ECU 증가 → 반도체 수급 불균형 → 생산 병목",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "원인 중 하나",
+      "quote": "ECU 의 증가는 최근 생산 병목을 불러일으키고 있는반도체 수급 불균형의 원인 중 하나.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

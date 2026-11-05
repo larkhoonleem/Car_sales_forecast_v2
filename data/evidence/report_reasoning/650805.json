@@ -1,0 +1,131 @@
+{
+  "report_idx": "650805",
+  "company": "Kia",
+  "date": "2026-07-16",
+  "brokerage": "iM증권",
+  "title": "기아(000270) 이길 수 없다면 함께 한다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650805",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:47+00:00",
+  "input_chars": {
+    "raw": 6494,
+    "cleaned": 739,
+    "sent": 739
+  },
+  "usage": {
+    "completion_tokens": 1658,
+    "prompt_tokens": 2663,
+    "total_tokens": 4321,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 803,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 619,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "mixed",
+  "summary": "26.2Q 국내 생산 차질은 제한적이고 유럽 판매는 EV 수요와 신차 효과로 증가했으나, 미국 도매판매는 감소하고 유럽의 경쟁 심화로 인센티브 부담이 존재한다.",
+  "chains": [
+    {
+      "claim": "26.2Q 국내 생산 차질은 소형차에 집중됐으며 규모도 제한적이었다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "26.2Q",
+      "region": "국내",
+      "segment": "소형차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전공업 화재가 생산 차질을 일으켰다.",
+          "quote": "안전공업화재관련생산차질영향이소형차량에집중되어있고규모또한크지않았음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안전공업 화재 → 소형차 중심 생산 차질 → 국내 생산 감소 영향은 제한적",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "규모또한크지않았음",
+      "quote": "안전공업화재관련생산차질영향이소형차량에집중되어있고규모또한크지않았음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.2Q 유럽 도매판매가 전년 동기 대비 9.7% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2Q",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중소형 EV 중심의 산업 수요가 관찰됐다.",
+          "quote": "26.2Q 유럽도매판매 153,356대(+9.7% YoY)를기록했고, 이는중소형EV를중심으로관찰되고있는산업수요와EV2 등의신차출시효과가더해진결과.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EV2 등 신차 출시 효과가 더해졌다.",
+          "quote": "26.2Q 유럽도매판매 153,356대(+9.7% YoY)를기록했고, 이는중소형EV를중심으로관찰되고있는산업수요와EV2 등의신차출시효과가더해진결과.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중소형 EV 산업 수요＋EV2 등 신차 출시 → 유럽 수요 확대 → 도매판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "더해진결과",
+      "quote": "26.2Q 유럽도매판매 153,356대(+9.7% YoY)를기록했고, 이는중소형EV를중심으로관찰되고있는산업수요와EV2 등의신차출시효과가더해진결과.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 시장에서 인센티브 부담이 커졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 업체와의 경쟁이 심화됐다.",
+          "quote": "단기아도유럽시장의경우에는중국업체와의경쟁심화에따른인센티브부담존재.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 업체와의 경쟁 심화 → 판매 경쟁 대응 필요 → 인센티브 부담 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부담존재",
+      "quote": "단기아도유럽시장의경우에는중국업체와의경쟁심화에따른인센티브부담존재.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

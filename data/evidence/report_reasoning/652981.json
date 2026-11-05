@@ -1,0 +1,147 @@
+{
+  "report_idx": "652981",
+  "company": "Kia",
+  "date": "2026-10-15",
+  "brokerage": "LS증권",
+  "title": "기아(000270) 잘 싸웠지만 아쉬운 3분기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652981",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:37:47+00:00",
+  "input_chars": {
+    "raw": 12356,
+    "cleaned": 1228,
+    "sent": 1228
+  },
+  "usage": {
+    "completion_tokens": 2916,
+    "prompt_tokens": 2911,
+    "total_tokens": 5827,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 867,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "up",
+  "summary": "중국 제외 판매량은 2026년 5.0%, 2027년 1.0% 증가할 전망이며, 북미 HEV 신규 생산과 유럽 EV3·EV5가 믹스 및 점유율 개선을 견인할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "북미 HEV 수요 대응을 위한 신규 생산으로 2027년 차종 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2027년",
+      "region": "북미",
+      "segment": "HEV·텔루라이드 HEV·스포티지 HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미의 HEV 수요가 견조하다.",
+          "quote": "미국 조지아 공장의 텔루라이드 HEV(2.8만대)와 HMGMA의 스포티지 HEV(1.0만대) 신규 생산으로 북미의 견조한 HEV 수요에 대응하며, 2027년 믹스 개선이 기대된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "조지아 공장에서 텔루라이드 HEV 2.8만대, HMGMA에서 스포티지 HEV 1.0만대를 신규 생산한다.",
+          "quote": "미국 조지아 공장의 텔루라이드 HEV(2.8만대)와 HMGMA의 스포티지 HEV(1.0만대) 신규 생산으로 북미의 견조한 HEV 수요에 대응하며, 2027년 믹스 개선이 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미의 견조한 HEV 수요 → 텔루라이드 HEV·스포티지 HEV 신규 생산 → 수요 대응 → 2027년 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "미국 조지아 공장의 텔루라이드 HEV(2.8만대)와 HMGMA의 스포티지 HEV(1.0만대) 신규 생산으로 북미의 견조한 HEV 수요에 대응하며, 2027년 믹스 개선이 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 EV3·EV5를 통해 점유율을 확대하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "EV·EV3·EV5",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에 EV3·EV5를 투입했다.",
+          "quote": "유럽은 EV3·EV5로 점유율을 확대하는 가운데 유럽 내 할인율 하락과 EV 잔존가치회복으로 판매 여건이 개선되고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV5 투입 → 유럽 EV 경쟁력 강화 → 점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "점유율을 확대하는 가운데",
+      "quote": "유럽은 EV3·EV5로 점유율을 확대하는 가운데 유럽 내 할인율 하락과 EV 잔존가치회복으로 판매 여건이 개선되고 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "판매량",
+      "period": "2026E",
+      "units": 3195,
+      "unit_label": "천대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,195  3,227  745  794  764  741  761  833  830  771\n\n%yoy  1.1%  5.0%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.9%  8.6%  4.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매량",
+      "period": "2027E",
+      "units": 3227,
+      "unit_label": "천대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,195  3,227  745  794  764  741  761  833  830  771\n\n%yoy  1.1%  5.0%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.9%  8.6%  4.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매량",
+      "period": "3Q26E",
+      "units": 830,
+      "unit_label": "천대",
+      "yoy_pct": 8.6,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,195  3,227  745  794  764  741  761  833  830  771\n\n%yoy  1.1%  5.0%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.9%  8.6%  4.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매량",
+      "period": "4Q26E",
+      "units": 771,
+      "unit_label": "천대",
+      "yoy_pct": 4.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,195  3,227  745  794  764  741  761  833  830  771\n\n%yoy  1.1%  5.0%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.9%  8.6%  4.0%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

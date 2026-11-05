@@ -1,0 +1,88 @@
+{
+  "arm": "sales_only",
+  "cutoff": "2024-06",
+  "model": "gpt-5.6",
+  "inputs": {},
+  "predictions": [
+    {
+      "target": "Hyundai",
+      "yoy_pct": 3.5,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2024년 4~6월 합계는 214,719대로 전년 동기보다 약 4.5% 증가했고, 5월의 12% 증가가 6월의 2% 감소를 상쇄했다. 최근 성장률 둔화를 반영해 7~9월에는 완만한 3.5% 증가를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia",
+      "yoy_pct": -3.0,
+      "direction": "down",
+      "confidence": "medium",
+      "rationale": "2024년 상반기 합계는 386,461대로 전년 동기보다 약 2.0% 감소했으며, 6월도 6% 감소했다. 2023년 7~9월의 비교 기준이 전년 대비 9~20% 증가한 높은 수준이어서 3.0% 감소를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Tucson",
+      "yoy_pct": -14.0,
+      "direction": "down",
+      "confidence": "high",
+      "rationale": "2024년 4~6월 판매는 전년 대비 각각 16%, 4%, 23% 감소해 최근 분기의 하락세가 뚜렷하다. 2023년 7~9월 합계가 52,589대로 높고 당시 성장률도 14~45%였으므로 14.0% 감소를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Elantra",
+      "yoy_pct": -15.0,
+      "direction": "down",
+      "confidence": "high",
+      "rationale": "2024년 상반기 합계는 62,289대로 전년 동기보다 약 16.7% 감소했고, 모든 달이 10% 이상 줄었다. 2023년 하반기부터 이어진 감소 추세가 지속되고 있어 7~9월도 15.0% 감소를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_SantaFe",
+      "yoy_pct": -7.0,
+      "direction": "down",
+      "confidence": "medium",
+      "rationale": "2024년 상반기 합계는 56,622대로 전년 동기보다 약 7.4% 감소했고, 6월에는 16% 줄었다. 2023년 7~9월이 11%, 23%, 38% 증가했던 강한 비교 구간이라는 점을 반영해 7.0% 감소를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Ioniq5",
+      "yoy_pct": 7.0,
+      "direction": "up",
+      "confidence": "low",
+      "rationale": "2024년 4~6월 합계는 11,906대로 전년 동기보다 약 50.6% 증가했지만, 6월 증가율은 20%로 둔화됐다. 2023년 7~9월 판매가 이미 11,665대로 급증했던 높은 기준이므로 성장률은 7.0%까지 낮아질 것으로 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Sportage",
+      "yoy_pct": 7.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2024년 상반기 합계는 79,853대로 전년 동기보다 약 17.6% 증가했고, 4~6월 합계도 약 5.9% 늘었다. 6월의 4% 감소를 고려하되 최근 판매 수준이 2023년 7~9월보다 전반적으로 높아 7.0% 증가를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Telluride",
+      "yoy_pct": -1.0,
+      "direction": "flat",
+      "confidence": "medium",
+      "rationale": "2024년 4~6월 판매는 전년 대비 5%, 3%, -7%로 엇갈렸고 분기 합계는 약 0.3% 증가에 그쳤다. 상반기 전체도 약 2.9% 감소해 뚜렷한 방향성이 없으므로 7~9월은 1.0% 감소의 보합권으로 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Sorento",
+      "yoy_pct": 4.0,
+      "direction": "up",
+      "confidence": "low",
+      "rationale": "2024년 4~6월 합계는 24,419대로 전년 동기보다 약 8.6% 증가했지만, 6월에는 12% 감소하며 상승세가 약해졌다. 2023년 7~9월 합계 24,819대와 최근 판매 수준을 비교해 완만한 4.0% 증가를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_EV6",
+      "yoy_pct": 22.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2024년 4~6월 합계는 6,882대로 전년 동기보다 약 39.4% 증가했고, 6월도 49% 늘었다. 다만 2023년 7~9월 기준 판매가 6,470대로 앞선 분기보다 높았던 점을 반영해 증가율은 22.0%로 둔화될 것으로 예상한다.",
+      "cited": []
+    }
+  ]
+}

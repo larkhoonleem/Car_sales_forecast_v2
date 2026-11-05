@@ -1,0 +1,524 @@
+{
+  "report_idx": "651034",
+  "company": "Hyundai",
+  "date": "2026-07-24",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 예상된 실적 부진, 그럼에도 밝은 이유",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:12:02+00:00",
+  "input_chars": {
+    "raw": 15792,
+    "cleaned": 4778,
+    "sent": 4778
+  },
+  "usage": {
+    "completion_tokens": 6192,
+    "prompt_tokens": 4994,
+    "total_tokens": 11186,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1366,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2950,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 38,
+    "verified": 38
+  },
+  "volume_stance": "up",
+  "summary": "2Q 도매 판매는 공장 화재에 따른 생산 차질로 감소했지만, 3Q부터 차질 영향이 축소되고 하반기 신차 출시와 지역별 라인업 확대로 판매 회복이 예상된다.",
+  "chains": [
+    {
+      "claim": "공장 화재에 따른 생산 차질로 전사 도매 판매가 전년 대비 7.1% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.1Q",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전공업 대전 공장 및 현대모비스 인도 공장 화재로 생산에 차질이 발생했다.",
+          "quote": "안전공업 대전 공장 및 현대모비스 인도 공장 화재에 따른 생산 차질의 영향.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내외 공장 화재 → 생산 차질 → 전사 도매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "② Q: 26.1Q 도매 판매 대수는 99.0만대로 전년 동기 대비 7.1% 감소. (이하 YoY 기준, 미국: +1.1%, 유럽: -9.8% 국내: -15.9% 인도: +3.5%). 안전공업 대전 공장 및 현대모비스 인도 공장 화재에 따른 생산 차질의 영향.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 차질 영향 속에 국내 판매가 전년 대비 15.9% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.1Q",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전공업 대전 공장 및 현대모비스 인도 공장 화재로 생산 차질이 발생했다.",
+          "quote": "안전공업 대전 공장 및 현대모비스 인도 공장 화재에 따른 생산 차질의 영향.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공장 화재 → 생산 차질 → 국내 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "② Q: 26.1Q 도매 판매 대수는 99.0만대로 전년 동기 대비 7.1% 감소. (이하 YoY 기준, 미국: +1.1%, 유럽: -9.8% 국내: -15.9% 인도: +3.5%). 안전공업 대전 공장 및 현대모비스 인도 공장 화재에 따른 생산 차질의 영향.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 차질 영향 속에 유럽 판매가 전년 대비 9.8% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.1Q",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전공업 대전 공장 및 현대모비스 인도 공장 화재로 생산 차질이 발생했다.",
+          "quote": "안전공업 대전 공장 및 현대모비스 인도 공장 화재에 따른 생산 차질의 영향.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공장 화재 → 생산 차질 → 유럽 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "② Q: 26.1Q 도매 판매 대수는 99.0만대로 전년 동기 대비 7.1% 감소. (이하 YoY 기준, 미국: +1.1%, 유럽: -9.8% 국내: -15.9% 인도: +3.5%). 안전공업 대전 공장 및 현대모비스 인도 공장 화재에 따른 생산 차질의 영향.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3Q부터 생산 차질의 영향이 크게 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "26.3Q부터",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "6월 국내 출고가 전년 대비 10.7% 증가한 175.630대를 기록했다.",
+          "quote": "단 26.06 국내 출고 대수는 전년 동기 대비 10.7% 증가한 175.630대를기록함에 따라, 26.3Q부터 생산 차질의 영향은 크게 감소할 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "6월 국내 출고 증가 → 생산 정상화 신호 → 3Q부터 생산 차질 영향 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "크게 감소할 것으로 판단",
+      "quote": "단 26.06 국내 출고 대수는 전년 동기 대비 10.7% 증가한 175.630대를기록함에 따라, 26.3Q부터 생산 차질의 영향은 크게 감소할 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 신차 라인업을 통해 국내 시장 판매 부진에서 벗어날 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2H",
+      "region": "국내",
+      "segment": "신차 라인업(아이오닉3·아반떼 풀체인지)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉3와 아반떼 풀체인지가 2026년 하반기 출시될 예정이다.",
+          "quote": "그럼에도 아이오닉3, 아반떼풀체인지 등 26.2H 출시가 예정된 신차 라인업을 통해 26.2Q까지 관찰되었던 유럽과국내 시장에서의 부진을 벗어나겠다는 현대차의 의지와 실현 가능성은 높아보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하반기 신차 출시 → 국내 제품 경쟁력 및 수요 대응 강화 → 국내 판매 부진 탈피",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "실현 가능성은 높아보인다",
+      "quote": "그럼에도 아이오닉3, 아반떼풀체인지 등 26.2H 출시가 예정된 신차 라인업을 통해 26.2Q까지 관찰되었던 유럽과국내 시장에서의 부진을 벗어나겠다는 현대차의 의지와 실현 가능성은 높아보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 신차 라인업을 통해 유럽 시장 판매 부진에서 벗어날 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2H",
+      "region": "유럽",
+      "segment": "신차 라인업(아이오닉3·아반떼 풀체인지)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉3와 아반떼 풀체인지가 2026년 하반기 출시될 예정이다.",
+          "quote": "그럼에도 아이오닉3, 아반떼풀체인지 등 26.2H 출시가 예정된 신차 라인업을 통해 26.2Q까지 관찰되었던 유럽과국내 시장에서의 부진을 벗어나겠다는 현대차의 의지와 실현 가능성은 높아보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하반기 신차 출시 → 유럽 제품 경쟁력 및 수요 대응 강화 → 유럽 판매 부진 탈피",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "실현 가능성은 높아보인다",
+      "quote": "그럼에도 아이오닉3, 아반떼풀체인지 등 26.2H 출시가 예정된 신차 라인업을 통해 26.2Q까지 관찰되었던 유럽과국내 시장에서의 부진을 벗어나겠다는 현대차의 의지와 실현 가능성은 높아보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "리콜에도 트림 변경 유도를 통해 미국 팰리세이드 판매가 35,938대를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2Q",
+      "region": "미국",
+      "segment": "팰리세이드",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "트림 변경 유도가 팰리세이드 판매를 뒷받침했다.",
+          "quote": "26.03 리콜 사태에 불거졌음에도 불구하고, 트림 변경 유도 등을 통해 26.2Q 미국 펠리세이드 판매량이 35,938대를 기록했다는 점이 인상적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "트림 변경 유도 → 리콜 영향 완화 → 미국 팰리세이드 35,938대 판매",
+      "conditions_risks": [
+        {
+          "text": "2026년 3월 리콜 사태가 발생했다.",
+          "quote": "26.03 리콜 사태에 불거졌음에도 불구하고, 트림 변경 유도 등을 통해 26.2Q 미국 펠리세이드 판매량이 35,938대를 기록했다는 점이 인상적.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불구하고",
+      "quote": "26.03 리콜 사태에 불거졌음에도 불구하고, 트림 변경 유도 등을 통해 26.2Q 미국 펠리세이드 판매량이 35,938대를 기록했다는 점이 인상적.",
+      "quote_verified": true
+    },
+    {
+      "claim": "탈레가온 공장 인수를 통해 인도 생산량을 확대할 예정이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "GM 탈레가온 공장을 인수한다.",
+          "quote": "인도: GM 탈레가온공장인수를통한생산량확대에나설예정이고, 이를통한인도내수수요대응및글로벌신흥시장진출또한목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GM 탈레가온 공장 인수 → 현지 생산능력 확충 → 인도 생산량 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "나설예정",
+      "quote": "인도: GM 탈레가온공장인수를통한생산량확대에나설예정이고, 이를통한인도내수수요대응및글로벌신흥시장진출또한목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 생산량 확대를 통해 인도 내수 수요에 대응하고 글로벌 신흥시장 진출을 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "인도·신흥국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "GM 탈레가온 공장 인수로 생산량을 확대할 예정이다.",
+          "quote": "인도: GM 탈레가온공장인수를통한생산량확대에나설예정이고, 이를통한인도내수수요대응및글로벌신흥시장진출또한목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "탈레가온 공장 인수 → 생산량 확대 → 인도 내수 수요 대응 및 신흥시장 진출",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표",
+      "quote": "인도: GM 탈레가온공장인수를통한생산량확대에나설예정이고, 이를통한인도내수수요대응및글로벌신흥시장진출또한목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "캐스퍼EV와 EV3를 통해 회복 국면의 유럽 EV 수요에 대응할 예정이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "EV(캐스퍼EV·EV3)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "캐스퍼EV와 EV3로 EV 라인업을 보강한다.",
+          "quote": "유럽: 기아대비EV 라인업의폭에열위에있으나, 캐스퍼EV, EV 3를통해EV 수요회복국면을앞두고있는유럽시장대응에나설예정",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "유럽 EV 수요가 회복 국면을 앞두고 있다.",
+          "quote": "유럽: 기아대비EV 라인업의폭에열위에있으나, 캐스퍼EV, EV 3를통해EV 수요회복국면을앞두고있는유럽시장대응에나설예정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV 수요 회복 + 캐스퍼EV·EV3 투입 → EV 수요 대응 강화 → 유럽 EV 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "기아 대비 EV 라인업 폭이 열위에 있다.",
+          "quote": "유럽: 기아대비EV 라인업의폭에열위에있으나, 캐스퍼EV, EV 3를통해EV 수요회복국면을앞두고있는유럽시장대응에나설예정",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "나설예정",
+      "quote": "유럽: 기아대비EV 라인업의폭에열위에있으나, 캐스퍼EV, EV 3를통해EV 수요회복국면을앞두고있는유럽시장대응에나설예정",
+      "quote_verified": true
+    },
+    {
+      "claim": "텔루라이드 HEV 출시를 통해 미주 중형 HEV 수요에 대응한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미주",
+      "segment": "Mid-Size HEV(텔루라이드 HEV)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드 HEV 출시가 예정돼 있다.",
+          "quote": "기아미주: 텔룰라이드HEV 출시를통해Mid-Size  HEV 수요대응에나설",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 HEV 출시 → 중형 HEV 라인업 확보 → 미주 Mid-Size HEV 수요 대응",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "수요대응에나설",
+      "quote": "기아미주: 텔룰라이드HEV 출시를통해Mid-Size  HEV 수요대응에나설",
+      "quote_verified": true
+    },
+    {
+      "claim": "스포티지와 셀토스 HEV를 통해 기존 차급의 HEV 수요 대응을 강화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미주",
+      "segment": "HEV(스포티지·셀토스)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "스포티지와 셀토스 등 HEV를 투입한다.",
+          "quote": "예정이고, 스포티지및셀토스등HEV를통한기존차급대응강화전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "스포티지·셀토스 HEV 투입 → 기존 차급 HEV 라인업 강화 → 수요 대응 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "강화전망",
+      "quote": "예정이고, 스포티지및셀토스등HEV를통한기존차급대응강화전망",
+      "quote_verified": true
+    },
+    {
+      "claim": "2030년까지 10개 차종 출시를 통해 인도 도매 판매 41만대를 달성한다는 가이던스를 제시했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2030년까지 인도에 10개 차종을 출시할 계획이다.",
+          "quote": "인도: 2030년까지10개차종출시목표하고있고, 이를통해2030년 41만대도매판매, 시장점유율7.6% 달성가이던스를제시함",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "10개 차종 출시 → 제품 라인업 확대 → 인도 도매 판매 41만대 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성가이던스를제시함",
+      "quote": "인도: 2030년까지10개차종출시목표하고있고, 이를통해2030년 41만대도매판매, 시장점유율7.6% 달성가이던스를제시함",
+      "quote_verified": true
+    },
+    {
+      "claim": "2030년까지 10개 차종 출시를 통해 인도 시장점유율 7.6%를 달성한다는 가이던스를 제시했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2030년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2030년까지 인도에 10개 차종을 출시할 계획이다.",
+          "quote": "인도: 2030년까지10개차종출시목표하고있고, 이를통해2030년 41만대도매판매, 시장점유율7.6% 달성가이던스를제시함",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "10개 차종 출시 → 제품 커버리지 확대 → 인도 시장점유율 7.6% 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성가이던스를제시함",
+      "quote": "인도: 2030년까지10개차종출시목표하고있고, 이를통해2030년 41만대도매판매, 시장점유율7.6% 달성가이던스를제시함",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV2 출시로 EV 라인업 완성도를 높여 유럽 초과 성장을 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "EV(EV2)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV2를 출시해 EV 라인업 완성도를 높인다.",
+          "quote": "유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신규HEV 차량출시, 그리고PBV 판매본격화를통한초과성장목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV2 출시 → EV 라인업 완성도 향상 → 유럽 판매 초과 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "초과성장목표",
+      "quote": "유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신규HEV 차량출시, 그리고PBV 판매본격화를통한초과성장목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "소형 해치백과 신규 HEV 출시를 통해 유럽 판매 초과 성장을 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "소형 해치백·HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "소형 해치백 차량과 신규 HEV 차량을 출시한다.",
+          "quote": "유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신규HEV 차량출시, 그리고PBV 판매본격화를통한초과성장목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소형 해치백·신규 HEV 출시 → 제품군 확대 → 유럽 판매 초과 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "초과성장목표",
+      "quote": "유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신규HEV 차량출시, 그리고PBV 판매본격화를통한초과성장목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "PBV 판매 본격화를 통해 유럽 판매 초과 성장을 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "PBV 판매를 본격화할 계획이다.",
+          "quote": "유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신규HEV 차량출시, 그리고PBV 판매본격화를통한초과성장목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PBV 판매 본격화 → 판매 차종 및 수요 기반 확대 → 유럽 판매 초과 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "초과성장목표",
+      "quote": "유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신규HEV 차량출시, 그리고PBV 판매본격화를통한초과성장목표",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "기아 인도 도매",
+      "period": "2030년",
+      "units": 41,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "인도: 2030년까지10개차종출시목표하고있고, 이를통해2030년 41만대도매판매, 시장점유율7.6% 달성가이던스를제시함",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

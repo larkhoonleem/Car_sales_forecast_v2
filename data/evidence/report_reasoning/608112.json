@@ -1,0 +1,110 @@
+{
+  "report_idx": "608112",
+  "company": "Kia",
+  "date": "2022-04-26",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 1Q22Review: 기대치 상회하는 호실적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=608112",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:05+00:00",
+  "input_chars": {
+    "raw": 11939,
+    "cleaned": 802,
+    "sent": 802
+  },
+  "usage": {
+    "completion_tokens": 1439,
+    "prompt_tokens": 2588,
+    "total_tokens": 4027,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 782,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 544,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "up",
+  "summary": "반도체 수급 차질이 2분기부터 완화되고 하반기 생산이 본격 회복되면서 1분기를 저점으로 생산과 판매가 매분기 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "1분기를 저점으로 매분기 생산이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2Q22~하반기",
+      "region": "미명시",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 차질이 2분기에도 지속되지만 1분기 대비 개선될 전망",
+          "quote": "반도체 수급 차질 영향은 2 분기에도 지속될 전망이나 1 분기 대비 개선될 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 차질 완화 → 하반기 본격적인 생산 회복 → 매분기 생산 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급 차질 영향은 2분기에도 지속",
+          "quote": "반도체 수급 차질 영향은 2 분기에도 지속될 전망이나 1 분기 대비 개선될 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "나타날 것으로 보여",
+      "quote": "하반기 본격적인 생산 회복 흐름이 나타날 것으로 보여 1 분기를 저점으로 매분기 생산/판매가증가할 수 있을 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1분기를 저점으로 매분기 판매가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q22~하반기",
+      "region": "미명시",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 차질이 1분기 대비 개선되며 하반기 생산이 본격 회복될 전망",
+          "quote": "반도체 수급 차질 영향은 2 분기에도 지속될 전망이나 1 분기 대비 개선될 것으로 예상됨. 하반기 본격적인 생산 회복 흐름이 나타날 것으로 보여 1 분기를 저점으로 매분기 생산/판매가증가할 수 있을 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 차질 완화 → 생산 회복 → 매분기 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급 차질 영향은 2분기에도 지속",
+          "quote": "반도체 수급 차질 영향은 2 분기에도 지속될 전망이나 1 분기 대비 개선될 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "증가할 수 있을 것",
+      "quote": "하반기 본격적인 생산 회복 흐름이 나타날 것으로 보여 1 분기를 저점으로 매분기 생산/판매가증가할 수 있을 것.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,236 @@
+{
+  "report_idx": "616464",
+  "company": "Hyundai",
+  "date": "2022-11-24",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 미국 산업시찰 후기 : 왔노라, 보았노라, 이기겠노라",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=616464",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:23+00:00",
+  "input_chars": {
+    "raw": 19376,
+    "cleaned": 8350,
+    "sent": 8350
+  },
+  "usage": {
+    "completion_tokens": 3793,
+    "prompt_tokens": 6665,
+    "total_tokens": 10458,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2087,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 4621,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "mixed",
+  "summary": "미국에서는 IRA 보조금 배제로 초기 전기차 주문 취소가 발생했지만 높은 전기차 수요가 대기수요를 지지하는 가운데, 금리 인상에 따른 수요 둔화와 인센티브 상승이 우려된다.",
+  "chains": [
+    {
+      "claim": "코로나로 현대차의 생산에 차질이 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "코로나로 인한 생산 차질 기간",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "코로나로 생산 차질이 발생했다.",
+          "quote": "코로나로 인한 생산 차질 기간 동안 P 의 상승을 중심으로 호실적을 기록해왔지만, 최근 수요둔화와 ASP 하락에 대한 우려가 짙어졌다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "코로나 → 생산 차질 → 생산 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "코로나로 인한 생산 차질 기간 동안 P 의 상승을 중심으로 호실적을 기록해왔지만, 최근 수요둔화와 ASP 하락에 대한 우려가 짙어졌다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IRA 보조금 배제 시행 초기에 미국 전기차 일부 물량이 취소됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "IRA 시행 초기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 시행으로 현대차 전기차가 보조금에서 배제됐다.",
+          "quote": "물론 IRA 시행 초기에 일부 물량이 취소되는 일도있었지만, 대기수요가 높은 편이라 언급하였다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 배제 → 구매 가격 부담 확대 → 일부 물량 취소",
+      "conditions_risks": [
+        {
+          "text": "취소 물량이 있었지만 대기수요는 높은 편이다.",
+          "quote": "물론 IRA 시행 초기에 일부 물량이 취소되는 일도있었지만, 대기수요가 높은 편이라 언급하였다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "물론 IRA 시행 초기에 일부 물량이 취소되는 일도있었지만, 대기수요가 높은 편이라 언급하였다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 미국 전기차 수요로 보조금 배제에도 아이오닉5의 대기수요가 높은 수준을 유지했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "아이오닉5",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "산업 전반의 전기차 수요가 높아 보조금 배제에 따른 가격 격차가 크게 체감되지 않았다.",
+          "quote": "또한 보조금 배제에도 불구하고 전반적으로 산업 내의 전기차 수요가 높은편이기에 가격 격차가 크게 체감되지 않으며, 현대차 아이오닉5 의 기술력에 대한평가가 견조하다고 밝혔다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "IRA 시행 초기 일부 취소에도 대기수요가 높았다.",
+          "quote": "물론 IRA 시행 초기에 일부 물량이 취소되는 일도있었지만, 대기수요가 높은 편이라 언급하였다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 산업 전기차 수요 → 보조금 배제에 따른 가격 격차 체감 제한 → 아이오닉5 대기수요 유지",
+      "conditions_risks": [
+        {
+          "text": "IRA 시행 초기에는 일부 물량이 취소됐다.",
+          "quote": "물론 IRA 시행 초기에 일부 물량이 취소되는 일도있었지만, 대기수요가 높은 편이라 언급하였다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높은 편",
+      "quote": "또한 보조금 배제에도 불구하고 전반적으로 산업 내의 전기차 수요가 높은편이기에 가격 격차가 크게 체감되지 않으며, 현대차 아이오닉5 의 기술력에 대한평가가 견조하다고 밝혔다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 인상으로 미국 자동차 수요가 둔화될 우려가 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 인상이 자동차 수요 둔화 요인으로 지목됐다.",
+          "quote": "물론 금리 인상으로 인한수요 둔화와 인센티브 상승에 대한 우려를 인지하고는 있었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상 → 구매 부담 확대 → 자동차 수요 둔화",
+      "conditions_risks": [
+        {
+          "text": "현지에서는 여전히 대기수요가 더 높다고 판단했다.",
+          "quote": "이에 대해서는여전히 대기수요가 더 높으며, 산업 전반의 동일한 충격이기에 각 기업의 대응이더 중요하다는 입장이었다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "우려",
+      "quote": "물론 금리 인상으로 인한수요 둔화와 인센티브 상승에 대한 우려를 인지하고는 있었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 인상으로 미국 자동차 인센티브가 상승할 우려가 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 인상이 인센티브 상승 요인으로 지목됐다.",
+          "quote": "물론 금리 인상으로 인한수요 둔화와 인센티브 상승에 대한 우려를 인지하고는 있었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상 → 수요 둔화 → 판매 촉진을 위한 인센티브 상승 우려",
+      "conditions_risks": [
+        {
+          "text": "미국 판매법인은 인센티브를 적정하게 관리하고 있다고 밝혔다.",
+          "quote": "특히 인센티브와 관련하여서는 적정하게 관리하고 있다밝혔다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "우려",
+      "quote": "물론 금리 인상으로 인한수요 둔화와 인센티브 상승에 대한 우려를 인지하고는 있었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 비인기 차종을 중심으로 인센티브가 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "비인기차종",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인센티브 상승세가 비인기 차종에 집중되고 있다.",
+          "quote": "다만 경쟁 심화, 전기차 수익성 악화, 비인기차종을 중심으로 한 인센티브 상승세 등에 대한 우려는 피할 수 없을 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "비인기 차종 → 인센티브 상승세 집중",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "피할 수 없을 전망이다",
+      "quote": "다만 경쟁 심화, 전기차 수익성 악화, 비인기차종을 중심으로 한 인센티브 상승세 등에 대한 우려는 피할 수 없을 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

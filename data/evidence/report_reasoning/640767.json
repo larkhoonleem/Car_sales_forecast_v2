@@ -1,0 +1,247 @@
+{
+  "report_idx": "640767",
+  "company": "Kia",
+  "date": "2025-04-28",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [1Q25 Review] 제품믹스 감소는 제품/지역 세그먼트 다양화의 과정",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=640767",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:45+00:00",
+  "input_chars": {
+    "raw": 12872,
+    "cleaned": 1365,
+    "sent": 1365
+  },
+  "usage": {
+    "completion_tokens": 4532,
+    "prompt_tokens": 2973,
+    "total_tokens": 7505,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2215,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 929,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "인도 시로스와 글로벌 신차 투입이 판매 확대·수요 유지를 이끌고, 북미에서는 현지 생산과 HEV 증산으로 고부가 차종 믹스가 개선될 전망이나 경제형 신차 확대는 단기 제품믹스를 낮춘다.",
+  "chains": [
+    {
+      "claim": "시로스 판매 본격화로 인도 판매가 6.5만대로 15.6% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q25",
+      "region": "인도",
+      "segment": "시로스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "시로스 판매 본격화로 인도 판매가 6.5만대, 전년 동기 대비 15.6% 증가",
+          "quote": "다소 부진했던 인도에서는 시로스 판매 본격화 등을통해 확대(6.5만대, +15.6%)했고, 아중동/중남미(+25.5%/+4.1%) 등 신흥지역에서의 판매도 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시로스 판매 본격화 → 인도 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대",
+      "quote": "다소 부진했던 인도에서는 시로스 판매 본격화 등을통해 확대(6.5만대, +15.6%)했고, 아중동/중남미(+25.5%/+4.1%) 등 신흥지역에서의 판매도 증가.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 HEV 판매 확대가 전체 물량을 0.8% 증가시켰다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q25",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "북미 HEV 물량이 2.3만대로 62.7% 증가",
+          "quote": "북미는 HEV 물량 확대(2.3만대, +62.7%) 통해 물량증가(+0.8%)는 높지 않았지만 ASP 상승에 기여.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 물량 62.7% 확대 → 북미 전체 물량 0.8% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높지 않았지만",
+      "quote": "북미는 HEV 물량 확대(2.3만대, +62.7%) 통해 물량증가(+0.8%)는 높지 않았지만 ASP 상승에 기여.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV3 판매는 지역 맞춤형 차종 세그먼트 다양화를 진전시켰다.",
+      "causal_type": "result_explanation",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "1Q25",
+      "region": "유럽",
+      "segment": "EV3·EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에서 EV3 2.6만대 판매",
+          "quote": "그동안 북미 등 선진시장중심의 SUV/고부가가치 판매 확대 기조로 물량 및 ASP 증가 효과를극대화했다면, 이제는 유럽 EV3(1Q 2.6만대), 인도 시로스(1Q 9천대) 등을통해 각 지역에 맞는 세그먼트 다양화로 시장 확대 대응.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV3 판매 → 지역 맞춤형 EV 세그먼트 다양화 → 시장 확대 대응",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "시장 확대 대응",
+      "quote": "그동안 북미 등 선진시장중심의 SUV/고부가가치 판매 확대 기조로 물량 및 ASP 증가 효과를극대화했다면, 이제는 유럽 EV3(1Q 2.6만대), 인도 시로스(1Q 9천대) 등을통해 각 지역에 맞는 세그먼트 다양화로 시장 확대 대응.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV9·카니발보다 경제적인 신차 판매 확대가 단기 제품믹스 효과를 낮춘다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "단기",
+      "region": "글로벌",
+      "segment": "경제형 신차",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "EV9·카니발 대비 경제형 신차 판매가 확대",
+          "quote": "EV9, 카니발 대비상대적으로 경제형 신차 판매 확대에 따라 인센티브와 R&D 등 비용 구조의증가 상황에서 단기 가격/믹스 효과 상쇄 불가피.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 경제적인 신차 판매 확대 → 고가 차종 중심 구성 완화 → 단기 가격·제품믹스 효과 상쇄",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불가피",
+      "quote": "EV9, 카니발 대비상대적으로 경제형 신차 판매 확대에 따라 인센티브와 R&D 등 비용 구조의증가 상황에서 단기 가격/믹스 효과 상쇄 불가피.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세·IRA 대응을 위해 북미에서 EV6·EV9을 현지 생산한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "EV6·EV9 BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세와 IRA에 대응해 EV6·EV9 현지 생산 추진",
+          "quote": "주력시장인 북미에서는관세/IRA 대응을 위해 EV6, EV9 등 플래그십 BEV 차종을 현지 생산하고, 엔진 CAPA 증량 통한 HEV 비중 확대(1Q 11.6%, +3.7%p)로 고부가가치차종 중심 믹스 개선을 지속할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세·IRA 대응 필요 → EV6·EV9 북미 현지 생산",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "현지 생산하고",
+      "quote": "주력시장인 북미에서는관세/IRA 대응을 위해 EV6, EV9 등 플래그십 BEV 차종을 현지 생산하고, 엔진 CAPA 증량 통한 HEV 비중 확대(1Q 11.6%, +3.7%p)로 고부가가치차종 중심 믹스 개선을 지속할 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 엔진 생산능력 증량을 통해 HEV 비중과 고부가가치 차종 믹스가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "HEV·고부가가치 차종",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "엔진 CAPA 증량을 통해 HEV 비중 확대 추진; 1Q HEV 비중 11.6%, 전년 동기 대비 3.7%p 상승",
+          "quote": "주력시장인 북미에서는관세/IRA 대응을 위해 EV6, EV9 등 플래그십 BEV 차종을 현지 생산하고, 엔진 CAPA 증량 통한 HEV 비중 확대(1Q 11.6%, +3.7%p)로 고부가가치차종 중심 믹스 개선을 지속할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "엔진 CAPA 증량 → HEV 공급·비중 확대 → 고부가가치 차종 중심 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속할 전망",
+      "quote": "주력시장인 북미에서는관세/IRA 대응을 위해 EV6, EV9 등 플래그십 BEV 차종을 현지 생산하고, 엔진 CAPA 증량 통한 HEV 비중 확대(1Q 11.6%, +3.7%p)로 고부가가치차종 중심 믹스 개선을 지속할 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 신차 투입이 판매 물량을 늘리고 관세 불확실성 속 수요를 안정적으로 유지·확보할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "EV3·시로스·타스만·PV5·카렌스 EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3와 시로스의 초기 시장 반응이 양호하고 타스만·PV5·카렌스 EV 출시 예정",
+          "quote": "1Q 출시직후 좋은 시장 반응을 보인 EV3, 시로스에 이어 타스만, PV5, 카렌스 EV 등 신차 출시는 관세 불확실성 속에서 동사의 수요를 안정적 유지/확보하는장치로 작용.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2025년 신차 투입을 통한 물량 증대",
+          "quote": "’25년 신차 투입을 통한 물량 증대는 대미 수출 관세 부과, 경쟁 심화에 따른인센티브 증가 우려 속에서 동사의 실적 둔화 영향을 환기시킬 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 투입 및 초기 양호한 시장 반응 → 판매 물량 증대 → 관세 불확실성 속 수요 유지·확보",
+      "conditions_risks": [
+        {
+          "text": "대미 수출 관세 부과와 경쟁 심화에 따른 인센티브 증가 우려",
+          "quote": "’25년 신차 투입을 통한 물량 증대는 대미 수출 관세 부과, 경쟁 심화에 따른인센티브 증가 우려 속에서 동사의 실적 둔화 영향을 환기시킬 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "장치로 작용",
+      "quote": "1Q 출시직후 좋은 시장 반응을 보인 EV3, 시로스에 이어 타스만, PV5, 카렌스 EV 등 신차 출시는 관세 불확실성 속에서 동사의 수요를 안정적 유지/확보하는장치로 작용.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

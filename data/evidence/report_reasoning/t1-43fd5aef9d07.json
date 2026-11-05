@@ -1,0 +1,162 @@
+{
+  "report_idx": "t1-43fd5aef9d07",
+  "company": "미국 시장",
+  "date": "2026-03-31",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "JD Power Maintains 2026 New-Vehicle Sales Forecast, Asserts Ongoing Industry Resilience",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2026-3-31-jd-power-maintains-2026-new-vehicle-sales-forecast-asserts-ongoing-industry-resilience",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:47:01+00:00",
+  "input_chars": {
+    "raw": 4701,
+    "cleaned": 4701,
+    "sent": 4701
+  },
+  "usage": {
+    "completion_tokens": 3617,
+    "prompt_tokens": 2962,
+    "total_tokens": 6579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2534,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 926,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "flat",
+  "summary": "견조한 수요와 연비 개선에 따른 유가 충격 완화로 2026년 미국 신차 판매 전망을 1,630만 대로 유지하지만, 신차 구매여력 악화는 추가 판매 확대를 제약한다.",
+  "chains": [
+    {
+      "claim": "견조한 수요와 유가 충격 완화에 힘입어 2026년 미국 신차 판매 전망이 1,630만 대로 유지된다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2026",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중동 정세의 경제적 불확실성과 연료 가격 상승에도 신차 수요가 견조하다.",
+          "quote": "Importantly, demand for new vehicles remains robust, despite economic uncertainty associated with the current situation in the Middle East and rising fuel prices.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "신형 차량의 연비 개선이 연료 가격 상승에도 신차 구매자의 월간 연료비를 비교적 안정적으로 유지시켰다.",
+          "quote": "Even as fuel prices rise, improved fuel economy in newer vehicles has helped keep monthly fuel costs relatively stable for new vehicle buyers.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "2025년 관세 도입 이후의 변동성에도 소비자 신차 수요의 기초 체력이 견조하다.",
+          "quote": "While year-over-year comparisons are complicated by the market volatility we saw in 2025 following the introduction of tariffs, the underlying health of consumer demand for new vehicles remains solid.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "견조한 소비자 수요와 신형 차량의 연비 개선 → 연료비 상승 및 경제 불확실성의 구매 충격 완화 → 2026년 신차 판매 전망 1,630만 대 유지",
+      "conditions_risks": [
+        {
+          "text": "중동 정세에 따른 경제 불확실성과 연료 가격 상승이 지속적인 위험 요인이다.",
+          "quote": "Importantly, demand for new vehicles remains robust, despite economic uncertainty associated with the current situation in the Middle East and rising fuel prices.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "projects",
+      "quote": "The outlook, which maintains the 2026 forecast JD Power presented earlier this year, projects 16.3 million total new-vehicle sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차 구매여력 악화가 차량 판매의 추가 증가를 제한한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신차 구매여력이 더 높은 판매량을 가로막는 핵심 장벽이다.",
+          "quote": "While demand remains strong, new vehicle affordability is the primary barrier to higher vehicle sales.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "평균 소매 거래가격이 전년 대비 2.5% 상승한 45,859달러로 예상된다.",
+          "quote": "Average retail transaction prices are expected to rise 2.5% to $45,859 from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 거래가격 상승 → 구매여력 악화 → 추가 차량 판매 증가 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "primary barrier",
+      "quote": "While demand remains strong, new vehicle affordability is the primary barrier to higher vehicle sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "팬데믹 당시 신차 생산 감소로 최근 연식 중고차 재고가 계속 부족하다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "최근 연식 중고차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "팬데믹 기간의 신차 생산 감소가 최근 연식 중고차의 지속적인 공급 부족을 초래했다.",
+          "quote": "This reflects the continued low supply of recent model-year used vehicles due to lower new-vehicle production during the pandemic.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팬데믹 기간 신차 생산 감소 → 중고차 시장으로 유입되는 최근 연식 차량 감소 → 최근 연식 중고차 재고 부족 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continued low supply",
+      "quote": "This reflects the continued low supply of recent model-year used vehicles due to lower new-vehicle production during the pandemic.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2026",
+      "units": 16.3,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The outlook, which maintains the 2026 forecast JD Power presented earlier this year, projects 16.3 million total new-vehicle sales.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

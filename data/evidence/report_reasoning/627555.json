@@ -1,0 +1,54 @@
+{
+  "report_idx": "627555",
+  "company": "Hyundai",
+  "date": "2024-01-29",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380) 보수적이지만 합리적인 형",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:07+00:00",
+  "input_chars": {
+    "raw": 12924,
+    "cleaned": 2040,
+    "sent": 2040
+  },
+  "usage": {
+    "completion_tokens": 952,
+    "prompt_tokens": 3496,
+    "total_tokens": 4448,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 762,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1452,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 1,
+    "verified": 1
+  },
+  "volume_stance": "up",
+  "summary": "2024년 글로벌 도매판매를 424.3만대로 전년 대비 1% 증가할 것으로 제시했으나, 판매 증가의 구체적 원인은 명시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2024년",
+      "units": 424.3,
+      "unit_label": "만대",
+      "yoy_pct": 1,
+      "is_forecast": true,
+      "quote": "2024년 연간 실적 가이던스는 글로벌 도매판매 424.3만대(+1% yoy), 매출액 성장률은 4~5%, 영업이익률은 8~9%(-1.3%p ~ -0.3%p yoy)를 제시했다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

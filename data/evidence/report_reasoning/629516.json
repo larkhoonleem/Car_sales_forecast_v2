@@ -1,0 +1,198 @@
+{
+  "report_idx": "629516",
+  "company": "Hyundai",
+  "date": "2024-04-04",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 편안한 펀더, 불편한 주가",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629516",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:25+00:00",
+  "input_chars": {
+    "raw": 16121,
+    "cleaned": 1238,
+    "sent": 1238
+  },
+  "usage": {
+    "completion_tokens": 2116,
+    "prompt_tokens": 2905,
+    "total_tokens": 5021,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 906,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 861,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q24는 내수 부진과 기저 부담으로 물량 감소를 예상하지만, 2024년은 싼타페·투싼의 글로벌 신차효과와 HEV 판매 호조로 도매판매 증가 및 추가 상향 가능성을 전망한다.",
+  "chains": [
+    {
+      "claim": "1Q24 판매 물량이 전년 동기 대비 2.1% 감소할 것으로 추정된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "내수 부진과 전년 동기 기저 부담",
+          "quote": "1Q24 내수 부진/기저 부담으로 물량 -2.1% 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내수 부진·기저 부담 → 1Q24 판매 물량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "추정",
+      "quote": "1Q24 내수 부진/기저 부담으로 물량 -2.1% 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "싼타페 완전변경 모델의 글로벌 출시로 2024년 판매 물량 개선이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "싼타페",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "싼타페 FMC 글로벌 출시효과",
+          "quote": "싼타페\n\nFMC와 투싼F/L의 글로벌 출시효과로 2024년 물량개선 지속될 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "싼타페 FMC 글로벌 출시 → 신차효과 발생 → 2024년 판매 물량 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것",
+      "quote": "싼타페\n\nFMC와 투싼F/L의 글로벌 출시효과로 2024년 물량개선 지속될 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "투싼 부분변경 모델의 글로벌 출시로 2024년 판매 물량 개선이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "투싼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "투싼 F/L 글로벌 출시효과",
+          "quote": "싼타페\n\nFMC와 투싼F/L의 글로벌 출시효과로 2024년 물량개선 지속될 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "투싼 F/L 글로벌 출시 → 신차효과 발생 → 2024년 판매 물량 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것",
+      "quote": "싼타페\n\nFMC와 투싼F/L의 글로벌 출시효과로 2024년 물량개선 지속될 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 판매 호조로 2024년 판매 물량 전망이 상향될 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 판매 호조",
+          "quote": "HEV 판매 호조 및\n\n신차효과 감안 시, 상향 가능성 높다는 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 판매 호조 → 전체 판매 물량 증가 → 2024년 물량 전망 상향 가능성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상향 가능성 높다는 판단",
+      "quote": "HEV 판매 호조 및\n\n신차효과 감안 시, 상향 가능성 높다는 판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차효과를 감안하면 2024년 판매 물량 전망의 상향 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "싼타페·투싼 등 신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차효과",
+          "quote": "HEV 판매 호조 및\n\n신차효과 감안 시, 상향 가능성 높다는 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시효과 → 판매 물량 증가 → 2024년 물량 전망 상향 가능성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상향 가능성 높다는 판단",
+      "quote": "HEV 판매 호조 및\n\n신차효과 감안 시, 상향 가능성 높다는 판단",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2024년",
+      "units": 430,
+      "unit_label": "만대",
+      "yoy_pct": 3.2,
+      "is_forecast": true,
+      "quote": "2024년 도매판매 430만대(+3.2%, 중국 제외 시, 401만대, +3.6%) 예상.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2024년",
+      "units": 401,
+      "unit_label": "만대",
+      "yoy_pct": 3.6,
+      "is_forecast": true,
+      "quote": "2024년 도매판매 430만대(+3.2%, 중국 제외 시, 401만대, +3.6%) 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

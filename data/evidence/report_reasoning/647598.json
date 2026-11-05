@@ -1,0 +1,162 @@
+{
+  "report_idx": "647598",
+  "company": "Hyundai",
+  "date": "2026-03-16",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 팰리세이드 리콜 관련 업데이트",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=647598",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:10+00:00",
+  "input_chars": {
+    "raw": 15747,
+    "cleaned": 1275,
+    "sent": 1275
+  },
+  "usage": {
+    "completion_tokens": 2466,
+    "prompt_tokens": 2812,
+    "total_tokens": 5278,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1268,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 768,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "down",
+  "summary": "팰리세이드 시트 결함과 사망사고 후속 조치로 북미 판매·생산이 중단돼 단기 생산차질이 불가피하지만, 3월 말 OTA가 적용되면 차질 기간은 길지 않을 전망이다.",
+  "chains": [
+    {
+      "claim": "북미 팰리세이드 Limited/Calligraphy 트림의 판매가 중단됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3/13일",
+      "region": "북미",
+      "segment": "팰리세이드 Limited/Calligraphy",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "전동 시트의 접촉 감지 결함으로 유아 끼임 사망사고가 발생했다.",
+          "quote": "이는 3/7일 해당 이슈로 유아 끼임 사망사고가 발생함에 따른 후속 조치.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동 시트 접촉 감지 결함 → 유아 끼임 사망사고 → 후속 안전조치 → 해당 트림 판매 중단",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "현지시간 3/13일, 현대차 북미법인은 팰리세이드 Limited/Calligraphy 트림판매 및 생산 중단, 자체 리콜 발표. 이는 3/7일 해당 이슈로 유아 끼임 사망사고가 발생함에 따른 후속 조치.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 팰리세이드 Limited/Calligraphy 트림의 생산이 중단됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "3/13일",
+      "region": "북미",
+      "segment": "팰리세이드 Limited/Calligraphy",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "전동 시트가 일부 상황에서 탑승자나 물체의 접촉을 의도대로 감지하지 못했다.",
+          "quote": "기능 결함은 2/3열 시트 전동 접이/원터치틸트 앤 슬라이드 사용 시, 일부 경우에 탑승자 또는 물체의 접촉을 의도대로감지하지 못하는 이슈 때문.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "해당 결함과 관련해 유아 끼임 사망사고가 발생했다.",
+          "quote": "이는 3/7일 해당 이슈로 유아 끼임 사망사고가 발생함에 따른 후속 조치.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동 시트 접촉 감지 결함 및 사망사고 → 자체 리콜과 안전조치 → 해당 트림 생산 중단",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "현지시간 3/13일, 현대차 북미법인은 팰리세이드 Limited/Calligraphy 트림판매 및 생산 중단, 자체 리콜 발표.",
+      "quote_verified": true
+    },
+    {
+      "claim": "팰리세이드는 단기 생산차질이 불가피하다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "단기",
+      "region": "미명시",
+      "segment": "팰리세이드",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "전동 시트 결함으로 생산 중단과 자체 리콜이 발표됐다.",
+          "quote": "3/14일 현대차 팰리세이드 생산 중단/자체 리콜 발표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동 시트 결함 및 리콜 → 생산 중단 → 단기 생산차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불가피",
+      "quote": "금번 이슈로 단기 팰리세이드 생산차질 및 리콜 비용 반영은 불가피.",
+      "quote_verified": true
+    },
+    {
+      "claim": "OTA로 리콜과 신규 생산차량 업데이트를 진행하면 팰리세이드 생산차질은 길지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미명시",
+      "segment": "팰리세이드",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "접촉 감지 기능과 시스템 안전성을 강화하는 임시 소프트웨어를 개발해 3월 말까지 OTA로 업데이트할 계획이다.",
+          "quote": "현대차는 현재 1) 구매 고객에게 직접 연락 통해전동 시트 작동 시 주의를 권고하고, 2) 접촉 감지 기능 개선/시스템 안전성강화 위한 임시 소프트웨어 업데이트 개발 중. 3월말까지 OTA 방식의 임시업데이트 진행 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "OTA 소프트웨어 개발·배포 → 리콜 차량과 신규 생산차량 업데이트 → 생산 중단 원인 해소 → 생산차질 기간 단축",
+      "conditions_risks": [
+        {
+          "text": "OTA 방식으로 리콜이 이뤄져야 한다.",
+          "quote": "다만, OTA(무선 업데이트) 방식의 리콜 이루어진다면 실적 영향 크지 않을 것으로예상.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "대응한다면, 생산차질 영향길지 않고",
+      "quote": "OTA 통한 리콜/신규 생산 차종 업데이트 대응한다면, 생산차질 영향길지 않고 리콜 비용도 고객 요청에 따른 렌터카 비용 정도일 것이기 때문.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

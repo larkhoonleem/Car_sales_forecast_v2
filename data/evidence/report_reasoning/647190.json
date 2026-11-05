@@ -1,0 +1,188 @@
+{
+  "report_idx": "647190",
+  "company": "Kia",
+  "date": "2026-02-26",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) 역사적 신고가 경신은 새로운 시작을 의미",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=647190",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:55+00:00",
+  "input_chars": {
+    "raw": 12970,
+    "cleaned": 1347,
+    "sent": 1347
+  },
+  "usage": {
+    "completion_tokens": 2134,
+    "prompt_tokens": 2895,
+    "total_tokens": 5029,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 658,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 851,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "up",
+  "summary": "2026년 글로벌 수요 저성장에도 신차 출시, 유럽 BEV 확대, 미국 HEV 현지 생산 및 적정 인센티브를 통해 판매 물량과 점유율을 확대할 전망이다.",
+  "chains": [
+    {
+      "claim": "2026년에는 믹스 개선보다 신차 사이클을 통한 판매 물량 확대에 집중한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 자동차 수요의 저성장",
+          "quote": "’26년은 글로벌 수요 저성장에 따라 Mix 개선보다는 신차 사이클을 통한물량 확대에 집중하고, 견조한 이익체력 바탕으로 적정 인센티브 등을 활용한점유율 확대 전략이 전개되는 한 해가 될 전망.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2026년 신차 사이클",
+          "quote": "’26년은 글로벌 수요 저성장에 따라 Mix 개선보다는 신차 사이클을 통한물량 확대에 집중하고, 견조한 이익체력 바탕으로 적정 인센티브 등을 활용한점유율 확대 전략이 전개되는 한 해가 될 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 수요 저성장 → 믹스 개선보다 신차 사이클에 집중 → 판매 물량 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "’26년은 글로벌 수요 저성장에 따라 Mix 개선보다는 신차 사이클을 통한물량 확대에 집중하고, 견조한 이익체력 바탕으로 적정 인센티브 등을 활용한점유율 확대 전략이 전개되는 한 해가 될 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "적정 인센티브를 활용해 점유율을 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "견조한 이익체력을 바탕으로 적정 인센티브 활용",
+          "quote": "’26년은 글로벌 수요 저성장에 따라 Mix 개선보다는 신차 사이클을 통한물량 확대에 집중하고, 견조한 이익체력 바탕으로 적정 인센티브 등을 활용한점유율 확대 전략이 전개되는 한 해가 될 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "견조한 이익체력 → 적정 인센티브 활용 → 점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "’26년은 글로벌 수요 저성장에 따라 Mix 개선보다는 신차 사이클을 통한물량 확대에 집중하고, 견조한 이익체력 바탕으로 적정 인센티브 등을 활용한점유율 확대 전략이 전개되는 한 해가 될 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 EV2·EV4 등 신규 BEV 효과를 통해 판매 목표 59.4만대를 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "유럽",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 내 Affordable BEV 시장 비중 확대",
+          "quote": "유럽 시장 내 비중 확대 중인 Affordable BEV 시장 대응을 위해 2월 슬로바키아에서 EV2 양산 시작하고, EV4 등 신규 BEV 판매 효과 통해 올해 판매 목표 59.4만대(+11.1%) 달성추진.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2월 슬로바키아 EV2 양산 시작 및 EV4 등 신규 BEV 판매 효과",
+          "quote": "유럽 시장 내 비중 확대 중인 Affordable BEV 시장 대응을 위해 2월 슬로바키아에서 EV2 양산 시작하고, EV4 등 신규 BEV 판매 효과 통해 올해 판매 목표 59.4만대(+11.1%) 달성추진.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Affordable BEV 시장 비중 확대 → EV2 현지 양산 및 EV4 등 신규 BEV 판매 → 유럽 판매 59.4만대 추진",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성추진",
+      "quote": "유럽 시장 내 비중 확대 중인 Affordable BEV 시장 대응을 위해 2월 슬로바키아에서 EV2 양산 시작하고, EV4 등 신규 BEV 판매 효과 통해 올해 판매 목표 59.4만대(+11.1%) 달성추진.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 HEV 현지 생산 확대로 판매 목표 91.5만대를 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "텔루라이드·스포티지 등 HEV 현지 생산 확대",
+          "quote": "미국에서는 HEV 현지 생산 확대(텔루라이드, 스포티지 등) 통해 91.5만대(+4.7%) 판매 목표 달성 추진.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드·스포티지 등 HEV 현지 생산 확대 → 미국 공급 및 판매 확대 → 판매 91.5만대 추진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성 추진",
+      "quote": "미국에서는 HEV 현지 생산 확대(텔루라이드, 스포티지 등) 통해 91.5만대(+4.7%) 판매 목표 달성 추진.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "유럽 판매",
+      "period": "2026년",
+      "units": 59.4,
+      "unit_label": "만대",
+      "yoy_pct": 11.1,
+      "is_forecast": true,
+      "quote": "유럽 시장 내 비중 확대 중인 Affordable BEV 시장 대응을 위해 2월 슬로바키아에서 EV2 양산 시작하고, EV4 등 신규 BEV 판매 효과 통해 올해 판매 목표 59.4만대(+11.1%) 달성추진.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매",
+      "period": "2026년",
+      "units": 91.5,
+      "unit_label": "만대",
+      "yoy_pct": 4.7,
+      "is_forecast": true,
+      "quote": "미국에서는 HEV 현지 생산 확대(텔루라이드, 스포티지 등) 통해 91.5만대(+4.7%) 판매 목표 달성 추진.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

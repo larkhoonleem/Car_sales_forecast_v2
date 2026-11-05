@@ -1,0 +1,45 @@
+{
+  "report_idx": "615028",
+  "company": "Kia",
+  "date": "2022-10-26",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 3Q22Review: 실적에 대한 강한 자신감",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=615028",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:52+00:00",
+  "input_chars": {
+    "raw": 12569,
+    "cleaned": 1123,
+    "sent": 1123
+  },
+  "usage": {
+    "completion_tokens": 471,
+    "prompt_tokens": 2797,
+    "total_tokens": 3268,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 392,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 753,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "판매 증가와 미국 차종별 재고 상황은 언급됐지만, 판매량·생산·믹스 변화의 원인과 경로를 명시한 인과 논리는 제시되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,135 @@
+{
+  "report_idx": "627519",
+  "company": "Hyundai",
+  "date": "2024-01-26",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 변화에는 변화로 대응한다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=627519",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:54+00:00",
+  "input_chars": {
+    "raw": 12676,
+    "cleaned": 1127,
+    "sent": 1127
+  },
+  "usage": {
+    "completion_tokens": 1882,
+    "prompt_tokens": 2790,
+    "total_tokens": 4672,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 858,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 746,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 글로벌 판매는 423만~424만대로 전년과 유사한 수준을 예상하나 내수 감소와 북미 증가가 엇갈리며, 다양한 차종 생산 역량을 활용해 하이브리드 판매를 확대할 전망이다.",
+  "chains": [
+    {
+      "claim": "하이브리드 등 판매를 확대할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "다양한 차종을 생산하는 이점을 활용할 수 있다.",
+          "quote": "다양한 차종을 생산하는 이점을 활\n용하며 하이브리드 등의 판매를 확대시킬 것으로 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "다양한 차종 생산 역량 → 차종 포트폴리오의 이점 활용 → 하이브리드 등 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "EV 부문에 대한 우려가 존재한다.",
+          "quote": "EV\n부문의 우려는 존재하나 장기적 목표를 유지하는 가운데 다양한 차종을 생산하는 이점을 활\n용하며 하이브리드 등의 판매를 확대시킬 것으로 전망.",
+          "quote_verified": true
+        },
+        {
+          "text": "장기적 목표를 유지한다.",
+          "quote": "EV\n부문의 우려는 존재하나 장기적 목표를 유지하는 가운데 다양한 차종을 생산하는 이점을 활\n용하며 하이브리드 등의 판매를 확대시킬 것으로 전망.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망",
+      "quote": "EV\n부문의 우려는 존재하나 장기적 목표를 유지하는 가운데 다양한 차종을 생산하는 이점을 활\n용하며 하이브리드 등의 판매를 확대시킬 것으로 전망.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매대수 가이던스",
+      "period": "2024년",
+      "units": 424,
+      "unit_label": "만대",
+      "yoy_pct": 0.6,
+      "is_forecast": true,
+      "quote": "동사의 2024년 판매대수 가이던스는 424만대.",
+      "quote_verified": true
+    },
+    {
+      "scope": "내수 판매",
+      "period": "2024년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -7.6,
+      "is_forecast": true,
+      "quote": "내수 판매가 전년대비 -7.6% 감소할 것으\n로 예상되나 주요 권역인 북미는 +4.9%, 유럽은 전년 수준을 유지하는 것으로 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매",
+      "period": "2024년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 4.9,
+      "is_forecast": true,
+      "quote": "내수 판매가 전년대비 -7.6% 감소할 것으\n로 예상되나 주요 권역인 북미는 +4.9%, 유럽은 전년 수준을 유지하는 것으로 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "2024년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "내수 판매가 전년대비 -7.6% 감소할 것으\n로 예상되나 주요 권역인 북미는 +4.9%, 유럽은 전년 수준을 유지하는 것으로 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매대수 당사 추정",
+      "period": "2024년",
+      "units": 423,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "당사가 추정하는 현대차의\n2024년 판매대수는 423만대이며 전년대비 매출액은 +3% 증가",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

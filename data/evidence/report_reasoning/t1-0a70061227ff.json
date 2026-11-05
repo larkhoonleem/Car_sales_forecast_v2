@@ -1,0 +1,216 @@
+{
+  "report_idx": "t1-0a70061227ff",
+  "company": "미국 시장",
+  "date": "2025-02-27",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: February 2025 US auto sales to improve mildly",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2025-us-auto-sales-to-improve-mildly-302387838.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:08+00:00",
+  "input_chars": {
+    "raw": 2471,
+    "cleaned": 2471,
+    "sent": 2471
+  },
+  "usage": {
+    "completion_tokens": 3160,
+    "prompt_tokens": 2634,
+    "total_tokens": 5794,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1535,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 598,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "up",
+  "summary": "미국 신차 판매는 가격·금리·재고 여건의 개선으로 2025년에 완만히 증가하고 2월에는 1월 부진에서 반등하겠지만, 불안한 소비심리와 경제·정책 불확실성이 상승세를 제한할 전망이다.",
+  "chains": [
+    {
+      "claim": "2025년 2월 미국 신차 판매는 1월 부진에서 완만히 반등하지만 불안정한 시장 환경으로 상승 폭은 제한된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 2월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "1월의 부진한 판매 실적이 2월 반등의 기저로 작용한다.",
+          "quote": "S&P Global Mobility projects that February 2025 will realize a rebound from the slow January result, but new US vehicle sales face an unsettled environment.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "가격·재고·인센티브 추세는 판매 증가를 돕지만 불안정한 구매 여건은 지속적인 수요 상승을 억제한다.",
+          "quote": "While pricing, inventory and incentive trends are seemingly moving in the right direction, respectively, to promote new vehicle sales growth unsettled buying conditions will likely continue to push against any consistent upshift for demand levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "1월의 낮은 판매 기저와 우호적인 가격·재고·인센티브 추세 → 2월 판매 반등 → 불안정한 구매 여건이 반등 폭과 지속성을 제한",
+      "conditions_risks": [
+        {
+          "text": "소비자와 자동차업체가 직면한 경제·정책 여건이 불안정해 지속적인 판매 모멘텀을 확보하기 어렵다.",
+          "quote": "We expect that auto sales in February should recover mildly from the January 2025 result, but sustained momentum seems tough to come by, given the swirling economic and policy conditions facing auto consumers and automakers alike.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should recover mildly; likely continue",
+      "quote": "S&P Global Mobility projects that February 2025 will realize a rebound from the slow January result, but new US vehicle sales face an unsettled environment.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 미국 경량차 판매는 약 1%의 완만한 성장에 그칠 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "차량 가격과 금리 하락은 판매를 지원하지만 가격 수준과 인플레이션은 여전히 높다.",
+          "quote": "Vehicle pricing levels are expected to decline but remain high; interest rates are expected to shift further downwards, but inflation levels are anticipated to remain sticky.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "신차 재고는 개선되지만 신중하게 관리될 전망이다.",
+          "quote": "New vehicle inventory should also progress, but careful management is expected as well.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "불안한 소비심리가 우호적 요인과 결합돼 판매 성장 폭을 완만한 수준으로 제한한다.",
+          "quote": "Combined with an uneasy consumer, we project this will translate to mild growth prospects for auto sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격·금리 하락과 재고 개선 → 구매 여건 및 공급 개선 → 판매 증가; 높은 가격·고착적 인플레이션·불안한 소비심리 → 성장 폭 제한",
+      "conditions_risks": [
+        {
+          "text": "인플레이션이 쉽게 낮아지지 않고 소비심리가 불안한 상태가 이어질 수 있다.",
+          "quote": "Combined with an uneasy consumer, we project this will translate to mild growth prospects for auto sales.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expected; anticipated; we project",
+      "quote": "S&P Global Mobility projects calendar-year 2025 light vehicle sales volume of 16.2 million units, growth of approximately 1% from the 2024 tally.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 2월 BEV 판매 비중은 8.9%로 1월과 비슷한 수준에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "2025년 2월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "자동차업체·딜러·소비자가 BEV 인센티브의 잠재적 변경 가능성을 소화하는 과정이 월간 비중을 정체시킨다.",
+          "quote": "February BEV share is expected to reach 8.9%, similar to the January reading, as automakers, dealers and consumers continue to digest potential changes to BEV incentives as the new year is underway.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 인센티브 변경 가능성 → 업체·딜러·소비자의 관망 및 적응 → 2월 BEV 비중이 1월 수준에서 정체",
+      "conditions_risks": [
+        {
+          "text": "BEV 인센티브가 변경될 가능성이 월별 판매 비중의 변동성을 높인다.",
+          "quote": "In the immediate term, some month-to-month volatility is anticipated.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to reach; anticipated",
+      "quote": "February BEV share is expected to reach 8.9%, similar to the January reading, as automakers, dealers and consumers continue to digest potential changes to BEV incentives as the new year is underway.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2025년 2월",
+      "units": 1230900,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total Light Vehicle\tUnits, NSA\t1,230,900\t1,110,721\t1,228,996",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매 SAAR",
+      "period": "2025년 2월",
+      "units": 16.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In millions, SAAR\t16.1\t15.6\t15.7",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매 SAAR",
+      "period": "2025년 2월",
+      "units": 13.2,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.2\t12.8\t12.7",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 SAAR",
+      "period": "2025년 2월",
+      "units": 2.9,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.9\t2.8\t3.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2025년",
+      "units": 16.2,
+      "unit_label": "백만 대",
+      "yoy_pct": 1,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects calendar-year 2025 light vehicle sales volume of 16.2 million units, growth of approximately 1% from the 2024 tally.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

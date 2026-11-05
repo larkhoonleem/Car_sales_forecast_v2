@@ -1,0 +1,43 @@
+{
+  "report_idx": "639595",
+  "company": "Kia",
+  "date": "2025-03-17",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 자사주 매입 통한 배당락 변동성 축소 기대",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:55+00:00",
+  "input_chars": {
+    "raw": 19277,
+    "cleaned": 1353,
+    "sent": 1353
+  },
+  "usage": {
+    "completion_tokens": 311,
+    "prompt_tokens": 2992,
+    "total_tokens": 3303,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 237,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 948,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "mixed",
+  "summary": "2025년 2월 누적 판매는 북미·해외 증가로 전체가 늘었지만 내수와 유럽은 감소했으며, 판매 변화의 원인은 제시되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

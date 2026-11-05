@@ -1,0 +1,320 @@
+{
+  "report_idx": "617985",
+  "company": "Kia",
+  "date": "2023-01-17",
+  "brokerage": "유안타증권",
+  "title": "기아(000270) 생산의 경쟁에서 판매의 경쟁으로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=617985",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:45+00:00",
+  "input_chars": {
+    "raw": 14902,
+    "cleaned": 1356,
+    "sent": 1356
+  },
+  "usage": {
+    "completion_tokens": 4071,
+    "prompt_tokens": 2844,
+    "total_tokens": 6915,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1608,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 800,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 26,
+    "verified": 26
+  },
+  "volume_stance": "up",
+  "summary": "2023년 글로벌 판매는 전년 대비 6% 증가할 전망이며, 국내는 SUV 페이스리프트·EV9 출시와 출고기간 단축이 판매 증가를 이끌지만 해외에서는 생산 정상화에 따른 경쟁 심화로 미국 인센티브 상승이 예상된다.",
+  "chains": [
+    {
+      "claim": "4Q22 북미 판매가 전년 동기 대비 32% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q22",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "낮은 기저",
+          "quote": "주요 권역별로는 국내 판매가 yoy +11% 증가한\n\n가운데 낮은 기저를 바탕으로 미국을 포함한 북미가 yoy +32%, 인도 yoy +63%, 중남미\n\n+48% 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 전년 기저 → 전년 동기 대비 북미 판매 증가율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악",
+      "quote": "주요 권역별로는 국내 판매가 yoy +11% 증가한\n\n가운데 낮은 기저를 바탕으로 미국을 포함한 북미가 yoy +32%, 인도 yoy +63%, 중남미\n\n+48% 증가.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q22 인도 판매가 전년 동기 대비 63% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q22",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "낮은 기저",
+          "quote": "주요 권역별로는 국내 판매가 yoy +11% 증가한\n\n가운데 낮은 기저를 바탕으로 미국을 포함한 북미가 yoy +32%, 인도 yoy +63%, 중남미\n\n+48% 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 전년 기저 → 전년 동기 대비 인도 판매 증가율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악",
+      "quote": "주요 권역별로는 국내 판매가 yoy +11% 증가한\n\n가운데 낮은 기저를 바탕으로 미국을 포함한 북미가 yoy +32%, 인도 yoy +63%, 중남미\n\n+48% 증가.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q22 중남미 판매가 전년 동기 대비 48% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q22",
+      "region": "중남미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "낮은 기저",
+          "quote": "주요 권역별로는 국내 판매가 yoy +11% 증가한\n\n가운데 낮은 기저를 바탕으로 미국을 포함한 북미가 yoy +32%, 인도 yoy +63%, 중남미\n\n+48% 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 전년 기저 → 전년 동기 대비 중남미 판매 증가율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악",
+      "quote": "주요 권역별로는 국내 판매가 yoy +11% 증가한\n\n가운데 낮은 기저를 바탕으로 미국을 포함한 북미가 yoy +32%, 인도 yoy +63%, 중남미\n\n+48% 증가.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q22 러시아 권역 판매가 전년 동기 대비 65% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q22",
+      "region": "러시아",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "현지 공장 가동 중단과 전쟁 여파 지속",
+          "quote": "러시아 권역은 현지 공장 가동 중단과 전쟁 여파가 이어지며 yoy -65% 감소했\n\n으나 전기대비로는 +20% 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "현지 공장 가동 중단 및 전쟁 여파 → 판매 차질 지속 → 전년 동기 대비 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어지며",
+      "quote": "러시아 권역은 현지 공장 가동 중단과 전쟁 여파가 이어지며 yoy -65% 감소했\n\n으나 전기대비로는 +20% 증가.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 국내 판매는 전년 대비 8% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "SUV 페이스리프트 차종과 EV9 출시 예상",
+          "quote": "국내는 현대차 대비\n\n상대적으로 신차 효과는 작을 것으로 전망되나 페이스리프트 출시가 예상되는 SUV 차종들이\n\n있으며 EV9 역시 빠르면 상반기 중 출시가 될 것으로 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "2022년 하반기부터 출고기간 축소",
+          "quote": "이와 함께 2022년 하반기부터\n\n출고 기간이 축소되고 있는 것으로 파악되어 전년대비 판매 증가가 가능할 것으로 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 페이스리프트·EV9 출시 및 출고기간 축소 → 차량 출고 확대 → 국내 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "현대차 대비 신차 효과가 상대적으로 작을 전망",
+          "quote": "국내는 현대차 대비\n\n상대적으로 신차 효과는 작을 것으로 전망되나 페이스리프트 출시가 예상되는 SUV 차종들이\n\n있으며 EV9 역시 빠르면 상반기 중 출시가 될 것으로 판단.",
+          "quote_verified": true
+        },
+        {
+          "text": "EV9은 빠르면 상반기 중 출시될 것으로 판단",
+          "quote": "EV9 역시 빠르면 상반기 중 출시가 될 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 증가가 가능할 것으로 전망",
+      "quote": "이와 함께 2022년 하반기부터\n\n출고 기간이 축소되고 있는 것으로 파악되어 전년대비 판매 증가가 가능할 것으로 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 미국 시장 인센티브가 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "해외 현지 OEM의 생산 정상화로 경쟁 심화",
+          "quote": "하지만 해외는 현지 OEM들 역시 생산이\n\n정상화되며 경쟁이 심화될 것으로 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "미국 인센티브 상승이 불가피할 전망",
+          "quote": "2023년 인\n\n센티브 상승은 불가피할 것으로 전망되는 가운데 점유율 사수도 관건.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "현지 OEM 생산 정상화 → 해외 판매 경쟁 심화 → 미국 인센티브 상승",
+      "conditions_risks": [
+        {
+          "text": "보수적으로 2023년 말 미국 인센티브가 3Q21 수준까지 상승할 수 있다고 가정",
+          "quote": "당사는 보수적 추정 하\n\n에 미국 시장에서의 2023년말 인센티브가 3Q21 수준까지 상승할 수 있다고 가정.",
+          "quote_verified": true
+        },
+        {
+          "text": "인센티브 상승 국면에서 점유율 사수가 관건",
+          "quote": "2023년 인\n\n센티브 상승은 불가피할 것으로 전망되는 가운데 점유율 사수도 관건.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불가피할 것으로 전망",
+      "quote": "2023년 인\n\n센티브 상승은 불가피할 것으로 전망되는 가운데 점유율 사수도 관건.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "4Q22(E)",
+      "units": 73.2,
+      "unit_label": "만대",
+      "yoy_pct": 13,
+      "is_forecast": true,
+      "quote": "4Q22 글로벌 판매대수는 73.2만대로 yoy +13% 증가했으며 중국을 제외한 판매대수는\n\n71.1만대로 yoy +16% 증가한 것으로 파악.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 글로벌 판매",
+      "period": "4Q22(E)",
+      "units": 71.1,
+      "unit_label": "만대",
+      "yoy_pct": 16,
+      "is_forecast": true,
+      "quote": "4Q22 글로벌 판매대수는 73.2만대로 yoy +13% 증가했으며 중국을 제외한 판매대수는\n\n71.1만대로 yoy +16% 증가한 것으로 파악.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매·회사 전망",
+      "period": "2023년",
+      "units": 320,
+      "unit_label": "만대",
+      "yoy_pct": 10,
+      "is_forecast": true,
+      "quote": "동사는 지난 1/3일 2023년 글로벌 판매대수를 320만대(yoy +10%)로 전망했으며 국내와\n\n해외 판매를 각각 yoy +8%, +11% 증가할 것이라 발표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 판매·회사 전망",
+      "period": "2023년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "동사는 지난 1/3일 2023년 글로벌 판매대수를 320만대(yoy +10%)로 전망했으며 국내와\n\n해외 판매를 각각 yoy +8%, +11% 증가할 것이라 발표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "해외 판매·회사 전망",
+      "period": "2023년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 11,
+      "is_forecast": true,
+      "quote": "동사는 지난 1/3일 2023년 글로벌 판매대수를 320만대(yoy +10%)로 전망했으며 국내와\n\n해외 판매를 각각 yoy +8%, +11% 증가할 것이라 발표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매·유안타증권 전망",
+      "period": "2023년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "2023년 글로벌 판매대수 yoy +6% 증가 전망",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 판매·유안타증권 전망",
+      "period": "2023년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "당사 역시 국내의 경우 회사측과 같은 yoy\n\n+8% 판매 증가를 전망하나 해외는 yoy +6% 증가할 것으로 추정.",
+      "quote_verified": true
+    },
+    {
+      "scope": "해외 판매·유안타증권 전망",
+      "period": "2023년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "당사 역시 국내의 경우 회사측과 같은 yoy\n\n+8% 판매 증가를 전망하나 해외는 yoy +6% 증가할 것으로 추정.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

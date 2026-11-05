@@ -1,0 +1,251 @@
+{
+  "report_idx": "650137",
+  "company": "Hyundai",
+  "date": "2026-06-18",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) 기대감에서 실적으로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650137",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:32+00:00",
+  "input_chars": {
+    "raw": 17082,
+    "cleaned": 1428,
+    "sent": 1428
+  },
+  "usage": {
+    "completion_tokens": 2423,
+    "prompt_tokens": 2947,
+    "total_tokens": 5370,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 416,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 903,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q26에는 글로벌 수요 둔화와 협력사 화재에 따른 공급 차질로 판매 감소가 확대되지만, 하반기에는 미국·유럽의 친환경차 신차 효과로 물량과 믹스가 회복될 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q26 글로벌 판매량이 100.1만대로 전년 동기 대비 감소폭이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 시장 수요가 둔화됐다.",
+          "quote": "이는 글로벌 시장 수요 둔화 영향과 지난 3월 협력사 화재 영향으로 인한공급 차질에 기인한 것으로 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "지난 3월 협력사 화재로 공급 차질이 발생했다.",
+          "quote": "이는 글로벌 시장 수요 둔화 영향과 지난 3월 협력사 화재 영향으로 인한공급 차질에 기인한 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 시장 수요 둔화 및 협력사 화재 → 수요 약화와 공급 차질 → 2Q26 판매량 감소폭 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기인한 것으로 판단",
+      "quote": "2Q26 판매량은 100.1만대(-6.1% 이하 YoY)로 전년 동기 대비 감소세 확대전망. 이는 글로벌 시장 수요 둔화 영향과 지난 3월 협력사 화재 영향으로 인한공급 차질에 기인한 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q26 친환경차 판매가 전년 동기 대비 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "친환경차(xEV)",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 판매 증가세가 지속되지만 둔화되고 BEV 판매는 감소한다.",
+          "quote": "HEV 판매 증가가 지속되고 있으나 다소 둔화되는 상황에서 BEV 판매 감소로 2Q 친환경차(xEV) 판매는 전년 동기 대비감소 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 판매 증가세 둔화 및 BEV 판매 감소 → 친환경차 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소 예상",
+      "quote": "HEV 판매 증가가 지속되고 있으나 다소 둔화되는 상황에서 BEV 판매 감소로 2Q 친환경차(xEV) 판매는 전년 동기 대비감소 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q26 제품 믹스 개선이 제한적일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "친환경차(xEV)",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 증가세 둔화와 BEV 감소로 친환경차 판매가 감소할 것으로 예상된다.",
+          "quote": "HEV 판매 증가가 지속되고 있으나 다소 둔화되는 상황에서 BEV 판매 감소로 2Q 친환경차(xEV) 판매는 전년 동기 대비감소 예상. 이에 따른 제품 믹스 개선도 제한적 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 증가세 둔화 및 BEV 판매 감소 → 친환경차 판매 감소 → 제품 믹스 개선 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "제한적 전망",
+      "quote": "HEV 판매 증가가 지속되고 있으나 다소 둔화되는 상황에서 BEV 판매 감소로 2Q 친환경차(xEV) 판매는 전년 동기 대비감소 예상. 이에 따른 제품 믹스 개선도 제한적 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 미국·유럽 등 주력시장의 판매 물량이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "미국/유럽",
+      "segment": "친환경차 중심 신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하반기에 친환경차 중심의 신차가 출시된다.",
+          "quote": "관세 영향은 기저 구간 진입으로 완화되고 하반기 친환경차 중심 신차 출시로 미국/유럽 등 주력시장 물량 확대 및 믹스 개선 통한 매출/이익 회복세 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 중심 신차 출시 → 미국·유럽의 신차 수요 유입 → 주력시장 판매 물량 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복세 기대",
+      "quote": "관세 영향은 기저 구간 진입으로 완화되고 하반기 친환경차 중심 신차 출시로 미국/유럽 등 주력시장 물량 확대 및 믹스 개선 통한 매출/이익 회복세 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 미국·유럽 등 주력시장의 제품 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "미국/유럽",
+      "segment": "친환경차 중심 신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하반기에 친환경차 중심의 신차가 출시된다.",
+          "quote": "관세 영향은 기저 구간 진입으로 완화되고 하반기 친환경차 중심 신차 출시로 미국/유럽 등 주력시장 물량 확대 및 믹스 개선 통한 매출/이익 회복세 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 중심 신차 출시 → 친환경차 판매 비중 확대 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복세 기대",
+      "quote": "관세 영향은 기저 구간 진입으로 완화되고 하반기 친환경차 중심 신차 출시로 미국/유럽 등 주력시장 물량 확대 및 믹스 개선 통한 매출/이익 회복세 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 HEV 판매 물량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "3Q에 아반떼와 투싼 완전변경 모델이 출시된다.",
+          "quote": "북미는 3Q 아반떼, 투싼 FMC 출시 통해 HEV 물량 증가 예상되고, 유럽은 아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통해 그동안 저조했던 판매 실적 만회 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아반떼·투싼 FMC 출시 → HEV 신차 공급 및 수요 확대 → 북미 HEV 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 예상",
+      "quote": "북미는 3Q 아반떼, 투싼 FMC 출시 통해 HEV 물량 증가 예상되고, 유럽은 아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통해 그동안 저조했던 판매 실적 만회 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV 판매가 기존의 저조한 실적을 만회할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "EV·아이오닉3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉3를 유럽에서 현지 생산·판매해 경제형 EV 수요에 대응한다.",
+          "quote": "북미는 3Q 아반떼, 투싼 FMC 출시 통해 HEV 물량 증가 예상되고, 유럽은 아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통해 그동안 저조했던 판매 실적 만회 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉3 현지 생산·판매 → 경제형 EV 수요 대응 → 유럽의 저조했던 판매 실적 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회 전망",
+      "quote": "북미는 3Q 아반떼, 투싼 FMC 출시 통해 HEV 물량 증가 예상되고, 유럽은 아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통해 그동안 저조했던 판매 실적 만회 전망.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q26",
+      "units": 100.1,
+      "unit_label": "만대",
+      "yoy_pct": -6.1,
+      "is_forecast": true,
+      "quote": "2Q26 판매량은 100.1만대(-6.1% 이하 YoY)로 전년 동기 대비 감소세 확대전망.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

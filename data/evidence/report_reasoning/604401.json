@@ -1,0 +1,342 @@
+{
+  "report_idx": "604401",
+  "company": "Kia",
+  "date": "2022-01-27",
+  "brokerage": "키움증권",
+  "title": "기아(000270)공격적 가이던스와 높아진 배당, 자신감의 표현",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604401",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:08+00:00",
+  "input_chars": {
+    "raw": 15759,
+    "cleaned": 1554,
+    "sent": 1554
+  },
+  "usage": {
+    "completion_tokens": 4957,
+    "prompt_tokens": 3079,
+    "total_tokens": 8036,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2048,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1035,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 28,
+    "verified": 28
+  },
+  "volume_stance": "up",
+  "summary": "반도체 부족에 따른 생산 차질로 4분기 판매가 감소했지만, 생산 저점 통과와 가동률 상승을 바탕으로 2022년 글로벌 판매가 315만대로 회복될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "4분기 글로벌 및 연결 판매량이 생산 차질로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "생산 차질로 4분기 글로벌 판매는 64.8만대, 연결 판매는 61.2만대로 각각 전분기 대비 5.2%, 6.7% 감소했다.",
+          "quote": "생산 차질로 인한 판매 물량 감소와 (4분기 글로벌 판매 64.8만대, 연결 61.2만대. QoQ -5.2%, -6.7%)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 차질 → 공급 가능한 차량 감소 → 글로벌·연결 판매 물량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "생산 차질로 인한 판매 물량 감소와 (4분기 글로벌 판매 64.8만대, 연결 61.2만대. QoQ -5.2%, -6.7%)",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 신차 계약 증가에 힘입어 주요 시장의 판매 호조세가 이어졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "국내",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "국내 신차 계약이 증가했다.",
+          "quote": "반면 국내 신차 계약 증가, 미국 시장 M/S 상승 등 주요 시장 판매 호조세와 제품 믹스 개선은 이어졌다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 신차 계약 증가 → 신차 판매 수요 확대 → 주요 시장 판매 호조 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이어졌다",
+      "quote": "반면 국내 신차 계약 증가, 미국 시장 M/S 상승 등 주요 시장 판매 호조세와 제품 믹스 개선은 이어졌다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1분기 글로벌 판매는 71.5만대, 연결 판매는 68만대로 전분기 대비 각각 10.2%, 11.2% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산이 2021년 3분기를 저점으로 통과했고 1분기 말 전후 가동률의 가파른 상승이 예상된다.",
+          "quote": "생산은 작년 3분기를 기점으로 저점을 통과했으며, 1월 생산 계획 24.7만대, 인도 공장 3월 3교대 전환 등 1분기말을 전후로 가파른 가동률 상향을전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 저점 통과 및 인도 공장 3교대 전환 → 가동률 상승 → 1분기 글로벌·연결 판매 회복",
+      "conditions_risks": [
+        {
+          "text": "반도체 부족에 따른 생산 차질이 일부 지속되고 있다.",
+          "quote": "반도체 부족으로 인한 차질이 일부 이어지고 있으나",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망한다",
+      "quote": "1분기 글로벌 판매 71.5만대, 연결 68만대 (QoQ 각 10.2%, 11.2%), 영업이익 1.46조원을 전망한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 판매 목표는 전년 대비 13.5% 증가한 315만대다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산이 2021년 3분기를 저점으로 통과했으며 1분기 말 전후 가동률 상승이 전망된다.",
+          "quote": "생산은 작년 3분기를 기점으로 저점을 통과했으며, 1월 생산 계획 24.7만대, 인도 공장 3월 3교대 전환 등 1분기말을 전후로 가파른 가동률 상향을전망한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "회사는 2022년 판매 목표를 315만대로 제시했다.",
+          "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 저점 통과 → 가동률의 가파른 상승 → 판매 회복 → 2022년 판매 315만대",
+      "conditions_risks": [
+        {
+          "text": "반도체 부족으로 인한 차질이 일부 이어지고 있다.",
+          "quote": "반도체 부족으로 인한 차질이 일부 이어지고 있으나",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표를 315만대로 제시",
+      "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 북미 판매는 전년 대비 16.9% 증가할 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산 저점 통과와 가동률 상승에 따른 판매 회복의 중심 지역으로 북미가 제시됐다.",
+          "quote": "판매 회복에 따른 실적 개선 탄력성도 클것으로 전망하나 (북미, 인도, CKD 중심의 성장성)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 저점 통과 및 가동률 상승 → 판매 회복 → 북미 중심의 성장",
+      "conditions_risks": [
+        {
+          "text": "반도체 부족에 따른 차질이 일부 지속되고 있다.",
+          "quote": "반도체 부족으로 인한 차질이 일부 이어지고 있으나",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망하나",
+      "quote": "판매 회복에 따른 실적 개선 탄력성도 클것으로 전망하나 (북미, 인도, CKD 중심의 성장성)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 인도 판매는 전년 대비 33.8% 증가할 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "인도 공장이 3월부터 3교대로 전환해 가동률 상승을 뒷받침한다.",
+          "quote": "인도 공장 3월 3교대 전환 등 1분기말을 전후로 가파른 가동률 상향을전망한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2022년 인도 판매 증가율 목표는 33.8%다.",
+          "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 공장 3교대 전환 → 가동률 상승 → 인도 판매 회복 및 성장",
+      "conditions_risks": [
+        {
+          "text": "반도체 부족에 따른 차질이 일부 지속되고 있다.",
+          "quote": "반도체 부족으로 인한 차질이 일부 이어지고 있으나",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망한다",
+      "quote": "인도 공장 3월 3교대 전환 등 1분기말을 전후로 가파른 가동률 상향을전망한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 생산은 330만대를 계획하며 1분기 말 전후 가동률이 가파르게 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산이 2021년 3분기를 저점으로 통과했고 인도 공장은 3월 3교대로 전환한다.",
+          "quote": "생산은 작년 3분기를 기점으로 저점을 통과했으며, 1월 생산 계획 24.7만대, 인도 공장 3월 3교대 전환 등 1분기말을 전후로 가파른 가동률 상향을전망한다. (연간 생산 계획 330만대)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 저점 통과 및 인도 공장 3교대 전환 → 가동률 상승 → 연간 생산 330만대 계획",
+      "conditions_risks": [
+        {
+          "text": "반도체 부족으로 생산 차질이 일부 이어지고 있다.",
+          "quote": "반도체 부족으로 인한 차질이 일부 이어지고 있으나",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가파른 가동률 상향을전망한다",
+      "quote": "생산은 작년 3분기를 기점으로 저점을 통과했으며, 1월 생산 계획 24.7만대, 인도 공장 3월 3교대 전환 등 1분기말을 전후로 가파른 가동률 상향을전망한다. (연간 생산 계획 330만대)",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2022년",
+      "units": 315,
+      "unit_label": "만대",
+      "yoy_pct": 13.5,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "내수 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 16.9,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 5.8,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 33.8,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매 목표를 315만대로 제시했으며 (YoY 13.5%, 내수, 북미, 유럽, 인도 각각 YoY 5.0%, 16.9%, 5.8%, 33.8%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "1Q22",
+      "units": 71.5,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "1분기 글로벌 판매 71.5만대, 연결 68만대 (QoQ 각 10.2%, 11.2%), 영업이익 1.46조원을 전망한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 판매",
+      "period": "1Q22",
+      "units": 68,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "1분기 글로벌 판매 71.5만대, 연결 68만대 (QoQ 각 10.2%, 11.2%), 영업이익 1.46조원을 전망한다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

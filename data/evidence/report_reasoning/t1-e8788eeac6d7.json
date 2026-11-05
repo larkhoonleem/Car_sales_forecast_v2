@@ -1,0 +1,371 @@
+{
+  "report_idx": "t1-e8788eeac6d7",
+  "company": "미국 시장",
+  "date": "2023-03-23",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: US auto sales sustain muted progress in March",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-auto-sales-sustain-muted-progress-in-march-301780273.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:46+00:00",
+  "input_chars": {
+    "raw": 3084,
+    "cleaned": 3084,
+    "sent": 3084
+  },
+  "usage": {
+    "completion_tokens": 4739,
+    "prompt_tokens": 2772,
+    "total_tokens": 7511,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 736,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 28,
+    "verified": 28
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 2023년 생산·재고 회복과 소매 주문·플릿 수요로 전년 대비 증가하겠지만, 3월에는 경제 불확실성과 차량 가격 부담으로 증가세가 제한될 전망이다.",
+  "chains": [
+    {
+      "claim": "2023년 3월 미국 신차 판매량은 추가 영업일 영향으로 전월보다 11% 이상 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전월보다 영업일이 3일 많다.",
+          "quote": "With volume for the month projected at 1.27 million units, S&P Global Mobility analysts expect March 2023 to be up more than 11% from the month-prior tally, attributable to three additional selling days.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "영업일 3일 증가 → 차량 판매 기회 확대 → 3월 판매량 전월 대비 11% 이상 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expect",
+      "quote": "With volume for the month projected at 1.27 million units, S&P Global Mobility analysts expect March 2023 to be up more than 11% from the month-prior tally, attributable to three additional selling days.",
+      "quote_verified": true
+    },
+    {
+      "claim": "경제 불확실성과 신차 구매 부담으로 2023년 3월 미국 판매는 정체되고 두드러지지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경제 환경이 불확실하고 신차 구매 여력에 대한 우려가 있다.",
+          "quote": "An uncertain economic environment and new vehicle affordability concerns keep March 2023 auto sales steady but unspectacular",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경제 불확실성·신차 구매 부담 → 소비자의 구매 제약 → 3월 판매 정체",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "keep",
+      "quote": "An uncertain economic environment and new vehicle affordability concerns keep March 2023 auto sales steady but unspectacular",
+      "quote_verified": true
+    },
+    {
+      "claim": "경기 역풍과 순풍이 혼재해 2023년 3월 판매 모멘텀은 지속되기 어렵고 판매량은 전년 동월 수준에 그칠 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "현재 경제적 역풍과 순풍이 함께 작용한다.",
+          "quote": "The expected March 2023 volume would be aligned with the year-ago period (with the same number of selling days), reflecting that sales momentum will be difficult to sustain given current economic headwinds and tailwinds.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경제적 역풍·순풍 혼재 → 판매 모멘텀 지속 제약 → 3월 판매량 전년 동월 수준",
+      "conditions_risks": [
+        {
+          "text": "전년 동월과 영업일 수가 같다.",
+          "quote": "The expected March 2023 volume would be aligned with the year-ago period (with the same number of selling days), reflecting that sales momentum will be difficult to sustain given current economic headwinds and tailwinds.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "would be aligned",
+      "quote": "The expected March 2023 volume would be aligned with the year-ago period (with the same number of selling days), reflecting that sales momentum will be difficult to sustain given current economic headwinds and tailwinds.",
+      "quote_verified": true
+    },
+    {
+      "claim": "경기부양책과 공급망 차질 이전의 공급 여건이 2021년 2분기의 높은 판매 속도를 뒷받침했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년 2분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "당시 경기부양 수표가 소비 수요를 지원했다.",
+          "quote": "This would represent the strongest quarterly pace since the second quarter of 2021 – albeit nowhere near the SAAR reading of 16.7 million units at that time, when the auto market was still experiencing the pleasantness of stimulus checks and before supply chain issues began.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "당시는 공급망 문제가 시작되기 전이었다.",
+          "quote": "This would represent the strongest quarterly pace since the second quarter of 2021 – albeit nowhere near the SAAR reading of 16.7 million units at that time, when the auto market was still experiencing the pleasantness of stimulus checks and before supply chain issues began.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기부양 수표·공급망 차질 이전의 공급 여건 → 수요와 차량 공급 지원 → 2021년 2분기 SAAR 1,670만 대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "was still experiencing",
+      "quote": "This would represent the strongest quarterly pace since the second quarter of 2021 – albeit nowhere near the SAAR reading of 16.7 million units at that time, when the auto market was still experiencing the pleasantness of stimulus checks and before supply chain issues began.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 생산 증가에 따라 신차 인센티브가 역사적 저점에서 완만하게 상승하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "신차 인센티브",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "차량 생산이 증가하고 있다.",
+          "quote": "New vehicle incentives are rising slowly from historically low levels as vehicle production advances.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 증가 → 차량 공급 여건 개선 → 신차 인센티브 완만한 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are rising slowly",
+      "quote": "New vehicle incentives are rising slowly from historically low levels as vehicle production advances.",
+      "quote_verified": true
+    },
+    {
+      "claim": "추가 금리 인상 우려와 불안정한 경제 상황의 수용이 일부 소비자의 신차 구매를 앞당길 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "신차 구매 고려 소비자",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "추가 금리 인상 가능성과 현재의 불안정한 경제 상황이 구매 동기를 제공할 수 있다.",
+          "quote": "The specter of further hikes in interest rates, and acceptance of current unsettled economic conditions, may be providing impetus for those considering purchasing a new vehicle.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "추가 금리 인상 우려·경제 불안정 수용 → 구매를 미룰 유인 감소 → 신차 구매 촉진",
+      "conditions_risks": [
+        {
+          "text": "추가 금리 인상이 발생할 수 있다.",
+          "quote": "The specter of further hikes in interest rates, and acceptance of current unsettled economic conditions, may be providing impetus for those considering purchasing a new vehicle.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "low",
+      "hedge_wording": "may be providing impetus",
+      "quote": "The specter of further hikes in interest rates, and acceptance of current unsettled economic conditions, may be providing impetus for those considering purchasing a new vehicle.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 증가, 소매 주문잔고 지속, 재고 회복과 플릿 수요 개선으로 2023년 미국 자동차 판매가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산 수준 상승, 지속적인 소매 주문잔고, 차량 재고 회복과 플릿 수요 개선이 판매를 지원한다.",
+          "quote": "Auto sales will be supported by advancing production levels, along with reports of sustained retail order books, recovering stock of vehicles, and improved fleet demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 증가·차량 재고 회복 → 판매 가능한 차량 확대, 소매 주문잔고·플릿 수요 개선 → 2023년 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will be supported",
+      "quote": "Auto sales will be supported by advancing production levels, along with reports of sustained retail order books, recovering stock of vehicles, and improved fleet demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 및 부분변경 BEV의 지속적인 출시가 2023년 중 BEV 판매 증가를 촉진할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신규 및 부분변경 BEV가 지속적으로 출시된다.",
+          "quote": "Beyond the pricing developments, a sustained churn of new and refreshed BEVs will continue to promote BEV sales as the year progresses.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규·부분변경 BEV 지속 출시 → 소비자 선택지와 제품 매력 확대 → BEV 판매 촉진",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to promote",
+      "quote": "Beyond the pricing developments, a sustained churn of new and refreshed BEVs will continue to promote BEV sales as the year progresses.",
+      "quote_verified": true
+    },
+    {
+      "claim": "테슬라의 가격 조정에 대한 다른 업체들의 대응에 따라 BEV 비중 상승이 일시적이거나 구조적으로 확대될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "테슬라가 BEV 가격 경쟁을 시작했으며 다른 업체들의 대응이 BEV 믹스 상승의 지속성을 결정한다.",
+          "quote": "While Tesla's pricing adjustments were the first shot in a BEV price war, the reaction of other auto companies will determine whether the gains in the BEV mix level will be a blip in the trend or a dynamic tipping point in the electrification progress of the market.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "테슬라 가격 조정 → 경쟁사의 가격 대응 → BEV 구매 매력 변화 → BEV 비중 상승의 지속성 결정",
+      "conditions_risks": [
+        {
+          "text": "다른 자동차 업체들이 테슬라의 가격 조정에 어떻게 대응하는지에 따라 결과가 달라진다.",
+          "quote": "While Tesla's pricing adjustments were the first shot in a BEV price war, the reaction of other auto companies will determine whether the gains in the BEV mix level will be a blip in the trend or a dynamic tipping point in the electrification progress of the market.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will determine whether",
+      "quote": "While Tesla's pricing adjustments were the first shot in a BEV price war, the reaction of other auto companies will determine whether the gains in the BEV mix level will be a blip in the trend or a dynamic tipping point in the electrification progress of the market.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2023년 3월",
+      "units": 1270000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "With volume for the month projected at 1.27 million units, S&P Global Mobility analysts expect March 2023 to be up more than 11% from the month-prior tally, attributable to three additional selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 SAAR",
+      "period": "2023년 3월",
+      "units": 13.8,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "March 2023 US auto sales are expected to translate to an estimated sales pace of 13.8 million units (seasonally adjusted annual rate: SAAR), down meaningfully from the January 2023 reading of 15.9 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량트럭 SAAR",
+      "period": "2023년 3월",
+      "units": 11.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t11.1\t11.9\t10.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2023년 3월",
+      "units": 2.7,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.7\t3.0\t2.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 평균 SAAR",
+      "period": "2023년 1분기",
+      "units": 14.9,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "However, that pace would bring the first quarter average sales rate to 14.9 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 자동차 판매",
+      "period": "2023년",
+      "units": 14.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects calendar-year 2023 volume of 14.9 million units in the US, an 8% increase from the 2022 tally.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

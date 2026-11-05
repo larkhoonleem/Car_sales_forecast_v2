@@ -1,0 +1,118 @@
+{
+  "report_idx": "639802",
+  "company": "Hyundai",
+  "date": "2025-03-25",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 현대차그룹 미국에 210억불 투자 결정: 투자 확대로 관세 비용 줄이기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=639802",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:29+00:00",
+  "input_chars": {
+    "raw": 2466,
+    "cleaned": 1417,
+    "sent": 1417
+  },
+  "usage": {
+    "completion_tokens": 1620,
+    "prompt_tokens": 2951,
+    "total_tokens": 4571,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 802,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 907,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "up",
+  "summary": "현대차그룹은 관세 비용을 줄이기 위한 미국 투자 확대로 HMGMA와 미국 전체 자동차 생산능력을 상향할 계획이다.",
+  "chains": [
+    {
+      "claim": "HMGMA 생산능력을 기존 30만대에서 50만대로 확대할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2028년까지",
+      "region": "미국",
+      "segment": "HMGMA",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "현대차그룹이 2028년까지 미국에 210억달러를 투자하며 자동차 생산 분야에 86억달러를 배정했다.",
+          "quote": "현대차그룹 28년까지 미국에 210억달러(약 31조원) 투자 발표: 자동차 생산 86억달러, 부품·물류·철강 61억달러, 미래산업",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "관세 비용으로 지출하는 대신 투자 확대로 비용을 줄이기로 결정했다.",
+          "quote": "25% 관세 부과시 현대차, 기아의 이익 감소폭은 최대 연 10조원. 관세비용으로 지출하는 것 보다 투자 확대로 비용을 줄이는 결정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 자동차 생산 투자 확대 → HMGMA 생산 Capacity 20만대 추가 → 생산능력 50만대로 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획",
+      "quote": "'현대차그룹 메타 플랜트 아메리카'(HMGMA)의 생산 Capacity를 20만대 추가해 50만대로 확대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차그룹의 미국 자동차 생산능력을 120만대로 상향할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2028년까지",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "HMGMA를 50만대로 확대하고 앨라배마 40만대 및 조지아 36만대 공장을 운영한다.",
+          "quote": "현대차 앨라배마 연 40만대공장, 기아 조지아 연 36만대 공장까지 포함하면 미국에서 120만대 생산 가능(24년 현대차, 기아 미국 판매량 171만대)",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "미국 현지 생산 확대 시 관세를 지불할 필요가 없다는 트럼프 대통령의 언급이 있었다.",
+          "quote": "트럼프 대통령은 “현대는 미국에서 철강을 생산하고 미국에서 자동차를 생산하게 되며, 그 결과 관세를 지불할 필요가 없다”고 언급.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 비용 축소 목적의 미국 투자 확대 → HMGMA 증설 및 기존 미국 공장 생산능력 결합 → 미국 생산능력 120만대로 상향",
+      "conditions_risks": [
+        {
+          "text": "한국산 수출 차량의 무관세를 의미하지는 않지만 향후 자동차 품목 관세 부과 시 긍정적으로 작용할 것으로 기대된다.",
+          "quote": "이는 한국에서 미국으로 수출하는 차량에 대해서 관세를 부과하지 않겠다는 말은 아니지만, 향후 자동차에 대한 품목 관세 부과시 긍정적으로 작용 기대",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상향 계획",
+      "quote": "메타플랜트 아메리카 생산능력을 기존의 30만에서 50만대로 상향하며 미국 생산능력 120만대로 상향 계획",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

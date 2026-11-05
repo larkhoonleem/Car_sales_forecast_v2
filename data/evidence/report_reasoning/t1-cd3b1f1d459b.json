@@ -1,0 +1,261 @@
+{
+  "report_idx": "t1-cd3b1f1d459b",
+  "company": "미국 시장",
+  "date": "2024-12-19",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: Solid finish to close out 2024 US auto sales",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-solid-finish-to-close-out-2024-us-auto-sales-302336164.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:44:45+00:00",
+  "input_chars": {
+    "raw": 2536,
+    "cleaned": 2536,
+    "sent": 2536
+  },
+  "usage": {
+    "completion_tokens": 4128,
+    "prompt_tokens": 2668,
+    "total_tokens": 6796,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2281,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 632,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "up",
+  "summary": "2025년 미국 신차 판매는 높은 가격·고착적 인플레이션·불안한 소비심리로 제약되지만 금리 하락과 재고 개선에 힘입어 완만하게 증가하며, 연말에는 보조금 철회 예상으로 BEV 비중이 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "2024년 상당 기간 신차 구매여력 문제가 자동차 수요를 억제했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 상당 기간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "신차 구매여력 문제가 2024년 자동차 수요를 제약했다.",
+          "quote": "Unfortunately, the new vehicle affordability issues that coalesced to constrain auto demand levels for much of 2024 will not be resolved quickly in 2025.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 구매여력 악화 → 구매 부담 확대 → 자동차 수요 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "constrain",
+      "quote": "Unfortunately, the new vehicle affordability issues that coalesced to constrain auto demand levels for much of 2024 will not be resolved quickly in 2025.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 12월 미국 자동차 판매량은 상대적으로 강했던 11월 실적을 바탕으로 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 12월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "11월 자동차 판매 실적이 상대적으로 강했다.",
+          "quote": "January – October sales were moderate, but December auto sales are expected to build on the relatively strong November result.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 강한 11월 판매 → 판매 모멘텀 지속 → 12월 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "are expected to build on",
+      "quote": "January – October sales were moderate, but December auto sales are expected to build on the relatively strong November result.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 미국 자동차 판매는 상·하방 요인이 혼재한 가운데 완만하게 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "신차 구매여력 문제는 2025년에도 빠르게 해소되지 않을 전망이다.",
+          "quote": "Unfortunately, the new vehicle affordability issues that coalesced to constrain auto demand levels for much of 2024 will not be resolved quickly in 2025.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "차량 가격과 금리는 하락하지만 가격은 여전히 높고 인플레이션은 고착적일 전망이다.",
+          "quote": "Vehicle pricing levels are expected to decline but remain high; interest rates are expected to shift further downwards, but inflation levels are anticipated to remain sticky,",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "불안한 소비심리가 판매 증가 폭을 제한한다.",
+          "quote": "Combined with an uneasy consumer, we project this translates to mild growth prospects for auto sales.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "신차 재고는 개선되지만 신중하게 관리될 전망이다.",
+          "quote": "and new vehicle inventory should also progress, but careful management is expected too.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격·금리 하락과 재고 개선 → 판매 지원, 높은 가격·고착적 인플레이션·불안한 소비심리 → 수요 제약 → 자동차 판매의 완만한 증가",
+      "conditions_risks": [
+        {
+          "text": "새 행정부 출범과 정책 제안 시행으로 기회와 불확실성이 혼재한다.",
+          "quote": "2025 brings with it mixed opportunities and uncertainty for the auto industry as a new administration and policy proposals take hold,",
+          "quote_verified": true
+        },
+        {
+          "text": "자동차 판매 환경의 불확실성이 지속된다.",
+          "quote": "as an uncertain environment remains for auto sales levels.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we project this translates to mild growth prospects",
+      "quote": "Combined with an uneasy consumer, we project this translates to mild growth prospects for auto sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연방 EV 인센티브 철회 예상으로 2024년 11~12월 BEV 판매 비중이 상승할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 11~12월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "2025년 연방 EV 인센티브 철회 예상이 연말 BEV 수요를 앞당긴다.",
+          "quote": "Despite lower inventory levels for many EVs, November and December could realize BEV share advances in anticipation of Federal EV incentives being withdrawn in 2025.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년 연방 EV 인센티브 철회 예상 → 인센티브 종료 전 BEV 수요 집중 → 11~12월 BEV 판매 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "다수 EV의 재고 수준이 낮다.",
+          "quote": "Despite lower inventory levels for many EVs, November and December could realize BEV share advances in anticipation of Federal EV incentives being withdrawn in 2025.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could realize",
+      "quote": "Despite lower inventory levels for many EVs, November and December could realize BEV share advances in anticipation of Federal EV incentives being withdrawn in 2025.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 총판매",
+      "period": "2024년 12월",
+      "units": 1455000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total Light Vehicle\tUnits, NSA\t1,455,000\t1,360,060\t1,458,953",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매율",
+      "period": "2024년 12월",
+      "units": 16.5,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "December U.S. auto sales are estimated to hit 1.45 million units, translating to an estimated sales pace of 16.5 million units (seasonally adjusted annual rate: SAAR)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매율",
+      "period": "2024년 4분기",
+      "units": 16.4,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "result in a fourth quarter selling rate average of 16.4 million units, a step up from the 15.6 million units averaged over the previous three quarters of the year",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매율",
+      "period": "2024년 12월",
+      "units": 13.3,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.3\t13.5\t12.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매율",
+      "period": "2024년 12월",
+      "units": 3.2,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.2\t3.0\t3.1",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 자동차 판매",
+      "period": "2024년",
+      "units": 16.0,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects US sales volumes to reach 16.18 million units in 2025, an estimated increase of 1.2% from the projected 2024 level of nearly 16.0 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 자동차 판매",
+      "period": "2025년",
+      "units": 16.18,
+      "unit_label": "백만 대",
+      "yoy_pct": 1.2,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects US sales volumes to reach 16.18 million units in 2025, an estimated increase of 1.2% from the projected 2024 level of nearly 16.0 million units",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

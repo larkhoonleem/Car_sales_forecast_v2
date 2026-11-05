@@ -1,0 +1,543 @@
+{
+  "report_idx": "648261",
+  "company": "Kia",
+  "date": "2026-04-10",
+  "brokerage": "iM증권",
+  "title": "기아(000270) CID 2026 Review: 기다리면 복이 온다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648261",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:49+00:00",
+  "input_chars": {
+    "raw": 20520,
+    "cleaned": 12255,
+    "sent": 12255
+  },
+  "usage": {
+    "completion_tokens": 5742,
+    "prompt_tokens": 8869,
+    "total_tokens": 14611,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 6825,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 46,
+    "verified": 46
+  },
+  "volume_stance": "mixed",
+  "summary": "2030년까지 HEV·소형 EV·PBV 라인업 확대와 지역별 현지화 전략으로 도매판매 성장을 목표하지만, 단기적으로는 이란 사태 장기화 시 연간 판매 손실이 예상된다.",
+  "chains": [
+    {
+      "claim": "글로벌 HEV 판매를 2030년 115만대로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "ICE 수요가 EV와 HEV로 이동하는 가운데 북미 EV 수요 둔화로 HEV가 전환 가교로 주목받고 있다.",
+          "quote": "글로벌 ICE 산업 수요는 감소하고있는데, 해당 수요는 EV와 HEV로 나뉘어져 이동할 수밖에 없다. 그런데 북미를 중심으로 EV 수요가 크게 둔화되고 있고,",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2030년까지 신규 HEV 약 10개 차종을 공개해 풀라인업을 구축한다.",
+          "quote": "기아는 2030년까지 총 10개 가량의 신규 HEV 모델을 공개할 계획이다 (2026년 초 공개한 셀토스, 텔룰라이드, K4 HEV 포함).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "ICE 수요의 전동화 이동 및 EV 수요 둔화 → HEV가 EV 전환의 가교로 부상 → 신규 10개 차종과 풀라인업 구축 → HEV 판매 115만대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 목표",
+      "quote": "① HEV: 2030년 기준 115만대 판매 목표 (ICE 198만대). EV 전환 전수요대응 위해 10개 신규 차종 발표 예정 (셀토스, 텔룰라이드, K4 HEV 포함)",
+      "quote_verified": true
+    },
+    {
+      "claim": "소형 볼륨 모델과 EV 풀라인업을 기반으로 2030년 EV 판매 100만대를 목표한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV2·Syros EV를 시작으로 소형 해치백 등 볼륨 모델을 순차 출시해 약 14개 EV 라인업을 확보한다.",
+          "quote": "2026년의 EV2, Syros EV를 기점으로 2027년부터 B-HB 등 소형 해치백 차량 등과 같은 볼륨 모델을순차적으로 공개할 예정이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "초기 얼리어답터 중심 시장을 넘어 대중 소비자를 공략하는 EV 전략이 필요하다.",
+          "quote": "이는 결국 현재 글로벌 EV 캐즘너머에는 대중 소비자를 공략하기 위한 EV 전략이 필요함을 시사한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "권역별 충전 인프라를 확대해 EV 접근성을 높인다.",
+          "quote": "기아는 이를 위해 완속을 포함한 전체 충전 인프라 기준 북미 24만기, 국내 48만기, 유럽 100만개로 이미 확대했고, 이를 각 권역별 충전 관련 파트너 업체와 추가적으로 확대해 나갈 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대중 소비자 공략 필요 → 소형 볼륨 EV 출시·라인업 확대 및 충전 접근성 개선 → EV 대중화 → EV 판매 100만대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가이던스를 시장에 공유했다",
+      "quote": "기아는 EV 대중화를 위한 세 가지 전략을 제시했고, 이에근거한 2030년 EV 도매판매 100만대, 글로벌 시장 점유율 3.8% 가이던스를 시장에 공유했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 EV 전용 공장의 생산 대수와 효율성을 높여 볼륨 모델의 가격 경쟁력을 확보한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "광명·화성 EVO Plant의 생산 확대와 효율성 증대를 추진한다.",
+          "quote": "먼저 국내 EV 전용 공장인 광명, 화성 EVO Plant에서 생산 대수 확대 및 효율성 증대에 나설 것이며, 이를통해 볼륨 모델 가격 경쟁력을 확보할 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 전용 공장 생산 확대·효율성 증대 → 볼륨 모델 원가 경쟁력 개선 → 가격 경쟁력 확보",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획이다",
+      "quote": "먼저 국내 EV 전용 공장인 광명, 화성 EVO Plant에서 생산 대수 확대 및 효율성 증대에 나설 것이며, 이를통해 볼륨 모델 가격 경쟁력을 확보할 계획이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "파생 모델과 상위 차급 라인업 확대로 2030년 PBV 판매 23만대를 목표한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 PV5 파생 모델과 이후 PV7·PV9를 순차 출시한다.",
+          "quote": "26년 오픈베드, 카고 컴팩트 등 PV5 파생 모델 출시를 예정하고 있으며, 더 나아가 PV7, PV9 상위 트림 차량 또한 순차적으로 공개될 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "유럽과 국내를 핵심 지역으로 설정해 수요에 대응한다.",
+          "quote": "③ PBV:2030년 기준 23만대 판매 목표. 유럽 및 국내 시장을 핵심 지역으로설정했고, 2027년 PV7, 2029년 PV9로 라인업 확대할 예정에 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PV5 파생 모델 및 PV7·PV9 출시 → PBV 라인업과 용도 확대 → 유럽·국내 수요 대응 → PBV 판매 23만대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 목표",
+      "quote": "기아는 2030년 PBV 23만대 판매를 목표하고 있고, PBV 지역별 판매가이던스 중 유럽 판매 비중이 절반에 가까워 향후 글로벌 판매에 따른 믹스 개선에 대한 기여 또한 가능할 것으로 보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 중심 PBV 판매 확대가 글로벌 판매 믹스 개선에 기여할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "PBV 지역별 판매 가이던스에서 유럽 비중이 절반에 가깝다.",
+          "quote": "PBV 지역별 판매가이던스 중 유럽 판매 비중이 절반에 가까워 향후 글로벌 판매에 따른 믹스 개선에 대한 기여 또한 가능할 것으로 보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PBV 판매 중 유럽 비중 확대 → 글로벌 PBV 판매 증가 → 판매 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 것으로 보인다",
+      "quote": "PBV 지역별 판매가이던스 중 유럽 판매 비중이 절반에 가까워 향후 글로벌 판매에 따른 믹스 개선에 대한 기여 또한 가능할 것으로 보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 도매판매를 2030년 102만대로 늘리고 HEV 판매 비중을 47%로 높인다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "미국",
+      "segment": "전체·HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 전체 산업 수요는 정체되지만 HEV 비중이 40%까지 성장할 것으로 예상한다.",
+          "quote": "미국의 2030년 산업 수요는 1,650만대 수준에서 정체될 것으로 전망되나, 기아는 이런 상황에서도 HEV의 높은 성장성를 전망하고있다 (2030년 산업 수요 중 40%가 HEV로 구성 예상).",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "HEV 차종을 8개로 확대하고 주요 SUV·픽업 차급에 주력 모델을 집중한다.",
+          "quote": "이를 위해 1) 2030년까지 HEV 차종 8개로 확대 (2027년 K5 HEV, 2028년 K4 HEV, 2030년 신규 픽업 트럭 HEV),",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "북미 현지 생산 비중을 2025년 56%에서 2030년 67%로 높인다.",
+          "quote": "2) 북미 현지 생산 비중 67%로 상향 (2025년 기준 56%), 3) 주요 차급별 주력 모델 집중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV 산업 성장 → HEV 8개 차종 및 주요 차급 모델 집중·현지 생산 확대 → 미국 판매와 HEV 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "미국 전체 산업 수요는 2030년 1,650만대 수준에서 정체될 전망이다.",
+          "quote": "미국의 2030년 산업 수요는 1,650만대 수준에서 정체될 것으로 전망되나, 기아는 이런 상황에서도 HEV의 높은 성장성를 전망하고있다",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가이던스를 제시했다",
+      "quote": "이에 기아는 2030년 미국 도매 판매 102만대, HEV 판매 비중 47%, 시장점유율 6.2% 등의 가이던스를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EU CO2 규제 완화 기조로 서유럽 HEV 수요와 HEV 판매 비중이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2030년",
+      "region": "서유럽",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "EU의 CO2 규제 완화 기조가 HEV 수요 확대를 유도한다.",
+          "quote": "기아는 최근 EU의 CO2 규제 완화 기조에 따라 HEV 수요확대를 전망하고 있다 (2030년 산업 수요 기준 HEV 23%, EV 43%).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EU CO2 규제 완화 → HEV 수요 확대 → 서유럽 HEV 판매 비중 17%",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망하고 있다",
+      "quote": "이에 기아는 2030년 서유럽 도매판매 75만대, EV 판매 비중 66%, HEV 판매 비중 17%, 시장 점유율 4.8% 등의 가이던스를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "볼륨 EV·엔트리 모델과 PBV를 확대해 2030년 서유럽 도매판매 75만대 및 EV 비중 66%를 목표한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "서유럽",
+      "segment": "전체·EV·PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "일반 승용과 SUV-C 세그먼트의 볼륨 EV 판매를 확대한다.",
+          "quote": "이를 위해 1) EV4와 B-HB EV (출시 예정 차종) 등의일반 승용, EV5, C-SUV EV (출시 예정) 등의 SUV-C 세그먼트 차량과 같이 볼륨 모델 판매를 확대하고,",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EV3·EV2 등 엔트리 모델과 B-SUV 판매를 본격화한다.",
+          "quote": "2) EV 전환을 가속화하기위한 엔트리 모델과 B-SUV 판매에도 본격적으로 나설 것이며 (EV3, EV2),",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "PBV 모델로 eLCV 시장 수요에 대응한다.",
+          "quote": "3) PBV 모델을 통한 eLCV 시장 수요를 대응할 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "볼륨 EV·엔트리/B-SUV 출시 및 PBV 수요 대응 → EV 전환과 판매 확대 → 서유럽 도매판매 75만대·EV 비중 66%",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가이던스를 제시했다",
+      "quote": "이에 기아는 2030년 서유럽 도매판매 75만대, EV 판매 비중 66%, HEV 판매 비중 17%, 시장 점유율 4.8% 등의 가이던스를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "지역 특화 모델과 CKD 활용, B-SUV 집중으로 2030년 신흥시장 도매판매 148만대를 목표한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "신흥시장",
+      "segment": "전체·B-SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "중남미 현지 특화 모델, 아프리카 집중, CIS CKD 공장 활용을 추진한다.",
+          "quote": "이를 위해 1) 지역별 특화 전략을 추진하고 (중남미: 현지 특화 모델 출시, 아중동: 성장성이 높은 아프리카시장에 집중, CIS: CKD 공장 활용),",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "신흥시장의 최대 볼륨 차급인 B-SUV에서 셀토스와 쏘넷 판매를 확대한다.",
+          "quote": "특히 신흥시장의 경우 B-SUV가 최대 볼륨 모델인만큼, 셀토스와 쏘넷 판매 확대에 집중할 계획임을 밝혔다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지역별 특화 모델·CKD 활용 및 최대 볼륨 B-SUV 집중 → 현지 수요 대응과 원가 개선 → 신흥시장 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가이던스를 제시했다",
+      "quote": "기아는 2030년 신흥시장 도매판매 148만대, 시장 점유율 6.6% 등의가이던스를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 시장 성장을 통해 2030년 인도 도매판매 41만대를 목표한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "신흥시장 전략의 한 축으로 인도 시장 성장을 추진한다.",
+          "quote": "2) 인도 시장에서의 성장 (2030년 인도 도매판매 41만대, 7.6% 시장 점유율 가이던스)을 보여줄계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 시장 성장 추진 → 인도 도매판매 확대 → 2030년 41만대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "보여줄계획이다",
+      "quote": "2) 인도 시장에서의 성장 (2030년 인도 도매판매 41만대, 7.6% 시장 점유율 가이던스)을 보여줄계획이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "이란 사태가 3개월 내 종료돼도 연간 약 4만대의 판매 손실이 발생하며, 다른 지역에서 절반가량 보완할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "연간",
+      "region": "중동·기타 지역",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "이란 사태가 3개월 내 종료될 경우에도 연간 4만대 판매 손실이 예상된다.",
+          "quote": "3개월 내로끝나면 연간 4만대 수준의 판매 손실. 이걸 다른 지역에서 50% 정도는 보완이 가능하다고 봄.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "이란 사태 → 중동 판매 차질 → 연간 4만대 판매 손실 → 다른 지역 판매로 약 50% 보완",
+      "conditions_risks": [
+        {
+          "text": "사태가 3개월을 넘으면 최악의 상황으로 발전할 수 있다.",
+          "quote": "현재 이란 사태와 관련한 영향이 확대되는 기점은 3개월. 만약 이란 사태가 3개월이 넘어가면 최악의 상황으로 발전.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능하다고 봄",
+      "quote": "3개월 내로끝나면 연간 4만대 수준의 판매 손실. 이걸 다른 지역에서 50% 정도는 보완이 가능하다고 봄.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2030년",
+      "units": 413,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 2030년 도매판매 413만대, 글로벌 시장 점유율 4.5%를 목표함을 발표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2030년",
+      "units": 115,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "① HEV: 2030년 기준 115만대 판매 목표 (ICE 198만대).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 ICE 판매",
+      "period": "2030년",
+      "units": 198,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "① HEV: 2030년 기준 115만대 판매 목표 (ICE 198만대).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 100,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "② EV: 2030년 기준 100만대 판매 목표 및 글로벌 M/S 3.8% 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PBV 판매",
+      "period": "2030년",
+      "units": 23,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "③ PBV:2030년 기준 23만대 판매 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 도매",
+      "period": "2030년",
+      "units": 102,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "이에 기아는 2030년 미국 도매 판매 102만대, HEV 판매 비중 47%, 시장점유율 6.2% 등의 가이던스를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서유럽 도매",
+      "period": "2030년",
+      "units": 75,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "이에 기아는 2030년 서유럽 도매판매 75만대, EV 판매 비중 66%, HEV 판매 비중 17%, 시장 점유율 4.8% 등의 가이던스를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "신흥시장 도매",
+      "period": "2030년",
+      "units": 148,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 2030년 신흥시장 도매판매 148만대, 시장 점유율 6.6% 등의가이던스를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 도매",
+      "period": "2030년",
+      "units": 41,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2) 인도 시장에서의 성장 (2030년 인도 도매판매 41만대, 7.6% 시장 점유율 가이던스)을 보여줄계획이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 산업 수요",
+      "period": "2030년",
+      "units": 2720,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "(2030년 기준 HEV 글로벌 산업 수요 2,720만대, 30% 비중)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 산업 수요",
+      "period": "2030년",
+      "units": 1650,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "미국의 2030년 산업 수요는 1,650만대 수준에서 정체될 것으로 전망되나,",
+      "quote_verified": true
+    },
+    {
+      "scope": "신흥시장 산업 수요",
+      "period": "2030년",
+      "units": 2240,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "신흥시장의 2030년 산업 수요는 2,240만대로 전망되는데,",
+      "quote_verified": true
+    },
+    {
+      "scope": "중동 관련 판매 손실",
+      "period": "연간",
+      "units": -4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "3개월 내로끝나면 연간 4만대 수준의 판매 손실.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

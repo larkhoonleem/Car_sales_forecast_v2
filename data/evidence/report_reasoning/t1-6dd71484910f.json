@@ -1,0 +1,201 @@
+{
+  "report_idx": "t1-6dd71484910f",
+  "company": "미국 시장",
+  "date": "2021-09-29",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Drop in the Third Quarter, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-drop-in-the-third-quarter-according-to-edmunds-301387718.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:41+00:00",
+  "input_chars": {
+    "raw": 3017,
+    "cleaned": 3017,
+    "sent": 3017
+  },
+  "usage": {
+    "completion_tokens": 2510,
+    "prompt_tokens": 3051,
+    "total_tokens": 5561,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 865,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1015,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "down",
+  "summary": "2021년 3분기 미국 신차 판매는 높은 소비자 수요에도 불구하고 반도체와 재고 부족으로 전년 동기 및 전분기 대비 감소할 전망이다.",
+  "chains": [
+    {
+      "claim": "2021년 3분기 미국 신차 판매량이 감소한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 3분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체와 차량 재고 상황이 악화됐다.",
+          "quote": "New vehicle sales in the third quarter have been a direct reflection of the worsening chipset and inventory situation.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "소비자 수요는 높지만 구매자가 원하는 차량의 공급이 부족하다.",
+          "quote": "Although consumer demand continues to run high, sales have continued to slide downward each month because there simply aren't enough of the vehicles that shoppers want,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 악화 → 차량 재고 및 구매 희망 차량 부족 → 월별 신차 판매 감소",
+      "conditions_risks": [
+        {
+          "text": "시장 변동성이 2021년 말까지 지속될 것으로 예상된다.",
+          "quote": "Since Edmunds analysts expect this volatility to continue through the rest of 2021, they advise car shoppers to do extra research, be flexible, and brace themselves for higher prices and increased competition if they know they need to make a new vehicle purchase soon.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "direct reflection",
+      "quote": "New vehicle sales in the third quarter have been a direct reflection of the worsening chipset and inventory situation.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 남은 기간 제조사별 판매 성과와 점유율 구도가 높은 변동성을 보인다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "market_share",
+      "horizon": "2021년 남은 기간",
+      "region": "미국",
+      "segment": "미국 자동차 제조사 전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "모든 제조사가 공급업체 상황과 글로벌 물류 차질의 영향을 받는다.",
+          "quote": "It's growing extraordinarily hard to predict who will come out on top heading into the rest of the year, as every automaker is at the mercy of its suppliers and challenged logistics around the globe.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급업체 제약 및 글로벌 물류 차질 → 제조사별 차량 공급 불확실성 → 판매 성과와 점유율 순위 변동성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "extraordinarily hard to predict",
+      "quote": "It's growing extraordinarily hard to predict who will come out on top heading into the rest of the year, as every automaker is at the mercy of its suppliers and challenged logistics around the globe.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 토요타",
+      "period": "2021년 3분기",
+      "units": 563089,
+      "unit_label": "대",
+      "yoy_pct": 0.8,
+      "is_forecast": true,
+      "quote": "Toyota\t563,089\t558,449\t688,813\t0.8%\t-18.3%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 GM",
+      "period": "2021년 3분기",
+      "units": 456031,
+      "unit_label": "대",
+      "yoy_pct": -31.5,
+      "is_forecast": true,
+      "quote": "GM\t456,031\t665,277\t688,638\t-31.5%\t-33.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 스텔란티스",
+      "period": "2021년 3분기",
+      "units": 418214,
+      "unit_label": "대",
+      "yoy_pct": -17.6,
+      "is_forecast": true,
+      "quote": "Stellantis\t418,214\t507,351\t487,241\t-17.6%\t-14.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 포드",
+      "period": "2021년 3분기",
+      "units": 390238,
+      "unit_label": "대",
+      "yoy_pct": -29.3,
+      "is_forecast": true,
+      "quote": "Ford\t390,238\t551,796\t475,334\t-29.3%\t-17.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 현대차·기아",
+      "period": "2021년 3분기",
+      "units": 373964,
+      "unit_label": "대",
+      "yoy_pct": 10.1,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t373,964\t339,586\t470,594\t10.1%\t-20.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 혼다",
+      "period": "2021년 3분기",
+      "units": 370198,
+      "unit_label": "대",
+      "yoy_pct": -4.7,
+      "is_forecast": true,
+      "quote": "Honda\t370,198\t388,433\t486,419\t-4.7%\t-23.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 닛산",
+      "period": "2021년 3분기",
+      "units": 206185,
+      "unit_label": "대",
+      "yoy_pct": -6.8,
+      "is_forecast": true,
+      "quote": "Nissan\t206,185\t221,150\t298,148\t-6.8%\t-30.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 폭스바겐·아우디",
+      "period": "2021년 3분기",
+      "units": 138522,
+      "unit_label": "대",
+      "yoy_pct": 2.6,
+      "is_forecast": true,
+      "quote": "VW/Audi\t138,522\t135,063\t190,419\t2.6%\t-27.3%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 시장",
+      "period": "2021년 3분기",
+      "units": 3416266,
+      "unit_label": "대",
+      "yoy_pct": -13.0,
+      "is_forecast": true,
+      "quote": "Industry\t3,416,266\t3,924,968\t4,419,738\t-13.0%\t-22.7%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

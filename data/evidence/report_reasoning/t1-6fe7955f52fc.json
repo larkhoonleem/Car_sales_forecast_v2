@@ -1,0 +1,205 @@
+{
+  "report_idx": "t1-6fe7955f52fc",
+  "company": "미국 시장",
+  "date": "2024-08-27",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility:  August sales - big volume, but little change to underlying dynamics",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility--august-sales--big-volume-but-little-change-to-underlying-dynamics-302231617.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:57+00:00",
+  "input_chars": {
+    "raw": 2633,
+    "cleaned": 2633,
+    "sent": 2633
+  },
+  "usage": {
+    "completion_tokens": 3263,
+    "prompt_tokens": 2687,
+    "total_tokens": 5950,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1801,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 651,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 8월 미국 신차 판매량은 판매일 증가와 노동절 주말 효과로 전년 대비 늘겠지만, 높은 금리와 차량 가격에 따른 부담이 수요 회복을 제한하며 BEV 비중은 신차 출시로 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "판매일 증가와 노동절 주말 활동으로 8월 미국 경량차 판매량이 크게 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 8월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "판매일이 28일이고 노동절 주말 판매 활동이 8월 실적에 포함된다.",
+          "quote": "August US sales volume is expected to be one of the largest of the year, given 28 selling days and the inclusion of Labor Day weekend activity; but sales are still searching for the next gear",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 28일 및 노동절 주말 활동 포함 → 8월 판매 활동 확대 → 경량차 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to be",
+      "quote": "August US sales volume is expected to be one of the largest of the year, given 28 selling days and the inclusion of Labor Day weekend activity; but sales are still searching for the next gear",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 구매 부담으로 미국 신차 판매 증가세와 수요 회복이 제한된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "여전히 높은 금리와 더디게 하락하는 차량 가격이 높은 월 납입금으로 이어진다.",
+          "quote": "The current environment of still-high interest rates and slow-to-recede vehicle prices are translating to still-high monthly payments and little progress for new vehicle demand levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 금리·더디게 하락하는 차량 가격 → 높은 월 납입금과 구매 부담 → 신차 수요 및 판매 증가 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remains the biggest obstacle",
+      "quote": "New vehicle affordability remains the biggest obstacle preventing further advances in the pace of auto sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고와 인센티브가 늘면 구매 부담이 완화되어 판매가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 잔여 기간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "연말까지 재고와 인센티브가 계속 증가할 것으로 예상되며, 이는 구매 부담 완화와 판매 진전에 필요한 수단이다.",
+          "quote": "Continued advances in inventories and incentives are expected over the remainder of the year—two levers necessary for affordability issues to ease and sales to progress.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고·인센티브 증가 → 구매 부담 완화 → 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "최근 재고와 인센티브 지표 모두 변동성을 보이고 있다.",
+          "quote": "But recent developments reflect some volatility for both metrics.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "are expected",
+      "quote": "Continued advances in inventories and incentives are expected over the remainder of the year—two levers necessary for affordability issues to ease and sales to progress.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 BEV 출시의 지원으로 미국 BEV 판매 비중이 향후 수개월간 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "Chevrolet Equinox EV와 Honda Prologue 출시에 이어 2024년 하반기 Jeep Wagoneer S와 Volkswagen ID. Buzz가 출시될 예정이다.",
+          "quote": "BEV share is expected to progress over the next several months, continuing the upward trend realized since April 2024, assisted by the roll outs of vehicles such as the Chevrolet Equinox EV and Honda Prologue, followed by new BEVs such as the Jeep Wagoneer S and Volkswagen ID. Buzz slated for release in the second half of 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 BEV 모델 출시 → BEV 선택지 확대 및 판매 지원 → BEV 판매 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "단기적으로 BEV 비중은 월별 변동성을 보일 전망이다.",
+          "quote": "In the immediate term, moderate month-to-month volatility is anticipated.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to progress",
+      "quote": "BEV share is expected to progress over the next several months, continuing the upward trend realized since April 2024, assisted by the roll outs of vehicles such as the Chevrolet Equinox EV and Honda Prologue, followed by new BEVs such as the Jeep Wagoneer S and Volkswagen ID. Buzz slated for release in the second half of 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2024년 8월",
+      "units": 1422000,
+      "unit_label": "대(NSA)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Aug 24 (Est)\tJuly 24\tAug 23\nTotal Light Vehicle\tUnits, NSA\t1,422,000\t1,273,115\t1,318,588",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2024년 8월",
+      "units": 15.2,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In millions, SAAR\t15.2\t15.8\t15.3",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매",
+      "period": "2024년 8월",
+      "units": 12.4,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.4\t12.8\t12.2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매",
+      "period": "2024년 8월",
+      "units": 2.8,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.8\t3.0\t3.1",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

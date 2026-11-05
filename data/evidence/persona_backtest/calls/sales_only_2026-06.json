@@ -1,0 +1,88 @@
+{
+  "arm": "sales_only",
+  "cutoff": "2026-06",
+  "model": "gpt-5.6",
+  "inputs": {},
+  "predictions": [
+    {
+      "target": "Hyundai",
+      "yoy_pct": 3.5,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2026년 상반기 판매는 450,568대로 전년 동기보다 2.6% 증가했고, 2분기 증가율은 약 4.0%로 개선됐다. 2025년 7~9월의 높은 기저 239,069대를 고려해 최근 추세와 비슷한 3.5% 증가를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia",
+      "yoy_pct": 4.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2026년 상반기 판매는 430,727대로 전년 동기보다 3.4% 증가했으며, 6월에는 10% 증가했다. 2025년 7~9월 합계 219,637대의 기저를 감안하면 최근 완만한 성장세가 이어져 4.0% 증가할 전망이다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Tucson",
+      "yoy_pct": 10.5,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2026년 2분기 판매는 62,186대로 전년 동기보다 6.6% 증가했고, 6월 판매는 19,581대로 20% 늘었다. 2025년 7~9월 합계가 51,929대로 전후 기간보다 낮았던 점까지 고려해 10.5% 증가를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Elantra",
+      "yoy_pct": 10.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2026년 상반기 판매는 79,839대로 전년 동기보다 6.8% 증가했고, 2분기에는 약 13.3% 성장했다. 최근 4~6월의 강한 흐름이 2025년 7~9월 기저 41,444대 대비 이어지면서 10.0% 증가할 것으로 본다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_SantaFe",
+      "yoy_pct": -12.0,
+      "direction": "down",
+      "confidence": "medium",
+      "rationale": "2026년 2분기 판매는 30,660대로 전년 동기보다 약 9.0% 감소했고, 4~6월 중 두 달이 전년 수준 이하에 머물렀다. 2025년 7~9월 합계가 37,082대로 높은 기저인 만큼 12.0% 감소를 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Ioniq5",
+      "yoy_pct": -42.0,
+      "direction": "down",
+      "confidence": "low",
+      "rationale": "2026년 상반기 합계는 전년보다 증가했지만 6월 판매가 2,335대로 26% 감소하는 등 월별 변동성이 크다. 2025년 7~9월 판매가 21,999대로 이례적으로 높아 현재 판매 수준과 비교할 때 42.0% 감소가 예상된다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Sportage",
+      "yoy_pct": 9.5,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2026년 상반기 판매는 94,907대로 전년 동기보다 8.9% 증가했고, 6월에는 27% 성장했다. 2025년 7~9월 합계 46,930대를 기준으로 최근 추세를 적용해 9.5% 증가를 전망한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Telluride",
+      "yoy_pct": 19.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2026년 상반기 판매는 73,602대로 전년 동기보다 19.7% 늘었으며, 최근 4~6월도 모두 16% 이상 증가했다. 2025년 7~9월 합계가 30,996대이고 9월 기저가 낮아 19.0% 성장이 가능할 것으로 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Sorento",
+      "yoy_pct": 9.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2026년 상반기 전체는 전년보다 약 3.1% 감소했지만, 2분기는 약 7.9% 증가했고 5~6월 증가율도 11%, 22%로 개선됐다. 최근 반등 추세가 2025년 7~9월의 낮은 기저 23,093대에 이어져 9.0% 증가할 전망이다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_EV6",
+      "yoy_pct": -45.0,
+      "direction": "down",
+      "confidence": "low",
+      "rationale": "2026년 2분기 판매는 2,020대로 전년 동기보다 약 5.5% 감소했고, 최근 월 판매량도 600~700대 수준이다. 2025년 7~9월 합계가 5,202대로 현재 수준보다 크게 높아 계절적 반등을 반영해도 45.0% 감소가 예상된다.",
+      "cited": []
+    }
+  ]
+}

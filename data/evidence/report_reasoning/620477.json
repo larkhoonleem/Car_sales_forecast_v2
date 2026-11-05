@@ -1,0 +1,99 @@
+{
+  "report_idx": "620477",
+  "company": "Kia",
+  "date": "2023-04-10",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 1Q23Preview: 비수기에도 10% 영업마진은 기본",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=620477",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:08+00:00",
+  "input_chars": {
+    "raw": 14515,
+    "cleaned": 588,
+    "sent": 588
+  },
+  "usage": {
+    "completion_tokens": 1221,
+    "prompt_tokens": 2457,
+    "total_tokens": 3678,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 734,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 413,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 4,
+    "verified": 4
+  },
+  "volume_stance": "up",
+  "summary": "주요 지역 판매 볼륨이 큰 폭으로 증가한 가운데, EV9 출시와 포트폴리오 초과 수요를 바탕으로 전기차 리더십 및 미국 시장점유율의 추가 상승을 전망한다.",
+  "chains": [
+    {
+      "claim": "EV9 출시로 전기차 시장 리더십이 강화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV9 출시",
+          "quote": "EV6는 글로벌 시장에서 가장 앞선 전기차 중 하나로 인정받고 있으며 EV9 출시를 통해 시장 리더십을 더욱 강화해 나갈 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV9 출시 → 전기차 포트폴리오 강화 → 시장 리더십 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "EV6는 글로벌 시장에서 가장 앞선 전기차 중 하나로 인정받고 있으며 EV9 출시를 통해 시장 리더십을 더욱 강화해 나갈 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "포트폴리오에 대한 초과 수요로 미국 시장점유율이 추가 상승할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "기아 포트폴리오에 대한 초과 수요 존재",
+          "quote": "기아 포트폴리오에 대한 초과 수요 존재해 미국 내 시장 점유율 추가 상승도 가능할 것으로 추정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기아 포트폴리오 초과 수요 → 미국 내 판매 경쟁력 강화 → 시장점유율 추가 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 것으로 추정",
+      "quote": "기아 포트폴리오에 대한 초과 수요 존재해 미국 내 시장 점유율 추가 상승도 가능할 것으로 추정",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,294 @@
+{
+  "report_idx": "t1-03a238ffe3f3",
+  "company": "미국 시장",
+  "date": "2025-05-28",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: Pace of May U.S. auto sales to decelerate from March and April surge",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-pace-of-may-us-auto-sales-to-decelerate-from-march-and-april-surge-302467021.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:32+00:00",
+  "input_chars": {
+    "raw": 2349,
+    "cleaned": 2349,
+    "sent": 2349
+  },
+  "usage": {
+    "completion_tokens": 3616,
+    "prompt_tokens": 2652,
+    "total_tokens": 6268,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1414,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 616,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "down",
+  "summary": "미국 5월 판매량은 판매일 증가로 전년 대비 소폭 늘지만 판매 속도는 3~4월보다 둔화하며, 관세 불확실성과 재고 감소로 향후 월간 판매도 추가 둔화하고 BEV 비중은 인센티브 정책 불안으로 낮게 유지될 전망이다.",
+  "chains": [
+    {
+      "claim": "판매일 증가로 2025년 5월 미국 판매량이 전년 동월 대비 2% 늘고 전월 대비 소폭 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025-05",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "전년 동월과 전월보다 판매일이 하루 많다.",
+          "quote": "With one more selling day than both the year-ago and month prior periods, May 2025 volume is expected to be up 2% from the May 2024 level and up fractionally from the April 2025 result.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 하루 증가 → 차량 판매 기회 확대 → 5월 판매량의 전년·전월 대비 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to be up",
+      "quote": "With one more selling day than both the year-ago and month prior periods, May 2025 volume is expected to be up 2% from the May 2024 level and up fractionally from the April 2025 result.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3~5월 판매 호조로 일부 자동차 재고가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025-03~2025-05",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "3~4월 판매가 급증했고 5월에도 완만한 판매 실적이 이어졌다.",
+          "quote": "The strong sales surges in March and April, followed by the moderate May result, reduced some inventory levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3~4월 판매 급증 및 5월 판매 지속 → 재고 소진 → 일부 재고 수준 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "reduced",
+      "quote": "The strong sales surges in March and April, followed by the moderate May result, reduced some inventory levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 정책 변화로 자동차 업체들이 가능한 시점에 생산을 서두르고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "단기",
+      "region": "미국",
+      "segment": "미국 자동차 업체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 정책이 계속 바뀌고 있다.",
+          "quote": "Shifting tariff policies have automakers scrambling to produce vehicles while they can, but uncertainty abounds in the immediate term and upcoming monthly sales levels are expected to decelerate further.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 정책 변화 → 향후 생산 여건에 대한 불확실성 → 가능한 시점으로 차량 생산을 앞당김",
+      "conditions_risks": [
+        {
+          "text": "단기 불확실성이 매우 크다.",
+          "quote": "Shifting tariff policies have automakers scrambling to produce vehicles while they can, but uncertainty abounds in the immediate term and upcoming monthly sales levels are expected to decelerate further.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "scrambling to produce vehicles while they can",
+      "quote": "Shifting tariff policies have automakers scrambling to produce vehicles while they can, but uncertainty abounds in the immediate term and upcoming monthly sales levels are expected to decelerate further.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 관련 단기 불확실성 속에 향후 월간 미국 자동차 판매가 추가 둔화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "향후 월간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "변동하는 관세 정책으로 단기 불확실성이 확대됐다.",
+          "quote": "Shifting tariff policies have automakers scrambling to produce vehicles while they can, but uncertainty abounds in the immediate term and upcoming monthly sales levels are expected to decelerate further.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 정책 변화 → 단기 시장·생산 불확실성 확대 → 향후 월간 판매 둔화",
+      "conditions_risks": [
+        {
+          "text": "관세·소비자·자동차 재고 여건이 불안정하다.",
+          "quote": "Given the swirling tariff, consumer and auto inventory conditions, the expected May 2025 auto sales result will likely be the last period this year to post positive growth in year-ago and month-prior comparisons.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to decelerate further",
+      "quote": "Shifting tariff policies have automakers scrambling to produce vehicles while they can, but uncertainty abounds in the immediate term and upcoming monthly sales levels are expected to decelerate further.",
+      "quote_verified": true
+    },
+    {
+      "claim": "불안정한 규제·인센티브 정책 환경으로 장기 BEV 판매 성장세가 더 완만해질 가능성이 커졌다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "장기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "BEV 규제와 인센티브 정책 환경이 불안정하다.",
+          "quote": "although an unsettled regulatory and incentive policy environment has raised the potential that future growth levels will be more mild.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 규제·인센티브 정책 불안 → 미래 수요 및 구매 유인 약화 가능성 → BEV 판매 성장세 둔화",
+      "conditions_risks": [
+        {
+          "text": "단기적으로 월별 변동성이 예상된다.",
+          "quote": "In the immediate term, month-to-month volatility is anticipated.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "has raised the potential",
+      "quote": "Continued development of battery-electric vehicle (BEV) sales remains an assumption in the longer term S&P Global Mobility light vehicle sales forecast, although an unsettled regulatory and incentive policy environment has raised the potential that future growth levels will be more mild.",
+      "quote_verified": true
+    },
+    {
+      "claim": "강한 비BEV 수요가 2025년 3~4월 BEV 판매 비중 하락에 일부 영향을 미쳤다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2025-03~2025-04",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "비BEV 수요가 강했다.",
+          "quote": "BEV share fell to an estimated 7.0% in both March and April, and while some of the lower share could be attributed to strong non-BEV demand, BEV growth is moderating.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "비BEV 수요 강세 → 비BEV 판매 비중 확대 → BEV 비중 7.0%로 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could be attributed",
+      "quote": "BEV share fell to an estimated 7.0% in both March and April, and while some of the lower share could be attributed to strong non-BEV demand, BEV growth is moderating.",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 인센티브 변경 가능성에 대한 불안으로 2025년 5월 BEV 비중이 6.8%에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2025-05",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "자동차 업체·딜러·소비자가 BEV 인센티브 변경 가능성을 검토하며 불안감을 보이고 있다.",
+          "quote": "May BEV share is expected to reach a similar 6.8% share, reflective of the uneasiness as automakers, dealers and consumers continue to digest potential changes to BEV incentives.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 인센티브 변경 가능성 → 업체·딜러·소비자의 불안 → 5월 BEV 비중 6.8%",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to reach",
+      "quote": "May BEV share is expected to reach a similar 6.8% share, reflective of the uneasiness as automakers, dealers and consumers continue to digest potential changes to BEV incentives.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 총판매",
+      "period": "2025-05",
+      "units": 1472100,
+      "unit_label": "대(NSA)",
+      "yoy_pct": 2,
+      "is_forecast": true,
+      "quote": "Total Light Vehicle\tUnits, NSA\t1,472,100\t1,463,379\t1,431,081",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 총판매 SAAR",
+      "period": "2025-05",
+      "units": 15.7,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In millions, SAAR\t15.7\t17.3\t15.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매 SAAR",
+      "period": "2025-05",
+      "units": 13,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.0\t14.4\t12.9",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 SAAR",
+      "period": "2025-05",
+      "units": 2.7,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.7\t2.9\t2.9",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

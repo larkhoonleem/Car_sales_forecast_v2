@@ -1,0 +1,45 @@
+{
+  "report_idx": "645742",
+  "company": "Kia",
+  "date": "2026-01-16",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) Car to Robot, Same Here",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=645742",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:51+00:00",
+  "input_chars": {
+    "raw": 17193,
+    "cleaned": 1120,
+    "sent": 1120
+  },
+  "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 2678,
+    "total_tokens": 2741,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 634,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "차량 판매량·생산·재고·인센티브·차종 또는 지역별 믹스에 관한 인과 전망을 다루지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

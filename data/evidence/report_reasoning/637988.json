@@ -1,0 +1,66 @@
+{
+  "report_idx": "637988",
+  "company": "Hyundai",
+  "date": "2025-01-13",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 4Q24 Preview: 오히려 좋아",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=637988",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:27+00:00",
+  "input_chars": {
+    "raw": 13828,
+    "cleaned": 697,
+    "sent": 697
+  },
+  "usage": {
+    "completion_tokens": 478,
+    "prompt_tokens": 2536,
+    "total_tokens": 3014,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 252,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 492,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 2,
+    "verified": 2
+  },
+  "volume_stance": "mixed",
+  "summary": "4분기 전체 도매 판매는 중국 판매 급감 속에 전년 대비 감소했지만, 중국 제외 글로벌 도매 판매는 전년 및 전분기 대비 증가했다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q24",
+      "units": 106.6,
+      "unit_label": "만대",
+      "yoy_pct": -1.9,
+      "is_forecast": false,
+      "quote": "4분기 도매 판매 실적은 106.6만대(-1.9%yoy)로 전년비 감소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 글로벌 도매",
+      "period": "4Q24",
+      "units": null,
+      "unit_label": "만대",
+      "yoy_pct": 2.5,
+      "is_forecast": false,
+      "quote": "하지만, 중국(-65.8%yoy)을 제외한 글로벌 도매 판매는 전년비 2.5%, 전분기 대비 5.2% 증가하며 양호한 모습",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,217 @@
+{
+  "report_idx": "617776",
+  "company": "Kia",
+  "date": "2023-01-11",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 4Q22Preview: 23년에도 이익 증가세 지속",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=617776",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:17+00:00",
+  "input_chars": {
+    "raw": 14003,
+    "cleaned": 1022,
+    "sent": 1022
+  },
+  "usage": {
+    "completion_tokens": 1856,
+    "prompt_tokens": 2734,
+    "total_tokens": 4590,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 367,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 690,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "4분기 도매 판매는 생산 차질과 미국의 극심한 재고 부족으로 기대를 밑돌았지만, 2023년에는 생산 회복과 리스를 통한 IRA 보조금 조항 우회로 미국 판매 및 글로벌 전기차 판매가 개선될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "4분기 국내를 제외한 글로벌 전 지역의 도매 판매가 전분기 대비 감소해 기대에 미치지 못했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌(국내 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "생산 차질이 일부 작용",
+          "quote": "국내 시장을 제외한 글로벌 전 지역에서의 판매량이 전분기 대비 감소하였는데 생산 차질 영향이 일부 작용한 것으로 판단됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 차질 → 출고 가능 물량 감소 → 국내 제외 글로벌 도매 판매 감소 및 기대치 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "일부 작용한 것으로 판단됨",
+      "quote": "4 분기 도매 판매는 기대에 미치지 못했음. 국내 시장을 제외한 글로벌 전 지역에서의 판매량이 전분기 대비 감소하였는데 생산 차질 영향이 일부 작용한 것으로 판단됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 미국 도매 판매가 전년 대비 7.3% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "극심한 재고 부족 상황 지속",
+          "quote": "미국 시장 도매판매는 전년비 7.3% 감소하였는데 극심한 재고 부족 상황이 지속되고 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "극심한 재고 부족 지속 → 판매 가능 물량 제약 → 미국 도매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속되고 있음",
+      "quote": "미국 시장 도매판매는 전년비 7.3% 감소하였는데 극심한 재고 부족 상황이 지속되고 있음",
+      "quote_verified": true
+    },
+    {
+      "claim": "향후 생산이 회복되면 미국 판매가 즉각 증가할 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "향후",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "업계 최저 수준의 재고와 인센티브가 미국 내 초과 수요를 입증",
+          "quote": "업계 최저 수준의 재고와 인센티브는 기아 브랜드에 대한 미국 내 초과 수요를입증함.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "향후 생산 회복 예상",
+          "quote": "향후 생산 회복된다면 즉각적인 판매 증가로 이어질 가능성 높을 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 내 초과 수요 존재 → 생산 회복으로 공급 제약 완화 → 즉각적인 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "생산이 회복되어야 함",
+          "quote": "향후 생산 회복된다면 즉각적인 판매 증가로 이어질 가능성 높을 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능성 높을 것",
+      "quote": "업계 최저 수준의 재고와 인센티브는 기아 브랜드에 대한 미국 내 초과 수요를입증함. 향후 생산 회복된다면 즉각적인 판매 증가로 이어질 가능성 높을 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 미국 시장 점유율이 증가할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "업계 최저 수준의 재고와 인센티브가 미국 내 초과 수요를 입증",
+          "quote": "업계 최저 수준의 재고와 인센티브는 기아 브랜드에 대한 미국 내 초과 수요를입증함.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "2022년 사상 최대 미국 시장 점유율 5% 기록",
+          "quote": "기아는 22년 사상 최대 미국 시장 점유율(5%)을 기록하였으며 올해에도 점유율 증가를 기대할 수 있을 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "업계 최저 수준의 재고·인센티브로 확인된 초과 수요 → 판매 확대 여력 → 미국 시장 점유율 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대할 수 있을 것",
+      "quote": "기아는 22년 사상 최대 미국 시장 점유율(5%)을 기록하였으며 올해에도 점유율 증가를 기대할 수 있을 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 글로벌 전기차 판매가 원활할 것으로 전망된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "리스 판매를 통해 IRA 전기차 보조금 조항을 우회할 방안 확보",
+          "quote": "또한, 리스 판매를 통해 IRA 전기차 보조금 조항을 우회할 수 있는 방안이 생겼기 때문에 올해 글로벌 전기차판매도 원활할 것으로 보고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 판매 활용 → IRA 전기차 보조금 조항 우회 → 글로벌 전기차 판매 원활",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "원활할 것으로 보고 있음",
+      "quote": "또한, 리스 판매를 통해 IRA 전기차 보조금 조항을 우회할 수 있는 방안이 생겼기 때문에 올해 글로벌 전기차판매도 원활할 것으로 보고 있음.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 연결 도매",
+      "period": "4Q22",
+      "units": 70.8,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "4 분기 연결 도매 판매(중국 제외)는 전분기 대비 2.8% 감소한 70.8 만대를 기록하였으며",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 도매",
+      "period": "4Q22",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -7.3,
+      "is_forecast": false,
+      "quote": "미국 시장 도매판매는 전년비 7.3% 감소하였는데 극심한 재고 부족 상황이 지속되고 있음",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

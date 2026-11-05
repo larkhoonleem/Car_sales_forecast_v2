@@ -1,0 +1,625 @@
+{
+  "report_idx": "648273",
+  "company": "Kia",
+  "date": "2026-04-10",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 자율주행·SDV 기반 미래 생태계 구축 및 초과성장 전략 공개",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648273",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:03+00:00",
+  "input_chars": {
+    "raw": 8145,
+    "cleaned": 7201,
+    "sent": 7201
+  },
+  "usage": {
+    "completion_tokens": 6848,
+    "prompt_tokens": 6292,
+    "total_tokens": 13140,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1648,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 4248,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 53,
+    "verified": 53
+  },
+  "volume_stance": "mixed",
+  "summary": "글로벌 판매 성장을 추진하되 EV 수요 변동성에 대응해 HEV 비중을 높이고, 미국은 HEV·SUV 및 현지생산, 유럽은 EV·PBV, 신흥시장은 친환경차 투입으로 판매를 확대하는 전략이다.",
+  "chains": [
+    {
+      "claim": "전동화 수요 변동성에 대응해 2030년 판매 믹스를 ICE 198만대, xHEV 115만대, EV 100만대로 구성한다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "ICE·xHEV·EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전동화 수요 변동성에 대응하기 위해 파워트레인별 맞춤형 포트폴리오를 구축한다.",
+          "quote": "파워트레인별 목표: ICE 198만대, xHEV 115만대, EV 100만대로 전동화 수요 변동성에 대응하는 맞춤형 포트폴리오 구축 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동화 수요 변동성 → 파워트레인 포트폴리오 조정 → ICE·xHEV·EV 판매 믹스 구성",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "구축 계획",
+      "quote": "파워트레인별 목표: ICE 198만대, xHEV 115만대, EV 100만대로 전동화 수요 변동성에 대응하는 맞춤형 포트폴리오 구축 계획",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 수요 둔화기에 xHEV 라인업과 상품성을 강화해 2030년 HEV 판매를 110만~115만대 수준으로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 캐즘에서 HEV가 가교 역할을 하도록 10개 xHEV 신차를 투입한다.",
+          "quote": "xHEV 전략: EV 캐즘(수요 둔화) 구간의 핵심 가교 역할로, 2030 년까지 총 10 개의 xHEV 신차 라인업을 투입할 계획.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "TMED-2 적용으로 성능과 연비를 각각 4% 개선한다.",
+          "quote": "하이브리드(HEV) 고도화: TMED-1에서 TMED-2로 업그레이드하며 성능 및 연비 각 4% 개선 달성. 30 년 110 만 대 판매 목표이며 터보 기반엔진으로 경쟁사 대비 출력 우위 확보",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 캐즘 → HEV의 가교 수요 확대 → 신차 라인업 및 성능·연비 개선 → HEV 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "투입할 계획",
+      "quote": "xHEV 전략: EV 캐즘(수요 둔화) 구간의 핵심 가교 역할로, 2030 년까지 총 10 개의 xHEV 신차 라인업을 투입할 계획. 차세대 HEV 시스템인 'TMED-II'를 탑재하여 상품성을 대폭 개선",
+      "quote_verified": true
+    },
+    {
+      "claim": "핵심 볼륨 EV와 풀라인업 확대를 통해 2030년 EV 100만대 판매 기반을 구축한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV2·EV3·EV4·EV5 등 대중형 볼륨 모델을 확대하고 총 14개 EV 라인업을 전개한다.",
+          "quote": "EV 전략: 대중화 수요를 이끌 핵심 볼륨 모델(EV2, EV3, EV4, EV5 등) 확대를 통해 2030년까지 승용 2종, SUV 9종, PBV 3 종등총 14개의 EV 풀라인업 전개 예정.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "차세대 EV 플랫폼과 5세대 배터리로 원가 구조와 상품성을 개선한다.",
+          "quote": "또한 차세대 EV 플랫폼과 5세대 배터리를 도입하여 원가 구조와 상품성을 혁신",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대중형 볼륨 EV 확대·원가 및 상품성 개선 → EV 대중화 수요 유인 → EV 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전개 예정",
+      "quote": "EV 전략: 대중화 수요를 이끌 핵심 볼륨 모델(EV2, EV3, EV4, EV5 등) 확대를 통해 2030년까지 승용 2종, SUV 9종, PBV 3 종등총 14개의 EV 풀라인업 전개 예정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 HEV 모델 확대와 SUV 판매 강화로 2030년 102만대를 판매하고 xHEV 비중을 47%까지 높인다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2030년",
+      "region": "미국",
+      "segment": "HEV·SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HEV 모델을 2025년 4차종에서 2030년 8차종으로 확대한다.",
+          "quote": "미국: HEV/SUV 판매 강화 (HEV 모델 25년 4차종에서 30년까지 8차종으로 확대) 2030 년 102만대 판매 목표.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EREV와 미국 전용 HEV 픽업트럭을 신규 투입한다.",
+          "quote": "xHEV 비중을 47%로 끌어올리며, 2029년 EREV 신규 투입 및 2030 년 미국 전용 HEV 픽업트럭 출시 예정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 라인업 확대·EREV 및 HEV 픽업 출시 → HEV·SUV 판매 강화 → 미국 판매 및 xHEV 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 목표",
+      "quote": "미국: HEV/SUV 판매 강화 (HEV 모델 25년 4차종에서 30년까지 8차종으로 확대) 2030 년 102만대 판매 목표. xHEV 비중을 47%로 끌어올리며, 2029년 EREV 신규 투입",
+      "quote_verified": true
+    },
+    {
+      "claim": "불확실성과 관세에 대응해 미국 현지생산 비중을 2030년 67% 이상으로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2030년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "불확실성에 대응하기 위해 현지생산 비중을 높인다.",
+          "quote": "불확실성 대응을 위해 현지 생산 비중을 2030년 67%까지 확대",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "15% 관세와 현지 부품 개발비를 비교해 공급망을 결정한다.",
+          "quote": "미국 관세 대응: 조지아 공장(35 만 대) 및 서배너 메타플랜트 물량 포함 현지 생산 비중을 70~75%까지 확보 가능함. 15% 관세 납부와 현지 부품 개발 비용을 비교 분석하여 아이템별 최적의 공급망 결정 방침",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "불확실성·15% 관세 → 현지생산 및 공급망 최적화 → 미국 현지생산 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "아이템별로 15% 관세 납부액과 현지 부품 개발비를 비교해 공급망을 결정한다.",
+          "quote": "15% 관세 납부와 현지 부품 개발 비용을 비교 분석하여 아이템별 최적의 공급망 결정 방침",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확보 가능함",
+      "quote": "미국 관세 대응: 조지아 공장(35 만 대) 및 서배너 메타플랜트 물량 포함 현지 생산 비중을 70~75%까지 확보 가능함.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매는 씨드 단종 물량 영향으로 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "작년",
+      "region": "유럽",
+      "segment": "씨드",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "씨드 단종으로 판매 물량이 감소했다.",
+          "quote": "유럽 시장 전략: 작년 단종된 씨드(Ceed) 물량 영향으로 고전했으나,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "씨드 단종 → 기존 판매 물량 공백 → 유럽 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "고전했으나",
+      "quote": "유럽 시장 전략: 작년 단종된 씨드(Ceed) 물량 영향으로 고전했으나,",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 전용 EV 풀라인업을 출시해 판매 7% 성장을 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "올해",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3를 시작으로 EV2·EV4·EV5를 출시한다.",
+          "quote": "올해 EV3를 시작으로 EV2, EV4, EV5 등 전용 전기차 풀라인업 런칭을 통해 7% 성장을 목표.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전용 EV 풀라인업 출시 → 씨드 단종 물량 공백 보완 및 EV 판매 확대 → 유럽 판매 7% 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "올해 EV3를 시작으로 EV2, EV4, EV5 등 전용 전기차 풀라인업 런칭을 통해 7% 성장을 목표.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 2030년 판매 증가분 24만대 중 14만대를 PBV로 확보한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2030년",
+      "region": "유럽",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "PBV가 유럽 판매 증가분의 과반을 담당한다.",
+          "quote": "30년 목표 증가분 24만대중 14만 대를 PBV에서확보할 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PBV 판매 확대 → 유럽 판매 증가분 24만대 중 14만대 확보 → PBV 중심 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확보할 계획",
+      "quote": "30년 목표 증가분 24만대중 14만 대를 PBV에서확보할 계획",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 등 신흥시장에 친환경차를 집중 투입해 2030년 신흥시장 148만대, 인도 41만대 판매를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "신흥국·인도",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인도에 시로스 EV와 카렌스 EV 등 8개 친환경차 모델을 투입한다.",
+          "quote": "특히 핵심 국가인 인도에서 41 만대를 목표로 하며, 시로스 EV, 카렌스 EV 등을 포함해 2029년까지 총 8개의 친환경차 모델 집중 투입 예정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 8개 모델 집중 투입 → 인도 판매 강화 → 신흥시장 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "집중 투입 예정",
+      "quote": "신흥시장: 인도 등 신흥시장 판매 강화 2030 년 148 만대 판매(M/S 6.6%) 목표. 특히 핵심 국가인 인도에서 41 만대를 목표로 하며, 시로스 EV, 카렌스 EV 등을 포함해 2029년까지 총 8개의 친환경차 모델 집중 투입 예정",
+      "quote_verified": true
+    },
+    {
+      "claim": "PV5·PV7·PV9 순차 출시와 유연생산 체계를 통해 PBV를 연간 23만대 판매한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2029년 이후",
+      "region": "글로벌",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "PV5를 시작으로 2027년 PV7, 2029년 PV9을 출시한다.",
+          "quote": "PBV: eLCV 시장에서 연간 23만대 판매 목표. PV5(올해 연 5.4만대 판매 목표) 를 필두로 2027 년 PV7, 2029 년 PV9 을 순차 출시.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "화성 EVO Plant와 컨버전 생태계로 맞춤형 B2B 솔루션을 제공한다.",
+          "quote": "유연생산이 가능한 화성 EVO Plant와 전용 컨버전 생태계를 통해 고품질의 맞춤형 B2B 토탈 솔루션 제공",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PBV 풀라인업 순차 출시·유연생산 및 컨버전 생태계 → 맞춤형 B2B 수요 대응 → 연간 23만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 목표",
+      "quote": "PBV: eLCV 시장에서 연간 23만대 판매 목표. PV5(올해 연 5.4만대 판매 목표) 를 필두로 2027 년 PV7, 2029 년 PV9 을 순차 출시.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중동 분쟁이 3개월 이내 종료되더라도 약 4만대의 판매 손실이 예상된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "분쟁 발생 후 3개월 이내",
+      "region": "중동 및 타 지역",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "중동 분쟁으로 판매 차질이 발생한다.",
+          "quote": "중동 분쟁 영향: 분쟁이 3 개월 이내 종료 시 약 4 만 대의 판매 손실 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중동 분쟁 → 현지 및 연관 지역 판매 차질 → 약 4만대 판매 손실",
+      "conditions_risks": [
+        {
+          "text": "분쟁이 3개월 이내 종료되는 경우의 추정치다.",
+          "quote": "분쟁이 3 개월 이내 종료 시 약 4 만 대의 판매 손실 예상",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상",
+      "quote": "중동 분쟁 영향: 분쟁이 3 개월 이내 종료 시 약 4 만 대의 판매 손실 예상",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2030년",
+      "units": 413,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량 30년 413만대(시장점유율 4.5%) 달성 목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 ICE 판매",
+      "period": "2030년",
+      "units": 198,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "파워트레인별 목표: ICE 198만대, xHEV 115만대, EV 100만대로 전동화 수요 변동성에 대응하는 맞춤형 포트폴리오 구축 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 xHEV 판매",
+      "period": "2030년",
+      "units": 115,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "파워트레인별 목표: ICE 198만대, xHEV 115만대, EV 100만대로 전동화 수요 변동성에 대응하는 맞춤형 포트폴리오 구축 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 100,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "파워트레인별 목표: ICE 198만대, xHEV 115만대, EV 100만대로 전동화 수요 변동성에 대응하는 맞춤형 포트폴리오 구축 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "미명시",
+      "units": 335,
+      "unit_label": "만대",
+      "yoy_pct": 7,
+      "is_forecast": true,
+      "quote": "글로벌 도매 판매량은 전년 대비 약 7% 성장한 335만대(M/S 3.8%) 전망",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차(xEV) 판매",
+      "period": "미명시",
+      "units": 112,
+      "unit_label": "만대",
+      "yoy_pct": 45,
+      "is_forecast": true,
+      "quote": "친환경차(xEV) 판매는 전년 대비 45% 이상 고성장한 112만대 목표 (HEV +50%, EV +60% 성장 예상)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매",
+      "period": "2030년",
+      "units": 102,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "미국: HEV/SUV 판매 강화 (HEV 모델 25년 4차종에서 30년까지 8차종으로 확대) 2030 년 102만대 판매 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "2030년",
+      "units": 75,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030 년 75 만대 판매 목표. 이 중 EV 판매 비중을 66%(50 만대)로 설정하여 시장 리더십 강화.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV 판매",
+      "period": "2030년",
+      "units": 50,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030 년 75 만대 판매 목표. 이 중 EV 판매 비중을 66%(50 만대)로 설정하여 시장 리더십 강화.",
+      "quote_verified": true
+    },
+    {
+      "scope": "신흥시장 판매",
+      "period": "2030년",
+      "units": 148,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "신흥시장: 인도 등 신흥시장 판매 강화 2030 년 148 만대 판매(M/S 6.6%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "2030년",
+      "units": 41,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "특히 핵심 국가인 인도에서 41 만대를 목표로 하며, 시로스 EV, 카렌스 EV 등을 포함해 2029년까지 총 8개의 친환경차 모델 집중 투입 예정",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차 판매",
+      "period": "2030년",
+      "units": 215,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "친환경차 판매 215만대, 52% 비중 전망(EV100만대, xHEV 115만대)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PBV 판매",
+      "period": "2030년",
+      "units": 23.2,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "PBV 전략 29년까지 PV5, PV7, PV9의 풀라인업 확보 30년 23.2만대 판매목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PBV 판매",
+      "period": "연간",
+      "units": 23,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "PBV: eLCV 시장에서 연간 23만대 판매 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "PV5 판매",
+      "period": "올해",
+      "units": 5.4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "PV5(올해 연 5.4만대 판매 목표) 를 필두로 2027 년 PV7, 2029 년 PV9 을 순차 출시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매",
+      "period": "미명시",
+      "units": 111,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "북미 111만대; 유럽 77만대; 국내 58만대; 인도 40만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "미명시",
+      "units": 77,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "북미 111만대; 유럽 77만대; 국내 58만대; 인도 40만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 판매",
+      "period": "미명시",
+      "units": 58,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "북미 111만대; 유럽 77만대; 국내 58만대; 인도 40만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "미명시",
+      "units": 40,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "북미 111만대; 유럽 77만대; 국내 58만대; 인도 40만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2030년",
+      "units": 110,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "능 및 연비 각 4% 개선 달성. 30 년 110 만 대 판매 목표이며 터보 기반엔진으로 경쟁사 대비 출력 우위 확보",
+      "quote_verified": true
+    },
+    {
+      "scope": "2030 글로벌 판매 비교 전략",
+      "period": "2030년",
+      "units": 419,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030 글로벌 판매 413만대(EV 100만대, xHEV 115만대, ICE 198만대) 419만대(EV 126만대, PBV 25만대)",
+      "quote_verified": true
+    },
+    {
+      "scope": "2030 글로벌 EV 비교 전략",
+      "period": "2030년",
+      "units": 126,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030 글로벌 판매 413만대(EV 100만대, xHEV 115만대, ICE 198만대) 419만대(EV 126만대, PBV 25만대)",
+      "quote_verified": true
+    },
+    {
+      "scope": "2030 글로벌 PBV 비교 전략",
+      "period": "2030년",
+      "units": 25,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030 글로벌 판매 413만대(EV 100만대, xHEV 115만대, ICE 198만대) 419만대(EV 126만대, PBV 25만대)",
+      "quote_verified": true
+    },
+    {
+      "scope": "2030 글로벌 친환경차 비교 전략",
+      "period": "2030년",
+      "units": 233,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "233만대, 56% 비중 전망(EV 126만대, xHEV 107만대) 4개 주요 시장 친환경차 판매 비중 68%(EV 38%, HEV 30%)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

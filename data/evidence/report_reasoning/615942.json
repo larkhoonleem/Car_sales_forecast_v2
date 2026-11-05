@@ -1,0 +1,540 @@
+{
+  "report_idx": "615942",
+  "company": "Hyundai",
+  "date": "2022-11-11",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 이것은 자동차인가 모빌리티인가",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=615942",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:32+00:00",
+  "input_chars": {
+    "raw": 21027,
+    "cleaned": 6138,
+    "sent": 6138
+  },
+  "usage": {
+    "completion_tokens": 5990,
+    "prompt_tokens": 5672,
+    "total_tokens": 11662,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1480,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3628,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 42,
+    "verified": 42
+  },
+  "volume_stance": "mixed",
+  "summary": "생산 정상화와 누적 대기수요로 2022년 4분기와 2023년 상반기까지 판매가 양호하나, 하반기에는 수요 둔화와 생산 정상화에 따른 믹스 악화가 예상되며 전기차는 신차 효과와 IRA 리스크가 공존한다.",
+  "chains": [
+    {
+      "claim": "2022년 4분기 판매대수는 3분기 대비 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산 정상화와 계절적 성수기",
+          "quote": "우선 생산 정상화의 영향과 더불어\n\n4 분기는 계절적으로 성수기였기에, 판매대수(Q)는 3 분기 대비 증가할 것으로보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 정상화와 계절적 성수기 → 공급 및 판매 여건 개선 → 4분기 판매대수 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가할 것으로보인다",
+      "quote": "4 분기는 계절적으로 성수기였기에, 판매대수(Q)는 3 분기 대비 증가할 것으로보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "누적된 초과수요로 양호한 판매 흐름이 2023년 상반기까지 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 상반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "약 3년간 생산 차질로 억눌린 수요가 200만 대 수준",
+          "quote": "3 년에가까운 생산 차질 국면 동안 억눌린 수요는 200 만 대 수준으로, 지금의 호실적은상반기까지 이어질 것으로 예상한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "국내 미출고 차량 75만 대",
+          "quote": "현재 국내 미출고 차량은 75 만 대 수준임을감안하였을 때. 수요 둔화는 아직은 우려할 만한 사항이 아니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "장기간 생산 차질 → 약 200만 대의 억눌린 수요와 국내 미출고 75만 대 누적 → 상반기까지 판매 흐름 지지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어질 것으로 예상한다",
+      "quote": "3 년에가까운 생산 차질 국면 동안 억눌린 수요는 200 만 대 수준으로, 지금의 호실적은상반기까지 이어질 것으로 예상한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 하반기에는 판매량 증가세가 둔화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산 차질 기간에 누적된 억눌린 수요의 효과가 상반기까지 지속",
+          "quote": "3 년에가까운 생산 차질 국면 동안 억눌린 수요는 200 만 대 수준으로, 지금의 호실적은상반기까지 이어질 것으로 예상한다. 하반기에는 판매량 증가세가 둔화되고, Mix 효과와 환율 효과는 낮아질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "누적 수요가 상반기까지 판매를 지지 → 이후 수요 효과 약화 → 하반기 판매량 증가세 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "둔화되고",
+      "quote": "하반기에는 판매량 증가세가 둔화되고, Mix 효과와 환율 효과는 낮아질 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 재고와 인센티브를 고려하면 수요는 2023년 상반기를 기점으로 완만하게 둔화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 상반기 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고와 인센티브가 낮은 수준",
+          "quote": "또한 낮은 재고와인센티브 수준을 감안하였을 때 2023 년 상반기를 기점으로 완만하게 둔화될전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고와 인센티브가 급격한 수요 둔화를 완충 → 2023년 상반기 이후 완만한 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "완만하게 둔화될전망이다",
+      "quote": "또한 낮은 재고와인센티브 수준을 감안하였을 때 2023 년 상반기를 기점으로 완만하게 둔화될전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 정상화 과정에서 신흥국 중심으로 차종 믹스가 악화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "신흥국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산 정상화 진행",
+          "quote": "다만 생산 정상화의 과정에서 신흥국을 중심으로 한 Mix 악화는 피할 수 없다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 정상화 → 신흥국 판매 비중 확대 → 고부가 차종 중심의 믹스 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "피할 수 없다",
+      "quote": "다만 생산 정상화의 과정에서 신흥국을 중심으로 한 Mix 악화는 피할 수 없다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미출고 물량이 고부가가치 차종 중심이어서 당분간 고부가 믹스가 유지된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "고부가가치 차종",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미출고 차량이 고부가가치 차종 중심",
+          "quote": "올해는 공급자 우위의 시장으로의도적인 Mix 개선이 가능하였으며, 미출고 차량은 여전히 고부가가치 차종이중심을 이루고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고부가가치 차종 중심의 미출고 물량 → 해당 차종 출고 지속 → 고부가 믹스 유지",
+      "conditions_risks": [
+        {
+          "text": "생산 정상화 과정에서는 신흥국 중심의 믹스 악화가 불가피하다.",
+          "quote": "다만 생산 정상화의 과정에서 신흥국을 중심으로 한 Mix 악화는 피할 수 없다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "여전히",
+      "quote": "올해는 공급자 우위의 시장으로의도적인 Mix 개선이 가능하였으며, 미출고 차량은 여전히 고부가가치 차종이중심을 이루고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인센티브는 현재의 최저 수준에서 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "현재 인센티브가 최저점",
+          "quote": "인센티브 역시 지금이 최저점이기 때문에 상승할 수밖에 없다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인센티브가 최저점에 도달 → 추가 하락 여력 소진 → 인센티브 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승할 수밖에 없다",
+      "quote": "인센티브 역시 지금이 최저점이기 때문에 상승할 수밖에 없다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "향후 인센티브는 과거보다 낮은 수준에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "품질 순위와 브랜드 경쟁력 상승, 생산 차질 기간 점유율 확보",
+          "quote": "꾸준히 높여온브랜드 경쟁력과 생산 차질 국면 동안에 확보한 점유율을 감안하였을 때이전보다는 낮은 인센티브 수준일 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "품질 및 브랜드 경쟁력 향상과 점유율 확보 → 판매 촉진을 위한 할인 필요성 축소 → 과거보다 낮은 인센티브",
+      "conditions_risks": [
+        {
+          "text": "현재 인센티브가 최저점이어서 절대 수준은 상승할 수 있다.",
+          "quote": "인센티브 역시 지금이 최저점이기 때문에 상승할 수밖에 없다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망한다",
+      "quote": "꾸준히 높여온브랜드 경쟁력과 생산 차질 국면 동안에 확보한 점유율을 감안하였을 때이전보다는 낮은 인센티브 수준일 것으로 전망한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IONIQ6 출시와 지역 확장으로 전기차 라인업이 다양해지고 초기 점유율 확보가 가능할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "4Q22~2023",
+      "region": "유럽·북미",
+      "segment": "EV·IONIQ6",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "IONIQ6를 2022년 3분기 출시하고 4분기 유럽, 2023년 북미 진출 예정",
+          "quote": "동사는 22 년 3 분기에 IONIQ6 를출시하였으며, 4 분기에는 유럽, 2023 년에는 북미 진출을 예정하고 있다. 이로 기대가능한 부분은 1) 전기차 라인업 다양화, 2) 초기 점유율 확보이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IONIQ6 출시 및 유럽·북미 진출 → 전기차 라인업 다양화 → 초기 시장점유율 확보",
+      "conditions_risks": [
+        {
+          "text": "IRA로 미국 보조금 대상에서 제외될 가능성이 있다.",
+          "quote": "다만 IRA 법안으로 인한 보조금 배제는 분명 부정적이기에, 주가의 하방 압력 요인으로작용하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대가능한",
+      "quote": "이로 기대가능한 부분은 1) 전기차 라인업 다양화, 2) 초기 점유율 확보이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IONIQ6는 IONIQ5보다 높은 판매 성과를 달성할 가능성이 있으며 2023년 판매목표는 6만 대이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "IONIQ6",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "IONIQ6 사전계약 3.7만 대로 IONIQ5의 2.4만 대를 상회",
+          "quote": "이번 IONIQ6 의 사전계약 물량은 이를 뛰어넘는 3.7 만 대였다. 그렇기에 더 높은 성과를 달성하는 것도 가능해 보이며, 내년 IONIQ6 의 판매목표는 6 만 대이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IONIQ5를 웃도는 사전계약 → 초기 수요 확인 → 더 높은 판매 성과 및 2023년 6만 대 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능해 보이며",
+      "quote": "그렇기에 더 높은 성과를 달성하는 것도 가능해 보이며, 내년 IONIQ6 의 판매목표는 6 만 대이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전기차 시장 성장에 따라 전기차 판매물량이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전기차 시장 성장",
+          "quote": "아직은 월 판매량이 1 만 대 수준이지만, 시장이 성장하면서 물량 확대를 통한규모의 경제로 수익성을 꾀할 수 있을 것으로 예상한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 시장 성장 → 전기차 판매물량 확대 → 규모의 경제 형성",
+      "conditions_risks": [
+        {
+          "text": "현재 전기차 시장은 초기 단계이고 월 판매량은 1만 대 수준이다.",
+          "quote": "아직은 월 판매량이 1 만 대 수준이지만, 시장이 성장하면서 물량 확대를 통한규모의 경제로 수익성을 꾀할 수 있을 것으로 예상한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상한다",
+      "quote": "아직은 월 판매량이 1 만 대 수준이지만, 시장이 성장하면서 물량 확대를 통한규모의 경제로 수익성을 꾀할 수 있을 것으로 예상한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 IRA 보조금 배제로 전기차 시장의 초기 점유율이 둔화될 우려가 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "북미 전동화 공장 가동 전 2년",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA로 현대차 전기차가 보조금 대상에서 제외",
+          "quote": "둘째, 수요 위축의 우려를 이겨낼 것이라 기대했던 전기차가 미국 IRA 법안으로 인해 보조금 대상에서 제외되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 대상 제외 → 미국 소비자의 구매조건 악화 → 전기차 초기 점유율 둔화 우려",
+      "conditions_risks": [
+        {
+          "text": "보조금 적용 유예 가능성은 있으나 불확실성이 크다.",
+          "quote": "유예의 가능성이 보이기는 하지만 여전히 불확실성이 짙다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "우려가 더해졌다",
+      "quote": "전기차 시장 내 초기 점유율 둔화, 혹은 인센티브 추가부담으로 인한 마진 하락의 우려가 더해졌다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 IRA 보조금 배제로 전기차 인센티브 추가 부담이 발생할 우려가 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "북미 전동화 공장 가동 전 2년",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA로 보조금 대상에서 제외",
+          "quote": "이런 상황에서 IRA 법안으로 인한 보조금 배제는 본격적인 경쟁이 시작될 미국시장에 찬물을 끼얹은 격이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 배제 → 가격 경쟁력 약화 → 판매 유지를 위한 인센티브 추가 부담",
+      "conditions_risks": [
+        {
+          "text": "기존 북미 공장 라인 추가, 기아 멕시코 공장 또는 인센티브 제공으로 대응할 수 있다.",
+          "quote": "기존의 북미 공장 내라인 추가, 기아의 멕시코 공장 혹은 인센티브 제공 등의 대응을 예상할 수 있다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "우려가 더해졌다",
+      "quote": "전기차 시장 내 초기 점유율 둔화, 혹은 인센티브 추가부담으로 인한 마진 하락의 우려가 더해졌다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IONIQ5는 전기차 기술력을 기반으로 미국에서 경쟁차보다 낮은 인센티브를 유지하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "IONIQ5",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "E-GMP의 열관리, 멀티 충전 및 일체형 PE 시스템 기술",
+          "quote": "E-GMP 는 열관리시스템, 400V∙800V 멀티 충전 시스템, 일체화된 PE 시스템 등 신기술의집약체이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "E-GMP 기반 전기차 기술력 → 브랜드 경쟁력 제고 → 경쟁차 대비 낮은 인센티브 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "유지하고 있으며",
+      "quote": "이를 기반으로 IONIQ5 는 미국 내에서 경쟁자 대비 낮은 인센티브수준을 유지하고 있으며, 신기술을 기반으로 한 브랜드 경쟁력을 보여준다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 북미 전기차 전용 공장 가동으로 연간 30만 대 규모의 생산능력이 확보될 예정이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025",
+      "region": "북미",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "30만 대 규모 전기차 전용 공장 착공",
+          "quote": "동사는 25 년 가동을 목표로 30 만 대 규모의 전기차전용 공장을 착공하였으며, 그 때까지의 2 년 동안 대응이 중요해질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 전기차 전용 공장 착공 → 2025년 가동 → 30만 대 규모 생산능력 확보",
+      "conditions_risks": [
+        {
+          "text": "공장 가동 전 2년간 IRA 보조금 배제에 대한 대응이 중요하다.",
+          "quote": "동사는 25 년 가동을 목표로 30 만 대 규모의 전기차전용 공장을 착공하였으며, 그 때까지의 2 년 동안 대응이 중요해질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표로",
+      "quote": "동사는 25 년 가동을 목표로 30 만 대 규모의 전기차전용 공장을 착공하였으며, 그 때까지의 2 년 동안 대응이 중요해질 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 인상에 따른 수요 위축은 판매대수 감소 요인이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 인상 기조와 경기 둔화에 따른 자동차 수요 위축 우려",
+          "quote": "첫째, 생산 정상화로 인해 공급자 우위의 시장에서 다시 수요우위의 시장으로 돌아가고 있다. 여기에 금리 인상으로 인한 수요 위축 우려가더해졌다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상 → 자동차 구매수요 위축 → 판매대수 감소 우려",
+      "conditions_risks": [
+        {
+          "text": "누적된 미출고 물량과 낮은 재고가 단기 수요 둔화를 완충한다.",
+          "quote": "현재 국내 미출고 차량은 75 만 대 수준임을감안하였을 때. 수요 둔화는 아직은 우려할 만한 사항이 아니다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "Q 의 감소 우려",
+      "quote": "수요 둔화로 인한 Q 의 감소 우려에 대해 어떻게 대응할것인지가 주요 관건이며, 그 격전지는 결국 성장하는 전기차 시장이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 IONIQ6 판매",
+      "period": "2023",
+      "units": 60000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "내년 IONIQ6 의 판매목표는 6 만 대이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

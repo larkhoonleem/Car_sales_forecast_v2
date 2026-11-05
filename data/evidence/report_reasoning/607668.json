@@ -1,0 +1,168 @@
+{
+  "report_idx": "607668",
+  "company": "Hyundai",
+  "date": "2022-04-14",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 우선주 매수 적기, 바로 지금",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=607668",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:54+00:00",
+  "input_chars": {
+    "raw": 13110,
+    "cleaned": 1406,
+    "sent": 1406
+  },
+  "usage": {
+    "completion_tokens": 2688,
+    "prompt_tokens": 2906,
+    "total_tokens": 5594,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1362,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 862,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "up",
+  "summary": "반도체 공급 정상화와 낮은 재고가 생산 정상화·재고 축적으로 이어져 글로벌 판매량이 회복될 것으로 본다.",
+  "chains": [
+    {
+      "claim": "반도체 공급 정상화 가시성이 높아지며 생산 증대 여건이 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산량 증대를 제약했던 반도체 공급의 정상화 가시성이 상승하고 있다.",
+          "quote": "다만, 자동차 산업에서는 긴 시간 생산량 증대의 발목을 잡았던 반도체 공급 정상화 가시성이 상승하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 정상화 가시성 상승 → 생산 제약 완화 → 생산 증대·정상화",
+      "conditions_risks": [
+        {
+          "text": "소비심리 악화가 지속되면 내구성 소비재 수요 둔화가 자동차 산업에도 부정적일 수 있다.",
+          "quote": "현재 내구성 소비재 전반의 수요 둔화가 뚜렷하다. 소비심리 악화가 지속된다면, 이는 모든 산업에 부정적이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가시성이 상승하고 있다",
+      "quote": "다만, 자동차 산업에서는 긴 시간 생산량 증대의 발목을 잡았던 반도체 공급 정상화 가시성이 상승하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 정상화와 재고 축적이 판매 회복을 견인한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "장기 생산 차질로 산업 평균 재고가 바닥을 쳤고 긴 대기 수요가 유지되고 있다.",
+          "quote": "장기 생산 차질 영향으로 산업 평균 재고는 바닥을 쳤으며, 이는 아직까지도 유지되고 있는 긴 대기 수요를 반증한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "생산 정상화와 재고 축적이 판매 회복을 견인할 것으로 예상된다.",
+          "quote": "생산 정상화와 재고 축적은 판매와 실적의 동반 회복을 견인할 것이며, 배당에 대한 기대감 또한 높일 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 정상화 및 긴 대기 수요 → 생산 정상화·재고 축적 → 판매 회복",
+      "conditions_risks": [
+        {
+          "text": "소비심리 악화가 지속되면 수요 둔화가 판매 회복을 제약할 수 있다.",
+          "quote": "현재 내구성 소비재 전반의 수요 둔화가 뚜렷하다. 소비심리 악화가 지속된다면, 이는 모든 산업에 부정적이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "견인할 것이며",
+      "quote": "생산 정상화와 재고 축적은 판매와 실적의 동반 회복을 견인할 것이며, 배당에 대한 기대감 또한 높일 것이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "2Q22E",
+      "units": 974.2,
+      "unit_label": "미명시",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  1,024.9  1,010.4  888.4  998.9  917.7  974.2  944.4  1,094.8  3,922.7  3,931.2  4,120.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "3Q22E",
+      "units": 944.4,
+      "unit_label": "미명시",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  1,024.9  1,010.4  888.4  998.9  917.7  974.2  944.4  1,094.8  3,922.7  3,931.2  4,120.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "4Q22E",
+      "units": 1094.8,
+      "unit_label": "미명시",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  1,024.9  1,010.4  888.4  998.9  917.7  974.2  944.4  1,094.8  3,922.7  3,931.2  4,120.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "2022E",
+      "units": 3931.2,
+      "unit_label": "미명시",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  1,024.9  1,010.4  888.4  998.9  917.7  974.2  944.4  1,094.8  3,922.7  3,931.2  4,120.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "2023E",
+      "units": 4120.0,
+      "unit_label": "미명시",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  1,024.9  1,010.4  888.4  998.9  917.7  974.2  944.4  1,094.8  3,922.7  3,931.2  4,120.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

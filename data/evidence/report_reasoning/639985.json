@@ -1,0 +1,362 @@
+{
+  "report_idx": "639985",
+  "company": "Hyundai",
+  "date": "2025-04-02",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 현대차그룹 3월 판매: 수요 부진 속 미국은 관세부과 전 특수",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=639985",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:10+00:00",
+  "input_chars": {
+    "raw": 8812,
+    "cleaned": 2401,
+    "sent": 2401
+  },
+  "usage": {
+    "completion_tokens": 4291,
+    "prompt_tokens": 3632,
+    "total_tokens": 7923,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1399,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1588,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 27,
+    "verified": 27
+  },
+  "volume_stance": "mixed",
+  "summary": "경기 부진으로 현대차·기아의 1분기 글로벌 판매는 기대에 못 미쳤지만 미국은 관세 인상 전 선수요로 판매가 급증했으며, 2분기부터는 관세발 가격 상승과 고용 부진으로 미국 수요가 약화될 전망이다.",
+  "chains": [
+    {
+      "claim": "현대차의 1분기 글로벌 판매가 연간 목표와 기대치를 밑돌았다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "현대차 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "경기 부진으로 판매량이 아쉬운 수준에 머물렀다.",
+          "quote": "Comment: 아쉬운 판매량. 역시 경기가 안 좋음",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "미국 제외 글로벌 판매가 5.4% 감소해 전체 판매가 목표 및 기대 대비 부진했다.",
+          "quote": "1Q25 판매량 현대차 -0.7%, 기아 +1.6%로 연간 목표치 및 기대치 대비 부진(1분기 미국 판매량은 현대차 +10.8%, 기아 +10.7%, 미국을 제외한 글로벌 판매량은 현대차 - 5.4%, 기아 -0.9%로 부진)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기 부진 → 미국 제외 글로벌 판매 5.4% 감소 → 현대차 1분기 글로벌 판매가 목표·기대치 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부진",
+      "quote": "1Q25 판매량 현대차 -0.7%, 기아 +1.6%로 연간 목표치 및 기대치 대비 부진",
+      "quote_verified": true
+    },
+    {
+      "claim": "기아의 1분기 글로벌 판매가 연간 목표와 기대치를 밑돌았다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "기아 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "경기 부진으로 판매량이 아쉬운 수준에 머물렀다.",
+          "quote": "Comment: 아쉬운 판매량. 역시 경기가 안 좋음",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "미국 제외 글로벌 판매가 0.9% 감소해 전체 판매가 목표 및 기대 대비 부진했다.",
+          "quote": "1Q25 판매량 현대차 -0.7%, 기아 +1.6%로 연간 목표치 및 기대치 대비 부진(1분기 미국 판매량은 현대차 +10.8%, 기아 +10.7%, 미국을 제외한 글로벌 판매량은 현대차 - 5.4%, 기아 -0.9%로 부진)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기 부진 → 미국 제외 글로벌 판매 0.9% 감소 → 기아 1분기 글로벌 판매가 목표·기대치 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부진",
+      "quote": "1Q25 판매량 현대차 -0.7%, 기아 +1.6%로 연간 목표치 및 기대치 대비 부진",
+      "quote_verified": true
+    },
+    {
+      "claim": "기아는 1분기 역대 최대 판매량을 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "EV3·스포티지·쏘렌토 HEV SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "EV3와 스포티지·쏘렌토 등 하이브리드 SUV 판매가 호조를 보였다.",
+          "quote": "기아는 EV3 와 스포티지, 쏘렌토 등 하이브리드 SUV 모델 판매 호조로 1 분기 역대 최대판매량을 경신",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3 및 하이브리드 SUV 판매 호조 → 기아 전체 판매 확대 → 1분기 역대 최대 판매량 경신",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "기아는 EV3 와 스포티지, 쏘렌토 등 하이브리드 SUV 모델 판매 호조로 1 분기 역대 최대판매량을 경신",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 인상 전 구매 수요로 3월 미국 자동차 판매가 급증했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "전체 승용차·현대차그룹",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 인상 전 구매 수요가 집중됐다.",
+          "quote": "3 월 미국 승용차 소매판매는 관세 인상 전 구매 수요로 전년대비 10% 이상 증가 예상하며, 인센티브도 2월대비 감소 추정",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "현대차그룹의 미국 판매가 전년 대비 13.4%, 전월 대비 31.9% 증가했다.",
+          "quote": "3 월 미국 자동차 시장: 관세 인상 전 수요 폭주현대차그룹 17.3만대 +13.4%YoY, +31.9%MoM",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 인상 예상 → 인상 전 구매 선수요 폭주 → 미국 승용차 소매판매 및 현대차그룹 판매 급증",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상하며",
+      "quote": "3 월 미국 승용차 소매판매는 관세 인상 전 구매 수요로 전년대비 10% 이상 증가 예상하며, 인센티브도 2월대비 감소 추정",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 인상 전 구매 수요가 강해지면서 3월 미국 인센티브가 전월보다 감소한 것으로 추정된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "전체 승용차",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 인상 전 구매 수요로 소매판매가 10% 이상 증가할 것으로 예상됐다.",
+          "quote": "3 월 미국 승용차 소매판매는 관세 인상 전 구매 수요로 전년대비 10% 이상 증가 예상하며, 인센티브도 2월대비 감소 추정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 인상 전 구매 수요 확대 → 소매판매 증가 → 판매 인센티브 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "감소 추정",
+      "quote": "3 월 미국 승용차 소매판매는 관세 인상 전 구매 수요로 전년대비 10% 이상 증가 예상하며, 인센티브도 2월대비 감소 추정",
+      "quote_verified": true
+    },
+    {
+      "claim": "텔룰라이드와 카니발의 판매 호조가 기아 미국 판매 강세를 뒷받침했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "텔룰라이드·카니발",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "텔룰라이드와 카니발 판매가 호조를 보였다.",
+          "quote": "현대차 HEV +72%, BEV +44% 증가, 기아는 텔룰라이드, 카니발 등의 판매 호조",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔룰라이드·카니발 판매 호조 → 기아 미국 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "Comment: 현대차, 기아 미국법인 6개월 연속 역대 최대 판매 달성 - 현대차 HEV +72%, BEV +44% 증가, 기아는 텔룰라이드, 카니발 등의 판매 호조",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 자동차 시장은 2분기부터 부진할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 2분기부터",
+      "region": "미국",
+      "segment": "전체 신차",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세가 유지되면 신차 가격이 모델당 3,000~10,000달러 오를 것으로 예상된다.",
+          "quote": "반면에 관세가 한동안 유지된다면 업계 전체에서 신차 가격이 모델당 3,000 달러에서 10,000달러까지 오를 것으로 예상되며, 미국 자동차 시장도 고용 부진과 신차 가격 상승으로 2분기부터 부진 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 유지 → 신차 가격이 모델당 3,000~10,000달러 상승 → 고용 부진과 가격 부담 확대 → 미국 자동차 수요 부진",
+      "conditions_risks": [
+        {
+          "text": "관세가 한동안 유지되는 경우 가격 상승과 판매 부진이 나타날 수 있다.",
+          "quote": "반면에 관세가 한동안 유지된다면 업계 전체에서 신차 가격이 모델당 3,000 달러에서 10,000달러까지 오를 것으로 예상되며",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부진 예상",
+      "quote": "미국 자동차 시장도 고용 부진과 신차 가격 상승으로 2분기부터 부진 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "모델Y 주니퍼 출시로 3월 미국 전기차 판매가 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "테슬라 모델Y 주니퍼가 3월 말 출시된다.",
+          "quote": "미국 전기차 판매량 부진한 가운데, 테슬라 모델Y 주니퍼가 3 월말 출시되면서 3 월에는 회복 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "테슬라 모델Y 주니퍼 출시 → 미국 전기차 수요 보강 → 3월 EV 판매 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복 예상",
+      "quote": "미국 전기차 판매량 부진한 가운데, 테슬라 모델Y 주니퍼가 3 월말 출시되면서 3 월에는 회복 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "트럼프 2기에는 미국 전기차 판매 성장이 부진할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "트럼프 2기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "트럼프 2기 정책 환경이 전기차 성장에 부정적이다.",
+          "quote": "트럼프 2 기 하에서 전기차 성장은 부진할 것으로 전망됨",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "트럼프 2기 정책 환경 → 전기차 수요 성장 제약 → 미국 EV 판매 성장 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "부진할 것으로 전망됨",
+      "quote": "트럼프 2 기 하에서 전기차 성장은 부진할 것으로 전망됨",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "현대차 글로벌 판매",
+      "period": "2025년",
+      "units": 417.4,
+      "unit_label": "만대",
+      "yoy_pct": 0.8,
+      "is_forecast": true,
+      "quote": "현대차 25 년 판매목표 +0.8% 증가한 417.4 만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 글로벌 EV 판매",
+      "period": "2025년",
+      "units": 33.6,
+      "unit_label": "만대",
+      "yoy_pct": 53,
+      "is_forecast": true,
+      "quote": "HEV 를 포함한 친환경차 판매 강화 (EV 33.6만대로 +53%, HEV 64.7만대로 +30%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 글로벌 HEV 판매",
+      "period": "2025년",
+      "units": 64.7,
+      "unit_label": "만대",
+      "yoy_pct": 30,
+      "is_forecast": true,
+      "quote": "HEV 를 포함한 친환경차 판매 강화 (EV 33.6만대로 +53%, HEV 64.7만대로 +30%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 글로벌 판매",
+      "period": "2025년",
+      "units": 321.6,
+      "unit_label": "만대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "기아 25년 판매목표 +4.1% 증가한 321.6만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 글로벌 친환경차 판매",
+      "period": "2025년",
+      "units": 88.8,
+      "unit_label": "만대",
+      "yoy_pct": 39,
+      "is_forecast": true,
+      "quote": "친환경 차량 판매 전년대비 39% 증가한 88.8만대 전망",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

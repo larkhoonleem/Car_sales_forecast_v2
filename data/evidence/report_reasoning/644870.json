@@ -1,0 +1,152 @@
+{
+  "report_idx": "644870",
+  "company": "Hyundai",
+  "date": "2025-11-24",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 미국시장 MS 사상 최고치 돌파! 다음은 주가 차례",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644870",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:48+00:00",
+  "input_chars": {
+    "raw": 10153,
+    "cleaned": 1459,
+    "sent": 1459
+  },
+  "usage": {
+    "completion_tokens": 3238,
+    "prompt_tokens": 2978,
+    "total_tokens": 6216,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1988,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 934,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "up",
+  "summary": "미국 하이브리드 수요 확대, 15% 관세에 따른 경쟁사 가격 인상과 시장 재편, 2026년 신차 사이클을 바탕으로 현대차의 미국 판매 성장과 점유율 상승을 전망한다.",
+  "chains": [
+    {
+      "claim": "현대차의 미국 HEV 시장 점유율이 5%대에서 8~9%대로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "24 년 초~최근",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 하이브리드 시장 규모가 커졌다.",
+          "quote": "하이브리드 시장 규모 증가에 추가적으로 현대차의 미국 하이브리드 차량 시장 점유율은 24 년 초 5%대에서 최근엔 8~9% 대까지 상승했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "투싼 하이브리드를 중심으로 산타페·소나타·아반테 하이브리드 판매가 호조를 보였다.",
+          "quote": "투싼 하이브리드(24 년 미국 판매량 6.1 만대)를 중심으로 산타페, 소나타, 아반테 하이브리드 판매가 호조를 보이며, 매출액과 수익성 두 마리의 토끼를 잡고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 하이브리드 시장 규모 증가와 주요 HEV 모델 판매 호조 → 현대차 미국 HEV 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상승했다",
+      "quote": "하이브리드 시장 규모 증가에 추가적으로 현대차의 미국 하이브리드 차량 시장 점유율은 24 년 초 5%대에서 최근엔 8~9% 대까지 상승했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "15% 관세 환경에서 현대차그룹의 미국 시장 점유율이 상승할 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2026~2027",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 수입차 관세율이 15%로 동일하게 적용된다.",
+          "quote": "동일한 15% 관세 운동장. 미국시장 점유율 상승이 핵심",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "이익 체력이 약한 닛산과 스텔란티스가 먼저 가격을 인상하면 시장이 현대차그룹과 도요타 중심으로 재편될 가능성이 높다.",
+          "quote": "25% 관세하에서도 미국 시장 점유율이 상승했으며, 이익 체력이 약한 닛산, 스텔란티스 등이 먼저 가격 인상을 실시할 경우 15%의 수입차 관세가 부과되는 미국 자동차시장은 현대차그룹과 도요타로 급격한 시장 재편이 이뤄질 가능성 높다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "15% 수입차 관세 적용 → 이익 체력이 약한 경쟁사의 선제적 가격 인상 → 현대차그룹과 도요타 중심의 시장 재편 → 현대차 미국 점유율 상승",
+      "conditions_risks": [
+        {
+          "text": "닛산과 스텔란티스 등이 먼저 가격을 인상하는 경우다.",
+          "quote": "이익 체력이 약한 닛산, 스텔란티스 등이 먼저 가격 인상을 실시할 경우",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능성 높다",
+      "quote": "또한 15% 관세 시대에서 재편될 미국 시장점유율 상승은 26년과 27년 실적의 업사이드 요인이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 미국 신차 사이클로 판매 성장성이 높아지고 시장 점유율 상승세가 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "펠리세이드 HEV·투산·아반테",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 펠리세이드 HEV가 4Q25 미국에 출시되고 투산과 아반테 완전변경 모델이 2026년 출시된다.",
+          "quote": "26년에는 신차골든 사이클(신형 펠리세이드 하이브리드 4Q25 미국 출시, 투산, 아반테 FMC 26 년출시 등)에 진입해 성장성이 높아질 것으로 전망한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "하이브리드를 중심으로 미국 시장 점유율을 지속적으로 높이는 2026년형 현대차를 기대한다.",
+          "quote": "하이브리드를 중심으로 미국시장 MS를 지속적으로 올리고 있는 26년형 현대차를 기대한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "펠리세이드 HEV 출시와 투산·아반테 완전변경 → 신차 골든 사이클 진입 → 판매 성장성 확대 → 미국 시장 점유율 상승 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망한다",
+      "quote": "26년에는 신차골든 사이클(신형 펠리세이드 하이브리드 4Q25 미국 출시, 투산, 아반테 FMC 26 년출시 등)에 진입해 성장성이 높아질 것으로 전망한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

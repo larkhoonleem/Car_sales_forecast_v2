@@ -1,0 +1,45 @@
+{
+  "report_idx": "608146",
+  "company": "Hyundai",
+  "date": "2022-04-26",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 자동차 부문이 견인한 호실적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=608146",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:11+00:00",
+  "input_chars": {
+    "raw": 10503,
+    "cleaned": 1579,
+    "sent": 1579
+  },
+  "usage": {
+    "completion_tokens": 473,
+    "prompt_tokens": 3035,
+    "total_tokens": 3508,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 390,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 991,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "1Q22 글로벌 도매판매량 감소와 SUV·제네시스 믹스 개선 실적은 제시됐지만, 판매량·믹스 변화의 원인이나 향후 판매 전망은 명시되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

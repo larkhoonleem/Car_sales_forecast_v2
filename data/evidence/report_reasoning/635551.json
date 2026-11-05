@@ -1,0 +1,344 @@
+{
+  "report_idx": "635551",
+  "company": "Hyundai",
+  "date": "2024-10-14",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) [3Q24 Preview] PT 믹스 통한 수요 대응",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:57+00:00",
+  "input_chars": {
+    "raw": 13435,
+    "cleaned": 1367,
+    "sent": 1367
+  },
+  "usage": {
+    "completion_tokens": 5161,
+    "prompt_tokens": 2920,
+    "total_tokens": 8081,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2480,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 876,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "mixed",
+  "summary": "글로벌 수요 둔화로 전체 판매량은 감소하지만, 주력 HEV 공급 확대와 신차 출시를 통해 HEV·BEV 물량 및 전동화 믹스가 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "글로벌 수요 둔화로 판매량이 감소했지만 HEV 판매 확대로 감소 영향을 최소화했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 수요가 전반적으로 둔화됐다.",
+          "quote": "글로벌 수요가 전반적으로 둔화되는 상황에서 동사는 HEV 판매 확대를통해 물량 감소 영향을 최소화.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "HEV 판매 확대로 전체 물량 감소 영향을 완화했다.",
+          "quote": "글로벌 수요가 전반적으로 둔화되는 상황에서 동사는 HEV 판매 확대를통해 물량 감소 영향을 최소화.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 수요 둔화 → 전체 판매량 감소 → HEV 판매 확대를 통해 감소 영향 최소화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "글로벌 수요가 전반적으로 둔화되는 상황에서 동사는 HEV 판매 확대를통해 물량 감소 영향을 최소화.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 비수기와 미국·유럽 수요 둔화로 상반기의 높은 인센티브 수준이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "3Q24",
+      "region": "미국/유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전통적인 3분기 비수기와 미국·유럽 주력시장 수요 둔화가 발생했다.",
+          "quote": "다만, 전통적인 3Q 비수기 및 최근 미국/유럽 등 주력시장 수요 둔화에 따라상반기 증가한 인센티브 수준 지속 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3분기 비수기 및 미국·유럽 수요 둔화 → 판매 지원 필요 지속 → 상반기 증가한 인센티브 수준 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 예상",
+      "quote": "다만, 전통적인 3Q 비수기 및 최근 미국/유럽 등 주력시장 수요 둔화에 따라상반기 증가한 인센티브 수준 지속 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "주력 모델 판매 확대로 3Q 글로벌 HEV 판매량이 12.8만대로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "주력 HEV 모델 중심으로 판매가 확대됐다.",
+          "quote": "3Q HEV 판매량은 주력 모델 중심 판매확대(12.8만대, +45.3%)를 통해 글로벌 수요 둔화에 긴밀히 대응.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주력 HEV 모델 판매 확대 → 글로벌 HEV 판매량 45.3% 증가 → 수요 둔화 영향 대응",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "3Q HEV 판매량은 주력 모델 중심 판매확대(12.8만대, +45.3%)를 통해 글로벌 수요 둔화에 긴밀히 대응.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 싼타페 HEV의 북미 판매가 3Q xEV 판매량 증가에 기여했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "북미",
+      "segment": "신형 싼타페 HEV/xEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 싼타페 HEV의 북미 판매가 확대됐다.",
+          "quote": "신형싼타페HEV의 북미 판매 및 유럽의 코나, 투싼 F/L 등 주력 HEV 모델의 공급 확대가 3Q xEV 판매량 증가에 기여.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 싼타페 HEV 북미 판매 → HEV 판매 확대 → 3Q xEV 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "신형싼타페HEV의 북미 판매 및 유럽의 코나, 투싼 F/L 등 주력 HEV 모델의 공급 확대가 3Q xEV 판매량 증가에 기여.",
+      "quote_verified": true
+    },
+    {
+      "claim": "코나와 투싼 F/L 등 주력 HEV 모델의 유럽 공급 확대로 3Q xEV 판매량이 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "유럽",
+      "segment": "코나·투싼 F/L HEV/xEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "유럽에서 코나와 투싼 F/L 등 주력 HEV 모델 공급이 확대됐다.",
+          "quote": "신형싼타페HEV의 북미 판매 및 유럽의 코나, 투싼 F/L 등 주력 HEV 모델의 공급 확대가 3Q xEV 판매량 증가에 기여.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 주력 HEV 모델 공급 확대 → HEV 판매 확대 → 3Q xEV 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "신형싼타페HEV의 북미 판매 및 유럽의 코나, 투싼 F/L 등 주력 HEV 모델의 공급 확대가 3Q xEV 판매량 증가에 기여.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 팰리세이드 출시를 통해 2025년 HEV 물량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "신형 팰리세이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 1분기 신형 팰리세이드가 투입된다.",
+          "quote": "내년에는 1Q 신형 팰리세이드 등을 통해 HEV 물량 증가 및 제품 믹스 개선 효과 지속 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년 1분기 신형 팰리세이드 출시 → HEV 판매 차종 확대 → HEV 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 전망",
+      "quote": "내년에는 1Q 신형 팰리세이드 등을 통해 HEV 물량 증가 및 제품 믹스 개선 효과 지속 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 팰리세이드 출시로 2025년 제품 믹스 개선 효과가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 1분기 신형 팰리세이드가 투입돼 HEV 물량이 늘어난다.",
+          "quote": "내년에는 1Q 신형 팰리세이드 등을 통해 HEV 물량 증가 및 제품 믹스 개선 효과 지속 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 팰리세이드 출시 → HEV 물량 증가 → 제품 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 전망",
+      "quote": "내년에는 1Q 신형 팰리세이드 등을 통해 HEV 물량 증가 및 제품 믹스 개선 효과 지속 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 수요 감소로 3Q BEV 판매량이 전년 동기 대비 2.6% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 BEV 수요가 감소했다.",
+          "quote": "BEV의 경우 글로벌 수요 감소 영향으로 전년 동기 대비 2.6% 감소했으나, 미국 등 주요시장에서 BEV M/S는 유지.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 BEV 수요 감소 → BEV 판매량 전년 동기 대비 2.6% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "BEV의 경우 글로벌 수요 감소 영향으로 전년 동기 대비 2.6% 감소했으나, 미국 등 주요시장에서 BEV M/S는 유지.",
+      "quote_verified": true
+    },
+    {
+      "claim": "캐스퍼EV의 국내 판매 본격화로 BEV 물량이 점진적으로 확대될 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "향후",
+      "region": "국내",
+      "segment": "캐스퍼EV/BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "캐스퍼EV의 국내 판매가 본격화된다.",
+          "quote": "향후, 캐스퍼EV의 국내/유럽 판매 본격화 등을 통한 점진적 BEV 물량 확대 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "캐스퍼EV 국내 판매 본격화 → 국내 BEV 판매 증가 → 전체 BEV 물량의 점진적 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대 기대",
+      "quote": "향후, 캐스퍼EV의 국내/유럽 판매 본격화 등을 통한 점진적 BEV 물량 확대 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "캐스퍼EV의 유럽 판매 본격화로 BEV 물량이 점진적으로 확대될 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "향후",
+      "region": "유럽",
+      "segment": "캐스퍼EV/BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "캐스퍼EV의 유럽 판매가 본격화된다.",
+          "quote": "향후, 캐스퍼EV의 국내/유럽 판매 본격화 등을 통한 점진적 BEV 물량 확대 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "캐스퍼EV 유럽 판매 본격화 → 유럽 BEV 판매 증가 → 전체 BEV 물량의 점진적 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대 기대",
+      "quote": "향후, 캐스퍼EV의 국내/유럽 판매 본격화 등을 통한 점진적 BEV 물량 확대 기대.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "3Q24",
+      "units": 101.2,
+      "unit_label": "만대",
+      "yoy_pct": -2.4,
+      "is_forecast": true,
+      "quote": "전년동기 대비 판매량 감소세(101.2만대, -2.4% YoY) 지속되었으나, ICE 대비 ASP 높은 HEV 중심 xEV 비중이 확대(20.1%, +4.0%p)되며 제품 Mix 개선 통해 3Q 매출 증가에 기여할 전망.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "3Q24",
+      "units": 12.8,
+      "unit_label": "만대",
+      "yoy_pct": 45.3,
+      "is_forecast": false,
+      "quote": "3Q HEV 판매량은 주력 모델 중심 판매확대(12.8만대, +45.3%)를 통해 글로벌 수요 둔화에 긴밀히 대응.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 판매",
+      "period": "3Q24",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -2.6,
+      "is_forecast": false,
+      "quote": "BEV의 경우 글로벌 수요 감소 영향으로 전년 동기 대비 2.6% 감소했으나, 미국 등 주요시장에서 BEV M/S는 유지.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

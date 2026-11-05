@@ -1,0 +1,245 @@
+{
+  "report_idx": "599807",
+  "company": "Hyundai",
+  "date": "2021-10-27",
+  "brokerage": "키움증권",
+  "title": "현대차(005380)시장 기대치 부합, 시선은 정상화 이후로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599807",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:18+00:00",
+  "input_chars": {
+    "raw": 15037,
+    "cleaned": 1614,
+    "sent": 1614
+  },
+  "usage": {
+    "completion_tokens": 3787,
+    "prompt_tokens": 3094,
+    "total_tokens": 6881,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1862,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1050,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "mixed",
+  "summary": "3분기에는 영업일수 감소와 반도체 수급난으로 생산이 차질을 빚었지만, 4분기에는 반도체 수급 개선과 가동률 상승으로 글로벌 도매 판매가 전분기 대비 약 20% 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "3분기 생산이 차질을 빚었다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "하계 휴가와 추석 연휴로 영업일수가 감소했다.",
+          "quote": "하계 휴가 및 추석 연휴에 따른 영업일수 감소와 차량용 반도체 수급난으로 인한 생산 차질에도 불구하고 제품 믹스 개선, 가용 재고 활용, 판촉비 절감 등을 통해 견조한 실적을유지했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "차량용 반도체 수급난이 생산을 제약했다.",
+          "quote": "하계 휴가 및 추석 연휴에 따른 영업일수 감소와 차량용 반도체 수급난으로 인한 생산 차질에도 불구하고 제품 믹스 개선, 가용 재고 활용, 판촉비 절감 등을 통해 견조한 실적을유지했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "영업일수 감소·차량용 반도체 수급난 → 생산 차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "생산 차질",
+      "quote": "하계 휴가 및 추석 연휴에 따른 영업일수 감소와 차량용 반도체 수급난으로 인한 생산 차질에도 불구하고 제품 믹스 개선, 가용 재고 활용, 판촉비 절감 등을 통해 견조한 실적을유지했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 이후 가동률이 점진적으로 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4분기 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "최근 차량용 반도체 수급 여건이 개선되고 있다.",
+          "quote": "그러나 최근 수급 여건이 개선되며 가동률도 점진적인개선세를 보일 것으로 예상한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 수급 여건 개선 → 생산 제약 완화 → 가동률 상승",
+      "conditions_risks": [
+        {
+          "text": "차량용 반도체 수급난이 단기간에 완전히 해소되기는 어렵다.",
+          "quote": "금번 실적발표에서 공유된 바와 같이 차량용 반도체 수급난이 단기간 내 일소되기는 어려울 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "보일 것으로 예상한다",
+      "quote": "그러나 최근 수급 여건이 개선되며 가동률도 점진적인개선세를 보일 것으로 예상한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 글로벌 도매 판매는 107만대, 연결 기준 판매는 99만대로 전분기 대비 약 20% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "반도체 수급 여건 개선으로 가동률이 점진적으로 회복될 전망이다.",
+          "quote": "그러나 최근 수급 여건이 개선되며 가동률도 점진적인개선세를 보일 것으로 예상한다. 4분기 글로벌 도매 판매 107만대, 연결 기준 99만대를 전망하며, 이는 QoQ 20% 수준이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 개선 → 가동률 상승 → 4분기 글로벌 도매 및 연결 기준 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "차량용 반도체 수급난의 단기 해소는 어렵다.",
+          "quote": "금번 실적발표에서 공유된 바와 같이 차량용 반도체 수급난이 단기간 내 일소되기는 어려울 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망하며",
+      "quote": "그러나 최근 수급 여건이 개선되며 가동률도 점진적인개선세를 보일 것으로 예상한다. 4분기 글로벌 도매 판매 107만대, 연결 기준 99만대를 전망하며, 이는 QoQ 20% 수준이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "E-GMP 전기차 확대로 전동화 믹스 개선이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4분기 이후",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "E-GMP 전기차가 확대된다.",
+          "quote": "미국 등 주요 시장 내 견조한판매를 통한 실적 개선과, E-GMP 전기차 및 제네시스 확대로 인한 전동화/ 제품 믹스 개선 흐름도 지속될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "E-GMP 전기차 확대 → 전동화 차량 비중 상승 → 전동화 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것이다",
+      "quote": "미국 등 주요 시장 내 견조한판매를 통한 실적 개선과, E-GMP 전기차 및 제네시스 확대로 인한 전동화/ 제품 믹스 개선 흐름도 지속될 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 확대로 제품 믹스 개선이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4분기 이후",
+      "region": "글로벌",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "제네시스 판매가 확대되고 내년에는 올해 대비 10% 이상 증가할 계획이다.",
+          "quote": "미국 등 주요 시장 내 견조한판매를 통한 실적 개선과, E-GMP 전기차 및 제네시스 확대로 인한 전동화/ 제품 믹스 개선 흐름도 지속될 것이다. (내년 전기차 판매 계획 차후 공유, 제네시스 올해 대비 10%+ 증가)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 확대 → 고급차 비중 상승 → 제품 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것이다",
+      "quote": "미국 등 주요 시장 내 견조한판매를 통한 실적 개선과, E-GMP 전기차 및 제네시스 확대로 인한 전동화/ 제품 믹스 개선 흐름도 지속될 것이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "3Q21",
+      "units": 89.9,
+      "unit_label": "만대",
+      "yoy_pct": -9.9,
+      "is_forecast": false,
+      "quote": "(3분기 글로벌 도매 판매 89.9만대, 연결기준 83.2만대. YoY - 9.9%, -5.4%, 글로벌 산업 수요 YoY -10.1%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 기준 판매",
+      "period": "3Q21",
+      "units": 83.2,
+      "unit_label": "만대",
+      "yoy_pct": -5.4,
+      "is_forecast": false,
+      "quote": "(3분기 글로벌 도매 판매 89.9만대, 연결기준 83.2만대. YoY - 9.9%, -5.4%, 글로벌 산업 수요 YoY -10.1%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "4분기",
+      "units": 107,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4분기 글로벌 도매 판매 107만대, 연결 기준 99만대를 전망하며, 이는 QoQ 20% 수준이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 기준 판매",
+      "period": "4분기",
+      "units": 99,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4분기 글로벌 도매 판매 107만대, 연결 기준 99만대를 전망하며, 이는 QoQ 20% 수준이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "제네시스 판매(지역 미명시)",
+      "period": "내년",
+      "units": null,
+      "unit_label": "미명시",
+      "yoy_pct": 10,
+      "is_forecast": true,
+      "quote": "(내년 전기차 판매 계획 차후 공유, 제네시스 올해 대비 10%+ 증가)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

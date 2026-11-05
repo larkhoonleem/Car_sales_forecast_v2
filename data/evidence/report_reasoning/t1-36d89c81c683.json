@@ -1,0 +1,245 @@
+{
+  "report_idx": "t1-36d89c81c683",
+  "company": "미국 시장",
+  "date": "2022-12-14",
+  "brokerage": "Edmunds",
+  "title": "2023 Predictions: Edmunds Experts Forecast 14.8 Million New Vehicles Will Be Sold in New Year",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/2023-predictions-edmunds-experts-forecast-14-8-million-new-vehicles-will-be-sold-in-new-year-301703314.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:03+00:00",
+  "input_chars": {
+    "raw": 5812,
+    "cleaned": 5812,
+    "sent": 5812
+  },
+  "usage": {
+    "completion_tokens": 3640,
+    "prompt_tokens": 3315,
+    "total_tokens": 6955,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1868,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1279,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "up",
+  "summary": "에드먼즈는 재고 회복과 대기 수요를 바탕으로 2023년 미국 신차 판매가 7% 증가할 것으로 보지만, 금리 상승·인플레이션·경제 불확실성이 빠른 회복을 제약할 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "재고 증가와 대기 수요로 2023년 미국 신차 판매가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "누적된 소비자 대기 수요가 신차 판매를 뒷받침한다.",
+          "quote": "The car shopping experts at Edmunds expect pent-up consumer demand and rising inventory levels to support new vehicle sales, forecasting that 14.8 million new cars will be sold in 2023.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "재고 수준 상승이 수요 충족과 신차 판매 확대를 지원한다.",
+          "quote": "Although inventory levels have been slowly picking up toward the end of the year and should help meet pent-up consumer demand through 2023",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 수준 상승 → 누적된 소비자 수요 충족 확대 → 신차 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "금리 상승·인플레이션·경제 불확실성이 빠른 판매 회복을 방해할 수 있다.",
+          "quote": "a number of headwinds such as rising interest rates, inflation and economic uncertainty are likely to hinder a speedy recovery.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expect; should help",
+      "quote": "The car shopping experts at Edmunds expect pent-up consumer demand and rising inventory levels to support new vehicle sales, forecasting that 14.8 million new cars will be sold in 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 상승·인플레이션·경제 불확실성으로 2023년 미국 신차 판매의 빠른 회복이 제한될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 상승, 인플레이션 및 경제 불확실성이 판매 회복의 역풍으로 작용한다.",
+          "quote": "a number of headwinds such as rising interest rates, inflation and economic uncertainty are likely to hinder a speedy recovery.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 상승·인플레이션·경제 불확실성 → 소비 여건 악화 → 신차 판매 회복 속도 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are likely to hinder",
+      "quote": "a number of headwinds such as rising interest rates, inflation and economic uncertainty are likely to hinder a speedy recovery.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제한된 재고로 2022년 미국 신차 판매가 크게 억제됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "판매 가능한 차량 재고가 제한적이었다.",
+          "quote": "Sales were severely dampened by limited inventory",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제한된 차량 재고 → 판매 가능 물량 부족 → 신차 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "were severely dampened",
+      "quote": "Sales were severely dampened by limited inventory",
+      "quote_verified": true
+    },
+    {
+      "claim": "고소득 구매자와 필수 구매 수요가 2022년 미국 신차 판매를 지탱했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "고소득 소비자와 필요에 따른 구매자가 시장 수요를 유지했다.",
+          "quote": "automakers and dealers were able to rely on a dichotomy of affluent car shoppers and individuals making necessity-based purchases to keep things afloat",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고소득 구매 수요·필수 구매 수요 → 재고 제약 속 구매 지속 → 신차 판매 방어",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "were able to rely on",
+      "quote": "automakers and dealers were able to rely on a dichotomy of affluent car shoppers and individuals making necessity-based purchases to keep things afloat",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 회복 지연과 높은 금리로 리스 비중이 계속 낮아질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2023",
+      "region": "미국",
+      "segment": "신차 리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "느린 재고 회복과 높은 금리로 리스 비용이 상승했다.",
+          "quote": "Edmunds analysts say that leasing, once a popular option for American consumers, has grown increasingly more expensive as inventory is slow to recover and interest rates remain high.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "리스 비중은 2019년 11월 28.3%에서 2022년 11월 17.4%로 하락했으며 격차가 더 확대될 전망이다.",
+          "quote": "Edmunds data reveals that lease penetration fell to 17.4% in November 2022 compared to 28.3% in November 2019, and Edmunds experts expect the gap to continue widening.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 회복 지연·높은 금리 → 리스 비용 상승 및 상품 매력 저하 → 리스 비중 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expect the gap to continue widening",
+      "quote": "Edmunds data reveals that lease penetration fell to 17.4% in November 2022 compared to 28.3% in November 2019, and Edmunds experts expect the gap to continue widening.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 금리와 장기 대출은 지난 10년간 대형·고사양 차량 구매를 늘리는 데 기여했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "지난 10년",
+      "region": "미국",
+      "segment": "대형·고사양 차량",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "자동차업체가 보조한 낮은 금리와 긴 대출 기간이 대형·고사양 차량 구매를 지원했다.",
+          "quote": "Edmunds experts note that lower interest rates (which were often subsidized by automakers) and longer loan terms helped Americans buy the bigger, feature-heavy vehicles that they love over the past decade.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 금리·장기 대출 → 월별 금융 부담 완화 → 대형·고사양 차량 구매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "helped Americans buy",
+      "quote": "Edmunds experts note that lower interest rates (which were often subsidized by automakers) and longer loan terms helped Americans buy the bigger, feature-heavy vehicles that they love over the past decade.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 판매",
+      "period": "2023",
+      "units": 14.8,
+      "unit_label": "백만 대",
+      "yoy_pct": 7,
+      "is_forecast": true,
+      "quote": "The forecast, drawn from Edmunds data, represents a 7% increase from their estimate of 13.8 million new vehicle sales in 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 판매",
+      "period": "2022",
+      "units": 13.8,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The forecast, drawn from Edmunds data, represents a 7% increase from their estimate of 13.8 million new vehicle sales in 2022.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

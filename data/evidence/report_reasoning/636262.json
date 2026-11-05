@@ -1,0 +1,164 @@
+{
+  "report_idx": "636262",
+  "company": "Kia",
+  "date": "2024-11-04",
+  "brokerage": "유안타증권",
+  "title": "기아(000270) 내 가치는 내가 만들어 간다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=636262",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:18+00:00",
+  "input_chars": {
+    "raw": 10385,
+    "cleaned": 1076,
+    "sent": 1076
+  },
+  "usage": {
+    "completion_tokens": 3208,
+    "prompt_tokens": 2730,
+    "total_tokens": 5938,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1867,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 686,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "up",
+  "summary": "'24년 판매는 유럽·인도 부진으로 가이던스를 하회했지만, 인도 판매 회복과 초소형 SUV 및 EV 신차 출시를 바탕으로 '25년 판매 증가와 EV 점유율 확대를 기대한다.",
+  "chains": [
+    {
+      "claim": "'24년 1~9월 전체 및 중국 제외 판매가 각각 전년 대비 1.5% 감소하며 가이던스를 하회했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "'24년 1~9월",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "북미는 가이던스를 소폭 상회했지만 주요 시장인 유럽과 인도에서 판매가 가이던스를 하회하고 전년 대비 감소했다.",
+          "quote": "북미 권역 판매만 가이던스를 소폭 상회하는 가운데 그 밖의 주요 시장인 유럽과 인도 권역\n\n은 가이던스 하회 및 전년대비 판매 감소가 나타나고 있어.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽·인도 판매 감소 및 가이던스 하회 → 글로벌 판매 감소 → 연초 판매 가이던스 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "하회하는 중",
+      "quote": "'24년 1~9월 판매는 전년대비 -1.5% 감소하며 연초 제시한 가이던스(yoy +3.6%)에 미치\n\n지 못하고 있으며 중국을 제외한 경우에도 -1.5%로 가이던스(yoy +2.6%)를 하회하는 중.",
+      "quote_verified": true
+    },
+    {
+      "claim": "'24년 인도 판매가 전년 대비 10% 성장 목표와 달리 감소했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "'24년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "'23년부터 인도 시장의 수요 성장세가 둔화되고 경쟁이 심화됐다.",
+          "quote": "특히 인도 시장은 '23년부터는\n\n수요 성장세 둔화와 경쟁이 심화되며 동사 역시 영향을 받아 '24년 전년대비 +10% 성장하\n\n겠다는 목표와는 달리 오히려 판매가 감소한 상황.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 수요 성장세 둔화·경쟁 심화 → 기아 판매 압박 → '24년 판매 감소 및 성장 목표 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소한 상황",
+      "quote": "특히 인도 시장은 '23년부터는\n\n수요 성장세 둔화와 경쟁이 심화되며 동사 역시 영향을 받아 '24년 전년대비 +10% 성장하\n\n겠다는 목표와는 달리 오히려 판매가 감소한 상황.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 판매 회복과 초소형 SUV 출시가 '25년 전체 판매 증가에 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "'25년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "10월부터 인도 판매가 회복되고 있다.",
+          "quote": "다만 10월부터 인도 판매가 회복되고 있\n\n는 것으로 파악되며 '25년 초소형 SUV 출시가 예정된 바 '25년 전체 판매 증가에 기여할\n\n것으로 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "'25년 초소형 SUV 출시가 예정돼 있다.",
+          "quote": "다만 10월부터 인도 판매가 회복되고 있\n\n는 것으로 파악되며 '25년 초소형 SUV 출시가 예정된 바 '25년 전체 판매 증가에 기여할\n\n것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 판매 회복·초소형 SUV 출시 → 판매 물량 확대 → '25년 전체 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기여할 것으로 판단",
+      "quote": "다만 10월부터 인도 판매가 회복되고 있\n\n는 것으로 파악되며 '25년 초소형 SUV 출시가 예정된 바 '25년 전체 판매 증가에 기여할\n\n것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV3에 이은 EV4·EV5 출시로 전기차 점유율을 확대할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3에 이어 EV4와 EV5 출시가 예정돼 있다.",
+          "quote": "또한 캐즘 국면에 머물고 있는 전기차 시장이기는 하지만 EV3에 이어 EV4, EV5 등의\n\n출시가 예정되어 있어 점유율을 늘릴 수 있다는 점은 긍정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV4·EV5 라인업 확대 → 전기차 제품 경쟁력 및 판매 기반 확대 → EV 점유율 상승",
+      "conditions_risks": [
+        {
+          "text": "전기차 시장이 캐즘 국면에 머물러 있다.",
+          "quote": "또한 캐즘 국면에 머물고 있는 전기차 시장이기는 하지만 EV3에 이어 EV4, EV5 등의\n\n출시가 예정되어 있어 점유율을 늘릴 수 있다는 점은 긍정적.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "늘릴 수 있다는 점은 긍정적",
+      "quote": "또한 캐즘 국면에 머물고 있는 전기차 시장이기는 하지만 EV3에 이어 EV4, EV5 등의\n\n출시가 예정되어 있어 점유율을 늘릴 수 있다는 점은 긍정적.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

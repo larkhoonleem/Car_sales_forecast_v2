@@ -1,0 +1,191 @@
+{
+  "report_idx": "640157",
+  "company": "Hyundai",
+  "date": "2025-04-08",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 관세 영향 반영해도 PER 4배...",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=640157",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:16+00:00",
+  "input_chars": {
+    "raw": 12663,
+    "cleaned": 1477,
+    "sent": 1477
+  },
+  "usage": {
+    "completion_tokens": 4695,
+    "prompt_tokens": 3021,
+    "total_tokens": 7716,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2979,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 977,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 13,
+    "verified": 13
+  },
+  "volume_stance": "down",
+  "summary": "2025년 글로벌 판매량은 410.3만대로 전년보다 감소할 전망이며, 미국에서는 관세에 따른 부품비·차량가격 상승이 시장 위축과 점유율 방어 비용 증가로 이어질 것으로 본다.",
+  "chains": [
+    {
+      "claim": "단기적으로 미국 인센티브와 비가격 혜택이 축소된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "단기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "25% 관세 영향을 줄이기 위해 인센티브 감소와 혜택 축소로 대응한다.",
+          "quote": "단기적으로는 인센티브 감소, 혜택 축소 등 비 가격적인 인상 요인으로 영향을축소시키겠지만, 미국 생산 차량의 부품가격 상승(관세영향) 등에 따라 결국 가격 상승이 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "25% 관세 부과 → 비가격 방식으로 영향 축소 시도 → 인센티브 감소·혜택 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "단기적으로는",
+      "quote": "단기적으로는 인센티브 감소, 혜택 축소 등 비 가격적인 인상 요인으로 영향을축소시키겠지만, 미국 생산 차량의 부품가격 상승(관세영향) 등에 따라 결국 가격 상승이 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 가격 상승으로 미국 자동차 시장 판매가 위축될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 영향으로 미국 생산 차량의 부품가격이 상승해 결국 차량 가격이 오른다.",
+          "quote": "단기적으로는 인센티브 감소, 혜택 축소 등 비 가격적인 인상 요인으로 영향을축소시키겠지만, 미국 생산 차량의 부품가격 상승(관세영향) 등에 따라 결국 가격 상승이 예상된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "차량 가격 상승이 미국 자동차 시장 위축을 유발한다.",
+          "quote": "반면에 차량 가격 상승에 따른 미국 자동차 시장 위축에 추가로 미국 생산비중이 가장 높은 Ford 가 직원가로 판매하는 공격적인 마케팅을 하고 있고, 일단은 USMCA 충족 품목에 대해서는 관세를 적용하지 않고 있어, 현대차의 미국 시장 점유율 수성에 비용 증가가 필연적일 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 → 미국 생산 차량 부품가격 상승 → 차량 가격 상승 → 미국 자동차 시장 위축",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상된다",
+      "quote": "반면에 차량 가격 상승에 따른 미국 자동차 시장 위축에 추가로 미국 생산비중이 가장 높은 Ford 가 직원가로 판매하는 공격적인 마케팅을 하고 있고, 일단은 USMCA 충족 품목에 대해서는 관세를 적용하지 않고 있어, 현대차의 미국 시장 점유율 수성에 비용 증가가 필연적일 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차가 미국 시장 점유율을 지키려면 비용 증가가 불가피하다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Ford가 직원가 판매 방식의 공격적인 마케팅을 시행한다.",
+          "quote": "반면에 차량 가격 상승에 따른 미국 자동차 시장 위축에 추가로 미국 생산비중이 가장 높은 Ford 가 직원가로 판매하는 공격적인 마케팅을 하고 있고, 일단은 USMCA 충족 품목에 대해서는 관세를 적용하지 않고 있어, 현대차의 미국 시장 점유율 수성에 비용 증가가 필연적일 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "USMCA 충족 품목에는 관세가 적용되지 않아 경쟁 압력이 발생한다.",
+          "quote": "반면에 차량 가격 상승에 따른 미국 자동차 시장 위축에 추가로 미국 생산비중이 가장 높은 Ford 가 직원가로 판매하는 공격적인 마케팅을 하고 있고, 일단은 USMCA 충족 품목에 대해서는 관세를 적용하지 않고 있어, 현대차의 미국 시장 점유율 수성에 비용 증가가 필연적일 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 시장 위축·Ford의 공격적 마케팅·USMCA 충족 품목 관세 면제 → 경쟁 압력 확대 → 비용을 늘려 미국 시장 점유율 수성",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "필연적일 전망이다",
+      "quote": "반면에 차량 가격 상승에 따른 미국 자동차 시장 위축에 추가로 미국 생산비중이 가장 높은 Ford 가 직원가로 판매하는 공격적인 마케팅을 하고 있고, 일단은 USMCA 충족 품목에 대해서는 관세를 적용하지 않고 있어, 현대차의 미국 시장 점유율 수성에 비용 증가가 필연적일 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q25E",
+      "units": 1000,
+      "unit_label": "천대",
+      "yoy_pct": -0.7,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,000  1,046  1,002  1,055  3,943  4,218  4,142  4,103",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25E",
+      "units": 1046,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,000  1,046  1,002  1,055  3,943  4,218  4,142  4,103",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 1002,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,000  1,046  1,002  1,055  3,943  4,218  4,142  4,103",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 1055,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,000  1,046  1,002  1,055  3,943  4,218  4,142  4,103",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 4103,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,000  1,046  1,002  1,055  3,943  4,218  4,142  4,103",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

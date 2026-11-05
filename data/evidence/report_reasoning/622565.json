@@ -1,0 +1,333 @@
+{
+  "report_idx": "622565",
+  "company": "Kia",
+  "date": "2023-07-11",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 2Q23 Preview: 지속된 호실적과 높게 유지되는 마진",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=622565",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:12+00:00",
+  "input_chars": {
+    "raw": 11877,
+    "cleaned": 1816,
+    "sent": 1816
+  },
+  "usage": {
+    "completion_tokens": 4082,
+    "prompt_tokens": 3162,
+    "total_tokens": 7244,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1269,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1118,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "up",
+  "summary": "글로벌 자동차 수요와 북미 시장 회복, 지속될 펜트업 수요를 바탕으로 2Q23 글로벌·미국 도매판매 증가와 하반기 북미·유럽 판매 호조를 전망한다.",
+  "chains": [
+    {
+      "claim": "2Q23 글로벌 도매판매량이 전년 동기 대비 10.1% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 자동차 수요가 호조이며 특히 북미 시장이 강하다.",
+          "quote": "글로벌 자동차 수요 호조, 특히 북미 시장 호조를 바탕으로 실적 개선 지속. 2 분기글로벌 도매 판매량은 +10.1%YoY 증가, 특히 미국 판매가 19.1% 증가가 예상됨",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 자동차 수요 호조와 북미 시장 호조 → 차량 수요 확대 → 글로벌 도매판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상됨",
+      "quote": "글로벌 자동차 수요 호조, 특히 북미 시장 호조를 바탕으로 실적 개선 지속. 2 분기글로벌 도매 판매량은 +10.1%YoY 증가, 특히 미국 판매가 19.1% 증가가 예상됨",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q23 미국 도매판매량이 전년 동기 대비 19.1% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q23",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 자동차 시장이 호조를 보이고 있다.",
+          "quote": "글로벌 자동차 수요 호조, 특히 북미 시장 호조를 바탕으로 실적 개선 지속. 2 분기글로벌 도매 판매량은 +10.1%YoY 증가, 특히 미국 판매가 19.1% 증가가 예상됨",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 시장 호조 → 미국 차량 수요 확대 → 기아 미국 도매판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상됨",
+      "quote": "글로벌 자동차 수요 호조, 특히 북미 시장 호조를 바탕으로 실적 개선 지속. 2 분기글로벌 도매 판매량은 +10.1%YoY 증가, 특히 미국 판매가 19.1% 증가가 예상됨",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 시장이 강한 회복세를 보이며 6월 리테일 판매량이 20.7% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "6월",
+      "region": "미국",
+      "segment": "전체 신차",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "양호한 고용과 소비지표가 미국 신차 수요 회복을 뒷받침했다.",
+          "quote": "연평균 1,700 만대 규모의 미국 자동차 신차 시장은 코로나19 와 차량용 반도체 부족으로 인해 22 년 1,390 만대로 축소됐지만, 양호한 고용과 소비지표를 바탕으로 강한 회복세를 보이고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "양호한 고용과 소비지표 → 자동차 구매 수요 회복 → 미국 신차 리테일 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "강한 회복세를 보이고 있다",
+      "quote": "6 월 미국 리테일 신차 수요는 +20.7% 증가한 138 만대를 기록하며, 코로나 이전 수요의 90% 수준까지 회복한 상태다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "코로나19와 차량용 반도체 부족으로 2022년 미국 신차 시장이 1,390만대로 축소됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "미국",
+      "segment": "전체 신차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "코로나19와 차량용 반도체 부족이 미국 신차 시장을 제약했다.",
+          "quote": "연평균 1,700 만대 규모의 미국 자동차 신차 시장은 코로나19 와 차량용 반도체 부족으로 인해 22 년 1,390 만대로 축소됐지만, 양호한 고용과 소비지표를 바탕으로 강한 회복세를 보이고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "코로나19와 차량용 반도체 부족 → 신차 공급·시장 활동 제약 → 미국 신차 시장 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "축소됐지만",
+      "quote": "연평균 1,700 만대 규모의 미국 자동차 신차 시장은 코로나19 와 차량용 반도체 부족으로 인해 22 년 1,390 만대로 축소됐지만, 양호한 고용과 소비지표를 바탕으로 강한 회복세를 보이고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 EV6 인센티브와 전사 인센티브가 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "6월",
+      "region": "미국",
+      "segment": "EV6",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 보조금 미지급에 대응하기 위해 EV6 인센티브가 상승했다.",
+          "quote": "EV6 의 인센티브 상승(IRA 보조금 미지급에 따른 판매 대응으로 판단) 등에 따른 전사 인센티브 상승이 시장 평균을 상회한 것으로 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 미지급 → 판매 대응 필요 → EV6 인센티브 상승 → 전사 인센티브 상승",
+      "conditions_risks": [
+        {
+          "text": "기아의 인센티브 수준은 여전히 시장 평균의 60%를 하회한다.",
+          "quote": "하지만 기아의 인센티브 수준은 여전히 평균의 60%를 하회한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단",
+      "quote": "EV6 의 인센티브 상승(IRA 보조금 미지급에 따른 판매 대응으로 판단) 등에 따른 전사 인센티브 상승이 시장 평균을 상회한 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 자동차 판매 호조가 하반기에도 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미의 양호한 판매는 일시적 수요가 아니라 지속될 펜트업 수요로 판단된다.",
+          "quote": "양호한 북미와 유럽 자동차 판매 실적은 일시적이 아닌 지속될 Pent up demand 로 판단하며, 하반기에도 호실적이 이어질 것으로 추정한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지속될 펜트업 수요 → 북미 자동차 구매 수요 유지 → 하반기 판매 호조 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정한다",
+      "quote": "양호한 북미와 유럽 자동차 판매 실적은 일시적이 아닌 지속될 Pent up demand 로 판단하며, 하반기에도 호실적이 이어질 것으로 추정한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 자동차 판매 호조가 하반기에도 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽의 양호한 판매는 일시적 수요가 아니라 지속될 펜트업 수요로 판단된다.",
+          "quote": "양호한 북미와 유럽 자동차 판매 실적은 일시적이 아닌 지속될 Pent up demand 로 판단하며, 하반기에도 호실적이 이어질 것으로 추정한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지속될 펜트업 수요 → 유럽 자동차 구매 수요 유지 → 하반기 판매 호조 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정한다",
+      "quote": "양호한 북미와 유럽 자동차 판매 실적은 일시적이 아닌 지속될 Pent up demand 로 판단하며, 하반기에도 호실적이 이어질 것으로 추정한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 도매판매 증가로 주요 공장 가동률이 상승한 것으로 판단된다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "글로벌 도매판매량이 80.8만대로 전년 동기 대비 10.1% 증가한 것으로 추정된다.",
+          "quote": "글로벌 도매 판매량은 +10.1% 증가한 80.8 만대로, 특히 미국 도매판매가 19.1% 증가한 21.5 만대로 추정돼 주요 공장 가동률 상승과 안정적인 재고수준을 지속적으로 유지하고 있는 것으로판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 및 미국 도매판매 증가 → 생산 대응 확대 → 주요 공장 가동률 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판단한다",
+      "quote": "글로벌 도매 판매량은 +10.1% 증가한 80.8 만대로, 특히 미국 도매판매가 19.1% 증가한 21.5 만대로 추정돼 주요 공장 가동률 상승과 안정적인 재고수준을 지속적으로 유지하고 있는 것으로판단한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2Q23",
+      "units": 808,
+      "unit_label": "천대",
+      "yoy_pct": 10.1,
+      "is_forecast": true,
+      "quote": "글로벌 도매 판매량은 +10.1% 증가한 80.8 만대로, 특히 미국 도매판매가 19.1% 증가한 21.5 만대로 추정돼",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 도매",
+      "period": "2Q23",
+      "units": 215,
+      "unit_label": "천대",
+      "yoy_pct": 19.1,
+      "is_forecast": true,
+      "quote": "글로벌 도매 판매량은 +10.1% 증가한 80.8 만대로, 특히 미국 도매판매가 19.1% 증가한 21.5 만대로 추정돼",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q23E",
+      "units": 792,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  698  750  734  716  737  792  810  860  2,961  2,898  3,200  3,392",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q23E",
+      "units": 810,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  698  750  734  716  737  792  810  860  2,961  2,898  3,200  3,392",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q23E",
+      "units": 860,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  698  750  734  716  737  792  810  860  2,961  2,898  3,200  3,392",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2023E",
+      "units": 3200,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  698  750  734  716  737  792  810  860  2,961  2,898  3,200  3,392",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2024E",
+      "units": 3392,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  698  750  734  716  737  792  810  860  2,961  2,898  3,200  3,392",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

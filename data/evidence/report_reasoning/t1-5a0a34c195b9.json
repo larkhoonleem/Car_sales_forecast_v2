@@ -1,0 +1,298 @@
+{
+  "report_idx": "t1-5a0a34c195b9",
+  "company": "미국 시장",
+  "date": "2025-03-27",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Lift Slightly in Q1, Driven by a Strong March, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/gnwcq-2025-3-27-new-vehicle-sales-expected-to-lift-slightly-in-q1-driven-by-a-strong-march-according-to-edmunds",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:20+00:00",
+  "input_chars": {
+    "raw": 2934,
+    "cleaned": 2934,
+    "sent": 2934
+  },
+  "usage": {
+    "completion_tokens": 3051,
+    "prompt_tokens": 3023,
+    "total_tokens": 6074,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 898,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 987,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 건강한 재고, 인센티브 회복, 누적 수요와 강한 3월에 힘입어 2025년 1분기에 전년 대비 소폭 증가하지만, 관세는 단기 구매 선행 후 인센티브와 판매에 부담을 줄 전망이다.",
+  "chains": [
+    {
+      "claim": "강한 3월 판매가 2025년 1분기 미국 신차 판매의 소폭 증가를 이끈다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "강한 3월 실적이 1분기 신차 판매 증가를 견인한다.",
+          "quote": "New Vehicle Sales Expected to Lift Slightly in Q1, Driven by a Strong March, According to Edmunds",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "강한 3월 판매 → 1분기 전체 판매 실적 개선 → 전년 동기 대비 신차 판매 소폭 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Expected to Lift Slightly",
+      "quote": "New Vehicle Sales Expected to Lift Slightly in Q1, Driven by a Strong March, According to Edmunds",
+      "quote_verified": true
+    },
+    {
+      "claim": "건강한 재고, 인센티브 회복과 누적 수요가 2025년 1분기 미국 신차 판매 실적을 뒷받침했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "여러 브랜드의 재고가 건강한 수준이었다.",
+          "quote": "Inventory levels were healthy for many brands, incentives continued to make a comeback, and there was clear evidence of pent-up demand after the sluggish sales years that followed 2020.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "인센티브가 회복세를 이어갔다.",
+          "quote": "Inventory levels were healthy for many brands, incentives continued to make a comeback, and there was clear evidence of pent-up demand after the sluggish sales years that followed 2020.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "2020년 이후 부진한 판매 기간에 쌓인 누적 수요가 확인됐다.",
+          "quote": "Inventory levels were healthy for many brands, incentives continued to make a comeback, and there was clear evidence of pent-up demand after the sluggish sales years that followed 2020.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "건강한 재고·인센티브 회복 → 구매 여건 개선, 누적 수요 → 구매 실행 → 1분기 판매 실적 개선",
+      "conditions_risks": [
+        {
+          "text": "지속되는 구매력 문제와 광범위한 경제 우려가 존재했다.",
+          "quote": "Despite ongoing affordability issues and broader economic concerns, the auto industry’s first-quarter performance ​​— especially in March — painted a cautiously optimistic picture,",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "largely driven by",
+      "quote": "the quarter’s results were largely driven by the strength of the industry’s underlying fundamentals.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4월 2일 시행 예정인 자동차 관세가 2025년 1분기 일부 차량 구매를 앞당겼을 가능성이 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "4월 2일 시행 예정인 자동차 관세가 일부 구매의 선행을 유발했을 가능성이 있다.",
+          "quote": "Although automotive tariffs — now set to take effect on April 2 — might have pulled ahead some vehicle purchases in Q1,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 시행 예고 → 향후 가격 인상 우려 → 관세 전 구매 선행 → 1분기 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "관세 시행일은 4월 2일로 예정됐다.",
+          "quote": "Although automotive tariffs — now set to take effect on April 2 — might have pulled ahead some vehicle purchases in Q1,",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "might have pulled ahead",
+      "quote": "Although automotive tariffs — now set to take effect on April 2 — might have pulled ahead some vehicle purchases in Q1,",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 관련 소식이 가격 인상 전에 거래하려는 구매자를 자극해 단기 차량 수요를 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "수입차에 대한 25% 관세가 새로 발표됐다.",
+          "quote": "Looking ahead, the newly announced 25% tariffs on imported vehicles add another layer of difficulty for shoppers already facing high prices and interest rates,",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "구매자들이 잠재적 가격 인상 전에 거래를 확정하려 한다.",
+          "quote": "Shoppers should expect increased competition on dealer lots as news of the tariffs will likely fuel short-term demand from buyers trying to lock in deals before potential price hikes.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 발표 → 잠재적 가격 인상 우려 → 구매 시점 선행 및 딜러 재고 경쟁 심화 → 단기 차량 수요 증가",
+      "conditions_risks": [
+        {
+          "text": "구매자들은 이미 높은 차량 가격과 금리에 직면해 있다.",
+          "quote": "Looking ahead, the newly announced 25% tariffs on imported vehicles add another layer of difficulty for shoppers already facing high prices and interest rates,",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will likely fuel",
+      "quote": "Shoppers should expect increased competition on dealer lots as news of the tariffs will likely fuel short-term demand from buyers trying to lock in deals before potential price hikes.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세가 시행되면 차량 할인을 받기 어려워질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "관세 시행 이후",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 시행 이후 할인 가용성이 낮아질 것으로 제시됐다.",
+          "quote": "Once tariffs take effect, discounts will be harder to come by and, if spending a bit more today gets you the car you really want, it could save you money in the long run.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 시행 → 시장 여건 변화 → 딜러 할인 축소 및 인센티브 가용성 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will be harder to come by",
+      "quote": "Once tariffs take effect, discounts will be harder to come by and, if spending a bit more today gets you the car you really want, it could save you money in the long run.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2025년 1분기",
+      "units": 3826425,
+      "unit_label": "대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "Industry\t3,826,425\t3,790,404\t4,202,424\t1.0%\t-8.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 미국 신차 판매",
+      "period": "2025년 1분기",
+      "units": 665966,
+      "unit_label": "대",
+      "yoy_pct": 11.8,
+      "is_forecast": true,
+      "quote": "GM\t665,966\t595,599\t755,334\t11.8%\t-11.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 신차 판매",
+      "period": "2025년 1분기",
+      "units": 557361,
+      "unit_label": "대",
+      "yoy_pct": -1.4,
+      "is_forecast": true,
+      "quote": "Toyota\t557,361\t565,516\t603,545\t-1.4%\t-7.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 신차 판매",
+      "period": "2025년 1분기",
+      "units": 496628,
+      "unit_label": "대",
+      "yoy_pct": -2.3,
+      "is_forecast": true,
+      "quote": "Ford\t496,628\t508,092\t530,681\t-2.3%\t-6.4%",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 신차 판매",
+      "period": "2025년 1분기",
+      "units": 410483,
+      "unit_label": "대",
+      "yoy_pct": 8.1,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t410,483\t379,714\t462,611\t8.1%\t-11.3%",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 신차 판매",
+      "period": "2025년 1분기",
+      "units": 328785,
+      "unit_label": "대",
+      "yoy_pct": -1.5,
+      "is_forecast": true,
+      "quote": "Honda\t328,785\t333,825\t367,362\t-1.5%\t-10.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 신차 판매",
+      "period": "2025년 1분기",
+      "units": 282968,
+      "unit_label": "대",
+      "yoy_pct": -15.3,
+      "is_forecast": true,
+      "quote": "Stellantis\t282,968\t334,241\t322,075\t-15.3%\t-12.1%",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산 미국 신차 판매",
+      "period": "2025년 1분기",
+      "units": 252119,
+      "unit_label": "대",
+      "yoy_pct": -0.2,
+      "is_forecast": true,
+      "quote": "Nissan\t252,119\t252,735\t222,484\t-0.2%\t13.3%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

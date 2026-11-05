@@ -1,0 +1,45 @@
+{
+  "report_idx": "624619",
+  "company": "Hyundai",
+  "date": "2023-10-27",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 3Q23Review: 실적 피크는 아직 오지 않은 듯",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=624619",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:26+00:00",
+  "input_chars": {
+    "raw": 14311,
+    "cleaned": 693,
+    "sent": 693
+  },
+  "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 2580,
+    "total_tokens": 2681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 35,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 536,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "판매량·생산·재고·인센티브·차종 믹스에 대한 전망이나 인과 논리는 논의되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

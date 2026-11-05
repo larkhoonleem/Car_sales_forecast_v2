@@ -1,0 +1,182 @@
+{
+  "report_idx": "t1-3048ef7c1618",
+  "company": "미국 시장",
+  "date": "2024-11-25",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility:  U.S. auto sales showing signs of progress",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility--us-auto-sales-showing-signs-of-progress-302315585.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:44:14+00:00",
+  "input_chars": {
+    "raw": 2252,
+    "cleaned": 2252,
+    "sent": 2252
+  },
+  "usage": {
+    "completion_tokens": 1678,
+    "prompt_tokens": 2602,
+    "total_tokens": 4280,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 566,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "up",
+  "summary": "11월 미국 경량차 판매는 전년 대비 증가하고, 재고 확대·연말 판촉·금리 하락이 소매 판매를 지원하며 EV 세액공제 철회 예상은 연말 BEV 비중을 끌어올릴 전망이다.",
+  "chains": [
+    {
+      "claim": "11월 소매 판매가 지속적으로 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 11월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 증가와 연말 재고정리 판촉 활동 시작이 소매 판매를 지원한다.",
+          "quote": "Retail sales are showing sustained progress in November, aided by a combination of rising inventory, the beginning of year-end clearance promotional activity,",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "금리 하락에 따른 부담 완화 가능성이 소매 판매를 지원한다.",
+          "quote": "and quite possibly relief from lower interest rates,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 증가·연말 판촉·금리 하락에 따른 부담 완화 → 소비자의 구매 여건 개선 → 소매 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are showing sustained progress",
+      "quote": "Retail sales are showing sustained progress in November, aided by a combination of rising inventory, the beginning of year-end clearance promotional activity, and quite possibly relief from lower interest rates,",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 지원으로 연말 휴일 시즌 자동차 판매가 개선될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 연말 휴일 시즌",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소매 광고 재고가 2024년 10월 말 306만 대로 전월 대비 0.2% 증가했다.",
+          "quote": "According to S&P Global Mobility Retail Advertised Inventory data, at the end of October 2024, available retail advertised inventory in the US was 3.06 million vehicles, a slight 0.2% increase over September.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매 가능 재고 증가 → 구매 가능한 차량 확대 → 연말 휴일 시즌 자동차 판매 지원",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could indeed",
+      "quote": "Support from inventories also provides some indications that auto sales could indeed provide auto sales with a happy holiday season.",
+      "quote_verified": true
+    },
+    {
+      "claim": "11월과 12월 BEV 판매 비중이 상승할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 11~12월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "2025년 연방 EV 인센티브 철회 예상이 연말 BEV 수요를 앞당긴다.",
+          "quote": "Despite lower inventory levels for many EVs, November and December could realize BEV share advances in anticipation of Federal EV incentives being withdrawn in 2025.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년 연방 EV 인센티브 철회 예상 → 인센티브 만료 전 구매 수요 선행 → 11~12월 BEV 판매 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "많은 EV의 재고 수준이 낮다.",
+          "quote": "Despite lower inventory levels for many EVs, November and December could realize BEV share advances in anticipation of Federal EV incentives being withdrawn in 2025.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could realize",
+      "quote": "Despite lower inventory levels for many EVs, November and December could realize BEV share advances in anticipation of Federal EV incentives being withdrawn in 2025.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 총판매",
+      "period": "2024년 11월",
+      "units": 1309400,
+      "unit_label": "대, 계절 비조정",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects November US light vehicle sales to reach 1.31 million units, growth of 6% from the year ago level.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 총판매 SAAR",
+      "period": "2024년 11월",
+      "units": 15.9,
+      "unit_label": "백만 대, 계절조정 연율",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This would translate to a seasonally adjusted rate (SAAR) of 15.9 million units, on trend with the 16.0 million unit mark realized in October.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 SAAR",
+      "period": "2024년 11월",
+      "units": 12.9,
+      "unit_label": "백만 대, 계절조정 연율",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.9\t13.0\t12.4",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2024년 11월",
+      "units": 3,
+      "unit_label": "백만 대, 계절조정 연율",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.0\t3.0\t3.1",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

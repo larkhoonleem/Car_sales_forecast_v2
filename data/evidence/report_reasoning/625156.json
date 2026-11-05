@@ -1,0 +1,312 @@
+{
+  "report_idx": "625156",
+  "company": "Hyundai",
+  "date": "2023-11-09",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 점유율 하락세 지속",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=625156",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:05+00:00",
+  "input_chars": {
+    "raw": 40760,
+    "cleaned": 3957,
+    "sent": 3957
+  },
+  "usage": {
+    "completion_tokens": 3978,
+    "prompt_tokens": 5084,
+    "total_tokens": 9062,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 876,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3040,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 글로벌 자동차 수요는 제한적으로 성장하지만 BEV 침투 확대와 ICE 대기수요 소진으로 ICE 판매가 감소하고, BEV 점유율이 낮은 현대차·기아의 판매 및 글로벌 점유율은 하락할 전망이다.",
+  "chains": [
+    {
+      "claim": "2024년 전세계 자동차 수요는 전년 대비 제한적으로 성장할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2023년 반도체 공급 부족기에 축적된 대기수요가 소진되고 Fleet 수요가 회복된 데 따른 기저효과",
+          "quote": "2024년전세계자동차수요는2023년의기저효과(반도체공급부족기축적된대기수요소진및Fleet 수요회복)와고금리환경속소비구매력약화영향으로low-single digit의제한적YoY 성장을실현할것으로전망",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "고금리 환경이 소비자의 구매력을 약화",
+          "quote": "2024년전세계자동차수요는2023년의기저효과(반도체공급부족기축적된대기수요소진및Fleet 수요회복)와고금리환경속소비구매력약화영향으로low-single digit의제한적YoY 성장을실현할것으로전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대기수요 소진 및 Fleet 수요 회복의 기저효과·고금리로 인한 구매력 약화 → 시장 수요 제약 → 전세계 자동차 수요의 low-single digit 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "2024년전세계자동차수요는2023년의기저효과(반도체공급부족기축적된대기수요소진및Fleet 수요회복)와고금리환경속소비구매력약화영향으로low-single digit의제한적YoY 성장을실현할것으로전망",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 침투율 상승으로 2024년 이후 전세계 ICE 절대 판매량이 구조적으로 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년이후",
+      "region": "글로벌",
+      "segment": "ICE",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "성숙한 전세계 자동차 시장에서는 BEV 침투율 확대가 ICE 판매 감소로 연결",
+          "quote": "전세계자동차시장은지난3년과같은대규모대외변수가발생하는경우를제외하면, 연간수요가일정한성숙시장 즉, BEV 시장의침투율확대는ICE 시장의판매감소로연결",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "BEV 선도업체의 판매 확대가 BEV 침투율 상승을 유발",
+          "quote": "이들의판매확대를통한BEV 시장의침투율상승은자연스럽게ICE 시장규모의본격적인축소로이어질것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연간 수요가 일정한 성숙시장 → BEV 선도업체 판매 확대 및 BEV 침투율 상승 → ICE 시장 규모와 절대 판매량 감소",
+      "conditions_risks": [
+        {
+          "text": "지난 3년과 같은 대규모 대외변수가 발생하지 않는다는 조건",
+          "quote": "전세계자동차시장은지난3년과같은대규모대외변수가발생하는경우를제외하면, 연간수요가일정한성숙시장",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시작될예정",
+      "quote": "이제그대기수요의소진이임박했으며, 2024년이후전세계ICE 절대판매량의구조적하락세가시작될예정",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 공급 부족기에 누적된 ICE 대기수요의 소진으로 2024년 ICE 시장 축소가 시작될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "ICE",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "2022년 상반기까지 약 2년간 반도체 공급 부족으로 누적된 대기수요가 대부분 ICE 수요",
+          "quote": "2022년상반기까지약2년간이어진반도체공급부족기에축적된대기수요는대부분ICE 이제그대기수요의소진이임박했으며, 2024년이후전세계ICE 절대판매량의구조적하락세가시작될예정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족기에 ICE 대기수요 축적 → 대기수요 소진 → ICE 절대 판매량의 구조적 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시작될예정",
+      "quote": "2022년상반기까지약2년간이어진반도체공급부족기에축적된대기수요는대부분ICE 이제그대기수요의소진이임박했으며, 2024년이후전세계ICE 절대판매량의구조적하락세가시작될예정",
+      "quote_verified": true
+    },
+    {
+      "claim": "가격경쟁력을 확보한 BEV 선도업체들의 전세계 시장점유율이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "BEV 선도업체들이 ICE 대비 비교우위의 가격경쟁력을 확보",
+          "quote": "정체된수요환경속ICE 대비비교우위의가격경쟁력을확보한BEV 선도업체들의전세계점유율확장지속예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "ICE 대비 우위인 BEV 가격경쟁력 → 정체된 시장에서 BEV 판매 확대 → BEV 선도업체의 전세계 점유율 상승",
+      "conditions_risks": [
+        {
+          "text": "전세계 자동차 수요가 정체된 환경",
+          "quote": "정체된수요환경속ICE 대비비교우위의가격경쟁력을확보한BEV 선도업체들의전세계점유율확장지속예상",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속예상",
+      "quote": "정체된수요환경속ICE 대비비교우위의가격경쟁력을확보한BEV 선도업체들의전세계점유율확장지속예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차의 글로벌 판매점유율은 추가 하락할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "2024년이후",
+      "region": "글로벌",
+      "segment": "현대차 전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "현대차의 성장하는 BEV 시장 점유율이 축소되는 ICE 시장 점유율보다 낮은 상태가 지속",
+          "quote": "2024년이후ICE 시장규모축소가시작될전망. 성장하는BEV 시장내점유율이줄어드는ICE 시장내점유율보다낮은상황이지속되고있으며, 이를변화시키지못한다면글로벌점유율은추가적인하락전개가불가피",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "ICE 시장 축소·BEV 시장 성장 → 현대차의 낮은 BEV 점유율이 높은 ICE 점유율을 대체하지 못함 → 글로벌 판매점유율 추가 하락",
+      "conditions_risks": [
+        {
+          "text": "현대차가 BEV 점유율이 ICE 점유율보다 낮은 상황을 변화시키지 못할 경우",
+          "quote": "성장하는BEV 시장내점유율이줄어드는ICE 시장내점유율보다낮은상황이지속되고있으며, 이를변화시키지못한다면글로벌점유율은추가적인하락전개가불가피",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불가피",
+      "quote": "2024년이후ICE 시장규모축소가시작될전망. 성장하는BEV 시장내점유율이줄어드는ICE 시장내점유율보다낮은상황이지속되고있으며, 이를변화시키지못한다면글로벌점유율은추가적인하락전개가불가피",
+      "quote_verified": true
+    },
+    {
+      "claim": "대기수요 소진과 재고 상승으로 기아의 대당 인센티브가 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q22~3Q23",
+      "region": "글로벌",
+      "segment": "기아 전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "산업 전반의 대기수요 소진과 재고 상승",
+          "quote": "대당인센티브지급액, 4Q22 $472, 1Q23 $667, 2Q23 $1,081, 3Q23 $1,416으로상승세. 산업전반의대기수요소진과재고상승이기아에게도마찬가지로적용중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산업 전반의 대기수요 소진 → 재고 상승 → 기아의 대당 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승세",
+      "quote": "대당인센티브지급액, 4Q22 $472, 1Q23 $667, 2Q23 $1,081, 3Q23 $1,416으로상승세. 산업전반의대기수요소진과재고상승이기아에게도마찬가지로적용중",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 기아의 판매량은 감소하고 가격경쟁은 심화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "기아 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "ICE 대기수요 소진과 ICE 시장 규모 축소",
+          "quote": "2024년대기수요소진과더불어본격적으로ICE 시장규모축소시작예정. 기아의BEV 시장점유율은ICE 시장점유율보다낮은수준이이어지고있으며, 이에따른판매량감소와가격경쟁강도심화를전망",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "기아의 BEV 시장점유율이 ICE 시장점유율보다 낮은 수준",
+          "quote": "기아의BEV 시장점유율은ICE 시장점유율보다낮은수준이이어지고있으며, 이에따른판매량감소와가격경쟁강도심화를전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "ICE 대기수요 소진·ICE 시장 축소 → 낮은 BEV 점유율이 ICE 판매 감소를 보완하지 못함 → 기아 판매량 감소 및 가격경쟁 심화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "2024년대기수요소진과더불어본격적으로ICE 시장규모축소시작예정. 기아의BEV 시장점유율은ICE 시장점유율보다낮은수준이이어지고있으며, 이에따른판매량감소와가격경쟁강도심화를전망",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 경쟁력이 낮은 완성차 업체들의 판매가 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "BEV 경쟁력이 낮은 OEM",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "BEV 시장 확대와 ICE 시장 축소의 수요 전환",
+          "quote": "BEV 시장의확대와ICE 시장의축소라는대전환속에서BEV 경쟁력이낮은OEM들의판매감소가예상되며, 이들 OEM에대한매출의존도가높거나제조품목자체가ICE 연동제품인부품업체들의동반매출부진이불가피",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 시장 확대·ICE 시장 축소 → BEV 경쟁력이 낮은 OEM의 전환 수요 확보 실패 → 해당 OEM 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상되며",
+      "quote": "BEV 시장의확대와ICE 시장의축소라는대전환속에서BEV 경쟁력이낮은OEM들의판매감소가예상되며, 이들 OEM에대한매출의존도가높거나제조품목자체가ICE 연동제품인부품업체들의동반매출부진이불가피",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "전세계 자동차 수요",
+      "period": "2024년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2024년전세계자동차수요는2023년의기저효과(반도체공급부족기축적된대기수요소진및Fleet 수요회복)와고금리환경속소비구매력약화영향으로low-single digit의제한적YoY 성장을실현할것으로전망",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

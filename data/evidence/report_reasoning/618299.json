@@ -1,0 +1,56 @@
+{
+  "report_idx": "618299",
+  "company": "Kia",
+  "date": "2023-01-30",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 4Q22Review: 2023년 영업이익 9조원 돌파 가능할까?",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=618299",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:39+00:00",
+  "input_chars": {
+    "raw": 12607,
+    "cleaned": 1053,
+    "sent": 1053
+  },
+  "usage": {
+    "completion_tokens": 675,
+    "prompt_tokens": 2781,
+    "total_tokens": 3456,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 489,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 737,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 1,
+    "verified": 1
+  },
+  "volume_stance": "up",
+  "summary": "2023년 도매판매를 320만대로 전년 대비 10.3% 증가할 것으로 제시했으나, 판매 증가의 구체적인 원인은 명시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023년",
+      "units": 320,
+      "unit_label": "만대",
+      "yoy_pct": 10.3,
+      "is_forecast": true,
+      "quote": "동사는 2023년 가이던스로 도매판매 320만대(+10.3%yoy), 매출액 97.6조원(+12.7%yoy), 영업이익 9.3 조원(+28.6%yoy, OPM 9.5%)을 제시.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

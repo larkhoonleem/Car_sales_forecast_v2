@@ -1,0 +1,470 @@
+{
+  "report_idx": "603300",
+  "company": "Kia",
+  "date": "2022-01-06",
+  "brokerage": "키움증권",
+  "title": "기아(000270)12월 판매 실적 컨퍼런스콜 주요 내용",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=603300",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:18:48+00:00",
+  "input_chars": {
+    "raw": 16285,
+    "cleaned": 1898,
+    "sent": 1898
+  },
+  "usage": {
+    "completion_tokens": 6113,
+    "prompt_tokens": 3237,
+    "total_tokens": 9350,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2239,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1193,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 35,
+    "verified": 35
+  },
+  "volume_stance": "up",
+  "summary": "12월 판매는 재고·물류·반도체 차질로 지역별 부진이 있었지만, 반도체 수급 정상화와 제품 인도 적체 해소·재고 재축적을 바탕으로 2022년 글로벌 판매와 생산 확대를 전망한다.",
+  "chains": [
+    {
+      "claim": "12월 글로벌 도매와 소매가 계획에 미달했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "12월",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "가용 재고 부족, 미국 폭설, 연말 휴가가 판매에 영향을 미쳤다.",
+          "quote": "- 12월 글로벌 판매: 도매 20.9만대 (계획 88%), 소매 21.8만대 (계획 85%). 가용 재고 부족, 미국 폭설, 연말 휴가 영향 등",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가용 재고 부족·미국 폭설·연말 휴가 → 판매 차질 → 글로벌 도매·소매 계획 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "- 12월 글로벌 판매: 도매 20.9만대 (계획 88%), 소매 21.8만대 (계획 85%). 가용 재고 부족, 미국 폭설, 연말 휴가 영향 등",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 소매 판매가 전년 대비 23% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "12월",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "전년 파업에 따른 낮은 기저가 작용했다.",
+          "quote": "- 국내: 소매 판매 4.8만대, YoY 23%. 산업 수요 15만대, YoY -6%. 전년 파업 기저효과 등.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년 파업에 따른 낮은 기저 → 전년 대비 국내 소매 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "- 국내: 소매 판매 4.8만대, YoY 23%. 산업 수요 15만대, YoY -6%. 전년 파업 기저효과 등.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 소매 판매가 전년 대비 9.8% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "12월",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "한파로 물류 차질이 발생했다.",
+          "quote": "- 미국: 소매 판매 4.9만대, YoY -9.8%. 산업 수요 122.1만대, YoY -24.6%. 한파 물류 차질 등.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "한파 → 물류 차질 → 미국 소매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "- 미국: 소매 판매 4.9만대, YoY -9.8%. 산업 수요 122.1만대, YoY -24.6%. 한파 물류 차질 등.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 소매 판매가 전년 대비 38% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "12월",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족으로 12일간 비가동했다.",
+          "quote": "- 인도: 소매 판매 1.2만대 YoY -38%. 산업 수요 YoY -11%. 반도체 부족에 따른 비가동 운영 (12일), 연식 변경 전 의도적 도매 판매 축소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 12일간 비가동 → 공급 감소 → 인도 소매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "- 인도: 소매 판매 1.2만대 YoY -38%. 산업 수요 YoY -11%. 반도체 부족에 따른 비가동 운영 (12일), 연식 변경 전 의도적 도매 판매 축소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 도매 판매를 의도적으로 축소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "12월",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "연식 변경을 앞두고 도매 판매를 줄였다.",
+          "quote": "- 인도: 소매 판매 1.2만대 YoY -38%. 산업 수요 YoY -11%. 반도체 부족에 따른 비가동 운영 (12일), 연식 변경 전 의도적 도매 판매 축소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연식 변경 예정 → 구형 연식 도매 조절 → 인도 도매 판매 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "의도적",
+      "quote": "- 인도: 소매 판매 1.2만대 YoY -38%. 산업 수요 YoY -11%. 반도체 부족에 따른 비가동 운영 (12일), 연식 변경 전 의도적 도매 판매 축소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 소매 판매 부진이 지속됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "12월",
+      "region": "중국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "인센티브 집행을 축소하며 브랜드 정상화를 진행했다.",
+          "quote": "- 중국: 소매 판매 1.3만대, YoY -25%. 산업 수요 215만대, YoY -4.5% 대비 부진 지속. 인센티브 집행 축소 등 브랜드 정상화 과정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인센티브 집행 축소·브랜드 정상화 과정 → 판매 지원 약화 → 중국 소매 판매 부진 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "- 중국: 소매 판매 1.3만대, YoY -25%. 산업 수요 215만대, YoY -4.5% 대비 부진 지속. 인센티브 집행 축소 등 브랜드 정상화 과정",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 수급난이 정점을 통과하며 생산량이 회복세를 보였다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "4Q21 생산량이 3Q21보다 증가해 반도체 수급난의 정점 통과를 시사했다.",
+          "quote": "- 전망: 1) 생산: 4Q21 생산 68만대, 3Q21 60만대 대비 반도체 수급난 정점통과 시사.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "생산량이 점진적으로 회복되고 있다.",
+          "quote": "재고 부족, 물류 차질 영향이 있었으나, 생산량이 점진적인 회복세를 보이며 반도체 수급난이 정점을 통과하고 있는 점은 긍정적이었습니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급난 정점 통과 → 부품 수급 제약 완화 → 글로벌 생산량 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시사",
+      "quote": "- 전망: 1) 생산: 4Q21 생산 68만대, 3Q21 60만대 대비 반도체 수급난 정점통과 시사.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 판매를 315만대로 확대할 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "2022년 글로벌 판매 목표는 315만대, 전년 대비 13.4% 증가다.",
+          "quote": "기아는 2022년 글로벌 판매 목표치를 315만대 YoY 13.4%로 제시했다. 반도체 수급 정상화에 따른 판매 개선이 기대된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "반도체 수급 정상화에 따른 판매 개선을 기대했다.",
+          "quote": "기아는 2022년 글로벌 판매 목표치를 315만대 YoY 13.4%로 제시했다. 반도체 수급 정상화에 따른 판매 개선이 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 정상화 → 차량 공급 회복 → 글로벌 판매 개선 및 315만대 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "기아는 2022년 글로벌 판매 목표치를 315만대 YoY 13.4%로 제시했다. 반도체 수급 정상화에 따른 판매 개선이 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제품 인도 적체 해소와 재고 재축적을 위해 생산 확대 기조가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "당분간",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제품 인도 적체 해소와 재고 재축적 필요성이 있다.",
+          "quote": "제품 인도 적체 해소 및 재고 재축적 필요성 등을 감안하면, 생산, 판매 확대 기조는 당분간 지속될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제품 인도 적체·재고 재축적 필요 → 추가 공급 필요 → 생산 확대 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것이다",
+      "quote": "제품 인도 적체 해소 및 재고 재축적 필요성 등을 감안하면, 생산, 판매 확대 기조는 당분간 지속될 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제품 인도 적체 해소와 재고 재축적을 위해 판매 확대 기조가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "당분간",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제품 인도 적체 해소와 재고 재축적 필요성이 있다.",
+          "quote": "제품 인도 적체 해소 및 재고 재축적 필요성 등을 감안하면, 생산, 판매 확대 기조는 당분간 지속될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제품 인도 적체 해소·재고 재축적 필요 → 생산 및 공급 확대 → 판매 확대 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것이다",
+      "quote": "제품 인도 적체 해소 및 재고 재축적 필요성 등을 감안하면, 생산, 판매 확대 기조는 당분간 지속될 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 산업 판매는 부품 수급난 심화로 하반기 감소폭이 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "21년 하반기",
+      "region": "미국",
+      "segment": "전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "부품 수급난 심화로 하반기 산업 판매 감소폭이 확대됐다.",
+          "quote": "특히 21년 글로벌 주요 지역산업 판매는 2019년 대비 미국 -12.3%, 서유럽 -23.3%, 중국 -0.1% 등으로 코로나 이전 수준으로의 회복이 지연되고 있으며, 부품 수급난 심화에 따라 하반기에 감소폭이 확대되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부품 수급난 심화 → 차량 공급 제약 → 미국 산업 판매 감소폭 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "특히 21년 글로벌 주요 지역산업 판매는 2019년 대비 미국 -12.3%, 서유럽 -23.3%, 중국 -0.1% 등으로 코로나 이전 수준으로의 회복이 지연되고 있으며, 부품 수급난 심화에 따라 하반기에 감소폭이 확대되었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "서유럽 산업 판매는 부품 수급난 심화로 하반기 감소폭이 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "21년 하반기",
+      "region": "서유럽",
+      "segment": "전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "부품 수급난 심화로 하반기 산업 판매 감소폭이 확대됐다.",
+          "quote": "특히 21년 글로벌 주요 지역산업 판매는 2019년 대비 미국 -12.3%, 서유럽 -23.3%, 중국 -0.1% 등으로 코로나 이전 수준으로의 회복이 지연되고 있으며, 부품 수급난 심화에 따라 하반기에 감소폭이 확대되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부품 수급난 심화 → 차량 공급 제약 → 서유럽 산업 판매 감소폭 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "특히 21년 글로벌 주요 지역산업 판매는 2019년 대비 미국 -12.3%, 서유럽 -23.3%, 중국 -0.1% 등으로 코로나 이전 수준으로의 회복이 지연되고 있으며, 부품 수급난 심화에 따라 하반기에 감소폭이 확대되었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 산업 판매는 부품 수급난 심화로 하반기 감소폭이 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "21년 하반기",
+      "region": "중국",
+      "segment": "전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "부품 수급난 심화로 하반기 산업 판매 감소폭이 확대됐다.",
+          "quote": "특히 21년 글로벌 주요 지역산업 판매는 2019년 대비 미국 -12.3%, 서유럽 -23.3%, 중국 -0.1% 등으로 코로나 이전 수준으로의 회복이 지연되고 있으며, 부품 수급난 심화에 따라 하반기에 감소폭이 확대되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부품 수급난 심화 → 차량 공급 제약 → 중국 산업 판매 감소폭 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "특히 21년 글로벌 주요 지역산업 판매는 2019년 대비 미국 -12.3%, 서유럽 -23.3%, 중국 -0.1% 등으로 코로나 이전 수준으로의 회복이 지연되고 있으며, 부품 수급난 심화에 따라 하반기에 감소폭이 확대되었다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 생산",
+      "period": "2022년 1월",
+      "units": 24.7,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "22년 1월 생산 24.7만대 전망, MoM 2.3만대. 가동률 개선 전망",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 생산",
+      "period": "4Q21",
+      "units": 68,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- 전망: 1) 생산: 4Q21 생산 68만대, 3Q21 60만대 대비 반도체 수급난 정점통과 시사.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 월평균 생산",
+      "period": "2022년",
+      "units": 25,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "22년 연간 월 평균 25만대, 최대 28만대 생산 전망.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 월 최대 생산",
+      "period": "2022년",
+      "units": 28,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "22년 연간 월 평균 25만대, 최대 28만대 생산 전망.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q21",
+      "units": 65,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아의 4분기 글로벌 도매 판매는 65만대, 연결 기준 (중국 제외) 61.3만대로, 전분기 대비 각각 -5.0%, -6.5% 하락한 수준이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 기준 도매(중국 제외)",
+      "period": "4Q21",
+      "units": 61.3,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아의 4분기 글로벌 도매 판매는 65만대, 연결 기준 (중국 제외) 61.3만대로, 전분기 대비 각각 -5.0%, -6.5% 하락한 수준이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 목표",
+      "period": "2022년",
+      "units": 315,
+      "unit_label": "만대",
+      "yoy_pct": 13.4,
+      "is_forecast": true,
+      "quote": "기아는 2022년 글로벌 판매 목표치를 315만대 YoY 13.4%로 제시했다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

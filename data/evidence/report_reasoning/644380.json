@@ -1,0 +1,189 @@
+{
+  "report_idx": "644380",
+  "company": "Hyundai",
+  "date": "2025-10-31",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) [3Q25 Review] 관세 15% 타결과 신차 사이클 도래",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644380",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:19+00:00",
+  "input_chars": {
+    "raw": 14084,
+    "cleaned": 1357,
+    "sent": 1357
+  },
+  "usage": {
+    "completion_tokens": 2335,
+    "prompt_tokens": 2958,
+    "total_tokens": 5293,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 914,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "up",
+  "summary": "2026년 팰리세이드 HEV·GV80 HEV·아이오닉3 신차 사이클로 친환경차 판매와 제품 믹스, 글로벌 점유율이 확대될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "미국 BEV 판매 촉진으로 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "3Q25",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 전기차 보조금 종료 직전 BEV 판매를 촉진했다.",
+          "quote": "미국 전기차 보조금 종료직전 BEV 판매 촉진 등에 따른 인센티브 증가",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 전기차 보조금 종료 임박 → BEV 판매 촉진 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "미국 전기차 보조금 종료직전 BEV 판매 촉진 등에 따른 인센티브 증가",
+      "quote_verified": true
+    },
+    {
+      "claim": "팰리세이드 HEV의 미국 판매가 본격화될 예정이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "’26년 상반기",
+      "region": "미국",
+      "segment": "팰리세이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 상반기 미국에서 팰리세이드 HEV 판매 본격화가 계획돼 있다.",
+          "quote": "’26년 상반기 미국 팰리세이드 HEV 판매본격화",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팰리세이드 HEV 신차 사이클 → 미국 판매 본격화 → 친환경차 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획되어 있어",
+      "quote": "’26년 상반기 미국 팰리세이드 HEV 판매본격화와 하반기 GV80 HEV, 아이오닉3 출시 등이 계획되어 있어 향후친환경차 중심 신차 판매 확대를 통한 점유율 확대 및 제품 믹스 개선기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GV80 HEV 출시로 친환경차 판매와 제품 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "’26년 하반기",
+      "region": "미명시",
+      "segment": "GV80 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 하반기 GV80 HEV 출시가 계획돼 있다.",
+          "quote": "하반기 GV80 HEV, 아이오닉3 출시 등이 계획되어 있어",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV80 HEV 출시 → 친환경차 신차 판매 확대 → HEV 중심 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대",
+      "quote": "’26년 상반기 미국 팰리세이드 HEV 판매본격화와 하반기 GV80 HEV, 아이오닉3 출시 등이 계획되어 있어 향후친환경차 중심 신차 판매 확대를 통한 점유율 확대 및 제품 믹스 개선기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉3 출시로 친환경차 판매와 제품 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "’26년 하반기",
+      "region": "미명시",
+      "segment": "아이오닉3 EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 하반기 아이오닉3 출시가 계획돼 있다.",
+          "quote": "하반기 GV80 HEV, 아이오닉3 출시 등이 계획되어 있어",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉3 출시 → 친환경차 신차 판매 확대 → EV 중심 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대",
+      "quote": "’26년 상반기 미국 팰리세이드 HEV 판매본격화와 하반기 GV80 HEV, 아이오닉3 출시 등이 계획되어 있어 향후친환경차 중심 신차 판매 확대를 통한 점유율 확대 및 제품 믹스 개선기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "친환경차 중심 신차 판매 확대로 글로벌 시장 점유율이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "’26년",
+      "region": "글로벌",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "팰리세이드 HEV 판매 본격화와 GV80 HEV·아이오닉3 출시가 예정돼 있다.",
+          "quote": "’26년 상반기 미국 팰리세이드 HEV 판매본격화와 하반기 GV80 HEV, 아이오닉3 출시 등이 계획되어 있어",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "관세 15% 타결에 따른 손익 개선으로 글로벌 점유율 경쟁 여력이 강화된다.",
+          "quote": "관세 15% 타결에 따른 손익 개선과 이를 통해 비축한 이익 체력을기반으로 향후 글로벌 시장 점유율 확보 경쟁에 있어 유리한 국면으로전환할 수 있을 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 15% 타결에 따른 손익 개선 및 신차 출시 → 친환경차 신차 판매 확대 → 글로벌 시장 점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "’26년 상반기 미국 팰리세이드 HEV 판매본격화와 하반기 GV80 HEV, 아이오닉3 출시 등이 계획되어 있어 향후친환경차 중심 신차 판매 확대를 통한 점유율 확대 및 제품 믹스 개선기대.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

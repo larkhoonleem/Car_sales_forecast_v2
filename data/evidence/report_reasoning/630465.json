@@ -1,0 +1,83 @@
+{
+  "report_idx": "630465",
+  "company": "Kia",
+  "date": "2024-04-29",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 따놓은 2분기 당상",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=630465",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:37+00:00",
+  "input_chars": {
+    "raw": 19955,
+    "cleaned": 1235,
+    "sent": 1235
+  },
+  "usage": {
+    "completion_tokens": 557,
+    "prompt_tokens": 2891,
+    "total_tokens": 3448,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 205,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 847,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "up",
+  "summary": "연휴·휴가 영향이 없는 성수기인 2Q24에 글로벌 판매가 80만대 이상으로 확대될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "2Q24 판매량이 80만대 이상으로 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2분기는 연휴·휴가 영향이 없는 성수기",
+          "quote": "2분기는 연휴/휴가 영향 없는 성수기로, 1Q23 이후 분기 80만대 이상의 판매고달성 가능할 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연휴·휴가 영향이 없는 성수기 → 판매 여건 개선 → 분기 판매량 80만대 이상 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "달성 가능할 것으로 예상",
+      "quote": "2분기는 연휴/휴가 영향 없는 성수기로, 1Q23 이후 분기 80만대 이상의 판매고달성 가능할 것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q24",
+      "units": 80,
+      "unit_label": "만대 이상",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2분기는 연휴/휴가 영향 없는 성수기로, 1Q23 이후 분기 80만대 이상의 판매고달성 가능할 것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,45 @@
+{
+  "report_idx": "646234",
+  "company": "Hyundai",
+  "date": "2026-01-30",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 4Q25 Review: 도움 닫기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646234",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:22+00:00",
+  "input_chars": {
+    "raw": 14242,
+    "cleaned": 775,
+    "sent": 775
+  },
+  "usage": {
+    "completion_tokens": 158,
+    "prompt_tokens": 2578,
+    "total_tokens": 2736,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 85,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 534,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "판매량·생산·차종 믹스 전망과 그 원인은 논의되지 않았으며, 미국 EV 재고 축소는 비용 발생 요인으로만 언급됐다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

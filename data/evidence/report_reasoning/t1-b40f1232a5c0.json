@@ -1,0 +1,373 @@
+{
+  "report_idx": "t1-b40f1232a5c0",
+  "company": "미국 시장",
+  "date": "2023-07-24",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility:  US auto sales progress again in July",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility--us-auto-sales-progress-again-in-july-301884176.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:22+00:00",
+  "input_chars": {
+    "raw": 3799,
+    "cleaned": 3799,
+    "sent": 3799
+  },
+  "usage": {
+    "completion_tokens": 4636,
+    "prompt_tokens": 2885,
+    "total_tokens": 7521,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1780,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 849,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 29,
+    "verified": 29
+  },
+  "volume_stance": "up",
+  "summary": "미국 신차 판매는 공급망 회복과 견조한 소매·플릿 수요로 증가하고 연간 전망도 상향됐지만, 하반기에는 구매력 압박과 파업·생산조정 위험이 남아 있다.",
+  "chains": [
+    {
+      "claim": "7월 미국 신차 판매가 증가세를 이어갈 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023-07",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "플릿 수요가 지속되고 소매 판매도 증가하고 있다.",
+          "quote": "New light vehicle sales will continue to progress in July, reflecting the current trend of sustained demand levels to the fleet sector while retail sales continue to climb",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지속적인 플릿 수요와 소매 판매 증가 → 전체 신차 판매 증가세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to progress",
+      "quote": "New light vehicle sales will continue to progress in July, reflecting the current trend of sustained demand levels to the fleet sector while retail sales continue to climb",
+      "quote_verified": true
+    },
+    {
+      "claim": "7월까지 미국 신차 판매가 12개월 연속 전년 대비 성장할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023-07",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2022년 대부분을 압박했던 공급망 제약의 충격에서 회복되고 있다.",
+          "quote": "Expected July results represent a full calendar year worth of consecutive monthly sales growth (as measured in year-over-year unadjusted monthly volume comparisons), reflecting the recovery from the depths of the supply chain constraints realized through much of 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2022년 공급망 제약에서 회복 → 판매 가능한 차량 공급 정상화 → 전년 대비 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Expected July results",
+      "quote": "Expected July results represent a full calendar year worth of consecutive monthly sales growth (as measured in year-over-year unadjusted monthly volume comparisons), reflecting the recovery from the depths of the supply chain constraints realized through much of 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 미국 신차 판매 전망이 1,510만 대에서 1,540만 대로 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "최근 6개월의 경제 및 자동차 판매 지표가 예상보다 좋았다.",
+          "quote": "Commensurate with the better-than-expected economic and auto sales data over the past six months, S&P Global Mobility has upgraded its calendar year 2023 US light vehicle sales forecast to 15.4 million units (up from 15.1 million in its previous forecast release).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "예상보다 양호한 경제·자동차 판매 지표 → 수요 전망 개선 → 연간 판매 전망 상향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has upgraded",
+      "quote": "Commensurate with the better-than-expected economic and auto sales data over the past six months, S&P Global Mobility has upgraded its calendar year 2023 US light vehicle sales forecast to 15.4 million units (up from 15.1 million in its previous forecast release).",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 차량 구매력 악화가 미국 신차 판매에 하방 압력을 줄 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 하반기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 상승, 신용 긴축, 여전히 높은 차량 가격이 소비자의 구매력을 압박할 수 있다.",
+          "quote": "The near-term outlook remains unclear as the new vehicle sales environment will be defined in the second half of the year by the dueling possibilities that auto consumers will be pressured by potential vehicle affordability issues (rising interest rates, credit tightening, still high vehicle prices)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 상승·신용 긴축·높은 차량 가격 → 차량 구매력 악화 → 신차 수요 및 판매 하방 압력",
+      "conditions_risks": [
+        {
+          "text": "단기 전망은 생산 증가에 따른 재고 회복 가능성과 구매력 악화 가능성이 맞서 불확실하다.",
+          "quote": "The near-term outlook remains unclear as the new vehicle sales environment will be defined in the second half of the year by the dueling possibilities",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will be defined by the dueling possibilities",
+      "quote": "The near-term outlook remains unclear as the new vehicle sales environment will be defined in the second half of the year by the dueling possibilities that auto consumers will be pressured by potential vehicle affordability issues (rising interest rates, credit tightening, still high vehicle prices)",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 생산 증가로 신차 재고가 예상보다 빠르게 회복될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 하반기",
+      "region": "미국",
+      "segment": "미국 신차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "생산 진전이 재고를 예상보다 빠르게 늘릴 가능성이 있다.",
+          "quote": "production advances could build back inventory more quickly than anticipated, setting up a scenario to alleviate some of the pricing pressures within the new vehicle market.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 증가 → 재고의 빠른 회복 → 신차 시장의 가격 압력 일부 완화",
+      "conditions_risks": [
+        {
+          "text": "생산 진전이 실제로 재고를 예상보다 빠르게 늘리는 경우다.",
+          "quote": "production advances could build back inventory more quickly than anticipated",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could build back inventory",
+      "quote": "production advances could build back inventory more quickly than anticipated, setting up a scenario to alleviate some of the pricing pressures within the new vehicle market.",
+      "quote_verified": true
+    },
+    {
+      "claim": "7월 4일 연휴 동안 판매 가능한 광고 재고가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023-07",
+      "region": "미국",
+      "segment": "미국 신차 재고",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "긴 연휴로 광고 재고가 6월 중순 184만3천 대에서 7월 3일 176만1천 대로 줄었다.",
+          "quote": "The long weekend took a chunk out of available advertised inventories – from 1.843 million in mid-June to 1.761 million on July 3",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "7월 4일 긴 연휴의 차량 판매 → 판매 가능 광고 재고 소진 → 재고 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "took a chunk out of",
+      "quote": "The long weekend took a chunk out of available advertised inventories – from 1.843 million in mid-June to 1.761 million on July 3",
+      "quote_verified": true
+    },
+    {
+      "claim": "노조 협상으로 북미 차량 공급이 차질을 빚을 위험이 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2023년 잔여 기간",
+      "region": "북미",
+      "segment": "북미 차량 생산·공급",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "노조 협상이 진행되면서 차량 공급 중단 가능성이 제기됐다.",
+          "quote": "Various industry-specific risk factors remain prevalent in the outlook for the remainder of the 2023, including the potential for North American vehicle supply disruptions as union negotiations take shape.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "노조 협상 진행 → 파업 또는 공급 차질 위험 → 북미 차량 생산·공급 감소 가능성",
+      "conditions_risks": [
+        {
+          "text": "공급 차질은 발생 가능성이 있는 위험 요인이다.",
+          "quote": "including the potential for North American vehicle supply disruptions as union negotiations take shape.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "the potential for",
+      "quote": "Various industry-specific risk factors remain prevalent in the outlook for the remainder of the 2023, including the potential for North American vehicle supply disruptions as union negotiations take shape.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일부 미국 제조사의 북미 생산량이 2023년 후반 둔화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2023년 후반",
+      "region": "북미",
+      "segment": "일부 미국 자동차 제조사",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "일부 미국 제조사의 재고가 수요 대비 높다.",
+          "quote": "With some US manufacturers maintaining higher levels of inventory in relation to demand, North American production levels are expected to slow later this year",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "감산은 높은 노조 파업 가능성에 대한 위험 완화 수단으로 활용된다.",
+          "quote": "with the reduced volume effectively acting as risk mitigation for the high probability of a union strike",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 대비 높은 재고와 높은 파업 가능성 → 위험 완화를 위한 감산 → 북미 생산량 둔화",
+      "conditions_risks": [
+        {
+          "text": "노조 파업 가능성이 높은 것으로 평가된다.",
+          "quote": "the high probability of a union strike",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to slow",
+      "quote": "With some US manufacturers maintaining higher levels of inventory in relation to demand, North American production levels are expected to slow later this year, with the reduced volume effectively acting as risk mitigation for the high probability of a union strike",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 BEV 판매 비중은 월별 변동성을 보일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2023년 하반기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "BEV 가격 변화가 계속 역동적이다.",
+          "quote": "some month-to-month volatility is expected as BEV pricing changes remain dynamic especially as aggressive BEV production expectations and new product introductions gain momentum in the second half of the year.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "공격적인 BEV 생산 기대와 신제품 출시가 하반기에 탄력을 받을 전망이다.",
+          "quote": "especially as aggressive BEV production expectations and new product introductions gain momentum in the second half of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "역동적인 BEV 가격 변화·생산 확대 기대·신제품 출시 → 월별 BEV 판매 변동 → BEV 판매 비중 변동성",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "some month-to-month volatility is expected",
+      "quote": "Continued development of BEV sales remains a constant assumption for 2023 although some month-to-month volatility is expected as BEV pricing changes remain dynamic especially as aggressive BEV production expectations and new product introductions gain momentum in the second half of the year.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023-07",
+      "units": 1.33,
+      "unit_label": "백만 대",
+      "yoy_pct": 18,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects new US light vehicle sales volume in July 2023 to reach 1.33 million units, up 18% year over year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매 SAAR",
+      "period": "2023-07",
+      "units": 16.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This volume would translate to an estimated sales pace of 16.1 million units (seasonally adjusted annual rate: SAAR).",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023",
+      "units": 15.4,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Commensurate with the better-than-expected economic and auto sales data over the past six months, S&P Global Mobility has upgraded its calendar year 2023 US light vehicle sales forecast to 15.4 million units (up from 15.1 million in its previous forecast release).",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매 SAAR",
+      "period": "2023-07",
+      "units": 12.9,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.9\t12.6\t10.6",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 SAAR",
+      "period": "2023-07",
+      "units": 3.2,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.2\t3.1\t2.7",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

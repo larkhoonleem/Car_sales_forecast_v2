@@ -1,0 +1,207 @@
+{
+  "report_idx": "611703",
+  "company": "Hyundai",
+  "date": "2022-07-22",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 하반기에도 이어질 우호적 환경",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611703",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:12+00:00",
+  "input_chars": {
+    "raw": 16694,
+    "cleaned": 1418,
+    "sent": 1418
+  },
+  "usage": {
+    "completion_tokens": 3918,
+    "prompt_tokens": 2930,
+    "total_tokens": 6848,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1858,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 886,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "up",
+  "summary": "2Q22에는 러시아 전쟁 충격을 북미·아중동·아태·인도 판매 증가가 상쇄했고, 하반기에는 낮은 기저와 공급을 웃도는 수요를 바탕으로 중국 제외 판매 증가가 이어질 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q22 러시아권역 판매가 전년 동기 대비 63% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q22",
+      "region": "러시아",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아-우크라이나 전쟁이 러시아권역 판매 급감의 원인이었다.",
+          "quote": "러시아-우크라이나 전쟁에 따라 러시\n\n아권역 판매대수가 yoy -63% 감소",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아-우크라이나 전쟁 → 러시아권역 판매 차질 → 판매대수 63% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전쟁에 따라",
+      "quote": "러시아-우크라이나 전쟁에 따라 러시\n\n아권역 판매대수가 yoy -63% 감소",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q22 중국 제외 판매는 러시아 급감에도 전년 동기 대비 0.4% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q22",
+      "region": "글로벌 중국 제외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "북미 판매가 6% 증가하고 아중동·아태·인도 판매가 두 자릿수 이상 증가했다.",
+          "quote": "미국을 비롯한 북미권역 판매가 yoy\n\n+6% 증가했으며 아중동, 아태, 인도권역 판매가 yoy 두 자릿수 이상 증가.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "러시아권역 판매가 63% 감소했지만 다른 해외 권역의 증가가 이를 상쇄했다.",
+          "quote": "러시\n\n아권역 판매대수가 yoy -63% 감소했음에도 불구하고 미국을 비롯한 북미권역 판매가 yoy\n\n+6% 증가했으며 아중동, 아태, 인도권역 판매가 yoy 두 자릿수 이상 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미·아중동·아태·인도 판매 증가 → 러시아 판매 급감 상쇄 → 중국 제외 판매 0.4% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소했음에도 불구하고",
+      "quote": "중\n\n국을 제외한 판매대수는 93.7만대로 yoy +0.4% 증가. 러시아-우크라이나 전쟁에 따라 러시\n\n아권역 판매대수가 yoy -63% 감소했음에도 불구하고 미국을 비롯한 북미권역 판매가 yoy\n\n+6% 증가",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q22 판매 지역 믹스가 고가 지역 중심으로 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q22",
+      "region": "글로벌 중국 제외",
+      "segment": "지역 믹스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "대당 판매단가가 낮은 러시아 판매는 감소하고 대당 판매단가가 높은 북미 등 타 지역 판매는 확대됐다.",
+          "quote": "이는 상대적으로 대당 판\n\n매단가가 낮은 러시아권역의 판매가 감소하고 북미 등 대당 판매단가가 높은 타 지역 판매가\n\n확대됐기 때문으로 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "저가 지역인 러시아 판매 감소·고가 지역인 북미 등 판매 확대 → 고가 지역 판매 비중 상승 → 지역 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정",
+      "quote": "이는 상대적으로 대당 판\n\n매단가가 낮은 러시아권역의 판매가 감소하고 북미 등 대당 판매단가가 높은 타 지역 판매가\n\n확대됐기 때문으로 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 중국 제외 판매대수는 전년 동기 대비 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2H22",
+      "region": "글로벌 중국 제외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "러시아 판매 회복이 어려워도 전년의 낮은 기저가 판매 증가를 가능하게 한다.",
+          "quote": "하반기 판매대수(중국 제외)는 러시아권역 판매 회복이 어려운 환경 하에서도 낮은 기저에\n\n따라 yoy 증가가 가능할 것으로 추정.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "생산이 완전히 정상화되지 않아 수요가 공급을 웃돌고 있다.",
+          "quote": "하지만 여전히 생산이 완벽히\n\n정상화되지 않은 만큼 수요가 공급을 넘어서고 있는 상황으로 판매물량 축소에 대한 우려는\n\n과도한 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 비교 기저·공급을 초과하는 수요 → 러시아 판매 부진과 수요 우려 상쇄 → 중국 제외 판매의 전년 대비 증가",
+      "conditions_risks": [
+        {
+          "text": "러시아권역 판매 회복이 어렵다.",
+          "quote": "러시아권역 판매 회복이 어려운 환경",
+          "quote_verified": true
+        },
+        {
+          "text": "주요국의 물가 상승과 금리 인상으로 자동차 수요 둔화 우려가 존재한다.",
+          "quote": "미국을 비롯한 주요 국가에서 빠른 물가상승 및 금리\n\n인상 기조가 나타나며 자동차 수요에 대한 우려가 존재.",
+          "quote_verified": true
+        },
+        {
+          "text": "생산이 아직 완전히 정상화되지 않았다.",
+          "quote": "여전히 생산이 완벽히\n\n정상화되지 않은 만큼 수요가 공급을 넘어서고 있는 상황",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "증가가 가능할 것으로 추정",
+      "quote": "하반기 판매대수(중국 제외)는 러시아권역 판매 회복이 어려운 환경 하에서도 낮은 기저에\n\n따라 yoy 증가가 가능할 것으로 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기에는 고가 지역과 SUV 판매 비중이 함께 확대되며 판매 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2H22",
+      "region": "글로벌",
+      "segment": "SUV·지역 믹스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "대당 판매단가가 높은 지역의 판매 비중과 SUV 판매 비중이 동시에 확대된다.",
+          "quote": "Mix 역시 국가별로는 대당 판매단가가 높은 지역의 판매 비중 확대와\n\nSUV 판매 비중 확대가 동시에 나타나며 전년동기대비 영업이익에 긍정적인 영향을 미칠\n\n것으로 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고가 지역 판매 비중 확대·SUV 판매 비중 확대 → 판매 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "것으로 추정",
+      "quote": "Mix 역시 국가별로는 대당 판매단가가 높은 지역의 판매 비중 확대와\n\nSUV 판매 비중 확대가 동시에 나타나며 전년동기대비 영업이익에 긍정적인 영향을 미칠\n\n것으로 추정.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

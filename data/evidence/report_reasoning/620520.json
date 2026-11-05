@@ -1,0 +1,193 @@
+{
+  "report_idx": "620520",
+  "company": "Hyundai",
+  "date": "2023-04-10",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 1Q23 Preview: 긍정적인 P, Q, C 의 지속",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=620520",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:34+00:00",
+  "input_chars": {
+    "raw": 15264,
+    "cleaned": 2111,
+    "sent": 2111
+  },
+  "usage": {
+    "completion_tokens": 3449,
+    "prompt_tokens": 3398,
+    "total_tokens": 6847,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1798,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1354,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "up",
+  "summary": "2023년 판매량은 생산 정상화로 1분기 도매가 증가한 가운데 전년 대비 늘어날 전망이다.",
+  "chains": [
+    {
+      "claim": "1분기 도매 판매량이 전년 동기 대비 13.2% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산 정상화 흐름이 이어지며 도매 판매량이 101.9만 대로 증가",
+          "quote": "① Quantity(판매량 증가): 1 분기 도매 판매량은 101.9 만 대(YoY +13.2%)로 생산 정상화의흐름을 이어갔다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 정상화 → 출고 확대 → 도매 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "① Quantity(판매량 증가): 1 분기 도매 판매량은 101.9 만 대(YoY +13.2%)로 생산 정상화의흐름을 이어갔다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 포함 판매량",
+      "period": "1Q23E",
+      "units": 1033437,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  921,795  968,428  1,019,278  1,052,549  1,033,437  992,903  1,039,249  1,154,131  3,962,050  4,219,720  4,388,883",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2Q23E",
+      "units": 992903,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  921,795  968,428  1,019,278  1,052,549  1,033,437  992,903  1,039,249  1,154,131  3,962,050  4,219,720  4,388,883",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "3Q23E",
+      "units": 1039249,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  921,795  968,428  1,019,278  1,052,549  1,033,437  992,903  1,039,249  1,154,131  3,962,050  4,219,720  4,388,883",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "4Q23E",
+      "units": 1154131,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  921,795  968,428  1,019,278  1,052,549  1,033,437  992,903  1,039,249  1,154,131  3,962,050  4,219,720  4,388,883",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2023E",
+      "units": 4219720,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  921,795  968,428  1,019,278  1,052,549  1,033,437  992,903  1,039,249  1,154,131  3,962,050  4,219,720  4,388,883",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2024E",
+      "units": 4388883,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  921,795  968,428  1,019,278  1,052,549  1,033,437  992,903  1,039,249  1,154,131  3,962,050  4,219,720  4,388,883",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "1Q23E",
+      "units": 973409,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  864,181  931,884  936,175  979,387  973,409  934,017  975,256  1,079,239  3,711,627  3,961,922  4,138,460",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2Q23E",
+      "units": 934017,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  864,181  931,884  936,175  979,387  973,409  934,017  975,256  1,079,239  3,711,627  3,961,922  4,138,460",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q23E",
+      "units": 975256,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  864,181  931,884  936,175  979,387  973,409  934,017  975,256  1,079,239  3,711,627  3,961,922  4,138,460",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q23E",
+      "units": 1079239,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  864,181  931,884  936,175  979,387  973,409  934,017  975,256  1,079,239  3,711,627  3,961,922  4,138,460",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2023E",
+      "units": 3961922,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  864,181  931,884  936,175  979,387  973,409  934,017  975,256  1,079,239  3,711,627  3,961,922  4,138,460",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2024E",
+      "units": 4138460,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  864,181  931,884  936,175  979,387  973,409  934,017  975,256  1,079,239  3,711,627  3,961,922  4,138,460",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

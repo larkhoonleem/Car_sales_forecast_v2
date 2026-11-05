@@ -1,0 +1,221 @@
+{
+  "report_idx": "599914",
+  "company": "Kia",
+  "date": "2021-10-28",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270)[ 3 Q2 1 Review] 성장에 대한 자신감",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599914",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:54+00:00",
+  "input_chars": {
+    "raw": 5383,
+    "cleaned": 1994,
+    "sent": 1994
+  },
+  "usage": {
+    "completion_tokens": 2467,
+    "prompt_tokens": 3244,
+    "total_tokens": 5711,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 946,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1200,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "up",
+  "summary": "4분기에는 반도체 공급 차질 완화와 조업 확대에 따른 생산 증가를, 내년에는 백오더 해소·인도 공장 증산·RV 및 EV6 판매 확대에 따른 양적 성장과 믹스 개선을 전망한다.",
+  "chains": [
+    {
+      "claim": "4분기 생산량이 전기 대비 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 차질 완화",
+          "quote": "①반도체 공급 차질 완화, ②조업일수 증가, ③국내 공장 특근 계획(11~12월) 등에 따라 전기 대비 생산량 증가도 더해지며",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "조업일수 증가와 11~12월 국내 공장 특근 계획",
+          "quote": "①반도체 공급 차질 완화, ②조업일수 증가, ③국내 공장 특근 계획(11~12월) 등에 따라 전기 대비 생산량 증가도 더해지며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 차질 완화·조업일수 증가·국내 공장 특근 → 가동 및 생산 여력 확대 → 전기 대비 생산량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능해 보이기 때문",
+      "quote": "①반도체 공급 차질 완화, ②조업일수 증가, ③국내 공장 특근 계획(11~12월) 등에 따라 전기 대비 생산량 증가도 더해지며 외형과 수익성 개선이 가능해 보이기 때문",
+      "quote_verified": true
+    },
+    {
+      "claim": "내년에는 공급 정상화와 백오더 해소를 통해 판매의 양적 성장이 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "내년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 차질 완화",
+          "quote": "내년에도 ①반도체 공급 차질 완화에 따른 양적 성장→초과 수요 상황, 백오더 해소, 인도 공장 생산 물량 증가,",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "초과 수요와 백오더 해소",
+          "quote": "내년에도 ①반도체 공급 차질 완화에 따른 양적 성장→초과 수요 상황, 백오더 해소, 인도 공장 생산 물량 증가,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 차질 완화 → 초과 수요 대응 및 백오더 해소 → 판매의 양적 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "양적 성장",
+      "quote": "내년에도 ①반도체 공급 차질 완화에 따른 양적 성장→초과 수요 상황, 백오더 해소, 인도 공장 생산 물량 증가,",
+      "quote_verified": true
+    },
+    {
+      "claim": "내년 인도 공장 생산 물량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "내년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 차질 완화",
+          "quote": "내년에도 ①반도체 공급 차질 완화에 따른 양적 성장→초과 수요 상황, 백오더 해소, 인도 공장 생산 물량 증가,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 차질 완화 → 생산 제약 완화 → 인도 공장 생산 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "증가",
+      "quote": "내년에도 ①반도체 공급 차질 완화에 따른 양적 성장→초과 수요 상황, 백오더 해소, 인도 공장 생산 물량 증가,",
+      "quote_verified": true
+    },
+    {
+      "claim": "스포티지 등 RV 판매 비중 확대에 따라 제품 믹스 개선이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "내년",
+      "region": "글로벌",
+      "segment": "RV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "스포티지 등 RV 판매 비중 확대",
+          "quote": "품 Mix 개선에 따른 ASP 상승 여지→스포티지 등 RV 판매 비중 확대 등으로 실적 개선 흐름 지속 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "스포티지 등 RV 판매 확대 → RV 판매 비중 상승 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 전망",
+      "quote": "품 Mix 개선에 따른 ASP 상승 여지→스포티지 등 RV 판매 비중 확대 등으로 실적 개선 흐름 지속 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "대기 수요로 신차 판매 효과가 연장될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신차 대기 수요",
+          "quote": "Mix 개선과 인센티브 감소 등 ASP 상승)를 통한 실적 개선 지속→대기 수요로 신차 효과 연장,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대기 수요 누적 → 신차 주문·인도 수요 지속 → 신차 판매 효과 연장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "신차 효과 연장",
+      "quote": "Mix 개선과 인센티브 감소 등 ASP 상승)를 통한 실적 개선 지속→대기 수요로 신차 효과 연장,",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6 판매 본격화로 글로벌 BEV 시장점유율이 상승할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV6·BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6 판매 본격화",
+          "quote": "EV6 판매 본격화로 글로벌 BEV M/S 상승이 나타난다면 주가 상승 모멘텀으로 작용 기대",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 판매 본격화 → 글로벌 BEV 판매 기반 확대 → 글로벌 BEV 시장점유율 상승",
+      "conditions_risks": [
+        {
+          "text": "글로벌 BEV 시장점유율 상승 여부가 조건부로 제시됐다.",
+          "quote": "EV6 판매 본격화로 글로벌 BEV M/S 상승이 나타난다면 주가 상승 모멘텀으로 작용 기대",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상승이 나타난다면",
+      "quote": "EV6 판매 본격화로 글로벌 BEV M/S 상승이 나타난다면 주가 상승 모멘텀으로 작용 기대",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

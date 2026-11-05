@@ -1,0 +1,66 @@
+{
+  "report_idx": "622559",
+  "company": "Hyundai",
+  "date": "2023-07-11",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 매력을 알아볼 시기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=622559",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:46+00:00",
+  "input_chars": {
+    "raw": 13898,
+    "cleaned": 1427,
+    "sent": 1427
+  },
+  "usage": {
+    "completion_tokens": 779,
+    "prompt_tokens": 2950,
+    "total_tokens": 3729,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 504,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 906,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 2,
+    "verified": 2
+  },
+  "volume_stance": "up",
+  "summary": "2024년 판매대수 증가를 예상하지만 판매 증가의 구체적인 원인은 명시하지 않았으며, 2Q23 판매는 당사 추정에 소폭 미달했다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q23",
+      "units": 106,
+      "unit_label": "만대",
+      "yoy_pct": 9,
+      "is_forecast": false,
+      "quote": "2Q23 판매대수는 약 106만대(중국 제외 100만대)를 기록하며 당사 추정인 111만대(중국 제외 106만대)에는 소폭 미치지 못했으나 yoy +9%(중국 제외 +6%) 증가.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매",
+      "period": "2Q23",
+      "units": 100,
+      "unit_label": "만대",
+      "yoy_pct": 6,
+      "is_forecast": false,
+      "quote": "2Q23 판매대수는 약 106만대(중국 제외 100만대)를 기록하며 당사 추정인 111만대(중국 제외 106만대)에는 소폭 미치지 못했으나 yoy +9%(중국 제외 +6%) 증가.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

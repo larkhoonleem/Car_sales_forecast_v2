@@ -1,0 +1,503 @@
+{
+  "report_idx": "t1-d2ad5ba26262",
+  "company": "미국 시장",
+  "date": "2021-04-28",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive U.S. Automotive Forecast for April 2021",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-4-28-jd-power-and-lmc-automotive-us-automotive-forecast-for-april-2021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:28+00:00",
+  "input_chars": {
+    "raw": 11307,
+    "cleaned": 11307,
+    "sent": 11307
+  },
+  "usage": {
+    "completion_tokens": 6324,
+    "prompt_tokens": 4643,
+    "total_tokens": 10967,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2049,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2607,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 42,
+    "verified": 42
+  },
+  "volume_stance": "mixed",
+  "summary": "미국의 2021년 4월 판매는 높은 중고차 가치와 빠른 재고 회전으로 기록적 수준이 예상되지만, 반도체 부족과 재고 고갈이 2분기 생산 및 향후 판매를 제약할 위험이 커지고 있다.",
+  "chains": [
+    {
+      "claim": "높은 중고차 가격이 2021년 4월의 강한 신차 판매 속도를 뒷받침한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년 4월",
+      "region": "미국",
+      "segment": "미국 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "매우 높은 중고차 가격이 보상판매 가치를 높여 신차 구매 여력을 지원한다.",
+          "quote": "“The strong sales pace, despite smaller discounts and more expensive vehicle purchases, is due in part to extremely strong used-vehicle prices.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "평균 보상판매 가치는 전년 대비 128% 증가한 5,502달러여서 금리 상승에도 월 납입금 증가는 2달러에 그친다.",
+          "quote": "Even with interest rates being slightly higher, the average monthly finance payment is $593, up only $2, aided by average trade-in values rising to $5,502, an increase of $3,087 (up 128%) from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 중고차 가격 → 보상판매 가치 상승 → 신차 금융 부담 완화 → 강한 신차 판매 속도",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is due in part",
+      "quote": "“The strong sales pace, despite smaller discounts and more expensive vehicle purchases, is due in part to extremely strong used-vehicle prices.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 재고에도 빠른 재고 회전으로 현재 미국 전체 판매 속도는 유지되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2021년 4월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소매업체가 재고를 빠르게 판매해 판매 속도를 유지하고 있다.",
+          "quote": "“Retailers continue to prove to be very adaptable to the current environment by turning inventory quickly to maintain sales pace as the average number of days a new vehicle sits on a dealer lot before being sold is on pace to fall to 50 days, down 34 days from a year ago.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "현재까지 낮은 재고는 전체 판매 실적에 유의미한 영향을 주지 않았다.",
+          "quote": "“While falling numbers of vehicles in inventory at retailers is the primary risk to sales results in the coming months, to date, low inventories have not had a material effect on aggregate sales results.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고 → 소매업체의 빠른 재고 회전 → 전체 판매 속도 유지",
+      "conditions_risks": [
+        {
+          "text": "재고 감소는 향후 수개월 판매의 주요 위험이다.",
+          "quote": "“While falling numbers of vehicles in inventory at retailers is the primary risk to sales results in the coming months, to date, low inventories have not had a material effect on aggregate sales results.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have not had a material effect",
+      "quote": "“Retailers continue to prove to be very adaptable to the current environment by turning inventory quickly to maintain sales pace as the average number of days a new vehicle sits on a dealer lot before being sold is on pace to fall to 50 days, down 34 days from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 부족으로 제조사와 소매업체의 인센티브 지출이 감소한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "지속적인 차량 부족이 인센티브 지출 감소에 기여한다.",
+          "quote": "The continued shortage of vehicles contributes to lower incentive spending and higher transaction prices which serve to strengthen our benchmark residual value forecast.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "낮은 재고가 제조사와 소매업체의 할인 축소를 가능하게 했다.",
+          "quote": "Instead, they have enabled manufacturers and retailers to reduce discounts and consumers are demonstrating a willingness not only to buy vehicles closer to MSRP, but also to buy more expensive vehicles.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 재고 부족 → 판매자 협상력 강화 → 할인 및 인센티브 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributes to",
+      "quote": "The continued shortage of vehicles contributes to lower incentive spending and higher transaction prices which serve to strengthen our benchmark residual value forecast.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV·트럭의 소매판매 비중은 2021년 4월 76%로 전년과 같은 수준을 유지한다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "2021년 4월",
+      "region": "미국",
+      "segment": "SUV·트럭",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "승용차보다 SUV·트럭의 재고가 더 제한적인 점이 76% 판매 비중에 일부 영향을 준다.",
+          "quote": "“SUVs and trucks are on pace to account for a combined 76% of retail sales, flat with April 2020 and equal to the highest April on record. This is partially due to SUVs and trucks having a more limited inventory than cars.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV·트럭의 상대적으로 제한된 재고 → 해당 차종의 판매 구성에 영향 → 소매판매 비중 76% 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "This is partially due to",
+      "quote": "“SUVs and trucks are on pace to account for a combined 76% of retail sales, flat with April 2020 and equal to the highest April on record. This is partially due to SUVs and trucks having a more limited inventory than cars.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족과 생산보다 빠른 판매로 향후 수개월 현재 판매 속도의 지속 가능성이 약화된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "판매 속도가 생산 속도를 웃도는 가운데 반도체 부족으로 생산 차질이 심화되고 있다.",
+          "quote": "However, with the sales pace exceeding the rate at which vehicles are being produced, compounded by significant production disruption due to microchip shortages, there is a growing risk to the industry’s ability to sustain the current sales pace in the coming months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 생산 차질 → 판매가 생산을 초과하며 재고 감소 → 현재 판매 속도 지속 위험 확대",
+      "conditions_risks": [
+        {
+          "text": "실제 판매 둔화 여부는 재고가 판매를 방해할 수준까지 하락하는지에 달려 있다.",
+          "quote": "“Whether inventory levels will finally fall in May to the point where aggregate industry sales are disrupted is unclear, but a couple of things are relatively certain.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "there is a growing risk",
+      "quote": "However, with the sales pace exceeding the rate at which vehicles are being produced, compounded by significant production disruption due to microchip shortages, there is a growing risk to the industry’s ability to sustain the current sales pace in the coming months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 관련 공장 가동 중단이 2021년 2분기 제조사의 차량 생산을 제한한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2021년 2분기",
+      "region": "미국",
+      "segment": "자동차 제조사",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 관련 공장 가동 중단이 분기 중 생산 가능한 차량 수를 제한한다.",
+          "quote": "Hence, manufacturers Q2 revenues will be directly affected by microchip-related plant shutdowns which are limiting the number of vehicles they can build in the quarter.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 공장 가동 중단 → 2분기 차량 생산량 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are limiting",
+      "quote": "Hence, manufacturers Q2 revenues will be directly affected by microchip-related plant shutdowns which are limiting the number of vehicles they can build in the quarter.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 5월에는 재고 부족으로 일부 차종과 지역의 판매가 차질을 빚는다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 5월",
+      "region": "미국",
+      "segment": "일부 차종·지역",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "5월 재고가 4월 초보다 크게 낮아져 재고 관련 판매 차질 위험이 커진다.",
+          "quote": "“Looking forward to May, with inventory levels materially lower than they were at the start of April, the risk of inventory related sales disruption is increasing, but April did demonstrate that lower than normal inventories were still sufficient to deliver record sales volumes.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "일부 지역의 특정 차종 판매 차질은 비교적 확실한 것으로 제시됐다.",
+          "quote": "First, sales of certain models in select geographies will be disrupted.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 수준 급락 → 특정 차종의 지역별 공급 부족 → 해당 차종 판매 차질",
+      "conditions_risks": [
+        {
+          "text": "전체 산업 판매까지 차질을 빚을지는 불확실하다.",
+          "quote": "“Whether inventory levels will finally fall in May to the point where aggregate industry sales are disrupted is unclear, but a couple of things are relatively certain.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will be disrupted",
+      "quote": "First, sales of certain models in select geographies will be disrupted.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고가 임계 수준으로 낮아지면서 소비자들이 선호 차종 대신 이용 가능한 차량을 구매해 모델 믹스가 달라진다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2021년 2분기",
+      "region": "미국·캐나다",
+      "segment": "차종 선택 믹스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 부족으로 소비자들이 첫 선택 차량이 없어도 다른 차량을 구매하고 있다.",
+          "quote": "But inventory is reaching a critical low and consumers are scrambling to buy vehicles, even if their first choice is not available.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "미국과 캐나다에서 수요가 공급을 계속 초과해 2분기 중 영향이 예상된다.",
+          "quote": "Some effect through the second quarter is expected as demand continues to outpace supply in the U.S. and Canada.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 임계 수준 하락 → 선호 차종 구매 불가 → 대체 차량 구매 → 모델 믹스 변화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Some effect through the second quarter is expected",
+      "quote": "But inventory is reaching a critical low and consumers are scrambling to buy vehicles, even if their first choice is not available.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국과 인도의 2021년 1분기 판매 증가율은 초기 팬데믹 충격에 따른 낮은 비교 기준으로 크게 높아졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년 1분기",
+      "region": "중국·인도",
+      "segment": "경차량 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국과 인도는 팬데믹의 초기·대규모 영향을 받아 각각 72%, 41%의 급격한 증가를 기록했다.",
+          "quote": "Top market performers were China and India, up 72% and 41%, respectively. Both markets were affected by the pandemic early and substantially, thus the sharp increase.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "초기 팬데믹 충격 → 전년 비교 기준 하락 → 2021년 1분기 판매 증가율 급등",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "thus the sharp increase",
+      "quote": "Top market performers were China and India, up 72% and 41%, respectively. Both markets were affected by the pandemic early and substantially, thus the sharp increase.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 추가 방역 제한이 판매 회복 폭을 축소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 1분기",
+      "region": "서유럽",
+      "segment": "경차량 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "여러 국가의 추가 바이러스 관련 제한으로 판매 증가 폭이 줄었다.",
+          "quote": "While sales have improved, the increase was reduced as several countries faced additional virus-related restrictions.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "추가 바이러스 관련 제한 → 자동차 구매 활동 제약 → 판매 증가 폭 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "the increase was reduced",
+      "quote": "While sales have improved, the increase was reduced as several countries faced additional virus-related restrictions.",
+      "quote_verified": true
+    },
+    {
+      "claim": "강한 미국 시장이 유럽의 느린 회복을 상쇄해 2021년 4월 글로벌 판매 연율을 8,400만 대 수준으로 유지한다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2021년 4월",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "매우 강한 미국 시장이 글로벌 판매 연율의 추가 상승 가능성을 제공한다.",
+          "quote": "The selling rate in April is expected to hold at the rate of 84 million units with some upside potential, thanks to a very strong U.S. market. It will be offset by the continuation of a slower recovery in Europe.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "강한 미국 판매 → 글로벌 판매 연율 상승 압력 → 유럽의 느린 회복이 상쇄 → 8,400만 대 유지",
+      "conditions_risks": [
+        {
+          "text": "유럽의 느린 회복이 미국발 상승 가능성을 상쇄한다.",
+          "quote": "It will be offset by the continuation of a slower recovery in Europe.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to hold",
+      "quote": "The selling rate in April is expected to hold at the rate of 84 million units with some upside potential, thanks to a very strong U.S. market. It will be offset by the continuation of a slower recovery in Europe.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 경제 회복에 대한 낙관론으로 2021년 글로벌 경차량 판매 전망이 8,800만 대로 소폭 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "2021년 글로벌 경차량 판매 전망이 8,800만 대로 소폭 상향됐다.",
+          "quote": "Our 2021 forecast for global light-vehicle sales has increased slightly to 88 million units, a 13% improvement from 2020.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "예상되는 글로벌 경제 회복의 낙관론이 자동차 산업으로 파급된다.",
+          "quote": "There is a growing feeling of optimism with the expected global economic recovery which spills over to the auto industry as long as manufacturing can weather the disruptions that are likely to be with us for the remainder of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 경제 회복 기대 → 자동차 수요 낙관론 강화 → 2021년 글로벌 판매 전망 상향",
+      "conditions_risks": [
+        {
+          "text": "제조업이 연말까지 이어질 가능성이 있는 차질을 견뎌야 한다.",
+          "quote": "There is a growing feeling of optimism with the expected global economic recovery which spills over to the auto industry as long as manufacturing can weather the disruptions that are likely to be with us for the remainder of the year.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has increased slightly",
+      "quote": "Our 2021 forecast for global light-vehicle sales has increased slightly to 88 million units, a 13% improvement from 2020.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2021년 4월",
+      "units": 1325500,
+      "unit_label": "대",
+      "yoy_pct": 110.6,
+      "is_forecast": true,
+      "quote": "Retail sales for new vehicles are projected to reach 1,325,500 units, a 110.6% increase compared with April 2020, and a 20.8% increase compared with April 2019, when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2021년 4월",
+      "units": 1479800,
+      "unit_label": "대",
+      "yoy_pct": 107.1,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for April 2021, including retail and non-retail transactions, are projected to reach 1,479,800 units, a 107.1% increase from April 2020 and a 7.8% increase from April 2019 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2021년 4월",
+      "units": 16.7,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t16.7 million units\t15.5 million units\t13.5 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2021년 4월",
+      "units": 18.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 18.1 million units, up 9.4 million units from 2020 and up 1.7 million units from 2019.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2021년 4월",
+      "units": 154400,
+      "unit_label": "대",
+      "yoy_pct": 81,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 154,400 units in April, up 81% from April 2020 and down 44% from April 2019 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매 연율",
+      "period": "2021년 4월",
+      "units": 84,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The selling rate in April is expected to hold at the rate of 84 million units with some upside potential, thanks to a very strong U.S. market.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매",
+      "period": "2021년",
+      "units": 88,
+      "unit_label": "백만 대",
+      "yoy_pct": 13,
+      "is_forecast": true,
+      "quote": "Our 2021 forecast for global light-vehicle sales has increased slightly to 88 million units, a 13% improvement from 2020.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

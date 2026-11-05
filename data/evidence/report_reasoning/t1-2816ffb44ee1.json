@@ -1,0 +1,298 @@
+{
+  "report_idx": "t1-2816ffb44ee1",
+  "company": "미국 시장",
+  "date": "2025-03-28",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: March 2025 US auto sales potentially ride one last wave",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-march-2025-us-auto-sales-potentially-ride-one-last-wave-302414514.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:22+00:00",
+  "input_chars": {
+    "raw": 2116,
+    "cleaned": 2116,
+    "sent": 2116
+  },
+  "usage": {
+    "completion_tokens": 2815,
+    "prompt_tokens": 2578,
+    "total_tokens": 5393,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 542,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "mixed",
+  "summary": "3월 미국 자동차 판매는 관세 시행 전 구매와 인센티브에 힘입어 증가하지만, 4월 이후에는 관세발 가격 상승과 소비자 부담이 판매·생산을 압박할 전망이다.",
+  "chains": [
+    {
+      "claim": "관세 시행 전 선구매와 3월 인센티브가 3월 미국 자동차 판매를 145만 대 이상으로 끌어올릴 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "소비자와 완성차 업체가 관세에 앞서 구매·판매를 당기려 한다.",
+          "quote": "S&P Global Mobility projects that US auto sales in March will crest over 1.45 million units, as consumers and automakers try to get ahead of tariffs",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "완성차 업체의 인센티브와 3월 할인 거래가 관세 관련 가격 불확실성 전 구매를 촉진한다.",
+          "quote": "Automakers, by way of incentives, and savvy consumers are likely attempting to get ahead of future uncertainty surrounding auto pricing levels by taking advantage of March deals",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 및 향후 차량 가격 불확실성 → 완성차 업체의 인센티브와 소비자의 선구매 → 3월 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "are likely attempting",
+      "quote": "S&P Global Mobility projects that US auto sales in March will crest over 1.45 million units, as consumers and automakers try to get ahead of tariffs",
+      "quote_verified": true
+    },
+    {
+      "claim": "4월 관세 시행 이후 미국 자동차 판매 속도는 1분기 고점에서 약화될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 4월 이후",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "자동차 관세가 4월부터 발효된다.",
+          "quote": "While the first quarter of 2025 would reflect progress from a year-ago reading of 15.5 million units, it might be the high mark for a while, as auto tariffs take effect in April.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4월 자동차 관세 시행 → 1분기 이후 판매 여건 악화 → 판매 속도 둔화 가능성",
+      "conditions_risks": [
+        {
+          "text": "1분기 판매 속도가 당분간 고점일 수 있다.",
+          "quote": "While the first quarter of 2025 would reflect progress from a year-ago reading of 15.5 million units, it might be the high mark for a while, as auto tariffs take effect in April.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "might be the high mark for a while",
+      "quote": "While the first quarter of 2025 would reflect progress from a year-ago reading of 15.5 million units, it might be the high mark for a while, as auto tariffs take effect in April.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수입 차량·부품 관세에 따른 차량 가격 상승 위험이 미국 자동차 수요를 낮출 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "예상되는 수입 차량·부품 관세가 차량 가격을 높여 소비자를 압박할 수 있다.",
+          "quote": "Downside risks to the auto demand and production environment abound as consumers face potential higher auto prices as a result of expected tariffs to imported vehicles and parts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수입 차량·부품 관세 → 차량 가격 상승 가능성 → 소비자 부담 확대 → 자동차 수요 감소 위험",
+      "conditions_risks": [
+        {
+          "text": "수입 차량·부품에 예상된 관세가 실제로 차량 가격을 높일 수 있다.",
+          "quote": "Downside risks to the auto demand and production environment abound as consumers face potential higher auto prices as a result of expected tariffs to imported vehicles and parts.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "potential higher auto prices",
+      "quote": "Downside risks to the auto demand and production environment abound as consumers face potential higher auto prices as a result of expected tariffs to imported vehicles and parts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수입 차량·부품 관세에 따른 가격 상승 위험이 미국 자동차 생산을 압박할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "예상 관세와 잠재적 차량 가격 상승이 생산 환경의 하방 위험을 높인다.",
+          "quote": "Downside risks to the auto demand and production environment abound as consumers face potential higher auto prices as a result of expected tariffs to imported vehicles and parts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수입 차량·부품 관세 → 차량 가격 상승 및 수요 압박 → 생산 환경의 하방 위험 확대",
+      "conditions_risks": [
+        {
+          "text": "관세가 수입 차량과 부품의 가격에 반영될 가능성이 있다.",
+          "quote": "Downside risks to the auto demand and production environment abound as consumers face potential higher auto prices as a result of expected tariffs to imported vehicles and parts.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "Downside risks",
+      "quote": "Downside risks to the auto demand and production environment abound as consumers face potential higher auto prices as a result of expected tariffs to imported vehicles and parts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 미국 경량차 판매는 완만하게 증가하되 소비자 부담과 잠재적 관세로 전망치의 하방 위험이 크다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "미국 경량차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "소비자 부담과 잠재적 자동차 관세가 판매량 전망의 하방 위험을 만든다.",
+          "quote": "The S&P Global Mobility US auto outlook for 2025 reflects sustained, but more moderate growth levels for light vehicle sales, but consumer pressures and potential auto tariffs create notable downside risks to volume estimates at this time.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 부담 및 잠재적 자동차 관세 → 구매 여력과 수요 압박 → 경량차 판매 증가세 완화 및 전망치 하방 위험",
+      "conditions_risks": [
+        {
+          "text": "소비자 부담과 잠재적 자동차 관세가 현재 판매량 추정치의 주요 하방 위험이다.",
+          "quote": "The S&P Global Mobility US auto outlook for 2025 reflects sustained, but more moderate growth levels for light vehicle sales, but consumer pressures and potential auto tariffs create notable downside risks to volume estimates at this time.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "notable downside risks",
+      "quote": "The S&P Global Mobility US auto outlook for 2025 reflects sustained, but more moderate growth levels for light vehicle sales, but consumer pressures and potential auto tariffs create notable downside risks to volume estimates at this time.",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 인센티브 변경 가능성에 대한 불안 속에서 3월 BEV 판매 비중이 8.5%로 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "완성차 업체·딜러·소비자가 BEV 인센티브 변경 가능성을 소화하는 과정의 불안이 3월 비중 전망에 반영됐다.",
+          "quote": "March BEV share is expected to reach 8.5%, an increase from February reported figures and reflective of the uneasiness as automakers, dealers and consumers continue to digest potential changes to BEV incentives.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 인센티브 변경 가능성 → 완성차 업체·딜러·소비자의 불안 및 대응 → 3월 BEV 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "단기 BEV 판매는 월별 변동성을 보일 수 있다.",
+          "quote": "In the immediate term, some month-to-month volatility is anticipated.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is expected to reach",
+      "quote": "March BEV share is expected to reach 8.5%, an increase from February reported figures and reflective of the uneasiness as automakers, dealers and consumers continue to digest potential changes to BEV incentives.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2025년 3월",
+      "units": 1454000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "With volume for the month projected at 1.45 million units, March 2025 U.S. auto sales are estimated to translate to an estimated sales pace of 16.3 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매 SAAR",
+      "period": "2025년 3월",
+      "units": 16.3,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "With volume for the month projected at 1.45 million units, March 2025 U.S. auto sales are estimated to translate to an estimated sales pace of 16.3 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매 평균 SAAR",
+      "period": "2025년 1분기",
+      "units": 16,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This would bring the SAAR average in the first quarter of the year to a level of 16.0 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매 SAAR",
+      "period": "2025년 3월",
+      "units": 13.3,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.3\t13.0\t12.7",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 SAAR",
+      "period": "2025년 3월",
+      "units": 3,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.0\t3.0\t3.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

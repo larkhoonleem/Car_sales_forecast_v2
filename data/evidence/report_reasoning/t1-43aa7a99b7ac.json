@@ -1,0 +1,524 @@
+{
+  "report_idx": "t1-43aa7a99b7ac",
+  "company": "미국 시장",
+  "date": "2024-01-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast for January 2024",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2024-1-26-jd-power-globaldata-us-automotive-forecast-for-january-2024",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:42:55+00:00",
+  "input_chars": {
+    "raw": 10187,
+    "cleaned": 10187,
+    "sent": 10187
+  },
+  "usage": {
+    "completion_tokens": 7158,
+    "prompt_tokens": 4472,
+    "total_tokens": 11630,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2884,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2436,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 43,
+    "verified": 43
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 1월 미국 판매 속도는 연말 할인과 EV 구매 선행의 반작용으로 둔화하지만, 2024년 글로벌 판매와 EV 비중은 완만하게 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "2023년 12월 미국 총판매 SAAR는 연말 할인으로 높아졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 12월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제조사가 2023년형 재고를 소진하기 위해 할인을 확대했다.",
+          "quote": "December's SAAR of 16.2 million was inflated by elevated discounts from manufacturers, particularly as they aimed to clear out remaining inventory of 2023 model-year vehicles.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2023년형 잔여 재고 소진 목적의 할인 확대 → 구매 촉진 → 12월 총판매 SAAR 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was inflated",
+      "quote": "December's SAAR of 16.2 million was inflated by elevated discounts from manufacturers, particularly as they aimed to clear out remaining inventory of 2023 model-year vehicles.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 구매가 12월로 앞당겨지면서 2024년 1월 미국 판매 속도가 둔화했다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 1월",
+      "region": "미국",
+      "segment": "미국 전체 시장·EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "1월 1일 발효된 정부 리베이트 자격 변경을 앞두고 1월 예정 EV 구매가 12월에 이뤄졌다.",
+          "quote": "In addition, changes in the eligibility of many electric vehicles to qualify for government rebates, which took effect Jan. 1, meant many EV purchases that would have occurred in January were made in December.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 리베이트 자격 변경 → 구매 시점이 1월에서 12월로 선행 → 1월 판매 및 SAAR 둔화",
+      "conditions_risks": [
+        {
+          "text": "1월 실적은 향후 판매 성과를 잘 나타내지 않을 수 있다.",
+          "quote": "January sales results historically are not particularly indicative of future sales performance.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "meant",
+      "quote": "In addition, changes in the eligibility of many electric vehicles to qualify for government rebates, which took effect Jan. 1, meant many EV purchases that would have occurred in January were made in December.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1월의 낮은 계절적 판매량이 연말 할인과 EV 구매 선행에 따른 SAAR 하락 폭을 확대했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 1월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "1월은 연중 판매량이 가장 적은 달이어서 앞선 요인들의 SAAR 영향이 더 크다.",
+          "quote": "Since January is the month of the year when the fewest vehicles are sold, the aforementioned factors have a bigger effect on the SAAR than they would in higher volume months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "1월의 낮은 판매량 → 할인 축소·EV 구매 선행의 영향 증폭 → SAAR 하락 폭 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have a bigger effect",
+      "quote": "Since January is the month of the year when the fewest vehicles are sold, the aforementioned factors have a bigger effect on the SAAR than they would in higher volume months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일수가 전년보다 하루 많아 미국 총판매의 비조정 기준 증감률은 플러스로 전환된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 1월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2024년 1월은 전년보다 판매일수가 하루 많다.",
+          "quote": "January 2024 has 25 selling days, one more than January 2023. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.7% from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일수 1일 증가 → 비조정 판매 기회 확대 → 비조정 기준 전년 대비 총판매 2.7% 증가",
+      "conditions_risks": [
+        {
+          "text": "판매일수 조정 기준으로는 총판매가 1.5% 감소한다.",
+          "quote": "Total new-vehicle sales for January 2024, including retail and non-retail transactions, are projected to reach 1,087,900 units, a 1.5% decrease from January 2023, according to a joint forecast from J.D. Power and GlobalData.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "January 2024 has 25 selling days, one more than January 2023. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.7% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일수 증가로 미국 소매판매는 비조정 기준 전년 대비 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 1월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전년보다 하루 많은 판매일수를 반영하지 않으면 소매판매가 2.3% 증가한다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.3% from 2023.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일수 증가 → 비조정 소매판매 기회 확대 → 비조정 기준 전년 대비 2.3% 증가",
+      "conditions_risks": [
+        {
+          "text": "판매일수 조정 기준으로는 소매판매가 1.8% 감소한다.",
+          "quote": "Retail sales of new vehicles this month are expected to reach 862,400 units, a 1.8% decrease from January 2023.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.3% from 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "배터리 관련 IRA 자격 규정 변경으로 2024년 초 EV 소매 비중이 하락했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2024년 1월",
+      "region": "미국",
+      "segment": "EV 소매",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "배터리 부품의 우려 외국기업 관련 제한으로 인기 EV 여러 종이 구매 세액공제를 상실했다.",
+          "quote": "Furthermore, the credit is disallowed if any of a vehicle's battery components were manufactured or assembled by a Foreign Entity of Concern. The result is that several popular EVs have lost the purchase credit.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "2024년 첫 3주 EV 소매 비중이 2023년 말 9.2%에서 8.1%로 하락했다.",
+          "quote": "The first three weeks of 2024 have started slowly for EV retail share, dropping to 8.1% from a high of 9.2% at the end of 2023.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "배터리·우려 외국기업 규정 강화 → 인기 EV의 구매 세액공제 상실 → EV 구매 매력 약화 → EV 소매 비중 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "The result is",
+      "quote": "Furthermore, the credit is disallowed if any of a vehicle's battery components were manufactured or assembled by a Foreign Entity of Concern. The result is that several popular EVs have lost the purchase credit.",
+      "quote_verified": true
+    },
+    {
+      "claim": "세액공제 자격 공백을 메우기 위해 EV 인센티브가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "일부 EV의 세액공제 상실과 공급망 조정 완료 전 공백 때문에 추가 인센티브가 예상된다.",
+          "quote": "In the interim, we expect to see more incentives and leasing to bridge the gap.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "일부 EV의 세액공제 상실 → 구매 혜택 공백 → 제조사의 추가 인센티브 확대",
+      "conditions_risks": [
+        {
+          "text": "제조사들이 공급망 조정으로 향후 차량의 세액공제 자격을 회복할 계획이다.",
+          "quote": "Several manufacturers have announced plans to bring their vehicles back into the fold in the coming months by adjusting their supply chains.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we expect to see",
+      "quote": "In the interim, we expect to see more incentives and leasing to bridge the gap.",
+      "quote_verified": true
+    },
+    {
+      "claim": "세액공제 자격 공백을 메우기 위해 EV 리스 비중이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV 리스",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "모든 EV가 리스 거래에서는 세제 혜택 대상이며, 자격 공백기에 리스 확대가 예상된다.",
+          "quote": "For those vehicles and buyers that still qualify, the credit can now be used as a down payment at the point of sale instead of waiting until filing tax returns—and all EVs still qualify for the tax incentive on a lease transaction.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "공급망 조정 전까지 공백을 메우기 위한 리스 확대가 예상된다.",
+          "quote": "In the interim, we expect to see more incentives and leasing to bridge the gap.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "구매 세액공제 자격 축소·리스 세제 혜택 유지 → 구매 대신 리스 활용 증가 → EV 리스 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we expect to see",
+      "quote": "In the interim, we expect to see more incentives and leasing to bridge the gap.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IRA 규정 변경과 주요 제조사의 EV 계획 지연으로 2024년 EV 소매 비중 전망이 0.5%포인트 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2024년",
+      "region": "미국",
+      "segment": "EV 소매",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "1월 IRA 변경이 EV 소매 비중 전망 조정의 원인이다.",
+          "quote": "With the January IRA changes and the delay of EV vehicle plans by some key manufacturers, we have adjusted our 2024 forecast of EV retail share by a half a percentage point.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "일부 주요 제조사가 EV 출시 계획을 지연했다.",
+          "quote": "With the January IRA changes and the delay of EV vehicle plans by some key manufacturers, we have adjusted our 2024 forecast of EV retail share by a half a percentage point.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 자격 변경·EV 계획 지연 → EV 공급 및 구매 매력 약화 → 2024년 EV 소매 비중 전망 0.5%포인트 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "we have adjusted",
+      "quote": "With the January IRA changes and the delay of EV vehicle plans by some key manufacturers, we have adjusted our 2024 forecast of EV retail share by a half a percentage point.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연말 할인으로 2023년 12월 북미 판매가 전년 대비 15% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 12월",
+      "region": "북미",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "연말 할인 확대가 북미 판매 증가를 촉진했다.",
+          "quote": "North America’s 15% year-over-year increase was boosted by year-end discounting.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연말 할인 → 구매 수요 촉진 → 북미 판매 15% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was boosted",
+      "quote": "North America’s 15% year-over-year increase was boosted by year-end discounting.",
+      "quote_verified": true
+    },
+    {
+      "claim": "독일의 기저효과와 판매 선행으로 2023년 12월 서유럽 판매가 4% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 12월",
+      "region": "서유럽",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "독일의 기저효과와 앞당겨진 판매가 서유럽 감소를 유발했다.",
+          "quote": "Europe was up just 4% from December 2022, as Western Europe contracted 4% on base effect in Germany as sales were pulled forward.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "독일 판매의 이전 기간 선행·높은 비교기저 → 12월 수요 공백 → 서유럽 판매 4% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "as",
+      "quote": "Europe was up just 4% from December 2022, as Western Europe contracted 4% on base effect in Germany as sales were pulled forward.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 낮은 전년 기저로 2024년 1월 글로벌 경차 판매가 전년 대비 30% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 1월",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2023년 1월 중국 판매는 코로나19 확산과 일부 세제 혜택 종료로 특히 부진했다.",
+          "quote": "Much of the projected gain can be attributed to China, as January 2023 was especially weak due to a COVID-19 outbreak and the expiration of some tax incentives.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2023년 1월 중국의 코로나19·세제 혜택 종료 충격 → 낮은 비교기저 → 2024년 1월 글로벌 판매 증가율 확대",
+      "conditions_risks": [
+        {
+          "text": "대부분의 다른 주요 시장은 한 자릿수 증가가 예상된다.",
+          "quote": "Most other major markets are expected to increase by single digits.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "can be attributed",
+      "quote": "Much of the projected gain can be attributed to China, as January 2023 was especially weak due to a COVID-19 outbreak and the expiration of some tax incentives.",
+      "quote_verified": true
+    },
+    {
+      "claim": "규제 압력이 지속되면서 2024년 글로벌 EV 판매 비중이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "EV 전환을 요구하는 규제 압력이 지속되고 있다.",
+          "quote": "Regulatory pressure remains on the industry for the transition to EVs and we expect continued expansion of the EV market in 2024.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "BEV 비중은 15%, 전체 EV 비중은 약 35%로 높아질 전망이다.",
+          "quote": "BEVs are forecasted to increase to 15% of global light-vehicle sales and EVs to nearly 35% of sales, but the transition is slower than needed in some markets to meet the various regulations.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 전환 규제 압력 → 제조사·시장의 EV 전환 지속 → 글로벌 EV 판매 비중 확대",
+      "conditions_risks": [
+        {
+          "text": "일부 시장의 전환 속도는 규제 충족에 필요한 수준보다 느리다.",
+          "quote": "BEVs are forecasted to increase to 15% of global light-vehicle sales and EVs to nearly 35% of sales, but the transition is slower than needed in some markets to meet the various regulations.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "we expect continued expansion",
+      "quote": "Regulatory pressure remains on the industry for the transition to EVs and we expect continued expansion of the EV market in 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 총판매",
+      "period": "2024년 1월",
+      "units": 1087913,
+      "unit_label": "대",
+      "yoy_pct": -1.5,
+      "is_forecast": true,
+      "quote": "Total Sales\t1,087,913 units (1.5% lower than January 2023)2\t1,468,996 units\t1,059,775 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매판매",
+      "period": "2024년 1월",
+      "units": 862445,
+      "unit_label": "대",
+      "yoy_pct": -1.8,
+      "is_forecast": true,
+      "quote": "Retail Sales\t862,445 units (1.8% lower than January 2023)2\t1,197,943 units\t843,299 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 총판매 SAAR",
+      "period": "2024년 1월",
+      "units": 15.2,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": 0,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.2 million units, flat from January 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매판매 SAAR",
+      "period": "2024년 1월",
+      "units": 12.5,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t12.5 million units\t13.4 million units\t12.9 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2024년 1월",
+      "units": 225468,
+      "unit_label": "대",
+      "yoy_pct": 0,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 225,468 units in January, flat from January 2023 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2024년 1월",
+      "units": 92,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": 30,
+      "is_forecast": true,
+      "quote": "The selling rate is projected to be at 92 million units with an increase in volume of 30% from January 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2024년",
+      "units": 92.4,
+      "unit_label": "백만 대",
+      "yoy_pct": 2,
+      "is_forecast": true,
+      "quote": "The forecast for global light-vehicle sales in 2024 is for 92.4 million units, a nominal increase of 2% from 2023, but most of the attention may be below the topline.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

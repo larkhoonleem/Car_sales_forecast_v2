@@ -1,0 +1,74 @@
+{
+  "report_idx": "618277",
+  "company": "Kia",
+  "date": "2023-01-30",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 불확실성에 가려진 주가",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:08:01+00:00",
+  "input_chars": {
+    "raw": 19065,
+    "cleaned": 2272,
+    "sent": 2272
+  },
+  "usage": {
+    "completion_tokens": 766,
+    "prompt_tokens": 3397,
+    "total_tokens": 4163,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 453,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1353,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "up",
+  "summary": "2023년 도매 및 연결 판매는 각각 전년 대비 10%, 5% 증가할 전망이나, 판매 증가의 구체적인 원인은 명시되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "전체 물량",
+      "period": "4Q22",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 17,
+      "is_forecast": false,
+      "quote": "- [매출] 물량 증가(YoY +17%), ASP상승(+16%), 환율(원달러 +15%) 영향으로외형 확대.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2023년",
+      "units": 320,
+      "unit_label": "만대",
+      "yoy_pct": 10,
+      "is_forecast": true,
+      "quote": "- 2023년 가이던스: 도매 320만대(YoY +10%), 매출 97.6조(+13%), OP 9.3조 (+29%), OPM 9.5%(+1.2%pt)",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 판매",
+      "period": "2023년",
+      "units": 286,
+      "unit_label": "만대",
+      "yoy_pct": 5,
+      "is_forecast": true,
+      "quote": "- 대신 추정: 연결 판매 286만대(YoY +5%), 단순 ASP 28.5백만원(-2%), 원/ 달러 환율 1,250원 가정",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

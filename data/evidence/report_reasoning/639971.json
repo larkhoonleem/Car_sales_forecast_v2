@@ -1,0 +1,84 @@
+{
+  "report_idx": "639971",
+  "company": "Hyundai",
+  "date": "2025-04-02",
+  "brokerage": "iM증권",
+  "title": "현대모비스(012330) 현대차, GM과의 관계 강화를 기다리며…",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=639971",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:38+00:00",
+  "input_chars": {
+    "raw": 10045,
+    "cleaned": 1586,
+    "sent": 1586
+  },
+  "usage": {
+    "completion_tokens": 895,
+    "prompt_tokens": 3059,
+    "total_tokens": 3954,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 467,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1015,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "mixed",
+  "summary": "현대차그룹의 1분기 출고는 전년 수준에 머무는 가운데, 2025년 관세 부과가 신차 구매 대신 기존 차량의 수리·보유 연장을 유도해 신차 판매에 부정적으로 작용할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "관세 부과로 신차 구매가 감소하고 기존 차량의 보유 기간이 늘어난다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "미명시",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 부과로 소비자가 신차 구매보다 기존 차량의 수리·정비와 보유 기간 연장을 선호한다.",
+          "quote": "다만 관세 부과로 인해 신차 구매보다는 기존 차량을 수리 및 정비하며보유 기간을 늘리려는 소비자 흐름은 긍정적이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 부과 → 신차 구매 대신 기존 차량 수리·정비 선택 → 차량 보유 기간 연장 및 신차 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "흐름은 긍정적이다",
+      "quote": "다만 관세 부과로 인해 신차 구매보다는 기존 차량을 수리 및 정비하며보유 기간을 늘리려는 소비자 흐름은 긍정적이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "현대차그룹 출고",
+      "period": "2025년 1분기",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "모듈 및 핵심부품 부문과 직결되는 현대차그룹의 출고 대수는 YoY +0.1%이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,315 @@
+{
+  "report_idx": "t1-0c0abfa66d81",
+  "company": "미국 시장",
+  "date": "2024-02-27",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: February 2024 US auto sales to bounce mildly",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2024-us-auto-sales-to-bounce-mildly-302072658.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:03+00:00",
+  "input_chars": {
+    "raw": 2788,
+    "cleaned": 2788,
+    "sent": 2788
+  },
+  "usage": {
+    "completion_tokens": 4617,
+    "prompt_tokens": 2704,
+    "total_tokens": 7321,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2006,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 668,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "up",
+  "summary": "미국 신차 판매는 2월의 완만한 반등과 2024년 3% 성장이 예상되지만, 고금리와 경제 불확실성 때문에 증가세는 제한적일 전망이다.",
+  "chains": [
+    {
+      "claim": "가격·재고·인센티브 추세가 신차 판매 성장을 뒷받침할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "가격·재고·인센티브 추세가 각각 신차 판매 성장에 유리한 방향으로 움직이고 있다.",
+          "quote": "While pricing, inventory and incentive trends are seemingly moving in the correct directions, respectively, to promote new vehicle sales growth, high interest rates and uncertain economic conditions continue to push against any consistent upshift for demand levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격·재고·인센티브 추세 개선 → 구매 여건 개선 → 신차 판매 성장 촉진",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "seemingly moving in the correct directions",
+      "quote": "While pricing, inventory and incentive trends are seemingly moving in the correct directions, respectively, to promote new vehicle sales growth, high interest rates and uncertain economic conditions continue to push against any consistent upshift for demand levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "고금리와 경제 불확실성이 지속적인 자동차 수요 증가를 억제할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 금리와 불확실한 경제 여건이 수요의 일관된 상승을 저해한다.",
+          "quote": "While pricing, inventory and incentive trends are seemingly moving in the correct directions, respectively, to promote new vehicle sales growth, high interest rates and uncertain economic conditions continue to push against any consistent upshift for demand levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고금리·경제 불확실성 → 소비자의 구매 부담과 관망 지속 → 자동차 수요의 지속적 상승 억제",
+      "conditions_risks": [
+        {
+          "text": "현재의 자동차 구매 환경 때문에 2월 반등 이후에도 지속적인 모멘텀 확보가 어렵다.",
+          "quote": "We expect that auto sales in February should recover mildly from the January 2024 result, but sustained momentum seems tough to come by, given the current purchase environment facing auto consumers.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continue to push against",
+      "quote": "We expect that auto sales in February should recover mildly from the January 2024 result, but sustained momentum seems tough to come by, given the current purchase environment facing auto consumers.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일부 완성차 업체의 재고 재축적으로 2024년 초 생산량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2024년 초",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "2023년 말 생산 중단 이후 일부 업체가 재고를 다시 채우려 한다.",
+          "quote": "We expect production levels to continue to develop, especially early in the year as some automakers look to continue to restock in wake of production shutdowns late in 2023 and decent December 2023 sales volume.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "2023년 12월의 양호한 판매량이 재고 재축적 필요를 뒷받침한다.",
+          "quote": "We expect production levels to continue to develop, especially early in the year as some automakers look to continue to restock in wake of production shutdowns late in 2023 and decent December 2023 sales volume.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2023년 말 생산 중단과 12월의 양호한 판매 → 재고 재축적 필요 → 2024년 초 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "We expect production levels to continue to develop",
+      "quote": "We expect production levels to continue to develop, especially early in the year as some automakers look to continue to restock in wake of production shutdowns late in 2023 and decent December 2023 sales volume.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산량 증가가 재고와 인센티브 확대를 유도할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산량 증가가 인센티브와 재고의 추가 확대 기반을 조성한다.",
+          "quote": "The advancing production levels sets the stage for incentives and inventory to continue to develop, potentially enticing new vehicle buyers who remain on the sidelines due to higher interest rates.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산량 증가 → 차량 공급 확대 → 재고와 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "sets the stage",
+      "quote": "The advancing production levels sets the stage for incentives and inventory to continue to develop, potentially enticing new vehicle buyers who remain on the sidelines due to higher interest rates.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고와 인센티브 확대가 관망 중인 구매자를 유인해 2024년 경량차 판매 성장을 지원할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산 증가에 따른 재고·인센티브 확대가 고금리로 관망하던 신차 구매자를 유인할 수 있다.",
+          "quote": "The advancing production levels sets the stage for incentives and inventory to continue to develop, potentially enticing new vehicle buyers who remain on the sidelines due to higher interest rates.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2024년 경량차 판매량은 1,590만 대로 전년보다 3% 증가할 전망이다.",
+          "quote": "S&P Global Mobility projects calendar-year 2024 light vehicle sales volume of 15.9 million units, a 3% increase from the 2023 tally.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 증가 → 재고·인센티브 확대 → 고금리로 관망하던 구매자 유입 → 경량차 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "고금리로 일부 신차 구매자가 시장에 진입하지 않고 있다.",
+          "quote": "The advancing production levels sets the stage for incentives and inventory to continue to develop, potentially enticing new vehicle buyers who remain on the sidelines due to higher interest rates.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "potentially enticing",
+      "quote": "S&P Global Mobility projects calendar-year 2024 light vehicle sales volume of 15.9 million units, a 3% increase from the 2023 tally.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IRA 연방 세액공제 변경을 시장 참여자들이 소화하는 동안 2024년 2월 BEV 판매 비중은 전월과 유사한 8.0%에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "2024년 2월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "완성차 업체·딜러·소비자가 연초 IRA 연방 세액공제 변경을 소화하고 있다.",
+          "quote": "February BEV share is expected to reach 8.0%, similar to the month prior reading as automakers, dealers and consumers continue to digest the changes to IRA Federal tax credits to begin the new year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 연방 세액공제 변경 → 업체·딜러·소비자의 적응 과정 → 2월 BEV 비중 전월 수준 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to reach",
+      "quote": "February BEV share is expected to reach 8.0%, similar to the month prior reading as automakers, dealers and consumers continue to digest the changes to IRA Federal tax credits to begin the new year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 전기차 출시를 전제로 향후 여러 기간에 BEV 판매 비중이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "향후 여러 기간",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "쉐보레 Equinox EV, 혼다 Prologue, 피아트 500e가 2024년 상반기 출시될 예정이다.",
+          "quote": "BEV share is expected to advance over the next several periods, pending the roll outs of vehicles such as the Chevrolet Equinox EV, Honda Prologue and Fiat 500e, all scheduled for market introductions over the first half of 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2024년 상반기 신규 BEV 출시 → BEV 선택지 확대 → BEV 판매 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "BEV 비중 상승은 예정된 신규 차량 출시에 달려 있다.",
+          "quote": "BEV share is expected to advance over the next several periods, pending the roll outs of vehicles such as the Chevrolet Equinox EV, Honda Prologue and Fiat 500e, all scheduled for market introductions over the first half of 2024.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "pending the roll outs",
+      "quote": "BEV share is expected to advance over the next several periods, pending the roll outs of vehicles such as the Chevrolet Equinox EV, Honda Prologue and Fiat 500e, all scheduled for market introductions over the first half of 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 월간 판매",
+      "period": "2024년 2월",
+      "units": 1220787,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "With volume for the month projected at 1.22 million units, February 2024 U.S. auto sales are estimated to translate to an estimated sales pace of 15.5 million units (seasonally adjusted annual rate: SAAR).",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매 연율",
+      "period": "2024년 2월",
+      "units": 15.5,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "With volume for the month projected at 1.22 million units, February 2024 U.S. auto sales are estimated to translate to an estimated sales pace of 15.5 million units (seasonally adjusted annual rate: SAAR).",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매 연율",
+      "period": "2024년 2월",
+      "units": 12.4,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.4\t12.0\t11.9",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 연율",
+      "period": "2024년 2월",
+      "units": 3.1,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.1\t3.0\t3.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 연간 판매",
+      "period": "2024년",
+      "units": 15.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects calendar-year 2024 light vehicle sales volume of 15.9 million units, a 3% increase from the 2023 tally.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

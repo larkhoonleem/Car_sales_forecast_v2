@@ -1,0 +1,301 @@
+{
+  "report_idx": "t1-89604b7552fb",
+  "company": "미국 시장",
+  "date": "2023-05-24",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: Growing inventories and falling prices, but US auto sales growth still progressing slowly",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-growing-inventories-and-falling-prices-but-us-auto-sales-growth-still-progressing-slowly-301833309.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:01+00:00",
+  "input_chars": {
+    "raw": 3603,
+    "cleaned": 3603,
+    "sent": 3603
+  },
+  "usage": {
+    "completion_tokens": 3811,
+    "prompt_tokens": 2864,
+    "total_tokens": 6675,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1806,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 828,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 재고 증가와 가격 하락에 힘입어 완만한 증가세를 이어가지만, 금리·신용·거시경제 불확실성에 따른 구매력 제약으로 하반기 변동성이 예상된다.",
+  "chains": [
+    {
+      "claim": "소매 광고 재고가 지속적으로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 하반기 이후",
+      "region": "미국",
+      "segment": "미국 신차 소매 재고",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "공급망 문제가 2022년 하반기부터 완화됐다.",
+          "quote": "supply chain issues have continued the easing that began in the second half of 2022, resulting in consistent increases in retail advertised inventory levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 문제 완화 → 차량 공급 개선 → 소매 광고 재고 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "resulting in consistent increases",
+      "quote": "supply chain issues have continued the easing that began in the second half of 2022, resulting in consistent increases in retail advertised inventory levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "5월 신차 판매는 개선된 재고의 지원과 소비자 불확실성의 제약이 맞서며 완만한 증가세를 유지할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2023년 5월",
+      "region": "미국",
+      "segment": "미국 전체 신차 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고는 개선되고 있지만 소비자는 불확실한 상태다.",
+          "quote": "Auto sales in May are expected to reflect the ongoing market conditions running in opposition of each other; improving inventory, but uncertain consumers",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 개선 → 구매 가능한 차량 확대 → 판매 지원; 소비자 불확실성 → 구매 제약 → 판매 증가세 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to reflect",
+      "quote": "Auto sales in May are expected to reflect the ongoing market conditions running in opposition of each other; improving inventory, but uncertain consumers",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고가 계속 늘면 단기 신차 판매에 추가 상승 여력이 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "단기",
+      "region": "미국",
+      "segment": "미국 전체 신차 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 수준이 계속 개선되고 있다.",
+          "quote": "Potential upside to immediate term sales remains as inventory levels progress.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 증가 → 소비자 선택 가능 차량 확대 → 단기 판매 상승 여력",
+      "conditions_risks": [
+        {
+          "text": "경제적 역풍이 커지면 2023년 하반기 판매 변동성이 확대될 수 있다.",
+          "quote": "However, gathering economic headwinds point to some volatility come the second half of the year.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Potential upside",
+      "quote": "Potential upside to immediate term sales remains as inventory levels progress.",
+      "quote_verified": true
+    },
+    {
+      "claim": "향후 수개월간 판매량은 현재 추세에서 크게 달라지지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "미국 전체 신차 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 증가와 가격 하락은 소비자 선택을 지원한다.",
+          "quote": "consumer choice buoyed by increased inventory and sustained downward pricing pressure",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "거시경제 불확실성, 금리 상승 및 신용 여건 긴축이 구매력 문제를 심화한다.",
+          "quote": "could be restrained by affordability challenges by way of macroeconomic uncertainty, rising interest rates, and tighter credit conditions.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 증가·가격 하락 → 소비자 선택 확대 → 판매 지원; 거시경제 불확실성·금리 상승·신용 긴축 → 구매력 악화 → 판매 증가 제한",
+      "conditions_risks": [
+        {
+          "text": "구매력 문제가 재고 증가와 가격 하락의 긍정적 효과를 억제할 수 있다.",
+          "quote": "could be restrained by affordability challenges by way of macroeconomic uncertainty, rising interest rates, and tighter credit conditions.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are not expected to dynamically change",
+      "quote": "Sales volumes over the next several months are not expected to dynamically change from the current trend, according to the analysis.",
+      "quote_verified": true
+    },
+    {
+      "claim": "경제적 역풍으로 2023년 하반기 신차 판매의 변동성이 커질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2023년 하반기",
+      "region": "미국",
+      "segment": "미국 전체 신차 경량차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경제적 역풍이 누적되고 있다.",
+          "quote": "gathering economic headwinds point to some volatility come the second half of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경제적 역풍 확대 → 소비 여건 불안정 → 하반기 판매 변동성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "point to some volatility",
+      "quote": "However, gathering economic headwinds point to some volatility come the second half of the year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연방 EV 인센티브 자격 시행과 테슬라 가격 조정으로 월별 BEV 판매 비중의 변동성이 커질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "2023년 4월 18일부터 미국 연방 EV 인센티브 자격 요건이 시행됐다.",
+          "quote": "with the implementation of the US federal EV incentive eligibility as of April 18, 2023",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "테슬라가 가격을 계속 조정하고 있다.",
+          "quote": "and ongoing price adjustments from Tesla",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 인센티브 자격 변경·테슬라 가격 조정 → BEV 구매 조건 변화 → 월별 BEV 판매 비중 변동성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "could become a bit more volatile",
+      "quote": "with the implementation of the US federal EV incentive eligibility as of April 18, 2023, and ongoing price adjustments from Tesla, monthly BEV share could become a bit more volatile in the upcoming months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 및 부분변경 BEV의 지속적인 출시가 연중 BEV 판매를 촉진할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 잔여 기간",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신규 및 부분변경 BEV가 지속적으로 시장에 투입된다.",
+          "quote": "a sustained churn of new and refreshed BEVs",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규·부분변경 BEV 투입 지속 → 제품 선택 확대·신차 효과 → BEV 판매 촉진",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to promote",
+      "quote": "Beyond the pricing developments, a sustained churn of new and refreshed BEVs will continue to promote BEV sales as the year progresses.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 경량차 판매",
+      "period": "2023년 5월",
+      "units": 1314000,
+      "unit_label": "대",
+      "yoy_pct": 18,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects new light vehicle sales volume in May 2023 to reach 1.31 million units, up 18% year over year",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 경량차 판매율",
+      "period": "2023년 5월",
+      "units": 14.5,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This volume would translate to an estimated sales pace of 14.5 million units (seasonally adjusted annual rate: SAAR)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매율",
+      "period": "2023년 5월",
+      "units": 11.6,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t11.6\t12.6\t10.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매율",
+      "period": "2023년 5월",
+      "units": 2.9,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.9\t3.3\t2.6",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

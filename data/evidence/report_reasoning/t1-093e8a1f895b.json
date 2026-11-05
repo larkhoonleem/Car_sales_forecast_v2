@@ -1,0 +1,300 @@
+{
+  "report_idx": "t1-093e8a1f895b",
+  "company": "미국 시장",
+  "date": "2021-12-16",
+  "brokerage": "Edmunds",
+  "title": "Edmunds Experts See Significant Pent-Up Consumer Demand, Forecast 15.2 Million New Vehicles Will Be Sold in 2022",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/edmunds-experts-see-significant-pent-up-consumer-demand-forecast-15-2-million-new-vehicles-will-be-sold-in-2022--301446436.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:11+00:00",
+  "input_chars": {
+    "raw": 4614,
+    "cleaned": 4614,
+    "sent": 4614
+  },
+  "usage": {
+    "completion_tokens": 4920,
+    "prompt_tokens": 3047,
+    "total_tokens": 7967,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2312,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1011,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "up",
+  "summary": "강한 소비 수요와 누적된 이연 수요로 2022년 미국 신차 판매는 1.2% 증가할 전망이지만, 실제 판매 규모는 완성차 업체의 생산 능력과 재고 부족에 제약된다.",
+  "chains": [
+    {
+      "claim": "2022년 미국 신차 판매는 1,520만대로 1.2% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "봄 이후 억눌린 판매와 높은 신차 구매 욕구가 2022년 이후의 이연 수요를 누적시킨다.",
+          "quote": "Sales have been depressed since the spring, but consumer appetite for new vehicles continues to run high, which will only serve to build up deferred demand next year and beyond.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "실제 판매 가능 규모는 완성차 업체가 생산할 수 있는 차량 수에 의해 결정된다.",
+          "quote": "In 2022 there won't be a question of how many new vehicles consumers will buy, but how many vehicles automakers can actually produce.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 소비자 구매 욕구와 과거 판매 부진 → 이연 수요 누적 → 2022년 신차 판매 증가, 다만 생산 가능 물량이 판매 상한을 결정",
+      "conditions_risks": [
+        {
+          "text": "완성차 업체의 실제 생산 가능 물량이 판매 전망의 핵심 제약이다.",
+          "quote": "In 2022 there won't be a question of how many new vehicles consumers will buy, but how many vehicles automakers can actually produce.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasting",
+      "quote": "Edmunds analysts note that this would represent a 1.2% increase from their estimate of 15 million new vehicle sales in 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 재고로 인해 리스 인센티브 제공 유인이 약화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "신차 리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고가 낮아 완성차 업체가 리스를 장려할 이유가 줄었다.",
+          "quote": "Automakers have less reason to incentivize leasing as inventories remain low",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 신차 재고 → 리스 판매를 촉진할 필요 감소 → 리스 인센티브 축소",
+      "conditions_risks": [
+        {
+          "text": "낮은 재고가 유지되는 조건이다.",
+          "quote": "as inventories remain low",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have less reason",
+      "quote": "Automakers have less reason to incentivize leasing as inventories remain low",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차 판매에서 리스 비중은 계속 하락할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "신차 리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "낮은 재고로 완성차 업체의 리스 인센티브 유인이 줄었다.",
+          "quote": "Automakers have less reason to incentivize leasing as inventories remain low",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "판매 가능한 차량이 고사양·상위 트림 중심이며, 감가상각이 커 리스 프로그램 대상으로 삼기 어렵다.",
+          "quote": "they're less likely to be targeted by automakers for leasing programs as they typically suffer higher depreciation than their mid- to lower-level trim counterparts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고와 고사양·상위 트림 중심의 공급 → 리스 인센티브 및 리스 대상 차량 감소 → 리스 침투율 하락 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expect the trend to continue",
+      "quote": "Edmunds data reveals that lease penetration fell to 23% in November 2021, down from 28% in November 2019, and Edmunds experts expect the trend to continue.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 업체 진입으로 테슬라의 미국 EV 시장점유율은 2022년 46%로 하락할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "테슬라",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "새로운 업체들이 EV 시장에 진입한다.",
+          "quote": "as new players enter the segment.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 EV 업체 진입 → EV 시장 내 경쟁 및 판매 분산 → 테슬라 시장점유율 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to",
+      "quote": "Edmunds analysts say that Tesla's market share is expected to make up less than half of the EV market (46%) in 2022 compared to 65% in 2021, as new players enter the segment.",
+      "quote_verified": true
+    },
+    {
+      "claim": "포드 F-150 라이트닝은 적기 출시와 충분한 공급이 이뤄지면 EV 픽업 부문 선두가 될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "포드 F-150 라이트닝·EV 픽업",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "출시가 예정대로 진행되고 충분한 물량이 공급돼야 한다.",
+          "quote": "if it can launch on time and with sufficient quantity.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "적기 출시와 충분한 공급 물량 → 판매 기회 확보 → EV 픽업 부문 선두",
+      "conditions_risks": [
+        {
+          "text": "출시 일정 준수와 충분한 공급 물량 확보가 필요하다.",
+          "quote": "if it can launch on time and with sufficient quantity.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "expect",
+      "quote": "Edmunds experts expect that the Ford F-150 Lightning will be the champion of the segment if it can launch on time and with sufficient quantity.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 문제가 지속되는 동안 주문생산 방식이 신차 구매 방식에서 부각될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "주문생산 신차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 문제가 지속된다.",
+          "quote": "as long as inventory challenges remain.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 재고 부족 지속 → 즉시 구매 가능한 차량 선택 제한 → 소비자의 주문생산 방식 수용",
+      "conditions_risks": [
+        {
+          "text": "재고 문제가 지속되는 동안에 한정된다.",
+          "quote": "as long as inventory challenges remain.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will entertain",
+      "quote": "Consumers will entertain \"build-to-order\" as long as inventory challenges remain.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중고차 딜러의 재고 조달은 기존 고객의 준신차와 보상판매 차량 쪽으로 이동할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "중고차 재고 조달",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "렌터카 및 리스 계약 종료 후 유입되는 중고차가 감소한다.",
+          "quote": "fewer off-rental and off-lease vehicles",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "렌터카·리스 반납 차량 감소 → 기존 중고차 공급원 축소 → 딜러가 기존 고객의 준신차와 보상판매 차량 조달을 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will push",
+      "quote": "Analysts note that fewer off-rental and off-lease vehicles will push dealers to lean more heavily on sourcing near-new units from prior customers and trade-ins.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 판매",
+      "period": "2022",
+      "units": 15200000,
+      "unit_label": "대",
+      "yoy_pct": 1.2,
+      "is_forecast": true,
+      "quote": "forecasting that 15.2 million new cars will be sold in 2022. Edmunds analysts note that this would represent a 1.2% increase from their estimate of 15 million new vehicle sales in 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 판매",
+      "period": "2021",
+      "units": 15000000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Edmunds analysts note that this would represent a 1.2% increase from their estimate of 15 million new vehicle sales in 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 EV 판매",
+      "period": "2022",
+      "units": 600000,
+      "unit_label": "대 초과",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Edmunds analysts estimate that U.S. EV market share will climb to 4% (4.6% retail) in 2022, eclipsing 600,000 units for the first time.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

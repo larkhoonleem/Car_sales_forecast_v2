@@ -1,0 +1,389 @@
+{
+  "report_idx": "611836",
+  "company": "Kia",
+  "date": "2022-07-27",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 높은 실적 구간을 즐기자",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611836",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:34+00:00",
+  "input_chars": {
+    "raw": 10987,
+    "cleaned": 1778,
+    "sent": 1778
+  },
+  "usage": {
+    "completion_tokens": 4552,
+    "prompt_tokens": 3269,
+    "total_tokens": 7821,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1295,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1225,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 30,
+    "verified": 30
+  },
+  "volume_stance": "up",
+  "summary": "반도체 수급 개선과 EV6·2세대 니로 EV의 판매 본격화 및 생산능력 확대로 전체 생산·판매 회복과 EV 판매비중·점유율 상승을 전망한다.",
+  "chains": [
+    {
+      "claim": "반도체 수급 개선으로 생산량이 회복되고 도매판매의 전분기 대비 개선세가 이어졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년 2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급이 점진적으로 개선돼 2분기 월평균 생산량이 약 25만대로 회복",
+          "quote": "도매판매는 전년동기비 소폭 감소 추세지만 점진적 반도체 수급 개선으로 2분기 월평균 생산량이 약 25만대로 회복하는 등 1분기와 2분기 모두 전분기비 개선 추세를이어 나감.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 개선 → 생산 차질 완화 → 월평균 생산량 약 25만대 회복 및 도매판매의 전분기 대비 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "점진적",
+      "quote": "도매판매는 전년동기비 소폭 감소 추세지만 점진적 반도체 수급 개선으로 2분기 월평균 생산량이 약 25만대로 회복하는 등 1분기와 2분기 모두 전분기비 개선 추세를이어 나감.",
+      "quote_verified": true
+    },
+    {
+      "claim": "칩 부족으로 고수익 RV 판매비중이 하락했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2022년 2분기",
+      "region": "글로벌",
+      "segment": "RV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "칩 부족이 고수익 RV 판매비중을 낮춤",
+          "quote": "2분기 영업이익 증감을 요인별로 살펴보면 칩부족에 따른 고수익 RV 판매비중 하락영향(-0.1조원), 원자재가 상승 영향(-0.2조원), 기말환율 상승에 따른 판매보증비증가 영향 등(-0.3조원)의 부정적 영향이 있었던 반면,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "칩 부족 → 고수익 RV 공급·판매 제약 → RV 판매비중 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "2분기 영업이익 증감을 요인별로 살펴보면 칩부족에 따른 고수익 RV 판매비중 하락영향(-0.1조원), 원자재가 상승 영향(-0.2조원), 기말환율 상승에 따른 판매보증비증가 영향 등(-0.3조원)의 부정적 영향이 있었던 반면,",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6 출시로 선진시장 EV 판매가 빠르게 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "선진시장",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6 출시",
+          "quote": "EV6 출시로 선진시장 내 EV 판매가 빠르게 확대되고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 출시 → 선진시장 EV 제품 공급 확대 → EV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "빠르게 확대되고 있음",
+      "quote": "EV6 출시로 선진시장 내 EV 판매가 빠르게 확대되고 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6와 2세대 니로 EV 판매 본격화로 국내 EV 판매비중이 10%를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년 2분기",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6와 2세대 니로 EV 판매 본격화",
+          "quote": "EV6와 2세대 니로 EV 판매가 본격화되면서 국내시장에서 EV 판매비중은 10%를 기록.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6·2세대 니로 EV 판매 본격화 → 국내 EV 판매 확대 → EV 판매비중 10%",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "EV6와 2세대 니로 EV 판매가 본격화되면서 국내시장에서 EV 판매비중은 10%를 기록.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6와 2세대 니로 EV 판매 본격화로 유럽 EV 판매비중이 13%로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년 2분기",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6와 2세대 니로 EV 판매 본격화",
+          "quote": "EV6와 2세대 니로 EV 판매가 본격화되면서 국내시장에서 EV 판매비중은 10%를 기록. 유럽/미국에서도 각각 13%/6%로 판매비중을 높여나가고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6·2세대 니로 EV 판매 본격화 → 유럽 EV 판매 확대 → EV 판매비중 13%",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높여나가고 있음",
+      "quote": "EV6와 2세대 니로 EV 판매가 본격화되면서 국내시장에서 EV 판매비중은 10%를 기록. 유럽/미국에서도 각각 13%/6%로 판매비중을 높여나가고 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6와 2세대 니로 EV 판매 본격화로 미국 EV 판매비중이 6%로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년 2분기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6와 2세대 니로 EV 판매 본격화",
+          "quote": "EV6와 2세대 니로 EV 판매가 본격화되면서 국내시장에서 EV 판매비중은 10%를 기록. 유럽/미국에서도 각각 13%/6%로 판매비중을 높여나가고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6·2세대 니로 EV 판매 본격화 → 미국 EV 판매 확대 → EV 판매비중 6%",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높여나가고 있음",
+      "quote": "EV6와 2세대 니로 EV 판매가 본격화되면서 국내시장에서 EV 판매비중은 10%를 기록. 유럽/미국에서도 각각 13%/6%로 판매비중을 높여나가고 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6 생산능력 확대와 2세대 니로 EV 판매가 기아의 EV 시장점유율을 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "하반기 EV6 생산능력 확대 추진",
+          "quote": "EV6의 경우 하반기 생산능력 확대를 추진하고 있어 2세대 니로 EV와 함께 기아의 EV 시장 점유율을 확대에 기여할 것으로 기대.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2세대 니로 EV 판매 확대",
+          "quote": "EV6의 경우 하반기 생산능력 확대를 추진하고 있어 2세대 니로 EV와 함께 기아의 EV 시장 점유율을 확대에 기여할 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 생산능력 확대 및 2세대 니로 EV 판매 → EV 공급·판매 확대 → EV 시장점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기여할 것으로 기대",
+      "quote": "EV6의 경우 하반기 생산능력 확대를 추진하고 있어 2세대 니로 EV와 함께 기아의 EV 시장 점유율을 확대에 기여할 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "경기침체가 현실화되면 인센티브가 확대될 우려가 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "내년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "내년 경기침체 우려",
+          "quote": "가장 높았던 원자재 가격이 반영이 3분기에 예정되어 있고, 내년 경기침체 우려로 인센티브 확대 우려도 존재하지만 높아진 점유율과 상품성에 걸맞는 높은수준의 실적이 유지될 것으로 기대함.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기침체 우려 → 자동차 수요 둔화 가능성 → 인센티브 확대 우려",
+      "conditions_risks": [
+        {
+          "text": "내년 경기침체 우려가 인센티브 확대 위험으로 제시됨",
+          "quote": "내년 경기침체 우려로 인센티브 확대 우려도 존재하지만",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "우려도 존재",
+      "quote": "가장 높았던 원자재 가격이 반영이 3분기에 예정되어 있고, 내년 경기침체 우려로 인센티브 확대 우려도 존재하지만 높아진 점유율과 상품성에 걸맞는 높은수준의 실적이 유지될 것으로 기대함.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 소매판매",
+      "period": "3Q22E",
+      "units": 757,
+      "unit_label": "미명시",
+      "yoy_pct": 1.6,
+      "is_forecast": true,
+      "quote": "소매판매  705  824  745  684  698  749  757  765  2,958  2,969  3,059",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q22E",
+      "units": 765,
+      "unit_label": "미명시",
+      "yoy_pct": 11.8,
+      "is_forecast": true,
+      "quote": "소매판매  705  824  745  684  698  749  757  765  2,958  2,969  3,059",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2022E",
+      "units": 2969,
+      "unit_label": "미명시",
+      "yoy_pct": 0.4,
+      "is_forecast": true,
+      "quote": "소매판매  705  824  745  684  698  749  757  765  2,958  2,969  3,059",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2023E",
+      "units": 3059,
+      "unit_label": "미명시",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "소매판매  705  824  745  684  698  749  757  765  2,958  2,969  3,059",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "3Q22E",
+      "units": 721,
+      "unit_label": "미명시",
+      "yoy_pct": 5.4,
+      "is_forecast": true,
+      "quote": "도매판매  690  754  684  649  686  733  721  739  2,777  2,878  2,981",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q22E",
+      "units": 739,
+      "unit_label": "미명시",
+      "yoy_pct": 13.9,
+      "is_forecast": true,
+      "quote": "도매판매  690  754  684  649  686  733  721  739  2,777  2,878  2,981",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2022E",
+      "units": 2878,
+      "unit_label": "미명시",
+      "yoy_pct": 3.6,
+      "is_forecast": true,
+      "quote": "도매판매  690  754  684  649  686  733  721  739  2,777  2,878  2,981",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023E",
+      "units": 2981,
+      "unit_label": "미명시",
+      "yoy_pct": 3.6,
+      "is_forecast": true,
+      "quote": "도매판매  690  754  684  649  686  733  721  739  2,777  2,878  2,981",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "3Q22E",
+      "units": 693,
+      "unit_label": "미명시",
+      "yoy_pct": 5.7,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  660  722  656  612  657  717  693  705  2,650  2,772  2,862",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q22E",
+      "units": 705,
+      "unit_label": "미명시",
+      "yoy_pct": 15.2,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  660  722  656  612  657  717  693  705  2,650  2,772  2,862",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2022E",
+      "units": 2772,
+      "unit_label": "미명시",
+      "yoy_pct": 4.6,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  660  722  656  612  657  717  693  705  2,650  2,772  2,862",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2023E",
+      "units": 2862,
+      "unit_label": "미명시",
+      "yoy_pct": 3.2,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  660  722  656  612  657  717  693  705  2,650  2,772  2,862",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

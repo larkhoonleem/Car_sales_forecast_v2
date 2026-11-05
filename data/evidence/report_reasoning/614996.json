@@ -1,0 +1,138 @@
+{
+  "report_idx": "614996",
+  "company": "Kia",
+  "date": "2022-10-26",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 3분기 품질비용 제외시 영업이익률 10.0%",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=614996",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:46+00:00",
+  "input_chars": {
+    "raw": 11082,
+    "cleaned": 1825,
+    "sent": 1825
+  },
+  "usage": {
+    "completion_tokens": 1110,
+    "prompt_tokens": 3315,
+    "total_tokens": 4425,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 257,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1271,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "mixed",
+  "summary": "반도체 부족 완화로 3분기 도매판매가 증가했으나, 미국 인플레이션 감축법에 따른 미국 내 전기차 판매 감소 우려가 존재한다.",
+  "chains": [
+    {
+      "claim": "3분기 도매판매대수가 전년동기 대비 10% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족 현상 완화",
+          "quote": "반도체 부족 현상 완화로 도매판매대수가 전년동기비 10% 증가한 가운데",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 완화 → 차량 공급 여건 개선 → 도매판매대수 전년동기 대비 10% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "반도체 부족 현상 완화로 도매판매대수가 전년동기비 10% 증가한 가운데",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 백오더와 수요 우위로 인센티브 비용 확대 우려가 크지 않다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 백오더 120만대 이상이며 국내와 해외가 각각 60만대 이상",
+          "quote": "기아의 글로벌 백오더는 현재 120만대 이상으로 국내 60만대, 해외 60만대 이상으로 언급.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "수요가 공급을 앞서는 수요 우위 상황",
+          "quote": "아직까지 수요가 공급을 앞서는 수요우위 상황이기 때문에 인센티브 비용확대에 대한 우려는 크지 않을 것으로 파악",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 백오더 120만대 이상·수요가 공급 초과 → 판매를 위한 할인 필요성 제한 → 인센티브 비용 확대 우려 완화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "우려는 크지 않을 것으로 파악",
+      "quote": "아직까지 수요가 공급을 앞서는 수요우위 상황이기 때문에 인센티브 비용확대에 대한 우려는 크지 않을 것으로 파악",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 인플레이션 감축법으로 미국 내 전기차 판매가 감소할 우려가 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 인플레이션 감축법 시행",
+          "quote": "현대차와 마찬가지로 최근 주가 조정은 미국의 인플레이션 감축법에 따른 미국내 전기차 판매 감소우려,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 인플레이션 감축법 → 미국 내 전기차 판매 제약 우려 → 미국 전기차 판매 감소 우려",
+      "conditions_risks": [
+        {
+          "text": "전기차 현지생산을 위해 신설공장과 기존공장 활용 방안을 검토 중",
+          "quote": "미국 인플레이션 감축법 대응책으로 전기차 현지생산에 대해 신설공장 및 기존공장 활용 방법 등 다각적으로 검토 중에 있어 조만간 공유할 것으로 밝힘.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "판매 감소우려",
+      "quote": "현대차와 마찬가지로 최근 주가 조정은 미국의 인플레이션 감축법에 따른 미국내 전기차 판매 감소우려,",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

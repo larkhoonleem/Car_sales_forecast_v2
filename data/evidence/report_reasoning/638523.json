@@ -1,0 +1,759 @@
+{
+  "report_idx": "638523",
+  "company": "Kia",
+  "date": "2025-01-31",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 25년부터 시작되는 신차 사이클 기대한다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638523",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:42+00:00",
+  "input_chars": {
+    "raw": 14397,
+    "cleaned": 3952,
+    "sent": 3952
+  },
+  "usage": {
+    "completion_tokens": 6887,
+    "prompt_tokens": 4543,
+    "total_tokens": 11430,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 974,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2499,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 60,
+    "verified": 60
+  },
+  "volume_stance": "up",
+  "summary": "기아의 2025년 글로벌 판매량은 국내·미국의 신차 효과와 8개 신규 차종 투입, 유럽 친환경차 확대에 힘입어 4.1% 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "4Q24 글로벌 판매량은 국내와 미국의 신차 및 RV·HEV 판매 확대로 5.0% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "국내에서 스포티지 PE 신차 효과와 K8·카니발 HEV 판매 확대가 발생했다.",
+          "quote": "내수에서는 스포티지PE 신차효과, K8, 카니발 HEV 판매확대",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "미국에서 K4와 카니발 HEV 판매가 본격화되고 RV 판매가 증가했다.",
+          "quote": "미국에서는 K4신차, 카니발HEV 판매 본격화, 스포티지, 텔룰라이드 등 RV 판매 증가로 글로벌 판매량은 +5.0%YoY 증가한 77.0 만대를 기록했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내·미국 신차 출시 및 HEV·RV 판매 확대 → 지역 판매 증가 → 글로벌 판매량 5.0% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록했다",
+      "quote": "내수에서는 스포티지PE 신차효과, K8, 카니발 HEV 판매확대, 미국에서는 K4신차, 카니발HEV 판매 본격화, 스포티지, 텔룰라이드 등 RV 판매 증가로 글로벌 판매량은 +5.0%YoY 증가한 77.0 만대를 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 글로벌 판매량은 강한 신차 사이클에 힘입어 4.1% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 1월까지 신규 8개 차종, HEV 포함 10개 차종이 출시된다.",
+          "quote": "내년 1월까지 신규 8개 차종(HEV까지 포함하면 10개 차종)이 출시되면서, 판매량 +4.1% 성장을 무난히 달성할 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 8개 차종 및 HEV 투입 → 신차 모멘텀 강화 → 글로벌 판매량 4.1% 증가",
+      "conditions_risks": [
+        {
+          "text": "미국 관세 가능성, 미국 인센티브 증가와 EU 배기가스 규제 강화가 부정적 요인이다.",
+          "quote": "25 년에는 미국의 관세 부과 가능성, 미국 인센티브 증가, EU 배기가스 규제 강화 등 마이너스 요인이 있지만",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "무난히 달성할 것으로 전망한다",
+      "quote": "기아의 25 년, 26 년은 그 어느때보다도 신차 모멘텀이 강할 것으로예상된다. 내년 1월까지 신규 8개 차종(HEV까지 포함하면 10개 차종)이 출시되면서, 판매량 +4.1% 성장을 무난히 달성할 것으로 전망한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 유럽 중심 친환경차 판매량은 89만대로 39% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "유럽 중심",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3·EV4·EV5·PV5 출시로 유럽 친환경차 판매를 확대한다.",
+          "quote": "EU 규제는 EV3, EV4, EV5, PV5 출시 등을 통해서 서유럽 지역 xEV 판매비중을 24 년 40%에서 49%로 확대하면서 무난히 넘어갈것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV4·EV5·PV5 출시 → 유럽 xEV 판매 확대 → 친환경차 판매량 39% 증가",
+      "conditions_risks": [
+        {
+          "text": "EU 배기가스 규제 강화에 대응해야 한다.",
+          "quote": "25 년에는 미국의 관세 부과 가능성, 미국 인센티브 증가, EU 배기가스 규제 강화 등 마이너스 요인이 있지만",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망하며",
+      "quote": "유럽을 중심으로 기아의 친환경차 판매량은 전년대비 39% 증가한 89 만대(BEV +54%, HEV +36%)로 전망하며",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 BEV 판매량은 전년 대비 54% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "유럽 중심",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3·EV4·EV5·PV5가 순차적으로 출시된다.",
+          "quote": "EU 규제는 EV3, EV4, EV5, PV5 출시 등을 통해서 서유럽 지역 xEV 판매비중을 24 년 40%에서 49%로 확대하면서 무난히 넘어갈것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "다수의 신규 EV 출시 → BEV 판매 확대 → 전년 대비 54% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망하며",
+      "quote": "유럽을 중심으로 기아의 친환경차 판매량은 전년대비 39% 증가한 89 만대(BEV +54%, HEV +36%)로 전망하며",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 HEV 판매량은 전년 대비 36% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "유럽 중심",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HEV를 포함하면 총 10개 신규 차종이 투입된다.",
+          "quote": "내년 1월까지 신규 8개 차종(HEV까지 포함하면 10개 차종)이 출시되면서, 판매량 +4.1% 성장을 무난히 달성할 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 포함 신차 투입 → HEV 판매 확대 → 전년 대비 36% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망하며",
+      "quote": "유럽을 중심으로 기아의 친환경차 판매량은 전년대비 39% 증가한 89 만대(BEV +54%, HEV +36%)로 전망하며",
+      "quote_verified": true
+    },
+    {
+      "claim": "서유럽 xEV 판매 비중은 2024년 40%에서 2025년 49%로 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년",
+      "region": "서유럽",
+      "segment": "xEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3·EV4·EV5·PV5 출시로 xEV 판매 비중을 높인다.",
+          "quote": "EU 규제는 EV3, EV4, EV5, PV5 출시 등을 통해서 서유럽 지역 xEV 판매비중을 24 년 40%에서 49%로 확대하면서 무난히 넘어갈것으로 예상된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "EU 배기가스 규제 강화에 신규 EV 출시로 대응한다.",
+          "quote": "EU 규제는 EV3, EV4, EV5, PV5 출시 등을 통해서 서유럽 지역 xEV 판매비중을 24 년 40%에서 49%로 확대하면서 무난히 넘어갈것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EU 규제 강화 → EV3·EV4·EV5·PV5 출시 → 서유럽 xEV 비중 49%로 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상된다",
+      "quote": "EU 규제는 EV3, EV4, EV5, PV5 출시 등을 통해서 서유럽 지역 xEV 판매비중을 24 년 40%에서 49%로 확대하면서 무난히 넘어갈것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 미국 인센티브는 신차 효과가 상대적으로 적어 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "미국은 신차 효과가 적다.",
+          "quote": "미국은 신차효과가 적어 증가 예상되지만, 유럽 등타 지역은 신차 출시로 상쇄 전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국의 제한적인 신차 효과 → 판매 지원 필요 증가 → 인센티브 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "증가 예상",
+      "quote": "인센티브는 연 평균으로는 크게 증가하지 않을 것으로 전망되며(미국은 신차효과가 적어 증가 예상되지만, 유럽 등타 지역은 신차 출시로 상쇄 전망)",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 인센티브는 신차 출시가 하반기에 집중돼 하반기로 갈수록 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 하반기",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "북미 신차가 하반기에 출시된다.",
+          "quote": "미국 기준, 2,000 달러 수준 인센티브 사용, 북미 신차가 하반기 출시되서 인센티브는 하반기로 갈수록 늘어갈 것으로 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 신차의 하반기 출시 → 출시 전 기존 차량 판매 지원 → 하반기로 갈수록 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘어갈 것으로 판단",
+      "quote": "미국 기준, 2,000 달러 수준 인센티브 사용, 북미 신차가 하반기 출시되서 인센티브는 하반기로 갈수록 늘어갈 것으로 판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 등 미국 외 지역은 신차 출시로 인센티브 증가가 상쇄될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "2025년",
+      "region": "유럽 등 기타 지역",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 출시가 인센티브 증가를 상쇄한다.",
+          "quote": "다만, 타지역에서는 신차 출시로 인센티브 증가를 상쇄할 수 있을 것으로 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시 → 자연 수요 및 상품성 개선 → 인센티브 증가 압력 상쇄",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상쇄할 수 있을 것으로 판단",
+      "quote": "다만, 타지역에서는 신차 출시로 인센티브 증가를 상쇄할 수 있을 것으로 판단 - 그렇기 때문에 연평균으로는 작년 대비 크게 증가하는 인센티브는 없을 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 인도 판매는 씨로스 출시를 통해 30만대를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "씨로스 출시를 통해 인도 판매량을 늘린다.",
+          "quote": "올해 씨로스 출시하면서 인도시장 총 30 만대 판매 목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "씨로스 출시 → 인도 신차 판매 확대 → 총 30만대 판매 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 목표",
+      "quote": "Q. 25 년 인도 판매 증가를 22%로 설정했는데, 마진 측면에서 손익 부담을 감수하고 있는것인지? - 올해 씨로스 출시하면서 인도시장 총 30 만대 판매 목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 씨로스 판매량은 5.5만대로 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "인도",
+      "segment": "씨로스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 씨로스가 출시된다.",
+          "quote": "25년 씨로스 5.5만대, 타스만 4만대 판매 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "씨로스 출시 → 신규 판매 발생 → 5.5만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 예상",
+      "quote": "25년 씨로스 5.5만대, 타스만 4만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 타스만 판매량은 4만대로 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "타스만",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "타스만이 신규 투입된다.",
+          "quote": "25년 씨로스 5.5만대, 타스만 4만대 판매 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "타스만 출시 → 신규 판매 발생 → 4만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 예상",
+      "quote": "25년 씨로스 5.5만대, 타스만 4만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 EV3 판매량은 전년 대비 7만대 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3가 본격 판매된다.",
+          "quote": "EV3 는 전년대비 +7 만대 증가 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3 본격 판매 → 판매 지역 및 물량 확대 → 전년 대비 7만대 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 예상",
+      "quote": "EV3 는 전년대비 +7 만대 증가 예상, EV4 는 연간 3~4 만대, EV5 는 2~3 만대, PV5 는하반기 출시 약 1~2만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 EV4는 연간 3~4만대 판매될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "EV4",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV4가 신규 출시된다.",
+          "quote": "EV4 는 연간 3~4 만대",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV4 출시 → 신규 판매 발생 → 연간 3~4만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 예상",
+      "quote": "EV3 는 전년대비 +7 만대 증가 예상, EV4 는 연간 3~4 만대, EV5 는 2~3 만대, PV5 는하반기 출시 약 1~2만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 EV5는 2~3만대 판매될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "EV5",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV5가 신규 출시된다.",
+          "quote": "EV5 는 2~3 만대",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV5 출시 → 신규 판매 발생 → 2~3만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 예상",
+      "quote": "EV3 는 전년대비 +7 만대 증가 예상, EV4 는 연간 3~4 만대, EV5 는 2~3 만대, PV5 는하반기 출시 약 1~2만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 하반기 출시되는 PV5는 약 1~2만대 판매될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 하반기",
+      "region": "글로벌",
+      "segment": "PV5",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "PV5가 하반기에 출시된다.",
+          "quote": "PV5 는하반기 출시 약 1~2만대 판매 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PV5 하반기 출시 → 하반기 신규 판매 발생 → 약 1~2만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 예상",
+      "quote": "EV3 는 전년대비 +7 만대 증가 예상, EV4 는 연간 3~4 만대, EV5 는 2~3 만대, PV5 는하반기 출시 약 1~2만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 유럽 전기차 판매는 EV3 본격 출시로 지속 증가할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2024년 11월 EV3가 본격 출시됐고 유럽에 적합한 차종으로 평가됐다.",
+          "quote": "작년 11 월 EV3 본격 출시가 되었고 유럽에 적합한 차종이라고 생각. 올해 전기차 판매도지속적으로 늘릴 계획이고 인센티브 증가도 그렇게 크지 않을 것으로 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 적합성이 높은 EV3 본격 출시 → 전기차 수요 대응 → 유럽 EV 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "독일 보조금 정책 폐지로 연초 유럽 시장에 문제가 발생했다.",
+          "quote": "연초부터 독일 보조금 정책 폐지로 문제가 발생.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속적으로 늘릴 계획",
+      "quote": "작년 11 월 EV3 본격 출시가 되었고 유럽에 적합한 차종이라고 생각. 올해 전기차 판매도지속적으로 늘릴 계획이고 인센티브 증가도 그렇게 크지 않을 것으로 판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "멕시코산 K4에 수출 제재가 부과되면 미국 수출 물량의 목적지를 변경할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국·기타 지역",
+      "segment": "K4",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "멕시코산 K4 약 12만대가 미국으로 수출되며, 제재 시 목적지를 바꿀 방침이다.",
+          "quote": "K4 약 12 만대가 멕시코에서 제조돼서 미국으로 수출 - 만약 조건 없이 멕시코에 대해 수출 제재가 가해지면 목적지를 바꿀 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "멕시코산 차량 수출 제재 → 미국 수출 차질 → K4 판매 목적지를 다른 지역으로 변경",
+      "conditions_risks": [
+        {
+          "text": "조건 없는 멕시코 수출 제재가 실제 부과되는 경우다.",
+          "quote": "만약 조건 없이 멕시코에 대해 수출 제재가 가해지면 목적지를 바꿀 것",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만약",
+      "quote": "K4 약 12 만대가 멕시코에서 제조돼서 미국으로 수출 - 만약 조건 없이 멕시코에 대해 수출 제재가 가해지면 목적지를 바꿀 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년에는 순차적인 신차 투입의 판매 효과가 크게 나타날 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드·HEV·셀토스·EV2 등이 순차 출시된다.",
+          "quote": "텔루라이드 12월 출시, HEV는 내년 초 출시, 셀토스 내년 1 월에 내수 출시 그 다음에 EV2 로 순차적으로 출시 - 26년에 신차효과가 크게 나타날 것으로 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드·HEV·셀토스·EV2 순차 출시 → 신차 판매 본격화 → 2026년 판매 효과 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "크게 나타날 것으로 예상",
+      "quote": "텔루라이드 12월 출시, HEV는 내년 초 출시, 셀토스 내년 1 월에 내수 출시 그 다음에 EV2 로 순차적으로 출시 - 26년에 신차효과가 크게 나타날 것으로 예상",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q25E",
+      "units": 792,
+      "unit_label": "천대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  792  826  795  802  2,902  3,086  3,088  3,216",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25E",
+      "units": 826,
+      "unit_label": "천대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  792  826  795  802  2,902  3,086  3,088  3,216",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 795,
+      "unit_label": "천대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  792  826  795  802  2,902  3,086  3,088  3,216",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 802,
+      "unit_label": "천대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  792  826  795  802  2,902  3,086  3,088  3,216",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 3216,
+      "unit_label": "천대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  792  826  795  802  2,902  3,086  3,088  3,216",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 중심 친환경차 판매량",
+      "period": "2025E",
+      "units": 89,
+      "unit_label": "만대",
+      "yoy_pct": 39,
+      "is_forecast": true,
+      "quote": "유럽을 중심으로 기아의 친환경차 판매량은 전년대비 39% 증가한 89 만대(BEV +54%, HEV +36%)로 전망하며",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매량",
+      "period": "2025E",
+      "units": 30,
+      "unit_label": "만대",
+      "yoy_pct": 22,
+      "is_forecast": true,
+      "quote": "Q. 25 년 인도 판매 증가를 22%로 설정했는데, 마진 측면에서 손익 부담을 감수하고 있는것인지? - 올해 씨로스 출시하면서 인도시장 총 30 만대 판매 목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "씨로스 판매량",
+      "period": "2025E",
+      "units": 5.5,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "25년 씨로스 5.5만대, 타스만 4만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "scope": "타스만 판매량",
+      "period": "2025E",
+      "units": 4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "25년 씨로스 5.5만대, 타스만 4만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV3 판매 증가분",
+      "period": "2025E",
+      "units": 7,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV3 는 전년대비 +7 만대 증가 예상",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV4 판매량",
+      "period": "2025E",
+      "units": 3,
+      "unit_label": "만대(하단)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV4 는 연간 3~4 만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV4 판매량",
+      "period": "2025E",
+      "units": 4,
+      "unit_label": "만대(상단)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV4 는 연간 3~4 만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV5 판매량",
+      "period": "2025E",
+      "units": 2,
+      "unit_label": "만대(하단)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV5 는 2~3 만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV5 판매량",
+      "period": "2025E",
+      "units": 3,
+      "unit_label": "만대(상단)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV5 는 2~3 만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "PV5 판매량",
+      "period": "2025E",
+      "units": 1,
+      "unit_label": "만대(하단)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "PV5 는하반기 출시 약 1~2만대 판매 예상",
+      "quote_verified": true
+    },
+    {
+      "scope": "PV5 판매량",
+      "period": "2025E",
+      "units": 2,
+      "unit_label": "만대(상단)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "PV5 는하반기 출시 약 1~2만대 판매 예상",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

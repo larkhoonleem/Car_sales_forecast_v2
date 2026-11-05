@@ -1,0 +1,190 @@
+{
+  "report_idx": "608130",
+  "company": "Kia",
+  "date": "2022-04-26",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 반도체 공급 부족의 역설적 수혜",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=608130",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:16+00:00",
+  "input_chars": {
+    "raw": 14333,
+    "cleaned": 1155,
+    "sent": 1155
+  },
+  "usage": {
+    "completion_tokens": 2573,
+    "prompt_tokens": 2774,
+    "total_tokens": 5347,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1125,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 730,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "down",
+  "summary": "반도체 공급 부족이 생산능력을 낮춰 저재고·초과수요를 지속시키는 가운데, 낮은 인센티브와 SUV 믹스 개선으로 높은 ASP가 재고 정상화 전까지 이어질 전망이다.",
+  "chains": [
+    {
+      "claim": "반도체 공급 부족 장기화로 낮은 재고가 유지된다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 부족 장기화",
+          "quote": " 반도체 공급 부족 장기화에 따른 낮은 재고, 초과 수요 상황을 유지",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족 장기화 → 생산 제약 → 낮은 재고 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "유지",
+      "quote": " 반도체 공급 부족 장기화에 따른 낮은 재고, 초과 수요 상황을 유지",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 재고가 인센티브 하락을 가속화했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "1Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "낮은 재고",
+          "quote": "낮은 재고가 인센티브 하락을 가속화했고, 우호적 환율 (원/달러 평균 환율 1,205원, +8%)과 SUV 중심 판매 믹스 개선 (61.3%, +1.6%p)이 기록적 ASP 상승을 이끌었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고 → 인센티브 하락 가속화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가속화했고",
+      "quote": "낮은 재고가 인센티브 하락을 가속화했고, 우호적 환율 (원/달러 평균 환율 1,205원, +8%)과 SUV 중심 판매 믹스 개선 (61.3%, +1.6%p)이 기록적 ASP 상승을 이끌었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "우호적 환율과 SUV 판매 믹스 개선이 기록적인 ASP 상승을 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "pricing",
+      "horizon": "1Q22",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "원/달러 평균 환율 1,205원으로 전년 대비 8% 상승",
+          "quote": "낮은 재고가 인센티브 하락을 가속화했고, 우호적 환율 (원/달러 평균 환율 1,205원, +8%)과 SUV 중심 판매 믹스 개선 (61.3%, +1.6%p)이 기록적 ASP 상승을 이끌었다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "SUV 중심 판매 믹스가 61.3%로 1.6%p 개선",
+          "quote": "낮은 재고가 인센티브 하락을 가속화했고, 우호적 환율 (원/달러 평균 환율 1,205원, +8%)과 SUV 중심 판매 믹스 개선 (61.3%, +1.6%p)이 기록적 ASP 상승을 이끌었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "우호적 환율·SUV 판매 비중 상승 → ASP 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌었다",
+      "quote": "낮은 재고가 인센티브 하락을 가속화했고, 우호적 환율 (원/달러 평균 환율 1,205원, +8%)과 SUV 중심 판매 믹스 개선 (61.3%, +1.6%p)이 기록적 ASP 상승을 이끌었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 공급 부족 장기화로 자동차 산업의 생산능력이 저하됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2020년 C19 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 부족 장기화",
+          "quote": "반도체 공급 부족이 장기화되며 산업의 생산 능력 저하가야기됐으며, 이로 인해 2020년 C19 이후 누적된 대기 수요가 충분히 소화되지 못하는 수요 초과 상황이 이어지고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족 장기화 → 산업 생산능력 저하 → 누적 대기수요 미소화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어지고 있다",
+      "quote": "반도체 공급 부족이 장기화되며 산업의 생산 능력 저하가야기됐으며, 이로 인해 2020년 C19 이후 누적된 대기 수요가 충분히 소화되지 못하는 수요 초과 상황이 이어지고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "초과수요에 기반한 높은 ASP 환경이 재고 재축적 국면까지 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "pricing",
+      "horizon": "재고 re-stocking 국면까지",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산능력 저하로 누적 대기수요가 충분히 소화되지 못해 초과수요가 지속",
+          "quote": " 초과 수요에 근거한 높은 ASP의 영업 환경, 재고 re-stocking 국면까지 지속 전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산능력 저하 → 누적 대기수요 미소화·초과수요 → 높은 ASP 지속",
+      "conditions_risks": [
+        {
+          "text": "반도체 공급 정상화 이후 극단적으로 낮은 재고가 적정 규모에 도달할 때까지 지속",
+          "quote": "자동차 업종의 특이점 있는 호황은 반도체 공급 정상화 이후 극단적으로 낮은 재고가 적정 규모에 도달될 때까지 이어질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 전망",
+      "quote": " 초과 수요에 근거한 높은 ASP의 영업 환경, 재고 re-stocking 국면까지 지속 전망",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

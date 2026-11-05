@@ -1,0 +1,354 @@
+{
+  "report_idx": "646192",
+  "company": "Kia",
+  "date": "2026-01-29",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 26년에도 성장하는 기아",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646192",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:51+00:00",
+  "input_chars": {
+    "raw": 12172,
+    "cleaned": 2533,
+    "sent": 2533
+  },
+  "usage": {
+    "completion_tokens": 5340,
+    "prompt_tokens": 3698,
+    "total_tokens": 9038,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2225,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1654,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 27,
+    "verified": 27
+  },
+  "volume_stance": "up",
+  "summary": "2026년 기아 판매는 EV 대중화 모델의 본격 판매, 미국의 텔루라이드·HEV 확대, 유럽의 EV 고성장에 힘입어 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "2026년 글로벌 판매량을 전년 대비 6.8% 늘릴 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3·EV4·EV5의 본격 판매로 물량 성장을 추진한다.",
+          "quote": "2)EV 대중화 모델 (EV3, 4, 5) 본격 판매를 통한 물량 성장(+6.8% YoY 목표),",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 대중화 모델 본격 판매 → EV 판매 확대 → 글로벌 판매량 6.8% 성장",
+      "conditions_risks": [
+        {
+          "text": "미국 관세 15%와 인센티브 증가가 비우호적인 판매 환경으로 제시됐다.",
+          "quote": "26 년에는 미국 관세 15% 적용과 인센티브 증가라는 비우호적 환경에도 불구하고,",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "2)EV 대중화 모델 (EV3, 4, 5) 본격 판매를 통한 물량 성장(+6.8% YoY 목표),",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 미국 판매량이 4.7% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드 증산, HEV 판매 확대와 쏘렌토·셀토스 신차 효과가 미국 판매를 견인한다.",
+          "quote": "- 미국 +4.7% 판매증가: 텔루라이드 증산(25 년 12.7 만 대에서 26 년 17.7 만 대로 증량), 하이브리드 판매 확대(25 만 대로 +90% 성장 전망), 쏘렌토/셀토스 신차 효과 집중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 증산·HEV 판매 확대·쏘렌토/셀토스 신차 효과 → 미국 판매량 4.7% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매증가",
+      "quote": "- 미국 +4.7% 판매증가: 텔루라이드 증산(25 년 12.7 만 대에서 26 년 17.7 만 대로 증량), 하이브리드 판매 확대(25 만 대로 +90% 성장 전망), 쏘렌토/셀토스 신차 효과 집중",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 미국 텔루라이드 생산량이 17.7만 대로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "텔루라이드",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "텔루라이드 생산을 2025년 12.7만 대에서 2026년 17.7만 대로 확대한다.",
+          "quote": "텔루라이드 증산(25 년 12.7 만 대에서 26 년 17.7 만 대로 증량)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 판매 성장 전략 → 텔루라이드 증산 → 생산량 17.7만 대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증량",
+      "quote": "텔루라이드 증산(25 년 12.7 만 대에서 26 년 17.7 만 대로 증량)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 미국 하이브리드 판매량이 25만 대로 90% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HEV 모델 출시와 라인업 강화로 미국 하이브리드 판매를 확대한다.",
+          "quote": "하이브리드 판매 확대(25 만 대로 +90% 성장 전망)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 모델 출시·라인업 강화 → 미국 HEV 판매 확대 → 25만 대 및 90% 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장 전망",
+      "quote": "하이브리드 판매 확대(25 만 대로 +90% 성장 전망)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 유럽 판매량이 11% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV2~EV5와 PV5 투입에 따른 EV 고성장으로 내연기관 판매 감소를 만회한다.",
+          "quote": "- 유럽 +11% 판매 증가: 내연기관 감소를 전기차(EV) 60% 이상 고성장으로 만회 전략 (EV2~5, PV5 투입)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV2~EV5·PV5 투입 → EV 판매 60% 이상 성장 → 내연기관 감소 만회 → 유럽 판매 11% 증가",
+      "conditions_risks": [
+        {
+          "text": "유럽 내연기관 판매 감소를 EV 성장으로 만회해야 한다.",
+          "quote": "내연기관 감소를 전기차(EV) 60% 이상 고성장으로 만회 전략",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회 전략",
+      "quote": "- 유럽 +11% 판매 증가: 내연기관 감소를 전기차(EV) 60% 이상 고성장으로 만회 전략 (EV2~5, PV5 투입)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 유럽 EV 판매량이 60% 이상 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV2~EV5와 PV5 투입으로 유럽 EV 판매의 고성장을 추진한다.",
+          "quote": "내연기관 감소를 전기차(EV) 60% 이상 고성장으로 만회 전략 (EV2~5, PV5 투입)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV2~EV5·PV5 투입 → 유럽 EV 라인업 확대 → EV 판매 60% 이상 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회 전략",
+      "quote": "내연기관 감소를 전기차(EV) 60% 이상 고성장으로 만회 전략 (EV2~5, PV5 투입)",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q25 경쟁 심화로 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q25",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "경쟁 심화가 인센티브 증가를 유발해 3,420억원의 영업이익 감소 요인으로 작용했다.",
+          "quote": "2) 경쟁 심화에 따른 인센티브 증가(-3,420억원),",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경쟁 심화 → 인센티브 증가 → 3,420억원의 감익 영향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주된 원인은",
+      "quote": "영업이익 부진의 주된 원인은 1) 미국관세 영향 1.02조원 반영, 2) 경쟁 심화에 따른 인센티브 증가(-3,420억원), 3) 기말환율 변동성 및 품질 비용 반영에 따른 판매보증비 증가 등이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량 회사 목표",
+      "period": "2026년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 6.8,
+      "is_forecast": true,
+      "quote": "물량 성장(+6.8% YoY 목표)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량 애널리스트 전망",
+      "period": "1Q26",
+      "units": 815,
+      "unit_label": "천대",
+      "yoy_pct": 5.5,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  772  815  785  763  815  859  828  805  3,086  3,088  3,135  3,307\n\n%YoY  1.6%  2.6%  2.8%  -1.0%  5.5%  5.5%  5.5%  5.5%  6.3%  0.1%  1.5%  5.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량 애널리스트 전망",
+      "period": "2Q26",
+      "units": 859,
+      "unit_label": "천대",
+      "yoy_pct": 5.5,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  772  815  785  763  815  859  828  805  3,086  3,088  3,135  3,307\n\n%YoY  1.6%  2.6%  2.8%  -1.0%  5.5%  5.5%  5.5%  5.5%  6.3%  0.1%  1.5%  5.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량 애널리스트 전망",
+      "period": "3Q26",
+      "units": 828,
+      "unit_label": "천대",
+      "yoy_pct": 5.5,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  772  815  785  763  815  859  828  805  3,086  3,088  3,135  3,307\n\n%YoY  1.6%  2.6%  2.8%  -1.0%  5.5%  5.5%  5.5%  5.5%  6.3%  0.1%  1.5%  5.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량 애널리스트 전망",
+      "period": "4Q26",
+      "units": 805,
+      "unit_label": "천대",
+      "yoy_pct": 5.5,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  772  815  785  763  815  859  828  805  3,086  3,088  3,135  3,307\n\n%YoY  1.6%  2.6%  2.8%  -1.0%  5.5%  5.5%  5.5%  5.5%  6.3%  0.1%  1.5%  5.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량 애널리스트 전망",
+      "period": "2026년",
+      "units": 3307,
+      "unit_label": "천대",
+      "yoy_pct": 5.5,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  772  815  785  763  815  859  828  805  3,086  3,088  3,135  3,307\n\n%YoY  1.6%  2.6%  2.8%  -1.0%  5.5%  5.5%  5.5%  5.5%  6.3%  0.1%  1.5%  5.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매량",
+      "period": "2026년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 4.7,
+      "is_forecast": true,
+      "quote": "- 미국 +4.7% 판매증가: 텔루라이드 증산(25 년 12.7 만 대에서 26 년 17.7 만 대로 증량), 하이브리드 판매 확대(25 만 대로 +90% 성장 전망), 쏘렌토/셀토스 신차 효과 집중",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 텔루라이드 생산량",
+      "period": "2026년",
+      "units": 17.7,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "텔루라이드 증산(25 년 12.7 만 대에서 26 년 17.7 만 대로 증량)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 HEV 판매량",
+      "period": "2026년",
+      "units": 25,
+      "unit_label": "만대",
+      "yoy_pct": 90,
+      "is_forecast": true,
+      "quote": "하이브리드 판매 확대(25 만 대로 +90% 성장 전망)",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매량",
+      "period": "2026년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 11,
+      "is_forecast": true,
+      "quote": "- 유럽 +11% 판매 증가: 내연기관 감소를 전기차(EV) 60% 이상 고성장으로 만회 전략 (EV2~5, PV5 투입)",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV 판매량",
+      "period": "2026년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 60,
+      "is_forecast": true,
+      "quote": "내연기관 감소를 전기차(EV) 60% 이상 고성장으로 만회 전략 (EV2~5, PV5 투입)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

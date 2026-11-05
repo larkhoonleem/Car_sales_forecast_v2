@@ -1,0 +1,507 @@
+{
+  "report_idx": "t1-77e195144fc2",
+  "company": "미국 시장",
+  "date": "2023-05-25",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power & LMC Automotive U.S. Automotive Forecast May 2023",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2023-5-25-jd-power-and-lmc-automotive-us-automotive-forecast-may-2023",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:19+00:00",
+  "input_chars": {
+    "raw": 11181,
+    "cleaned": 11181,
+    "sent": 11181
+  },
+  "usage": {
+    "completion_tokens": 5357,
+    "prompt_tokens": 4635,
+    "total_tokens": 9992,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2599,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 41,
+    "verified": 41
+  },
+  "volume_stance": "up",
+  "summary": "미국 신차 판매는 공급 개선과 이연 수요, 생산 확대에 힘입어 증가하고 EV 리스는 세액공제에 따른 가격경쟁력 개선으로 확대될 전망이며, 글로벌 판매도 공급 차질 완화로 성장할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "미국 신차 판매량이 높은 금리와 가격에도 견조한 흐름을 보인다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 가용성 개선과 누적된 대기 수요가 판매 회복력을 뒷받침했다.",
+          "quote": "Despite the challenges posed by elevated interest rates and pricing, sales volume and transaction prices have displayed remarkable resilience, enabled by the combination of improved vehicle availability and pent-up demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 가용성 개선·누적 대기 수요 → 높은 금리와 가격의 부담 상쇄 → 신차 판매량의 견조한 흐름",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have displayed remarkable resilience",
+      "quote": "Despite the challenges posed by elevated interest rates and pricing, sales volume and transaction prices have displayed remarkable resilience, enabled by the combination of improved vehicle availability and pent-up demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "소매 신차 판매가 강한 수요와 이연 구매자의 유입으로 견조하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 5월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "낮은 재고 때문에 구매를 미뤘던 소비자가 시장 수요를 보강하고 있다.",
+          "quote": "The performance of the retail market continues to demonstrate robust demand for vehicles, augmented by consumers who have delayed purchases due to low inventory.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "과거 낮은 재고 → 소비자의 구매 이연 → 공급 개선 시 이연 수요 유입 → 소매 판매 호조",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continues to demonstrate robust demand",
+      "quote": "The performance of the retail market continues to demonstrate robust demand for vehicles, augmented by consumers who have delayed purchases due to low inventory.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 공급 개선으로 제조사 인센티브 지출이 전년보다 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 5월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 가용성 개선이 제조사 인센티브 지출 확대를 초래했다.",
+          "quote": "The improvement in vehicle availability has led to decreased dealer margins and increased manufacturer incentive spending in that same period.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 가용성 개선 → 재고 경쟁 완화 및 판매 지원 필요 증가 → 제조사 인센티브 지출 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has led to",
+      "quote": "The improvement in vehicle availability has led to decreased dealer margins and increased manufacturer incentive spending in that same period.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 리스 할인 때문에 인센티브 지출은 역사적 수준보다 낮게 유지된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 5월",
+      "region": "미국",
+      "segment": "리스 차량",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 차량의 낮은 할인 수준이 전체 인센티브 지출을 역사적 수준 아래로 제한한다.",
+          "quote": "One of the factors contributing to this low level of spending relative to historical norms is the lower discounts on leased vehicles.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 차량 할인 축소 → 차량당 할인 지출 감소 → 전체 인센티브 지출이 역사적 수준보다 낮게 유지",
+      "conditions_risks": [
+        {
+          "text": "최근 수개월 동안 리스 차량 할인은 크게 상승했다.",
+          "quote": "However, discounts on leased vehicles have risen significantly in recent months.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "One of the factors contributing",
+      "quote": "One of the factors contributing to this low level of spending relative to historical norms is the lower discounts on leased vehicles.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 증가에 따른 물량 배정 확대로 플릿 판매가 전년 대비 약 50% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 5월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "제조사가 늘어난 생산량을 활용해 플릿 고객에게 더 많은 차량을 배정한다.",
+          "quote": "Manufacturers continue to leverage increased vehicle production to allocate more vehicles to fleet customers. Fleet sales are projected to increase 50% from May 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 증가 → 플릿 고객 대상 배정 물량 확대 → 플릿 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to increase",
+      "quote": "Manufacturers continue to leverage increased vehicle production to allocate more vehicles to fleet customers. Fleet sales are projected to increase 50% from May 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 인상이 대부분 끝났다면 향후 신차 수요가 유지될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "향후",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "추가 금리 인상 부담이 사라지면 월 납입금 상승 요인 하나가 제거될 수 있다.",
+          "quote": "If most interest rate increases have already occurred, consumers can anticipate excluding this factor from future monthly payment increases, potentially sustaining demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상 종료 → 향후 월 납입금 추가 상승 압력 완화 → 차량 수요 유지 가능",
+      "conditions_risks": [
+        {
+          "text": "대부분의 금리 인상이 이미 발생했어야 한다.",
+          "quote": "If most interest rate increases have already occurred, consumers can anticipate excluding this factor from future monthly payment increases, potentially sustaining demand.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "potentially sustaining demand",
+      "quote": "If most interest rate increases have already occurred, consumers can anticipate excluding this factor from future monthly payment increases, potentially sustaining demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 리스 판매량이 향후 수개월간 급증할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "EV 리스",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "EV 리스에는 배터리 광물·부품 세액공제 제한이 적용되지 않아 리스사가 7,500달러 공제를 고객에게 이전할 수 있다.",
+          "quote": "This makes the lessor eligible for the $7,500 credit, giving them the option to pass that credit along to customers.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "세액공제로 EV 리스의 구매가능성이 현금·할부 구매보다 높아졌다.",
+          "quote": "Accordingly, lease affordability has surpassed purchase affordability in the J.D. Power EV Index, suggesting that EV lease volumes will surge during the next several months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스의 세액공제 제한 면제 → 리스사의 7,500달러 공제 적용·고객 이전 → 리스 구매가능성 개선 → EV 리스 판매량 급증",
+      "conditions_risks": [
+        {
+          "text": "리스사는 세액공제를 고객에게 이전할 수 있지만 반드시 이전해야 하는 것은 아니다.",
+          "quote": "This makes the lessor eligible for the $7,500 credit, giving them the option to pass that credit along to customers.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "suggesting that EV lease volumes will surge",
+      "quote": "Accordingly, lease affordability has surpassed purchase affordability in the J.D. Power EV Index, suggesting that EV lease volumes will surge during the next several months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 경량차 판매량이 생산 증가와 공급 차질 완화로 전년 대비 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 4월",
+      "region": "글로벌",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산이 늘고 공급 차질이 감소하면서 글로벌 시장이 개선됐다.",
+          "quote": "Sales volume was up 23.6% year over year to 6.8 million units, as the overall market continues to improve through increased production and less supply disruption.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 증가·공급 차질 감소 → 차량 공급 확대 → 글로벌 경량차 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continues to improve",
+      "quote": "Sales volume was up 23.6% year over year to 6.8 million units, as the overall market continues to improve through increased production and less supply disruption.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 글로벌 경량차 판매 전망은 기존 수준으로 유지됐다.",
+      "causal_type": "revision_reason",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "4월 판매량이 기대치에 부합해 연간 총량 전망을 실질적으로 변경하지 않았다.",
+          "quote": "April’s volume was in line with expectations, so we are not making any material changes to the topline forecast for 2023.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4월 판매량의 예상 부합 → 전망 오차 발생하지 않음 → 2023년 글로벌 판매 전망 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "not making any material changes",
+      "quote": "April’s volume was in line with expectations, so we are not making any material changes to the topline forecast for 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "주요 시장이 경기침체를 피하거나 소비자 회복력이 강화되면 2023년 글로벌 판매가 현 전망을 웃돌 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "주요 시장의 경기침체 회피 또는 소비자의 추가 회복력이 상방 잠재력을 만든다.",
+          "quote": "While risk is balanced overall, there remains some upside potential in 2023 if major markets avoid a recession or consumers show further resilience.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기침체 회피·소비자 회복력 강화 → 차량 수요 유지 → 2023년 글로벌 판매 상방 가능성",
+      "conditions_risks": [
+        {
+          "text": "주요 시장이 경기침체를 피하거나 소비자가 추가 회복력을 보여야 한다.",
+          "quote": "While risk is balanced overall, there remains some upside potential in 2023 if major markets avoid a recession or consumers show further resilience.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "some upside potential",
+      "quote": "While risk is balanced overall, there remains some upside potential in 2023 if major markets avoid a recession or consumers show further resilience.",
+      "quote_verified": true
+    },
+    {
+      "claim": "경기둔화 시점이 늦춰질 것이라는 예상으로 판매가 앞당겨졌을 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2023년 말~2024년 초",
+      "region": "글로벌",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경기둔화가 2023년 말이나 2024년 초로 지연될 것이라는 예상이 판매 선반영 위험을 만든다.",
+          "quote": "There is some mild risk that volume has been pulled forward given expectations for an economic slowdown being delayed until late 2023 or early 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기둔화 지연 예상 → 구매 시점의 조기화 → 단기 판매 증가·후속 기간 판매 약화 위험",
+      "conditions_risks": [
+        {
+          "text": "경기둔화가 2023년 말 또는 2024년 초까지 지연될 것이라는 예상에 근거한 위험이다.",
+          "quote": "There is some mild risk that volume has been pulled forward given expectations for an economic slowdown being delayed until late 2023 or early 2024.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "some mild risk",
+      "quote": "There is some mild risk that volume has been pulled forward given expectations for an economic slowdown being delayed until late 2023 or early 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023년 5월",
+      "units": 1337700,
+      "unit_label": "대",
+      "yoy_pct": 15.6,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for May 2023, including retail and non-retail transactions, are projected to reach 1,337,700 units, a 15.6% increase from May 2022",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2023년 5월",
+      "units": 1079200,
+      "unit_label": "대",
+      "yoy_pct": 9.6,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles this month are expected to reach 1,079,200 units, a 9.6% increase from May 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 SAAR",
+      "period": "2023년 5월",
+      "units": 12,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t12.0 million units\t13.4 million units\t10.8 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 SAAR",
+      "period": "2023년 5월",
+      "units": 14.8,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR\t14.8 million units\t16.1 million units\t12.6 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2023년 5월",
+      "units": 258500,
+      "unit_label": "대",
+      "yoy_pct": 49.6,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 258,500 units in May, up 49.6% from May 2022 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2023년 5월",
+      "units": 84.5,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The selling rate in May is expected to decline slightly to 84.5 million units, but that is still well above May 2022’s 75.8 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2023년 5월",
+      "units": 7,
+      "unit_label": "백만 대",
+      "yoy_pct": 12.8,
+      "is_forecast": true,
+      "quote": "Global light-vehicle sales are projected to grow to 7.0 million units, an increase of 12.8% from May 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "동유럽 경량차 판매",
+      "period": "2023년 5월",
+      "units": null,
+      "unit_label": "증가율",
+      "yoy_pct": 20,
+      "is_forecast": true,
+      "quote": "Eastern Europe is an outlier at a nearly 20% increase, as volume returns despite the ongoing war in Ukraine.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 경량차 판매",
+      "period": "2023년 5월",
+      "units": null,
+      "unit_label": "증가율",
+      "yoy_pct": 18.5,
+      "is_forecast": true,
+      "quote": "China is expected to grow 18.5%, followed by North America at 14.7% and Western Europe at 11%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 경량차 판매",
+      "period": "2023년 5월",
+      "units": null,
+      "unit_label": "증가율",
+      "yoy_pct": 14.7,
+      "is_forecast": true,
+      "quote": "China is expected to grow 18.5%, followed by North America at 14.7% and Western Europe at 11%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서유럽 경량차 판매",
+      "period": "2023년 5월",
+      "units": null,
+      "unit_label": "증가율",
+      "yoy_pct": 11,
+      "is_forecast": true,
+      "quote": "China is expected to grow 18.5%, followed by North America at 14.7% and Western Europe at 11%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2023년",
+      "units": 86.1,
+      "unit_label": "백만 대",
+      "yoy_pct": 6.2,
+      "is_forecast": true,
+      "quote": "Volume is expected to reach 86.1 million units, up 6.2% from 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2024년",
+      "units": 90.3,
+      "unit_label": "백만 대",
+      "yoy_pct": 4.9,
+      "is_forecast": true,
+      "quote": "The outlook for 2024 global light-vehicle sales is currently holding at 90.3 million units, an increase of 4.9% from 2023.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

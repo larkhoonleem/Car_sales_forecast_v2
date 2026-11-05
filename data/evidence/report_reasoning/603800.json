@@ -1,0 +1,249 @@
+{
+  "report_idx": "603800",
+  "company": "Hyundai",
+  "date": "2022-01-14",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380)닻을 올리다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=603800",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:07+00:00",
+  "input_chars": {
+    "raw": 12910,
+    "cleaned": 1090,
+    "sent": 1090
+  },
+  "usage": {
+    "completion_tokens": 3571,
+    "prompt_tokens": 2751,
+    "total_tokens": 6322,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1477,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 707,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "up",
+  "summary": "4Q21 판매는 반도체 부족으로 부진했지만, 2022년에는 이연 수요, 반도체 수급 완화, 전기차 판매 확대와 인도네시아 공장 가동으로 글로벌 도매 판매가 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "4Q21 중국 제외 글로벌 도매 판매가 기존 예상보다 부진할 전망이다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌(중국 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족이 기존 예상보다 지속됐다.",
+          "quote": "이는 믹스 개선, 인센티브 감소, 환율등 가격 측면은 양호했지만 ①기존 예상 대비 지속된 차량용 반도체부족 여파로 인한 글로벌 도매 판매(중국 제외 87.1만대, -13.8% yoy, 3.9% qoq) 부진, ②원자재 가격 상승 등이 부정적으로 작용했기 때문이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 부족 지속 → 차량 공급 제약 → 중국 제외 글로벌 도매 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부진",
+      "quote": "이는 믹스 개선, 인센티브 감소, 환율등 가격 측면은 양호했지만 ①기존 예상 대비 지속된 차량용 반도체부족 여파로 인한 글로벌 도매 판매(중국 제외 87.1만대, -13.8% yoy, 3.9% qoq) 부진, ②원자재 가격 상승 등이 부정적으로 작용했기 때문이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2015년 이후 연간 판매 목표를 지속적으로 달성하지 못했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2015~2021년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2015~2019년에는 RV 라인업이 부족했다.",
+          "quote": "`15년 이후판매 목표에 미달했지만(`15~`19년 RV 라인업 부족 등, `20년 코로나1 9, `21년 차량용 반도체 부족)",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "2020년에는 코로나19가 판매를 제약했다.",
+          "quote": "`15년 이후판매 목표에 미달했지만(`15~`19년 RV 라인업 부족 등, `20년 코로나1 9, `21년 차량용 반도체 부족)",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "2021년에는 차량용 반도체가 부족했다.",
+          "quote": "`15년 이후판매 목표에 미달했지만(`15~`19년 RV 라인업 부족 등, `20년 코로나1 9, `21년 차량용 반도체 부족)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "RV 라인업 부족·코로나19·차량용 반도체 부족 → 판매 제약 → 연간 판매 목표 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표에 미달",
+      "quote": "`15년 이후판매 목표에 미달했지만(`15~`19년 RV 라인업 부족 등, `20년 코로나1 9, `21년 차량용 반도체 부족)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 도매 판매 목표 432.3만대의 달성 가능성이 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "지난 2년간 누적된 이연 수요가 판매 증가를 뒷받침한다.",
+          "quote": "①지난 2년 간 이연 수요(2H22부터 차량용 반도체 부족 영향 小 전제), ②아이오닉5 등 전기차 판매 확대, ③인도네시아 공장 가동 등 고려 시 올해 달성 가능성이 기대된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "아이오닉5 등 전기차 판매가 확대된다.",
+          "quote": "①지난 2년 간 이연 수요(2H22부터 차량용 반도체 부족 영향 小 전제), ②아이오닉5 등 전기차 판매 확대, ③인도네시아 공장 가동 등 고려 시 올해 달성 가능성이 기대된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "인도네시아 공장 가동으로 공급 능력이 늘어난다.",
+          "quote": "①지난 2년 간 이연 수요(2H22부터 차량용 반도체 부족 영향 小 전제), ②아이오닉5 등 전기차 판매 확대, ③인도네시아 공장 가동 등 고려 시 올해 달성 가능성이 기대된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "글로벌 도매 판매 목표는 전년 대비 11% 증가한 432.3만대다.",
+          "quote": "동사 글로벌 도매 판매 목표가 전년 대비 11% 증가한 432.3만대이기 때문이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "이연 수요 현실화·전기차 판매 확대·인도네시아 공장 가동 → 판매 및 공급 증가 → 글로벌 도매 판매 432.3만대 목표 달성",
+      "conditions_risks": [
+        {
+          "text": "2022년 하반기부터 차량용 반도체 부족 영향이 작아져야 한다.",
+          "quote": "①지난 2년 간 이연 수요(2H22부터 차량용 반도체 부족 영향 小 전제), ②아이오닉5 등 전기차 판매 확대, ③인도네시아 공장 가동 등 고려 시 올해 달성 가능성이 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "달성 가능성이 기대된다",
+      "quote": "①지난 2년 간 이연 수요(2H22부터 차량용 반도체 부족 영향 小 전제), ②아이오닉5 등 전기차 판매 확대, ③인도네시아 공장 가동 등 고려 시 올해 달성 가능성이 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 차량 생산이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족 완화로 증산이 가능해진다.",
+          "quote": "차량용 반도체 부족 완화에 따른 증산",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "인도네시아 공장이 가동된다.",
+          "quote": "인도네시아 공장 가동, 차량용 반도체 부족 완화에 따른 증산",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 부족 완화·인도네시아 공장 가동 → 생산 제약 완화 및 생산능력 확대 → 증산",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능성",
+      "quote": "①물량 증가를 통한 성장세 지속 가능성→확인된 경쟁력(글로벌 시장점유율 상승세), 인도네시아 공장 가동, 차량용 반도체 부족 완화에 따른 증산",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 전기차 시장점유율이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉5 판매가 본격화된다.",
+          "quote": "②글로벌 전기차 시장점유율 상승→아이오닉5 판매 본격화, `22년아이오닉6 등 전기차 라인업 확대",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2022년 아이오닉6 출시 등 전기차 라인업이 확대된다.",
+          "quote": "②글로벌 전기차 시장점유율 상승→아이오닉5 판매 본격화, `22년아이오닉6 등 전기차 라인업 확대",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉5 판매 본격화·아이오닉6 등 전기차 라인업 확대 → 전기차 판매 경쟁력 강화 → 글로벌 전기차 시장점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대되기 때문이다",
+      "quote": "②글로벌 전기차 시장점유율 상승→아이오닉5 판매 본격화, `22년아이오닉6 등 전기차 라인업 확대 등 실적 개선과 중장기 성장 기대를통해 올해 주가 리레이팅이 기대되기 때문이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 글로벌 도매",
+      "period": "4Q21",
+      "units": 87.1,
+      "unit_label": "만대",
+      "yoy_pct": -13.8,
+      "is_forecast": true,
+      "quote": "글로벌 도매 판매(중국 제외 87.1만대, -13.8% yoy, 3.9% qoq) 부진",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2022년",
+      "units": 432.3,
+      "unit_label": "만대",
+      "yoy_pct": 11.0,
+      "is_forecast": true,
+      "quote": "동사 글로벌 도매 판매 목표가 전년 대비 11% 증가한 432.3만대이기 때문이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

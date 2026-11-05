@@ -1,0 +1,200 @@
+{
+  "report_idx": "640373",
+  "company": "Hyundai",
+  "date": "2025-04-15",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 높은 이익과 관세 불확실성 상존",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=640373",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:59+00:00",
+  "input_chars": {
+    "raw": 13305,
+    "cleaned": 1226,
+    "sent": 1226
+  },
+  "usage": {
+    "completion_tokens": 2521,
+    "prompt_tokens": 2896,
+    "total_tokens": 5417,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1010,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 852,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "flat",
+  "summary": "2025~2026년 판매량은 전년 대비 0.1~0.3% 증가에 그칠 전망이나, 미국 판매와 하이브리드 판매 증가로 믹스가 개선되고 관세 부담 완화를 위해 딜러 인센티브 축소가 예상된다.",
+  "chains": [
+    {
+      "claim": "미국 판매 증가가 판매 믹스를 개선했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q25",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미국 판매가 0.9% 증가했다.",
+          "quote": "미국 판매 판매 증가(+0.9%)와 하이브리드 판매 증가(+29.3%)로 인한 믹스 개선이 이익을 견인하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 판매 증가(+0.9%) → 판매 구성 개선 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "미국 판매 판매 증가(+0.9%)와 하이브리드 판매 증가(+29.3%)로 인한 믹스 개선이 이익을 견인하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 판매 증가가 판매 믹스를 개선했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "하이브리드 판매가 29.3% 증가했다.",
+          "quote": "미국 판매 판매 증가(+0.9%)와 하이브리드 판매 증가(+29.3%)로 인한 믹스 개선이 이익을 견인하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하이브리드 판매 증가(+29.3%) → 고믹스 차종 비중 확대 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "미국 판매 판매 증가(+0.9%)와 하이브리드 판매 증가(+29.3%)로 인한 믹스 개선이 이익을 견인하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA 램프업 전에는 관세 부담을 일부 상쇄하기 위해 딜러 인센티브를 축소할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "HMGMA 램프업 전",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "25% 관세가 유지되면 연간 최대 7~8조원의 부정적 효과가 예상된다.",
+          "quote": "관세 25%가 유지될 경우 연간 최대 7~8조원 수준의 부정적인 효과가 있을 것으로전망된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "HMGMA 램프업 전 딜러 인센티브 축소로 관세 영향을 일부 상쇄할 수 있다.",
+          "quote": "램프업전에는 딜러 인센티브 축소 및 환율 효과 등을 통해 일부 상쇄가 가능할 것이며, HMGMA 가동률이 점차 올라오면서 관세로 인한 부정적인 효과는 점차 줄어들 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "25% 관세 부담 → 관세 영향 상쇄 필요 → 딜러 인센티브 축소",
+      "conditions_risks": [
+        {
+          "text": "관세 25%가 유지되는 경우다.",
+          "quote": "관세 25%가 유지될 경우 연간 최대 7~8조원 수준의 부정적인 효과가 있을 것으로전망된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "일부 상쇄가 가능할 것이며",
+      "quote": "램프업전에는 딜러 인센티브 축소 및 환율 효과 등을 통해 일부 상쇄가 가능할 것이며, HMGMA 가동률이 점차 올라오면서 관세로 인한 부정적인 효과는 점차 줄어들 것으로 예상된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2025E",
+      "units": 4126,
+      "unit_label": "천대",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "판매량  4,120  4,126  4,138  1,000  1,054  1,010  1,057  999  1,059  1,011  1,057",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2026E",
+      "units": 4138,
+      "unit_label": "천대",
+      "yoy_pct": 0.3,
+      "is_forecast": true,
+      "quote": "판매량  4,120  4,126  4,138  1,000  1,054  1,010  1,057  999  1,059  1,011  1,057",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "1Q25E",
+      "units": 999,
+      "unit_label": "천대",
+      "yoy_pct": -0.1,
+      "is_forecast": true,
+      "quote": "판매량  4,120  4,126  4,138  1,000  1,054  1,010  1,057  999  1,059  1,011  1,057",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2Q25E",
+      "units": 1059,
+      "unit_label": "천대",
+      "yoy_pct": 0.5,
+      "is_forecast": true,
+      "quote": "판매량  4,120  4,126  4,138  1,000  1,054  1,010  1,057  999  1,059  1,011  1,057",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "3Q25E",
+      "units": 1011,
+      "unit_label": "천대",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "판매량  4,120  4,126  4,138  1,000  1,054  1,010  1,057  999  1,059  1,011  1,057",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q25E",
+      "units": 1057,
+      "unit_label": "천대",
+      "yoy_pct": 0.0,
+      "is_forecast": true,
+      "quote": "판매량  4,120  4,126  4,138  1,000  1,054  1,010  1,057  999  1,059  1,011  1,057",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

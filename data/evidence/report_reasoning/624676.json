@@ -1,0 +1,225 @@
+{
+  "report_idx": "624676",
+  "company": "Kia",
+  "date": "2023-10-30",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 거칠 것 없는 연말",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=624676",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:47+00:00",
+  "input_chars": {
+    "raw": 15586,
+    "cleaned": 1329,
+    "sent": 1329
+  },
+  "usage": {
+    "completion_tokens": 2624,
+    "prompt_tokens": 2989,
+    "total_tokens": 5613,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 945,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "up",
+  "summary": "3분기에는 북미·유럽의 견조한 판매가 인도·아태 감소를 상쇄했고, 4분기에는 임단협 타결과 미국 소렌토·인도 쏘넷 PE 출시로 생산 가시성과 판매 물량·차종 믹스가 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "북미·유럽 판매가 인도·아태 감소를 상쇄하며 3Q23 연결 판매가 72만대로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인도·아태 판매는 감소했지만 북미·유럽 판매가 견조했다.",
+          "quote": "인도/아태지역 판매 감소에도 불구, 북미/유럽의 견조한 판매로 3Q23 연결 매출 대수 72 만대(+1.8%) 기록.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미·유럽의 견조한 판매 → 인도·아태 판매 감소 상쇄 → 연결 판매 72만대(+1.8%)",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "인도/아태지역 판매 감소에도 불구, 북미/유럽의 견조한 판매로 3Q23 연결 매출 대수 72 만대(+1.8%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "claim": "임단협 타결로 생산 우려가 해소돼 4Q23 연결 판매 75만대가 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "10월 20일 임단협 최종 타결로 4분기 생산 우려가 해소됐다.",
+          "quote": "10/20일, 임단협 최종 타결됨에 따라 4Q23 생산 우려 해소. 4Q23 연결 기준 75 만대 예상됨에 따라, 양호한 외형 흐름 이어질 것으로 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "임단협 최종 타결 → 4Q23 생산 우려 해소 → 연결 판매 75만대 및 양호한 물량 흐름",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "10/20일, 임단협 최종 타결됨에 따라 4Q23 생산 우려 해소. 4Q23 연결 기준 75 만대 예상됨에 따라, 양호한 외형 흐름 이어질 것으로 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 소렌토 출시로 4Q23 판매 물량 효과가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q23",
+      "region": "미국",
+      "segment": "소렌토",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미국에서 소렌토 모델이 출시된다.",
+          "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 소렌토 출시 → 신차 판매 기여 → 물량 효과 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것으로 판단",
+      "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 소렌토 출시로 4Q23 차종 믹스 개선 효과가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q23",
+      "region": "미국",
+      "segment": "소렌토",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미국에서 소렌토 모델이 출시된다.",
+          "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 소렌토 출시 → 판매 차종 구성 개선 → 차종 믹스 효과 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것으로 판단",
+      "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 쏘넷 PE 출시로 4Q23 판매 물량 효과가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q23",
+      "region": "인도",
+      "segment": "쏘넷 PE",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인도에서 쏘넷 PE 모델이 출시된다.",
+          "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 쏘넷 PE 출시 → 신차 판매 기여 → 물량 효과 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것으로 판단",
+      "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 쏘넷 PE 출시로 4Q23 차종 믹스 개선 효과가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q23",
+      "region": "인도",
+      "segment": "쏘넷 PE",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인도에서 쏘넷 PE 모델이 출시된다.",
+          "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 쏘넷 PE 출시 → 판매 차종 구성 개선 → 차종 믹스 효과 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것으로 판단",
+      "quote": "4Q23 미국 소렌토/ 인도 쏘넷 PE모델 출시로 차종 믹스 및 물량 효과 지속될 것으로 판단.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 연결 매출 대수",
+      "period": "3Q23",
+      "units": 72,
+      "unit_label": "만대",
+      "yoy_pct": 1.8,
+      "is_forecast": false,
+      "quote": "인도/아태지역 판매 감소에도 불구, 북미/유럽의 견조한 판매로 3Q23 연결 매출 대수 72 만대(+1.8%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 연결 판매",
+      "period": "4Q23",
+      "units": 75,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4Q23 연결 기준 75 만대 예상됨에 따라, 양호한 외형 흐름 이어질 것으로 전망.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

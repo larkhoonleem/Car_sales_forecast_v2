@@ -1,0 +1,163 @@
+{
+  "report_idx": "636803",
+  "company": "Kia",
+  "date": "2024-11-19",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 미 관세 Worst Case 고려해도 너무 싼 주가",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=636803",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:26+00:00",
+  "input_chars": {
+    "raw": 8652,
+    "cleaned": 1338,
+    "sent": 1338
+  },
+  "usage": {
+    "completion_tokens": 2975,
+    "prompt_tokens": 2955,
+    "total_tokens": 5930,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1525,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 911,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "up",
+  "summary": "글로벌 판매량은 2024년과 2025년 증가를 전망하며, 미국 관세 영향은 조지아 생산 확대·메타플랜트 가동과 USMCA가 유지될 경우 멕시코 공급 확대로 완화될 것으로 본다.",
+  "chains": [
+    {
+      "claim": "2026년부터 조지아 메타플랜트에서 기아 차량 생산이 시작될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026년부터",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "생산능력 30만대인 조지아 메타플랜트가 2024년 10월 가동을 시작했으며 기아 차량은 2026년부터 생산할 예정이다.",
+          "quote": "기아는 조지아에 연 36 만대 규모의 공장을 보유(23 년 35.8 만대 생산)하고 있으며, 조지아 메타플랜트 공장(생산능력 30 만대, 기아차량은 26 년부터 생산 예상)이 올해 10 월부터 가동이 시작됐다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "조지아 메타플랜트 가동 시작 → 기아 차량 생산라인 활용 → 2026년부터 미국 현지 생산",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "생산 예상",
+      "quote": "조지아 메타플랜트 공장(생산능력 30 만대, 기아차량은 26 년부터 생산 예상)이 올해 10 월부터 가동이 시작됐다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 관세 영향에 대응해 조지아 공장의 생산이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 관세 영향을 줄이기 위해 조지아 공장의 확대 생산과 메타플랜트 가동이 활용된다.",
+          "quote": "조지아 공장의 확대 생산과 메타플랜트 공장 가동으로 관세 영향은 줄어들 수밖에 없으며,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 관세 부과 위험 → 미국 현지 생산 확대 필요 → 조지아 공장 확대 생산 및 메타플랜트 가동",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "줄어들 수밖에 없으며",
+      "quote": "조지아 공장의 확대 생산과 메타플랜트 공장 가동으로 관세 영향은 줄어들 수밖에 없으며,",
+      "quote_verified": true
+    },
+    {
+      "claim": "USMCA가 유지되는 동안 멕시코 공장을 통한 미국향 공급을 확대할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "USMCA 유지 기간",
+      "region": "멕시코·미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "USMCA가 유지되면 생산능력 33만대인 멕시코 누에보레온주 공장을 통한 공급 확대가 가능하다.",
+          "quote": "USMCA(미국, 캐나다, 멕시코 간 자유무역협정)이유지되는 동안에는 기아 멕시코 누에보레온주 공장(생산능력 33 만대, 23 년 25.6 만대생산)을 통한 공급 확대로 관세 영향을 크게 줄일 수 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "USMCA 유지 → 멕시코 생산 차량의 역내 공급 활용 → 미국향 공급 확대 및 관세 영향 완화",
+      "conditions_risks": [
+        {
+          "text": "트럼프 2기 정부에서 USMCA 재협상과 자동차 원산지 규정 강화가 예상된다.",
+          "quote": "트럼프 2 기 정권에서의 USMCA 재협상은 자동차 산업 원산지 규정 강화, 중국 기업 제한 등의 이슈가 예상되며, 미국 기업 중 GM 이 특히 멕시코 공장 의존도가 높아 급격한 변화는 어려울 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "크게 줄일 수 있다",
+      "quote": "USMCA(미국, 캐나다, 멕시코 간 자유무역협정)이유지되는 동안에는 기아 멕시코 누에보레온주 공장(생산능력 33 만대, 23 년 25.6 만대생산)을 통한 공급 확대로 관세 영향을 크게 줄일 수 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "한국발 미국향 수출",
+      "period": "2024E",
+      "units": 40.6,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "24 년 추정 수출량은 40.6 만대로 추정 수출액은 16.9 조원에달한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2024E",
+      "units": 3200,
+      "unit_label": "천대",
+      "yoy_pct": 3.7,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  825  764  801  787  821  790  829  2,902  3,086  3,200  3,312\n\n%YoY  -1.0%  2.1%  -1.9%  9.5%  3.5%  3.5%  3.5%  3.5%  4.5%  6.3%  3.7%  3.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 3312,
+      "unit_label": "천대",
+      "yoy_pct": 3.5,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  825  764  801  787  821  790  829  2,902  3,086  3,200  3,312\n\n%YoY  -1.0%  2.1%  -1.9%  9.5%  3.5%  3.5%  3.5%  3.5%  4.5%  6.3%  3.7%  3.5%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

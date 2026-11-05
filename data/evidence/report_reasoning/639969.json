@@ -1,0 +1,148 @@
+{
+  "report_idx": "639969",
+  "company": "Kia",
+  "date": "2025-04-02",
+  "brokerage": "iM증권",
+  "title": "기아(000270) 로봇, 자율주행의 스포트라이트를 기다리며…",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=639969",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:44+00:00",
+  "input_chars": {
+    "raw": 8983,
+    "cleaned": 1694,
+    "sent": 1694
+  },
+  "usage": {
+    "completion_tokens": 1746,
+    "prompt_tokens": 3170,
+    "total_tokens": 4916,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 762,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1126,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "up",
+  "summary": "2025년 1분기 도매 판매는 신차 출시와 생산 정상화에 힘입어 증가했고, 북미 및 SUV 비중 상승으로 믹스도 개선됐다.",
+  "chains": [
+    {
+      "claim": "2025년 1분기 도매 판매가 전년 동기 대비 1.6% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 1분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 출시가 1분기 도매 판매에 긍정적으로 작용",
+          "quote": "1분기 도매 판매 대수는 77.2만 대(YoY +1.6%)로 계절적 비수기임에도 신차출시, 생산 정상화가 긍정적이었다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "생산 정상화가 1분기 도매 판매에 긍정적으로 작용",
+          "quote": "1분기 도매 판매 대수는 77.2만 대(YoY +1.6%)로 계절적 비수기임에도 신차출시, 생산 정상화가 긍정적이었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시·생산 정상화 → 계절적 비수기 영향 완화 → 도매 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "계절적 비수기",
+          "quote": "1분기 도매 판매 대수는 77.2만 대(YoY +1.6%)로 계절적 비수기임에도 신차출시, 생산 정상화가 긍정적이었다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "긍정적이었다",
+      "quote": "1분기 도매 판매 대수는 77.2만 대(YoY +1.6%)로 계절적 비수기임에도 신차출시, 생산 정상화가 긍정적이었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 판매 비중 상승이 믹스 개선을 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 1분기",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "북미 비중이 전년 동기 대비 1.0%p 상승",
+          "quote": "북미 비중상승(YoY +1.0%p), SUV 비중 상승(YoY +0.2%p)이 믹스 개선을 이끌었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 비중 1.0%p 상승 → 지역 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌었다",
+      "quote": "북미 비중상승(YoY +1.0%p), SUV 비중 상승(YoY +0.2%p)이 믹스 개선을 이끌었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 판매 비중 상승이 믹스 개선을 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 1분기",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "SUV 비중이 전년 동기 대비 0.2%p 상승",
+          "quote": "북미 비중상승(YoY +1.0%p), SUV 비중 상승(YoY +0.2%p)이 믹스 개선을 이끌었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 비중 0.2%p 상승 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌었다",
+      "quote": "북미 비중상승(YoY +1.0%p), SUV 비중 상승(YoY +0.2%p)이 믹스 개선을 이끌었다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2025년 1분기",
+      "units": 77.2,
+      "unit_label": "만 대",
+      "yoy_pct": 1.6,
+      "is_forecast": false,
+      "quote": "1분기 도매 판매 대수는 77.2만 대(YoY +1.6%)로 계절적 비수기임에도 신차출시, 생산 정상화가 긍정적이었다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

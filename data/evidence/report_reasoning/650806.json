@@ -1,0 +1,137 @@
+{
+  "report_idx": "650806",
+  "company": "Hyundai",
+  "date": "2026-07-16",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 노이즈에 가려진 신사업",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650806",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:56+00:00",
+  "input_chars": {
+    "raw": 7515,
+    "cleaned": 743,
+    "sent": 743
+  },
+  "usage": {
+    "completion_tokens": 2117,
+    "prompt_tokens": 2641,
+    "total_tokens": 4758,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 597,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "mixed",
+  "summary": "안전공업 화재에 따른 생산 차질로 2분기 국내 도매판매가 감소했지만, 3분기 생산 차질 완화와 미국 펠리세이드 판매 호조·하반기 볼륨 신차 효과가 2026년 판매 성장을 이끌 전망이다.",
+  "chains": [
+    {
+      "claim": "안전공업 화재에 따른 주력 차종 생산 차질로 26.2Q 국내 도매판매가 전년 대비 15.9% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.2Q",
+      "region": "국내",
+      "segment": "전체·주력 차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전공업 화재 관련 생산 차질이 발생했고 그 영향이 주력 차종에 집중됐다.",
+          "quote": "안전공업화재관련생산차질영향이존재하고, 그룹사대비생산차질영향이주력차종에집중된것으로파악.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안전공업 화재 → 주력 차종 중심의 생산 차질 → 국내 도매판매 15.9% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악",
+      "quote": "현대차 26.2Q 국내도매판매의경우158,515대(-15.9% YoY)를기록. 안전공업화재관련생산차질영향이존재하고, 그룹사대비생산차질영향이주력차종에집중된것으로파악.",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.3Q부터 화재 관련 생산 차질 영향이 미미해질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "26.3Q부터",
+      "region": "국내",
+      "segment": "전체·주력 차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "26.2Q에 존재했던 안전공업 화재 관련 생산 차질의 영향이 26.3Q부터 미미해진다.",
+          "quote": "안전공업화재관련생산차질영향이존재하고, 그룹사대비생산차질영향이주력차종에집중된것으로파악. 26.06 현대차국내출고대수는 60,367대를기록했고, 26.3Q부터생산차질영향은미미할것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안전공업 화재로 발생한 생산 차질 → 26.3Q부터 차질 영향 축소 → 생산 정상화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "미미할것",
+      "quote": "26.06 현대차국내출고대수는 60,367대를기록했고, 26.3Q부터생산차질영향은미미할것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "펠리세이드 판매 호조와 26.2H 볼륨 모델 신차 효과가 2026년 미국 판매 성장 동력이 될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "전체·펠리세이드·볼륨 모델 신차",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "26.2Q 펠리세이드 미국 판매가 35,938대로 전년 대비 26.5% 증가했다.",
+          "quote": "26.2Q 펠리세이드미국판매대수는35,938대(+26.5% YoY)를기록.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "26.2H 볼륨 모델 신차 출시가 예정돼 있다.",
+          "quote": "이는26.2H 출시예정된볼룸모델신차효과와함께올해의성장동인이될것으로전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "펠리세이드 판매 호조 + 26.2H 볼륨 모델 신차 출시 효과 → 2026년 미국 판매 성장",
+      "conditions_risks": [
+        {
+          "text": "26.03 일부 트림에서 리콜이 발생했지만 펠리세이드 판매 업황은 준수했다.",
+          "quote": "단26.03 일부트림에서의리콜사태가발생한펠리세이드판매업황이준수하다는점이인상적.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "성장동인이될것으로전망",
+      "quote": "26.2Q 펠리세이드미국판매대수는35,938대(+26.5% YoY)를기록. 이는26.2H 출시예정된볼룸모델신차효과와함께올해의성장동인이될것으로전망.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

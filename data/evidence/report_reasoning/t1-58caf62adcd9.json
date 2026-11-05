@@ -1,0 +1,186 @@
+{
+  "report_idx": "t1-58caf62adcd9",
+  "company": "미국 시장",
+  "date": "2025-06-26",
+  "brokerage": "Edmunds",
+  "title": "Strong April and May Keep Q2 New Vehicle Sales Afloat Despite June Slowdown, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/gnwcq-2025-6-26-strong-april-and-may-keep-q2-new-vehicle-sales-afloat-despite-june-slowdown-according-to-edmunds",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:38+00:00",
+  "input_chars": {
+    "raw": 3137,
+    "cleaned": 3137,
+    "sent": 3137
+  },
+  "usage": {
+    "completion_tokens": 2421,
+    "prompt_tokens": 3059,
+    "total_tokens": 5480,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1154,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1023,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 13,
+    "verified": 13
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 관세 인상 전 구매 선당김으로 2025년 2분기 전체가 전년 대비 증가하지만, 그 반작용과 7월 4일 판촉 대기로 6월은 둔화될 전망이다.",
+  "chains": [
+    {
+      "claim": "관세 인상 가능성에 앞선 구매 선당김이 2025년 2분기 미국 신차 판매 증가를 뒷받침했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025 Q2",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "소비자들이 잠재적인 관세 인상 전에 차량을 구매하기 위해 4월과 5월로 구매를 앞당겼다.",
+          "quote": "“Much of the sales strength we’re seeing in the second quarter stems from a strong April and May, when consumers likely pulled forward purchases to get ahead of potential tariff hikes,” said Ivan Drury, Edmunds’ director of insights.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "잠재적 관세 인상 우려 → 소비자의 구매 시점 선당김 → 4월·5월 판매 호조 → 2분기 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "likely pulled forward purchases",
+      "quote": "“Much of the sales strength we’re seeing in the second quarter stems from a strong April and May, when consumers likely pulled forward purchases to get ahead of potential tariff hikes,” said Ivan Drury, Edmunds’ director of insights.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4월·5월의 구매 선당김과 7월 4일 판촉 대기로 6월 미국 신차 판매가 둔화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "앞선 달로 구매가 당겨진 반작용으로 6월 판매가 약해지고 있다.",
+          "quote": "June is shaping up to be softer as a result of that pull-ahead, and with July 4 sales on the horizon, some demand may have shifted to next month.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "7월 4일 판촉을 기다리는 일부 수요가 7월로 이동했을 가능성이 있다.",
+          "quote": "June is shaping up to be softer as a result of that pull-ahead, and with July 4 sales on the horizon, some demand may have shifted to next month.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4월·5월 구매 선당김 및 7월 4일 판촉 대기 → 6월 수요 감소·7월로 이연 → 6월 판매 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is shaping up to be softer; may have shifted",
+      "quote": "June is shaping up to be softer as a result of that pull-ahead, and with July 4 sales on the horizon, some demand may have shifted to next month.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차",
+      "period": "2025 Q2",
+      "units": 4180214,
+      "unit_label": "대",
+      "yoy_pct": 2.0,
+      "is_forecast": true,
+      "quote": "Industry\t4,180,214\t4,096,779\t3,941,029\t2.0%\t6.1%",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 미국 신차",
+      "period": "2025 Q2",
+      "units": 742013,
+      "unit_label": "대",
+      "yoy_pct": 6.5,
+      "is_forecast": true,
+      "quote": "GM\t742,013\t696,493\t693,466\t6.5%\t7.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 신차",
+      "period": "2025 Q2",
+      "units": 673578,
+      "unit_label": "대",
+      "yoy_pct": 8.1,
+      "is_forecast": true,
+      "quote": "Toyota\t673,578\t623,072\t570,717\t8.1%\t18.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 신차",
+      "period": "2025 Q2",
+      "units": 301997,
+      "unit_label": "대",
+      "yoy_pct": -12.8,
+      "is_forecast": true,
+      "quote": "Stellantis\t301,997\t346,382\t294,270\t-12.8%\t2.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 신차",
+      "period": "2025 Q2",
+      "units": 610485,
+      "unit_label": "대",
+      "yoy_pct": 13.9,
+      "is_forecast": true,
+      "quote": "Ford\t610,485\t536,050\t501,301\t13.9%\t21.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 신차",
+      "period": "2025 Q2",
+      "units": 385199,
+      "unit_label": "대",
+      "yoy_pct": 8.1,
+      "is_forecast": true,
+      "quote": "Honda\t385,199\t356,457\t351,577\t8.1%\t9.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 신차",
+      "period": "2025 Q2",
+      "units": 470405,
+      "unit_label": "대",
+      "yoy_pct": 6.9,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t470,405\t440,165\t420,205\t6.9%\t11.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산 미국 신차",
+      "period": "2025 Q2",
+      "units": 214732,
+      "unit_label": "대",
+      "yoy_pct": -9.3,
+      "is_forecast": true,
+      "quote": "Nissan\t214,732\t236,721\t267,220\t-9.3%\t-19.6%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

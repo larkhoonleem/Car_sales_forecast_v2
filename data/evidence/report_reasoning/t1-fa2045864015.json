@@ -1,0 +1,713 @@
+{
+  "report_idx": "t1-fa2045864015",
+  "company": "미국 시장",
+  "date": "2022-12-20",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility forecasts 83.6M units in 2023 as light vehicle market cautiously recovers",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-forecasts-83-6m-units-in-2023-as-light-vehicle-market-cautiously-recovers-301707219.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:35+00:00",
+  "input_chars": {
+    "raw": 8362,
+    "cleaned": 8362,
+    "sent": 8362
+  },
+  "usage": {
+    "completion_tokens": 8578,
+    "prompt_tokens": 3795,
+    "total_tokens": 12373,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2369,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1759,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 63,
+    "verified": 63
+  },
+  "volume_stance": "mixed",
+  "summary": "2023년 글로벌 경차 판매와 생산은 증가할 전망이지만, 공급망 차질·경기 악화·금리 및 가격 상승에 따른 수요 훼손이 회복과 재고 재축적을 제약한다.",
+  "chains": [
+    {
+      "claim": "글로벌 경차 판매는 2023년 증가하되 수요 훼손으로 회복세가 미약할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급 부족이 장기화될수록 대기수요가 소멸하거나 파괴될 가능성이 커진다.",
+          "quote": "The longer the supply squeeze lasts, the more potential there is for \"lost\" or \"destroyed\" demand.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "경제 여건 악화와 대기수요 약화가 자동차 시장의 회복을 제한한다.",
+          "quote": "The auto industry continues to navigate supply chain challenges while confronted by several markets facing deteriorating economic conditions and fading pent-up demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 부족 장기화·경제 여건 악화·대기수요 약화 → 수요 훼손 → 2023년 글로벌 판매의 완만한 회복",
+      "conditions_risks": [
+        {
+          "text": "반도체 공급 회복의 불균형, 유럽의 에너지 위험과 물류 적체가 대기수요의 원활한 실현을 위협한다.",
+          "quote": "Two trailing years of pent-up demand remains, but headwinds risk an orderly release—including patchy recovery patterns for semiconductor supply, energy risks (especially through a European winter), and logistics log jams.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remains wary",
+      "quote": "S&P Global Mobility remains wary on recovery prospects.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수요 훼손이 2023년 생산과 재고 재축적을 억제할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "반도체 가용성 문제가 전개되는 가운데 수요 훼손의 영향이 더 근본적으로 커질 전망이다.",
+          "quote": "As semiconductor availability plays out, demand destruction is expected to take a more fundamental role in 2023, impacting production and the inventory restocking cycle.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 훼손 심화 → 생산 필요량 감소 → 재고 재축적 속도와 규모 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to",
+      "quote": "As semiconductor availability plays out, demand destruction is expected to take a more fundamental role in 2023, impacting production and the inventory restocking cycle.",
+      "quote_verified": true
+    },
+    {
+      "claim": "서·중부 유럽의 2022년 판매는 공급 차질과 경제·에너지 불안으로 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "유럽",
+      "segment": "서·중부 유럽 경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급 마찰, 경기 정체, 에너지 우려, 원재료·부품 가격 상승과 안보 불안이 시장을 압박했다.",
+          "quote": "The European auto industry is suffering supply frictions, stalling economics, energy concerns, higher raw material/component prices, and wider security unease.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "긴 대기 명단과 리드타임, 물류 문제로 주문 이행이 어려웠다.",
+          "quote": "Order fulfilment remains a struggle, with long waiting lists, stretched lead times and challenging logistics.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급·물류 마찰과 경제·에너지 불안 → 주문 이행 차질 및 수요 압박 → 2022년 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should post",
+      "quote": "Western/Central European 2022 vehicle sales should post 12.9 million units (-6.7% y/y).",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 2023년 판매 회복은 경기침체와 수요 훼손으로 제한될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "유럽",
+      "segment": "서유럽 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 제약의 중심이 공급 부족에서 수요 훼손으로 이동한다.",
+          "quote": "For 2023, the narrative shifts from supply constraints to demand destruction.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "서유럽에 완만한 경기침체가 예상된다.",
+          "quote": "With a mild recession looming for Western Europe, 2023 demand is forecasted at 13.9 million units (+7.4% y/y), according to S&P Global Mobility.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "완만한 경기침체 → 수요 훼손 → 2023년 판매 회복 폭 제한",
+      "conditions_risks": [
+        {
+          "text": "전동화 전환에 따른 차량 가격, 모델 가용성, 관망 소비자와 중국 업체 진입이 추가 불확실성이다.",
+          "quote": "\"For Europe, the evolving electrification transition adds further uncertainty, especially for vehicle prices, model availability, wait-and-see customers, and lurking Chinese OEMs,\" Couchman said.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasted",
+      "quote": "With a mild recession looming for Western Europe, 2023 demand is forecasted at 13.9 million units (+7.4% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 자동차 판매는 공급망·노동·물류 차질과 인플레이션 및 경제 우려로 부진하다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급망, 노동, 물류, 인플레이션과 광범위한 경제 우려가 미국 시장을 압박한다.",
+          "quote": "\"The US auto market is struggling, impacted by supply chain, labor, logistics, inflation, and wider economic concerns,\" said Chris Hopson, manager, North American light vehicle sales forecast, S&P Global Mobility.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망·노동·물류 차질 및 인플레이션 → 차량 공급과 소비 여건 악화 → 미국 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is struggling",
+      "quote": "\"The US auto market is struggling, impacted by supply chain, labor, logistics, inflation, and wider economic concerns,\" said Chris Hopson, manager, North American light vehicle sales forecast, S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 시장은 2023년에 회복되지만 공급망 문제와 경기침체 우려로 회복 속도가 신중할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "지속되는 공급망 문제와 경기침체 우려가 시장의 점진적 회복을 초래한다.",
+          "quote": "\"Ongoing supply chain challenges and recessionary fears will result in a cautious build-back for the market.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "소비자 위축으로 팬데믹 이전 수요 수준까지의 회복이 어렵다.",
+          "quote": "US consumers are hunkering down, and recovery towards pre-pandemic vehicle demand levels feels like a hard sell.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 문제·경기침체 우려 → 소비자 위축 → 2023년 판매의 신중한 회복",
+      "conditions_risks": [
+        {
+          "text": "재고와 인센티브 활동이 잠재적 수요 훼손을 판단하는 핵심 지표다.",
+          "quote": "Inventory and incentive activity will be key barometers to gauge potential demand destruction.\"",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will result in a cautious build-back",
+      "quote": "\"Ongoing supply chain challenges and recessionary fears will result in a cautious build-back for the market.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 판매 전망은 제로 코로나 정책의 급격한 종료, 취약한 경제와 경기부양책을 반영해 재조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2023-24",
+      "region": "중국",
+      "segment": "중국 본토 경차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "제로 코로나 정책의 빠른 종료, 여전히 약한 경제와 지속적인 부양책이 전망 재조정의 원인이다.",
+          "quote": "S&P Global Mobility analysts have rebalanced the outlook on the rapid zero-COVID policy exit, a still-weak economy, and ongoing stimulus.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "일부 수요 충족이 2023~2024년으로 이연됐다.",
+          "quote": "With 2022 set at 24.8 million units (+3.6% y/y), some demand fulfilment has been effectively delayed into 2023-24.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제로 코로나 정책 종료·취약한 경제·부양책 → 수요 실현 시점 변화 → 2023~2024년 판매 전망 재조정",
+      "conditions_risks": [
+        {
+          "text": "방역 규제 완화 뒤 코로나 감염이 급증할 가능성이 있다.",
+          "quote": "The market faces significant uncertainty as COVID infection levels could potentially surge following the ease in COVID rules.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have rebalanced the outlook",
+      "quote": "S&P Global Mobility analysts have rebalanced the outlook on the rapid zero-COVID policy exit, a still-weak economy, and ongoing stimulus.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 2023년 내수 판매는 NEV 인센티브 연장과 현지 생산 회복으로 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "중국",
+      "segment": "중국 본토 경차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "1,000억 위안 규모의 NEV 인센티브 연장이 판매를 지원한다.",
+          "quote": "For 2023, the CNY100 billion extension of NEV incentives and recovering local vehicle production should support domestic sales –2023 should see a recovery to 25.9 million units (+4.5% y/y), according to S&P Global Mobility.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "현지 차량 생산 회복이 내수 판매를 뒷받침한다.",
+          "quote": "For 2023, the CNY100 billion extension of NEV incentives and recovering local vehicle production should support domestic sales –2023 should see a recovery to 25.9 million units (+4.5% y/y), according to S&P Global Mobility.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "NEV 인센티브 연장·현지 생산 회복 → 구매 및 공급 여건 개선 → 2023년 중국 내수 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "코로나 감염 급증 가능성이 판매 회복의 불확실성이다.",
+          "quote": "The market faces significant uncertainty as COVID infection levels could potentially surge following the ease in COVID rules.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should support",
+      "quote": "For 2023, the CNY100 billion extension of NEV incentives and recovering local vehicle production should support domestic sales –2023 should see a recovery to 25.9 million units (+4.5% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 2022년 생산 회복은 공급망 제약, 중국 봉쇄와 러시아·우크라이나 전쟁의 파급효과로 억제됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2022",
+      "region": "글로벌",
+      "segment": "글로벌 경차 생산",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급망 제약과 중국 봉쇄가 생산을 압박했다.",
+          "quote": "Global light vehicle production in 2022 is expected to finish at 81.8 million units – a hard-fought 6.0% improvement over 2021 levels – in a year that has been defined once again by supply chain constraints, debilitating lockdowns in China and, since February, the spillover effects of Russia's invasion of Ukraine, which has intensified the risk of widespread recession.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "러시아의 우크라이나 침공이 광범위한 경기침체 위험을 높였다.",
+          "quote": "Global light vehicle production in 2022 is expected to finish at 81.8 million units – a hard-fought 6.0% improvement over 2021 levels – in a year that has been defined once again by supply chain constraints, debilitating lockdowns in China and, since February, the spillover effects of Russia's invasion of Ukraine, which has intensified the risk of widespread recession.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 제약·중국 봉쇄·전쟁 파급효과 → 부품 및 생산 운영 차질 → 2022년 생산 회복 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "a hard-fought 6.0% improvement",
+      "quote": "Global light vehicle production in 2022 is expected to finish at 81.8 million units – a hard-fought 6.0% improvement over 2021 levels – in a year that has been defined once again by supply chain constraints, debilitating lockdowns in China and, since February, the spillover effects of Russia's invasion of Ukraine, which has intensified the risk of widespread recession.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 생산의 팬데믹 이전 수준 회복 예상 시점이 2025년 이후로 늦춰졌다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2025년 이후",
+      "region": "글로벌",
+      "segment": "글로벌 경차 생산",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "향후 생산 환경이 이전 12개월보다 더 어려워질 것으로 평가됐다.",
+          "quote": "For 2023, S&P Global Mobility forecasts continued growth in output even against a backdrop which looks more challenging than the last 12 months.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "당초 2023년으로 예상했던 생산 정상화가 2025년 이후로 연기됐다.",
+          "quote": "While we entered 2022 imagining a return to pre-pandemic levels of production would be achieved in 2023, this optimism is now postponed until 2025 at the earliest.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 환경 악화 → 정상화 속도 둔화 → 팬데믹 이전 생산 수준 회복 시점 연기",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is now postponed until 2025 at the earliest",
+      "quote": "While we entered 2022 imagining a return to pre-pandemic levels of production would be achieved in 2023, this optimism is now postponed until 2025 at the earliest.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 생산은 재고 재축적과 대기수요 충족 압력으로 2023년에 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2023",
+      "region": "북미",
+      "segment": "북미 경차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 재축적과 대기수요 충족이 생산 증가를 지원한다.",
+          "quote": "For the North American region, upside pressure surrounding restocking and fulfilling pent-up demand provides support moving into 2023, with the forecast set at close to 15.1 million units.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 재축적 필요·대기수요 충족 → 생산 확대 압력 → 2023년 북미 생산 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "provides support",
+      "quote": "For the North American region, upside pressure surrounding restocking and fulfilling pent-up demand provides support moving into 2023, with the forecast set at close to 15.1 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "다른 반도체 수요 산업의 둔화로 자동차용 칩 배정이 늘어 생산 제약이 일부 완화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "글로벌 경차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "통신·소비자가전의 반도체 수요 둔화로 기존 생산능력 중 자동차 배정 비중이 확대됐다.",
+          "quote": "More of the existing capacity in the sector has been allocated to automotive since the second half of 2022, which will continue into 2023 due to slowing demand in other chip-hungry industries like telecoms and consumer electronics.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "수요 측 변화가 반도체 공급 부족에 일부 숨통을 틔운다.",
+          "quote": "While the supply-side issues won't see any immediate relief, the demand side will bring some respite.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "통신·가전용 칩 수요 둔화 → 자동차용 반도체 배정 확대 → 자동차 생산 제약 일부 완화",
+      "conditions_risks": [
+        {
+          "text": "다른 산업의 반도체 수요가 회복되면 자동차용 생산능력 부족이 다시 나타날 수 있다.",
+          "quote": "The average chip content per car is increasing at an accelerated rate because of electrification, and the capacity deficit will resurface as soon as demand from other industries picks up again.",
+          "quote_verified": true
+        },
+        {
+          "text": "자동차용 반도체의 구조적 생산능력 부족은 빨라도 2024년에 해결될 전망이다.",
+          "quote": "The structural chip capacity deficit for cars will only be solved by 2024 at the earliest.\"",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will bring some respite",
+      "quote": "While the supply-side issues won't see any immediate relief, the demand side will bring some respite.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수요 제약이 2023년 하반기부터 2024년까지 생산과 재고 재축적을 더 강하게 억제할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 하반기~2024년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "수요 제약이 2023년 하반기와 2024년에 가속될 전망이다.",
+          "quote": "Though semiconductor availability remains an important consideration and continues to impact production operations, demand constraints are expected to play a more fundamental role and accelerate in second-half 2023 and into 2024, impacting production and influencing the speed and scale of inventory restocking.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 제약 가속 → 생산 조정 → 재고 재축적 속도와 규모 축소",
+      "conditions_risks": [
+        {
+          "text": "반도체 가용성도 계속 생산 운영에 영향을 미친다.",
+          "quote": "Though semiconductor availability remains an important consideration and continues to impact production operations, demand constraints are expected to play a more fundamental role and accelerate in second-half 2023 and into 2024, impacting production and influencing the speed and scale of inventory restocking.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to",
+      "quote": "Though semiconductor availability remains an important consideration and continues to impact production operations, demand constraints are expected to play a more fundamental role and accelerate in second-half 2023 and into 2024, impacting production and influencing the speed and scale of inventory restocking.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국·유럽·미국의 정책이 전동화를 자동차 시장의 구조적 방향으로 정착시켜 EV 비중을 높인다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 NEV 정책, 유럽 Fit for 55와 미국 IRA가 전동화 전환의 정책 환경을 바꿨다.",
+          "quote": "China's NEV policy, Europe's \"Fit for 55,\" and the USA's IRA have moved the goalposts, resulting in electrification becoming firmly embedded in policymakers' visions for a greener future for mobility.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·유럽·미국의 전동화 정책 → 정책 목표에 전동화 정착 → EV 판매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "resulting in",
+      "quote": "China's NEV policy, Europe's \"Fit for 55,\" and the USA's IRA have moved the goalposts, resulting in electrification becoming firmly embedded in policymakers' visions for a greener future for mobility.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전동화 확대에 따른 차량 가격 상승 압력이 단기~중기 자동차 수요를 억제할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "단기~중기",
+      "region": "글로벌",
+      "segment": "전동화 차량 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전동화 수준이 높아질수록 차량 가격의 상승 압력이 커진다.",
+          "quote": "As many markets shift to greater levels of electrification, we expect vehicle pricing to be pressured to the upside, presenting a headwind to demand in the short-to-intermediate term.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동화 확대 → 차량 가격 상승 압력 → 단기~중기 수요 감소 압력",
+      "conditions_risks": [
+        {
+          "text": "장기적으로 충전 인프라, 전력망, 배터리 공급망과 정책 지원 수준이 전환 속도의 변수다.",
+          "quote": "Longer-term questions remain, especially regarding charging infrastructure, grid power, battery supply chains, and the appropriate level of policymaker support to help smooth the transition from fossil fuel vehicles to electric vehicles.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we expect",
+      "quote": "As many markets shift to greater levels of electrification, we expect vehicle pricing to be pressured to the upside, presenting a headwind to demand in the short-to-intermediate term.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2023",
+      "units": 83.6,
+      "unit_label": "백만 대",
+      "yoy_pct": 5.6,
+      "is_forecast": true,
+      "quote": "Global new light vehicle sales will reach nearly 83.6 million units in 2023, a 5.6% increase year-over-year, according to a new forecast by S&P Global Mobility, a world leader in information, analytics and solutions.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022",
+      "units": 79.2,
+      "unit_label": "백만 대",
+      "yoy_pct": -1.3,
+      "is_forecast": true,
+      "quote": "Full-year 2022 light vehicle sales ­– projected to reach nearly 79.2 million units by S&P Global Mobility – represent a 1.3% decline from 2021 levels.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서·중부 유럽 차량 판매",
+      "period": "2022",
+      "units": 12.9,
+      "unit_label": "백만 대",
+      "yoy_pct": -6.7,
+      "is_forecast": true,
+      "quote": "Western/Central European 2022 vehicle sales should post 12.9 million units (-6.7% y/y).",
+      "quote_verified": true
+    },
+    {
+      "scope": "서·중부 유럽 차량 판매",
+      "period": "2023",
+      "units": 13.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 7.4,
+      "is_forecast": true,
+      "quote": "With a mild recession looming for Western Europe, 2023 demand is forecasted at 13.9 million units (+7.4% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경차 판매",
+      "period": "2023",
+      "units": 14.8,
+      "unit_label": "백만 대",
+      "yoy_pct": 7,
+      "is_forecast": true,
+      "quote": "US sales volumes are expected to reach 14.8 million units in 2023, an estimated increase of 7.0% from the projected 2022 level of 13.8 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경차 판매",
+      "period": "2022",
+      "units": 13.8,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "US sales volumes are expected to reach 14.8 million units in 2023, an estimated increase of 7.0% from the projected 2022 level of 13.8 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 경차 판매",
+      "period": "2022",
+      "units": 24.8,
+      "unit_label": "백만 대",
+      "yoy_pct": 3.6,
+      "is_forecast": true,
+      "quote": "With 2022 set at 24.8 million units (+3.6% y/y), some demand fulfilment has been effectively delayed into 2023-24.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 경차 판매",
+      "period": "2023",
+      "units": 25.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 4.5,
+      "is_forecast": true,
+      "quote": "For 2023, the CNY100 billion extension of NEV incentives and recovering local vehicle production should support domestic sales –2023 should see a recovery to 25.9 million units (+4.5% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 생산",
+      "period": "2022",
+      "units": 81.8,
+      "unit_label": "백만 대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "Global light vehicle production in 2022 is expected to finish at 81.8 million units – a hard-fought 6.0% improvement over 2021 levels – in a year that has been defined once again by supply chain constraints, debilitating lockdowns in China and, since February, the spillover effects of Russia's invasion of Ukraine, which has intensified the risk of widespread recession.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 생산",
+      "period": "2023",
+      "units": 85,
+      "unit_label": "백만 대",
+      "yoy_pct": 4,
+      "is_forecast": true,
+      "quote": "Light vehicle production levels are expected to rise by 4.0%, to 85.0 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 경차 생산",
+      "period": "2023",
+      "units": 26.4,
+      "unit_label": "백만 대",
+      "yoy_pct": 1.1,
+      "is_forecast": true,
+      "quote": "In Mainland China, S&P Global Mobility forecasts modest production growth for 2023 of 1.1 percent, to 26.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 경차 생산",
+      "period": "2023",
+      "units": 16.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Europe is expected to produce 16.6 million units in 2023, up from an estimated 15.6 million this year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 경차 생산",
+      "period": "2022",
+      "units": 15.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Europe is expected to produce 16.6 million units in 2023, up from an estimated 15.6 million this year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 경차 생산",
+      "period": "2023",
+      "units": 15.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "For the North American region, upside pressure surrounding restocking and fulfilling pent-up demand provides support moving into 2023, with the forecast set at close to 15.1 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 배터리 전기 승용차 수요",
+      "period": "2023",
+      "units": 10,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects global demand for battery electric passenger vehicles is on track to hit almost 10 million units for 2023, accounting for an estimated 13.3% of global passenger vehicle demand.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

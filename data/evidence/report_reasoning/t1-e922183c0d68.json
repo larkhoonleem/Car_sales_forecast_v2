@@ -1,0 +1,420 @@
+{
+  "report_idx": "t1-e922183c0d68",
+  "company": "미국 시장",
+  "date": "2021-12-23",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive U.S. Automotive Forecast for December 2021",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-12-23-jd-power-and-lmc-automotive-us-automotive-forecast-for-december-2021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:12+00:00",
+  "input_chars": {
+    "raw": 8783,
+    "cleaned": 8783,
+    "sent": 8783
+  },
+  "usage": {
+    "completion_tokens": 5043,
+    "prompt_tokens": 4157,
+    "total_tokens": 9200,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1830,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2121,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 35,
+    "verified": 35
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 공급·재고 부족으로 2021년 12월 감소하지만, 2022년에는 출하량의 점진적 회복으로 소매 판매가 증가할 전망이며 글로벌 판매에는 오미크론발 봉쇄 위험이 남아 있다.",
+  "chains": [
+    {
+      "claim": "2021년 12월 미국 신차 판매량은 재고 부족으로 제약을 받아 전년 동월보다 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 12월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "12월 미국 신차 소매 판매는 전년 동월 대비 17.4% 감소할 전망이다.",
+          "quote": "New-vehicle retail sales for December 2021 are expected to decline when compared with December 2020, according to a joint forecast from J.D. Power and LMC Automotive.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "재고 부족이 12월 판매량을 제약하고 있다.",
+          "quote": "Despite inventory shortages constraining December sales volumes, there are several good news stories for the industry.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 → 소비자 수요를 충족할 차량 부족 → 12월 신차 판매량 감소",
+      "conditions_risks": [
+        {
+          "text": "재고가 11월보다 소폭 개선됐지만 수요를 충족할 수준에는 크게 못 미친다.",
+          "quote": "While the inventory situation has improved modestly since November, supply remains well below the level at which consumer demand for new vehicles can be met.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to decline",
+      "quote": "Despite inventory shortages constraining December sales volumes, there are several good news stories for the industry.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일이 하루 적어 2021년 12월 미국 신차 소매 판매의 비조정 전년 대비 감소율이 더 커진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 12월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2021년 12월은 전년 동월보다 판매일이 하루 적다.",
+          "quote": "December 2021 has one fewer selling day than December 2020.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "판매일을 조정하지 않으면 소매 판매 감소율은 20.4%다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 20.4% from 2020.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 하루 감소 → 판매 기회 축소 → 비조정 소매 판매량의 전년 대비 감소폭 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to a decrease",
+      "quote": "December 2021 has one fewer selling day than December 2020. Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 20.4% from 2020.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일이 하루 적어 2021년 12월 미국 전체 신차 판매의 비조정 전년 대비 감소율이 더 커진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 12월",
+      "region": "미국",
+      "segment": "전체 신차 판매",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2021년 12월은 전년 동월보다 판매일이 하루 적다.",
+          "quote": "December 2021 has one fewer selling day than December 2020.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "판매일을 조정하지 않으면 전체 신차 판매 감소율은 23.3%다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 23.3% from 2020.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 하루 감소 → 판매 기회 축소 → 비조정 전체 신차 판매량의 전년 대비 감소폭 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to a decrease",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 23.3% from 2020.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 미국 신차 판매는 하반기의 전년 대비 감소에도 상반기 기록적 판매 속도에 힘입어 전년보다 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "상반기의 기록적인 판매 속도가 하반기 매월 발생한 전년 대비 감소를 상쇄했다.",
+          "quote": "The year-over-year sales declines experienced every month in the second half of 2021 were not enough to wash the record sales pace in the first half of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상반기 기록적 판매 속도 → 하반기 판매 감소 상쇄 → 연간 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will still show",
+      "quote": "Full year 2021 will still show a solid sales increase from 2020. The year-over-year sales declines experienced every month in the second half of 2021 were not enough to wash the record sales pace in the first half of the year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 미국 신차 소매 판매는 공장과 항구에서 딜러로의 출하량이 점진적으로 늘면서 2021년보다 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "2022년 소매 판매는 딜러에 도착하는 차량 수에 좌우된다.",
+          "quote": "Looking forward to 2022, retail sales will continue to be dictated by the number of vehicles shipped from plants and ports to dealerships.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "연중 출하량이 점진적으로 증가해 판매가 2021년 수준을 웃돌 전망이다.",
+          "quote": "Indications are that shipments will rise incrementally as the year goes on, allowing sales to rise from 2021 levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공장·항구발 출하량 증가 → 딜러 가용 차량 증가 → 소매 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Indications are that",
+      "quote": "Indications are that shipments will rise incrementally as the year goes on, allowing sales to rise from 2021 levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 미국 신차 재고는 억눌린 소비자 수요 때문에 역사적 저점 부근에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "억눌린 소비자 수요가 재고를 역사적 저점에 가깝게 유지한다.",
+          "quote": "However, pent-up consumer demand will keep inventory levels near historical lows.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "억눌린 소비자 수요 → 유입 차량의 빠른 소진 → 재고가 역사적 저점 부근 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will keep",
+      "quote": "However, pent-up consumer demand will keep inventory levels near historical lows.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 진입 시 유럽과 아시아의 잠재적 규제·봉쇄가 글로벌 자동차 판매를 압박할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 진입 시점",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "오미크론 변이 확산으로 유럽과 아시아에서 규제와 봉쇄가 발생할 불확실성이 있다.",
+          "quote": "A mild improvement in the chip shortage may be overshadowed by risk from the surge in Omicron variant COVID-19 cases.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "잠재적 규제와 봉쇄는 글로벌 판매 수준에 문제가 될 수 있다.",
+          "quote": "The uncertainty of potential restrictions and lockdowns in Europe and Asia could be problematic for global sales levels as we enter 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "오미크론 확산 → 유럽·아시아 규제 및 봉쇄 가능성 → 글로벌 자동차 판매 압박",
+      "conditions_risks": [
+        {
+          "text": "실제 영향은 유럽과 아시아의 규제·봉쇄 여부에 달려 있다.",
+          "quote": "The uncertainty of potential restrictions and lockdowns in Europe and Asia could be problematic for global sales levels as we enter 2022.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could be problematic",
+      "quote": "The uncertainty of potential restrictions and lockdowns in Europe and Asia could be problematic for global sales levels as we enter 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 글로벌 경차 판매는 중국의 최근 증가와 일부 서유럽 시장의 개선에 힘입어 전년보다 4% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 판매 증가와 일부 서유럽 시장 개선이 글로벌 연간 판매 증가를 뒷받침한다.",
+          "quote": "However, 2021 is now expected to finish at just above 81 million units, an increase of 4% from 2020, thanks to a recent increase in China and improvements in some markets in Western Europe.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 증가·서유럽 시장 개선 → 글로벌 판매량 확대 → 2021년 판매 4% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is now expected to finish",
+      "quote": "However, 2021 is now expected to finish at just above 81 million units, an increase of 4% from 2020, thanks to a recent increase in China and improvements in some markets in Western Europe.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매",
+      "period": "2021년 12월",
+      "units": 1105832,
+      "unit_label": "대",
+      "yoy_pct": -17.4,
+      "is_forecast": true,
+      "quote": "Retail Sales 1,105,832 units (-17.4% lower than December 2020)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2021년 12월",
+      "units": 1245593,
+      "unit_label": "대",
+      "yoy_pct": -20.5,
+      "is_forecast": true,
+      "quote": "Total Sales 1,245,593 units (-20.5% lower than December 2020)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2021년 12월",
+      "units": 11700000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 11.7 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2021년 12월",
+      "units": 13000000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR 13.0 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매",
+      "period": "2021년 4분기",
+      "units": 2923600,
+      "unit_label": "대",
+      "yoy_pct": -17.7,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales in Q4 2021 are projected to reach 2,923,600 units, a 17.7% decrease from Q4 2020 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2021년 4분기",
+      "units": 3302700,
+      "unit_label": "대",
+      "yoy_pct": -19.9,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales in Q4 2021 are projected to reach 3,302,700 units, a 19.9% decrease from Q4 2020 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매",
+      "period": "2021년",
+      "units": 13074500,
+      "unit_label": "대",
+      "yoy_pct": 6.5,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for 2021 are projected to reach 13,074,500 units, a 6.5% increase from 2020 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2021년",
+      "units": 14958900,
+      "unit_label": "대",
+      "yoy_pct": 4.2,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for 2021 are projected to reach 14,958,900 units, a 4.2% increase from 2020 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2021년 12월",
+      "units": 140000,
+      "unit_label": "대",
+      "yoy_pct": -38.6,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 140,000 units in December, down 38.6% from December 2020 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2021년 12월",
+      "units": 80000000,
+      "unit_label": "연환산 대",
+      "yoy_pct": -13,
+      "is_forecast": true,
+      "quote": "December is projected to maintain a selling rate of 80 million units, with volume off 13% from December 2020.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2021년",
+      "units": 81000000,
+      "unit_label": "대 이상",
+      "yoy_pct": 4,
+      "is_forecast": true,
+      "quote": "However, 2021 is now expected to finish at just above 81 million units, an increase of 4% from 2020, thanks to a recent increase in China and improvements in some markets in Western Europe.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년",
+      "units": 86000000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Even with the added risk, the outlook for 2022 has improved to 86 million units, an increase of 750,000 units from last month.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,121 @@
+{
+  "report_idx": "642090",
+  "company": "Hyundai",
+  "date": "2025-07-01",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) [2Q25 Preview] 관세 영향 본격화, ’25년 관세 영향 2.6조원 추정",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642090",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:35+00:00",
+  "input_chars": {
+    "raw": 16524,
+    "cleaned": 1577,
+    "sent": 1577
+  },
+  "usage": {
+    "completion_tokens": 2338,
+    "prompt_tokens": 3084,
+    "total_tokens": 5422,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1433,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1040,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q25 글로벌 판매량은 전년 동기 대비 소폭 감소하지만, HEV 중심 xEV 판매 확대와 HMGMA 현지 양산으로 전동화 믹스와 미국 현지 생산은 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q25 HEV 중심 xEV 판매 확대에 따라 제품 믹스가 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q25",
+      "region": "글로벌",
+      "segment": "HEV 중심 xEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 중심 xEV 판매가 전년 동기 대비 36% 확대될 전망",
+          "quote": "HEV 중심 xEV 판매 확대(+36%) 통한제품 믹스 개선으로 매출 증가세를 유지할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 중심 xEV 판매 확대 → 전동화 차종 비중 상승 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "HEV 중심 xEV 판매 확대(+36%) 통한제품 믹스 개선으로 매출 증가세를 유지할 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA의 아이오닉5·아이오닉9 현지 양산으로 2025년 미국 현지 생산이 8만대 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "아이오닉5·아이오닉9",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HMGMA에서 아이오닉5와 아이오닉9을 현지 양산",
+          "quote": "HMGMA 통한 아이오닉5/아이오닉9 현지 양산 (’25년 8만대 증분) 및 7월 미국 팰리세이드(HEV) 출시 효과 등 기대되나,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA 아이오닉5·아이오닉9 현지 양산 → 미국 현지 생산 물량 8만대 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대되나",
+      "quote": "HMGMA 통한 아이오닉5/아이오닉9 현지 양산 (’25년 8만대 증분) 및 7월 미국 팰리세이드(HEV) 출시 효과 등 기대되나,",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q25",
+      "units": 104.5,
+      "unit_label": "만대",
+      "yoy_pct": -1.1,
+      "is_forecast": true,
+      "quote": "동사의 2Q 글로벌 판매량은 104.5만대 기록하며 전년 동기 대비 소폭감소(-1.1% 이하 YoY) 예상되나,",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매 목표",
+      "period": "2025년",
+      "units": 100,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "’25년 미국 판매 목표 100만대 중 28%(27.9만대) 물량에 대해 약 2.6조원 규모 이상의 관세 비용 증가 요인이 발생할 것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

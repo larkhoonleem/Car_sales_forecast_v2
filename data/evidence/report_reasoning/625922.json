@@ -1,0 +1,203 @@
+{
+  "report_idx": "625922",
+  "company": "Kia",
+  "date": "2023-11-28",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 바뀌는 고객군을 위한 EV가 온다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=625922",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:14+00:00",
+  "input_chars": {
+    "raw": 12498,
+    "cleaned": 1334,
+    "sent": 1334
+  },
+  "usage": {
+    "completion_tokens": 2556,
+    "prompt_tokens": 2878,
+    "total_tokens": 5434,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1179,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 834,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 13,
+    "verified": 13
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 전체 판매는 러시아·중국의 감소세 둔화로 326만대까지 증가할 전망이나, 2023년 EV 판매는 누적 판매 부진과 고가의 EV9 판매 부진으로 목표를 하회할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "2023년 전체 판매가 전년 대비 9% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 판매가 전년 대비 20% 증가해 전체 판매 확대를 주도했다.",
+          "quote": "23년 판매는 북미 권역이 yoy +20% 증\n\n가하며 전체 판매대수(yoy +9%) 확대를 이끈 것으로 파악.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 판매 20% 증가 → 글로벌 전체 판매 확대 주도 → 전체 판매 9% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끈 것으로 파악",
+      "quote": "23년 판매는 북미 권역이 yoy +20% 증\n\n가하며 전체 판매대수(yoy +9%) 확대를 이끈 것으로 파악.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 판매 비중이 2021년 27%에서 2023년 33%로 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2021~2023년",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2023년 북미 판매가 전년 대비 20% 증가했다.",
+          "quote": "23년 판매는 북미 권역이 yoy +20% 증\n\n가하며 전체 판매대수(yoy +9%) 확대를 이끈 것으로 파악.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 판매의 높은 증가 → 글로벌 판매에서 북미가 차지하는 비중 확대 → 북미 판매 비중 33%",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "확대",
+      "quote": "타 권역 대비 상대적으로 수익\n\n성이 좋은 것으로 추정되는 북미 권역 판매 비중이 21년 27%, 22년 30%, 23년 33%로 확\n\n대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 전체 판매는 전년 대비 3% 증가한 326만대로 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "러시아와 중국의 판매 감소세가 둔화될 것으로 예상된다.",
+          "quote": "24년은 러시아와 중국 권역 판매 감소세가 둔화될 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아·중국 판매 감소세 둔화 → 해당 권역의 판매 감소 부담 완화 → 글로벌 판매 3% 증가",
+      "conditions_risks": [
+        {
+          "text": "완성차 공급 차질 완화로 경쟁 강도가 점차 심화될 수 있다.",
+          "quote": "23년 글로벌 완성차 업체들의 공급 차질 이슈\n\n가 저물며 경쟁 강도가 점차 심화될 수 있다는 판단.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정",
+      "quote": "24년 판매대수는 yoy +3% 증가한 326만대 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 EV 판매는 연간 목표 및 기대를 하회할 것으로 예상된다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "10월 누적 EV 판매가 15.1만대로 연간 목표 25.8만대의 59%에 그쳤다.",
+          "quote": "그러나 10월 누적 15.1만대에 그치고 있어 목표치의 59%에 그치고 있는\n\n상황.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "4분기 EV9 판매가 전분기 대비 늘어도 연간 EV 판매 부진을 만회하기 어려울 것으로 추정됐다.",
+          "quote": "4Q23 EV9 판매가 전분기비 확대될 것으로 추정되나 연간 판매는 기대를 하회할 것으\n\n로 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "10월 누적 EV 판매가 목표의 59%에 그침 → 4분기 EV9 판매 확대에도 연간 목표와의 격차 지속 → 연간 EV 판매 기대 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대를 하회할 것으로 추정",
+      "quote": "4Q23 EV9 판매가 전분기비 확대될 것으로 추정되나 연간 판매는 기대를 하회할 것으\n\n로 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV9 판매가 예상보다 낮았다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "EV9",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV9의 높은 가격이 예상보다 낮은 판매에 가장 크게 영향을 미친 것으로 분석됐다.",
+          "quote": "EV9의 예상보다\n\n낮은 판매는 다른 요인보다 가격이 가장 크게 영향을 미쳤을 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV9 가격 부담 → 가격 접근성 저하 → EV9 판매가 예상보다 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "영향을 미쳤을 것으로 예상",
+      "quote": "EV9의 예상보다\n\n낮은 판매는 다른 요인보다 가격이 가장 크게 영향을 미쳤을 것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2024년",
+      "units": 326,
+      "unit_label": "만대",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "24년 판매대수는 yoy +3% 증가한 326만대 추정.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,149 @@
+{
+  "report_idx": "642085",
+  "company": "Kia",
+  "date": "2025-07-01",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [2Q25 Preview] 관세 영향 본격화, ’25년 관세 영향 2.3조원 추정",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642085",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:34+00:00",
+  "input_chars": {
+    "raw": 15270,
+    "cleaned": 1659,
+    "sent": 1659
+  },
+  "usage": {
+    "completion_tokens": 2566,
+    "prompt_tokens": 3130,
+    "total_tokens": 5696,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1086,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "up",
+  "summary": "북미 카니발·인도 시로스·유럽 EV3의 지역별 신차 효과로 2Q25 글로벌 판매가 81.4만대로 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "북미 카니발 신차 효과가 2Q25 글로벌 판매 증가에 기여한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q25",
+      "region": "북미",
+      "segment": "카니발",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "북미 카니발 신차 효과",
+          "quote": "당사의 2Q 글로벌 판매 예측치는 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별 신차 효과에 힘입어 81.4만대(+2.6% 이하 YoY)로 증가세를 지속할 것으로 전망하며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 카니발 신차 효과 → 지역 판매 확대 → 2Q 글로벌 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "당사의 2Q 글로벌 판매 예측치는 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별 신차 효과에 힘입어 81.4만대(+2.6% 이하 YoY)로 증가세를 지속할 것으로 전망하며",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 시로스 신차 효과가 2Q25 글로벌 판매 증가에 기여한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q25",
+      "region": "인도",
+      "segment": "시로스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인도 시로스 신차 효과",
+          "quote": "당사의 2Q 글로벌 판매 예측치는 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별 신차 효과에 힘입어 81.4만대(+2.6% 이하 YoY)로 증가세를 지속할 것으로 전망하며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 시로스 신차 효과 → 지역 판매 확대 → 2Q 글로벌 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "당사의 2Q 글로벌 판매 예측치는 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별 신차 효과에 힘입어 81.4만대(+2.6% 이하 YoY)로 증가세를 지속할 것으로 전망하며",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV3 신차 효과가 2Q25 글로벌 판매 증가에 기여한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q25",
+      "region": "유럽",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽 EV3 신차 효과",
+          "quote": "당사의 2Q 글로벌 판매 예측치는 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별 신차 효과에 힘입어 81.4만대(+2.6% 이하 YoY)로 증가세를 지속할 것으로 전망하며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV3 신차 효과 → 지역 EV 판매 확대 → 2Q 글로벌 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "당사의 2Q 글로벌 판매 예측치는 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별 신차 효과에 힘입어 81.4만대(+2.6% 이하 YoY)로 증가세를 지속할 것으로 전망하며",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q25",
+      "units": 814000,
+      "unit_label": "대",
+      "yoy_pct": 2.6,
+      "is_forecast": true,
+      "quote": "당사의 2Q 글로벌 판매 예측치는 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별 신차 효과에 힘입어 81.4만대(+2.6% 이하 YoY)로 증가세를 지속할 것으로 전망하며",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매 목표",
+      "period": "2025",
+      "units": 860000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사는 ’25년 미국 판매 목표 86만대 중 31.6%(27.4만대) 물량에 대해 약 2.3조원 규모 이상의 관세 비용 증가 요인이 발생할 것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

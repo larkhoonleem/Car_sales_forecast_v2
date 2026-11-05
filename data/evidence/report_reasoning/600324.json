@@ -1,0 +1,325 @@
+{
+  "report_idx": "600324",
+  "company": "Kia",
+  "date": "2021-11-03",
+  "brokerage": "IBK투자증권",
+  "title": "기아 (000270)전년동기 품질비용 제외해도 이익률 개선",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:06:55+00:00",
+  "input_chars": {
+    "raw": 11042,
+    "cleaned": 1107,
+    "sent": 1107
+  },
+  "usage": {
+    "completion_tokens": 3054,
+    "prompt_tokens": 2805,
+    "total_tokens": 5859,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 894,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 761,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "mixed",
+  "summary": "칩 부족으로 2021년 생산·판매 차질이 발생했지만 공급난 완화와 인도·미국 공장 증산, SUV·EV6 투입을 바탕으로 향후 물량 및 친환경차 믹스 확대를 전망한다.",
+  "chains": [
+    {
+      "claim": "칩 부족으로 생산차질과 상대적인 판매차질이 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "칩 부족에 따른 생산차질",
+          "quote": "칩 부족에 따른 생산차질 영향이 있었지만 미국과유럽에서의 점유율 상승, 인도공장 증설 효과 등으로 상대적으로 판매차질 영향이덜 하고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "칩 부족 → 생산차질 → 판매차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 있었지만",
+      "quote": "칩 부족에 따른 생산차질 영향이 있었지만 미국과유럽에서의 점유율 상승, 인도공장 증설 효과 등으로 상대적으로 판매차질 영향이덜 하고",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 판매차질 영향이 상대적으로 작았다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 시장점유율 상승",
+          "quote": "미국과유럽에서의 점유율 상승, 인도공장 증설 효과 등으로 상대적으로 판매차질 영향이덜 하고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 시장점유율 상승 → 칩 부족에도 상대적인 판매차질 완화",
+      "conditions_risks": [
+        {
+          "text": "칩 부족에 따른 생산차질이 발생했다.",
+          "quote": "칩 부족에 따른 생산차질 영향이 있었지만",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상대적으로 판매차질 영향이덜 하고",
+      "quote": "칩 부족에 따른 생산차질 영향이 있었지만 미국과유럽에서의 점유율 상승, 인도공장 증설 효과 등으로 상대적으로 판매차질 영향이덜 하고",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매차질 영향이 상대적으로 작았다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 시장점유율 상승",
+          "quote": "미국과유럽에서의 점유율 상승, 인도공장 증설 효과 등으로 상대적으로 판매차질 영향이덜 하고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 시장점유율 상승 → 칩 부족에도 상대적인 판매차질 완화",
+      "conditions_risks": [
+        {
+          "text": "칩 부족에 따른 생산차질이 발생했다.",
+          "quote": "칩 부족에 따른 생산차질 영향이 있었지만",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상대적으로 판매차질 영향이덜 하고",
+      "quote": "칩 부족에 따른 생산차질 영향이 있었지만 미국과유럽에서의 점유율 상승, 인도공장 증설 효과 등으로 상대적으로 판매차질 영향이덜 하고",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급문제로 이연된 수요가 발생해 2022년 수요가 견조할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급문제로 발생한 이연수요",
+          "quote": "공급문제로 이연수요가 발생함에 따라 내년 수요는 여전히 견조할 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급문제 → 구매 수요 이연 → 2022년 수요 견조",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "견조할 것으로 예상",
+      "quote": "공급문제로 이연수요가 발생함에 따라 내년 수요는 여전히 견조할 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도공장은 교대 확대를 통해 생산량을 늘릴 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "인도공장 근무체계를 2교대에서 3교대로 전환 추진",
+          "quote": "인도공장에서 2교대에서 3교대로 증산을 추진하고 있고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2교대에서 3교대로 전환 → 공장 가동 확대 → 생산량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증산을 추진",
+      "quote": "인도공장에서 2교대에서 3교대로 증산을 추진하고 있고",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 물량 부족에 대응해 생산·판매 물량 확대에 집중할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "텔루라이드 포함 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "텔루라이드 10만대 증산에도 미국 물량 부족 지속",
+          "quote": "미국공장은 텔루라이드 10만대 증산에도 불구하고 물량이 부족한 상황이어서 물량확대에 집중한다는 계획.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 10만대 증산 후에도 물량 부족 → 추가 물량 확대에 집중",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "집중한다는 계획",
+      "quote": "미국공장은 텔루라이드 10만대 증산에도 불구하고 물량이 부족한 상황이어서 물량확대에 집중한다는 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 신차가 RV 판매 비중 확대를 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2021년 3분기",
+      "region": "글로벌",
+      "segment": "SUV/RV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "SUV 신차가 RV 비중 확대를 주도",
+          "quote": "북미 시장의 인센티브 큰 폭 축소, SUV 신차 주도의 RV 비중 지속 확대 등에 기인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 신차 투입 → SUV 판매 확대 → RV 비중 지속 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주도의",
+      "quote": "북미 시장의 인센티브 큰 폭 축소, SUV 신차 주도의 RV 비중 지속 확대 등에 기인.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높아진 SUV 비중으로 ASP와 판매 믹스 개선이 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "SUV 믹스 비중 상승",
+          "quote": "SUV 믹스 비중 높아져 ASP와 믹스 개선이 이어지고 있으며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 믹스 비중 상승 → 고부가 차종 비중 확대 → ASP·믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어지고 있으며",
+      "quote": "SUV 믹스 비중 높아져 ASP와 믹스 개선이 이어지고 있으며",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6의 본격 투입으로 유럽 전기차 점유율이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "EV/EV6",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6의 유럽시장 본격 투입",
+          "quote": "EV6의 유럽시장 본격 투입으로 전기차 점유율 향상이 기대되는 점도 긍정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 유럽시장 본격 투입 → 전기차 판매 기반 확대 → 전기차 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "향상이 기대되는",
+      "quote": "EV6의 유럽시장 본격 투입으로 전기차 점유율 향상이 기대되는 점도 긍정적.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q21E",
+      "units": 750,
+      "unit_label": "천대",
+      "yoy_pct": -2.1,
+      "is_forecast": true,
+      "quote": "소매판매  631  527  735  767  705  824  741  750  2,660  3,020  3,155",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2021E",
+      "units": 3020,
+      "unit_label": "천대",
+      "yoy_pct": 13.6,
+      "is_forecast": true,
+      "quote": "소매판매  631  527  735  767  705  824  741  750  2,660  3,020  3,155",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2022E",
+      "units": 3155,
+      "unit_label": "천대",
+      "yoy_pct": 4.5,
+      "is_forecast": true,
+      "quote": "소매판매  631  527  735  767  705  824  741  750  2,660  3,020  3,155",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

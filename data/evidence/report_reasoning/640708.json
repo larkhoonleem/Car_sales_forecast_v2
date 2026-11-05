@@ -1,0 +1,360 @@
+{
+  "report_idx": "640708",
+  "company": "Kia",
+  "date": "2025-04-28",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 관세와 EV전환에 따른 수익성 하락을 극복해야",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=640708",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:53+00:00",
+  "input_chars": {
+    "raw": 13745,
+    "cleaned": 3355,
+    "sent": 3355
+  },
+  "usage": {
+    "completion_tokens": 6122,
+    "prompt_tokens": 4064,
+    "total_tokens": 10186,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2920,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2020,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 28,
+    "verified": 28
+  },
+  "volume_stance": "up",
+  "summary": "글로벌 판매와 BEV 판매 증가를 전망하며, EV3의 국내·유럽 판매 호조에 대응해 생산을 확대하는 한편 EV 중심 판매와 저수익 신차 비중 확대로 단기 믹스·인센티브 부담은 커졌다고 본다.",
+  "chains": [
+    {
+      "claim": "EV 판매 호조와 판촉 경쟁 심화로 1Q25 인센티브가 증가했다.",
+      "causal_type": "miss_attribution",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "판촉 경쟁이 심화됐다.",
+          "quote": "인센티브 증가(판촉 경쟁 심화, 상대적으로 인센티브가 높은 EV 판매 호조)",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "상대적으로 인센티브가 높은 EV 판매가 호조를 보였다.",
+          "quote": "인센티브 증가(판촉 경쟁 심화, 상대적으로 인센티브가 높은 EV 판매 호조)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판촉 경쟁 심화 및 인센티브가 높은 EV 판매 호조 → 평균 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 호조",
+      "quote": "우호적인 환율 효과에도 불구하고, 인센티브 증가(판촉 경쟁 심화, 상대적으로 인센티브가 높은 EV 판매 호조), 시로스, EV3 등 아직은 상대적으로 수익성이 낮은 신차 판매 호조로 믹스가 악화되면서 당사 추정치(3.4 조원), 시장 컨센서스(3.2 조원)를 하회하는 실적을 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "시로스와 EV3 등 신차 판매 호조로 1Q25 차종 믹스가 악화됐다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "시로스·EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "상대적으로 수익성이 낮은 시로스와 EV3의 판매가 호조를 보였다.",
+          "quote": "시로스, EV3 등 아직은 상대적으로 수익성이 낮은 신차 판매 호조로 믹스가 악화되면서",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 수익성이 낮은 시로스·EV3 판매 호조 → 저수익 신차 비중 상승 → 차종 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "믹스가 악화되면서",
+      "quote": "우호적인 환율 효과에도 불구하고, 인센티브 증가(판촉 경쟁 심화, 상대적으로 인센티브가 높은 EV 판매 호조), 시로스, EV3 등 아직은 상대적으로 수익성이 낮은 신차 판매 호조로 믹스가 악화되면서 당사 추정치(3.4 조원), 시장 컨센서스(3.2 조원)를 하회하는 실적을 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "카니발HEV와 스포티지HEV 판매 확대로 1Q25에 악화된 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기 이후",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "카니발HEV와 스포티지HEV 등 하이브리드 판매가 확대된다.",
+          "quote": "카니발HEV/스포티지HEV 등 하이브리드 차량의 판매 확대로 1 분기에 악화됐던 ASP 믹스가 개선될 것으로 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "카니발HEV·스포티지HEV 판매 확대 → HEV 비중 상승 → ASP 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "개선될 것으로 기대된다",
+      "quote": "2 분기 이후 신차 타스만, 스포티지PE 출시로 ASP 개선이 기대되며, 카니발HEV/스포티지HEV 등 하이브리드 차량의 판매 확대로 1 분기에 악화됐던 ASP 믹스가 개선될 것으로 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6와 EV9은 미국 조지아로 생산지를 조정하면서 생산이 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV6·EV9",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "EV6와 EV9의 생산지를 미국 조지아로 조정했다.",
+          "quote": "EV6/9 의 경우 미국 조지아로 생산지 조정함에 따라 생산 감소",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 조지아로 생산지 조정 → 생산 전환 과정의 차질 → EV6·EV9 생산 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "생산 감소",
+      "quote": "EV6/9 의 경우 미국 조지아로 생산지 조정함에 따라 생산 감소",
+      "quote_verified": true
+    },
+    {
+      "claim": "합리적인 가격과 기능성을 갖춘 EV3가 국내에서 사업계획을 웃도는 판매 호조를 보였다.",
+      "causal_type": "miss_attribution",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "국내",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3가 합리적인 가격과 기능성 측면의 상품성을 갖췄다.",
+          "quote": "EV3 는 합리적인 가격과 기능성에서 상품성을 갖추어진 차량이기에 국내/유럽에서 반응한",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "EV3 실적이 사업계획보다 20~30% 많았다.",
+          "quote": "EV3 는 사업 계획 대비 20~30% 더 나오고 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "합리적인 가격과 기능성 → 상품 경쟁력 확보 → 국내 소비자 반응 및 EV3 판매 호조 → 사업계획 20~30% 상회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 호조",
+      "quote": "EV3 는 사업 계획 대비 20~30% 더 나오고 있음 - 초기 계획 8만대 초반 생산에서 30% 추가한 11 만대까지 생산량 확대 - EV3 는 합리적인 가격과 기능성에서 상품성을 갖추어진 차량이기에 국내/유럽에서 반응한",
+      "quote_verified": true
+    },
+    {
+      "claim": "합리적인 가격과 기능성을 갖춘 EV3가 유럽에서 사업계획을 웃도는 판매 호조를 보였다.",
+      "causal_type": "miss_attribution",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "유럽",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3가 합리적인 가격과 기능성 측면의 상품성을 갖췄다.",
+          "quote": "EV3 는 합리적인 가격과 기능성에서 상품성을 갖추어진 차량이기에 국내/유럽에서 반응한",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "EV3 실적이 사업계획보다 20~30% 많았다.",
+          "quote": "EV3 는 사업 계획 대비 20~30% 더 나오고 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "합리적인 가격과 기능성 → 상품 경쟁력 확보 → 유럽 소비자 반응 및 EV3 판매 호조 → 사업계획 20~30% 상회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 호조",
+      "quote": "EV3 는 사업 계획 대비 20~30% 더 나오고 있음 - 초기 계획 8만대 초반 생산에서 30% 추가한 11 만대까지 생산량 확대 - EV3 는 합리적인 가격과 기능성에서 상품성을 갖추어진 차량이기에 국내/유럽에서 반응한",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV3 판매가 사업계획을 20~30% 웃돌면서 생산계획을 8만대 초반에서 11만대로 상향했다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "EV3 판매가 사업계획보다 20~30% 많았다.",
+          "quote": "EV3 는 사업 계획 대비 20~30% 더 나오고 있음",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "초기 8만대 초반이던 생산계획을 11만대로 확대했다.",
+          "quote": "초기 계획 8만대 초반 생산에서 30% 추가한 11 만대까지 생산량 확대",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3 판매 호조 및 사업계획 20~30% 상회 → 수요 대응 필요 → 생산계획 30% 상향 → 11만대까지 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "생산량 확대",
+      "quote": "EV3 는 사업 계획 대비 20~30% 더 나오고 있음 - 초기 계획 8만대 초반 생산에서 30% 추가한 11 만대까지 생산량 확대",
+      "quote_verified": true
+    },
+    {
+      "claim": "USMCA가 유지되면 기아 멕시코 공장의 활용도가 높아질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "멕시코",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "USMCA 유지가 멕시코 공장의 경쟁력을 높일 수 있다.",
+          "quote": "추가적으로 USMCA 를 유지할 경우 기아의 멕시코 공장의 경쟁력과 활용도는 더욱 올라갈 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "USMCA 유지 → 멕시코 공장의 교역·생산 경쟁력 유지 또는 강화 → 공장 활용도 상승",
+      "conditions_risks": [
+        {
+          "text": "USMCA가 유지되어야 한다.",
+          "quote": "추가적으로 USMCA 를 유지할 경우 기아의 멕시코 공장의 경쟁력과 활용도는 더욱 올라갈 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "올라갈 수 있을 것이다",
+      "quote": "추가적으로 USMCA 를 유지할 경우 기아의 멕시코 공장의 경쟁력과 활용도는 더욱 올라갈 수 있을 것이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25E",
+      "units": 801,
+      "unit_label": "천대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  772  801  802  794  2,902  3,086  3,088  3,169\n\n%YoY  -1.0%  -1.8  -1.9%  5.3%  1.6%  1.0%  5.0%  3.0%  4.5%  6.3%  0.1%  2.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 802,
+      "unit_label": "천대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  772  801  802  794  2,902  3,086  3,088  3,169\n\n%YoY  -1.0%  -1.8  -1.9%  5.3%  1.6%  1.0%  5.0%  3.0%  4.5%  6.3%  0.1%  2.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 794,
+      "unit_label": "천대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  772  801  802  794  2,902  3,086  3,088  3,169\n\n%YoY  -1.0%  -1.8  -1.9%  5.3%  1.6%  1.0%  5.0%  3.0%  4.5%  6.3%  0.1%  2.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 3169,
+      "unit_label": "천대",
+      "yoy_pct": 2.6,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  772  801  802  794  2,902  3,086  3,088  3,169\n\n%YoY  -1.0%  -1.8  -1.9%  5.3%  1.6%  1.0%  5.0%  3.0%  4.5%  6.3%  0.1%  2.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 판매",
+      "period": "2024",
+      "units": 200,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "24년 EV판매 20 만대, 25 년 32 만대 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 판매",
+      "period": "2025",
+      "units": 320,
+      "unit_label": "천대",
+      "yoy_pct": 60.0,
+      "is_forecast": true,
+      "quote": "24년 EV판매 20 만대, 25 년 32 만대 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV3 생산량",
+      "period": "2025년",
+      "units": 110,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "초기 계획 8만대 초반 생산에서 30% 추가한 11 만대까지 생산량 확대",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

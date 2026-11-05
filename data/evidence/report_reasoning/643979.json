@@ -1,0 +1,253 @@
+{
+  "report_idx": "643979",
+  "company": "Kia",
+  "date": "2025-10-02",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [3Q25 Review] 관세받고 배당 매력도와 xEV 물량 확대",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=643979",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:00+00:00",
+  "input_chars": {
+    "raw": 14833,
+    "cleaned": 1547,
+    "sent": 1547
+  },
+  "usage": {
+    "completion_tokens": 2531,
+    "prompt_tokens": 3068,
+    "total_tokens": 5599,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 455,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1024,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "up",
+  "summary": "북미 카니발·인도 시로스·유럽 EV3의 신차 효과로 3Q25 글로벌 판매 증가를 전망하며, 향후 HEV 물량과 EV4·EV5 중심 xEV 비중 확대로 미국·유럽 시장점유율 확대를 기대한다.",
+  "chains": [
+    {
+      "claim": "북미 카니발 신차 효과로 3Q25 글로벌 판매량이 78.5만대로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q25",
+      "region": "북미",
+      "segment": "카니발",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "북미 카니발 신차 효과",
+          "quote": "당사의 3Q 글로벌 판매량은 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별신차 효과에 힘입어 78.5만대(+3.0%)로 증가세를 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 카니발 신차 효과 → 글로벌 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가세를 지속",
+      "quote": "당사의 3Q 글로벌 판매량은 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별신차 효과에 힘입어 78.5만대(+3.0%)로 증가세를 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 시로스 신차 효과로 3Q25 글로벌 판매량이 78.5만대로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q25",
+      "region": "인도",
+      "segment": "시로스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인도 시로스 신차 효과",
+          "quote": "당사의 3Q 글로벌 판매량은 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별신차 효과에 힘입어 78.5만대(+3.0%)로 증가세를 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 시로스 신차 효과 → 글로벌 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가세를 지속",
+      "quote": "당사의 3Q 글로벌 판매량은 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별신차 효과에 힘입어 78.5만대(+3.0%)로 증가세를 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV3 신차 효과로 3Q25 글로벌 판매량이 78.5만대로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q25",
+      "region": "유럽",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽 EV3 신차 효과",
+          "quote": "당사의 3Q 글로벌 판매량은 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별신차 효과에 힘입어 78.5만대(+3.0%)로 증가세를 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV3 신차 효과 → 글로벌 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가세를 지속",
+      "quote": "당사의 3Q 글로벌 판매량은 북미 카니발, 인도 시로스, 유럽 EV3 등 지역별신차 효과에 힘입어 78.5만대(+3.0%)로 증가세를 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA 비가동으로 미국 현지 생산 증대가 제한적이다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "3Q25",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "HMGMA 비가동",
+          "quote": "조지아 공장 가동 통해 현지화 대응 중이나, 아직 HMGMA 비가동에 따른제한적인 생산 증대 상황에서 견조한 미국 판매 확대(22.7만대, +2.3%)로 약 14.2만대 규모의 물량(3Q 미국 판매량의 63% 수준)에 대해 관세 영향이 발생했을 것으로 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA 비가동 → 현지 생산 증대 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "제한적인 생산 증대 상황",
+      "quote": "조지아 공장 가동 통해 현지화 대응 중이나, 아직 HMGMA 비가동에 따른제한적인 생산 증대 상황에서 견조한 미국 판매 확대(22.7만대, +2.3%)로 약 14.2만대 규모의 물량(3Q 미국 판매량의 63% 수준)에 대해 관세 영향이 발생했을 것으로 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV4·EV5 등 BEV 중심의 xEV 비중 확대로 미국 시장점유율이 확대될 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "xEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV4·EV5 등 BEV 중심 xEV 비중 확대",
+          "quote": "또한 HEV 물량 확대(’25년 45만대→’27년 82만대) 및 EV4, EV5 등 BEV 중심 xEV 비중 확대 통한 미국, 유럽 등 주력시장 M/S 확대 기대감 유효.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV4·EV5 등 BEV 중심 xEV 비중 확대 → 미국 주력시장 M/S 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대감 유효",
+      "quote": "또한 HEV 물량 확대(’25년 45만대→’27년 82만대) 및 EV4, EV5 등 BEV 중심 xEV 비중 확대 통한 미국, 유럽 등 주력시장 M/S 확대 기대감 유효.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV4·EV5 등 BEV 중심의 xEV 비중 확대로 유럽 시장점유율이 확대될 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "xEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV4·EV5 등 BEV 중심 xEV 비중 확대",
+          "quote": "또한 HEV 물량 확대(’25년 45만대→’27년 82만대) 및 EV4, EV5 등 BEV 중심 xEV 비중 확대 통한 미국, 유럽 등 주력시장 M/S 확대 기대감 유효.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV4·EV5 등 BEV 중심 xEV 비중 확대 → 유럽 주력시장 M/S 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대감 유효",
+      "quote": "또한 HEV 물량 확대(’25년 45만대→’27년 82만대) 및 EV4, EV5 등 BEV 중심 xEV 비중 확대 통한 미국, 유럽 등 주력시장 M/S 확대 기대감 유효.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "3Q25",
+      "units": 784696,
+      "unit_label": "대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "판매량 합계  776,845  731,432  759,766  793,877  761,673  768,284  771,818  813,621  784,696\n\n% YoY  3.5  0.4  -1.0  -1.5  -2.0  5.0  1.6  2.5  3.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매",
+      "period": "3Q25",
+      "units": 227000,
+      "unit_label": "대",
+      "yoy_pct": 2.3,
+      "is_forecast": true,
+      "quote": "견조한 미국 판매 확대(22.7만대, +2.3%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매",
+      "period": "2025",
+      "units": 876000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "’25년 연간으로는 미국 판매 예상 87.6만대 중 40%(35만대) 물량에 대해 약 3.0조원 규모이상의 관세 비용 증가 요인이 발생할 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "scope": "HEV 물량",
+      "period": "2025",
+      "units": 450000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "또한 HEV 물량 확대(’25년 45만대→’27년 82만대) 및 EV4, EV5 등 BEV 중심 xEV 비중 확대 통한 미국, 유럽 등 주력시장 M/S 확대 기대감 유효.",
+      "quote_verified": true
+    },
+    {
+      "scope": "HEV 물량",
+      "period": "2027",
+      "units": 820000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "또한 HEV 물량 확대(’25년 45만대→’27년 82만대) 및 EV4, EV5 등 BEV 중심 xEV 비중 확대 통한 미국, 유럽 등 주력시장 M/S 확대 기대감 유효.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,209 @@
+{
+  "report_idx": "604287",
+  "company": "Hyundai",
+  "date": "2022-01-26",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380)4Q21 Review: 개선될 여지가 많은 2022 년",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604287",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:19+00:00",
+  "input_chars": {
+    "raw": 16594,
+    "cleaned": 1417,
+    "sent": 1417
+  },
+  "usage": {
+    "completion_tokens": 3083,
+    "prompt_tokens": 2920,
+    "total_tokens": 6003,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1654,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 876,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "up",
+  "summary": "2022년 현대차 판매는 상반기 반도체 부족의 제약에도 하반기 반도체 공급 확대와 생산 회복에 힘입어 429만대로 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "4Q21 판매량은 생산 차질로 전년동기 대비 16% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 부족으로 생산 차질이 발생했다.",
+          "quote": "3Q에 이어 4Q에도 판매에 가장 큰 영향을 미친\n\n요인은 생산 차질이었으며 이는 반도체 공급부족에서 기인한 것으로 파악.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족 → 생산 차질 → 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악",
+      "quote": "4Q21 판매대수는 96.1만대를 기록하며 yoy -16% 감소. 유럽을 제외한 대부분의 주요\n\n지역(국내 포함)에서 yoy 판매대수 감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 공급 부족으로 상반기까지 생산 차질이 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2022년 상반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 부족이 지속된다.",
+          "quote": "반도체 공급 부족에 따른 생산 차질이 상반기까지 영향을 미칠 것으로 예상되나",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족 → 부품 조달 제약 → 완성차 생산 차질 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향을 미칠 것으로 예상",
+      "quote": "반도체 공급 부족에 따른 생산 차질이 상반기까지 영향을 미칠 것으로 예상되나",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기부터 완성차 생산이 상당한 수준까지 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년 하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "반도체 업체가 공급 물량을 확대한다.",
+          "quote": "하반기부터는 반도체 업체의 공급 물량 확대에 따라 완성차 업체의 생산이 상당한 수준까지\n\n회복될 것으로 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 업체의 공급 물량 확대 → 부품 공급 제약 완화 → 완성차 생산 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복될 것으로 전망",
+      "quote": "하반기부터는 반도체 업체의 공급 물량 확대에 따라 완성차 업체의 생산이 상당한 수준까지\n\n회복될 것으로 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 판매량은 429만대로 전년 대비 10.3% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "하반기 반도체 공급 확대에 따라 완성차 생산이 회복된다.",
+          "quote": "하반기부터는 반도체 업체의 공급 물량 확대에 따라 완성차 업체의 생산이 상당한 수준까지\n\n회복될 것으로 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 물량 확대 → 하반기 생산 회복 → 연간 판매량 증가",
+      "conditions_risks": [
+        {
+          "text": "상반기까지 반도체 부족에 따른 생산 차질이 영향을 미칠 수 있다.",
+          "quote": "반도체 공급 부족에 따른 생산 차질이 상반기까지 영향을 미칠 것으로 예상되나",
+          "quote_verified": true
+        },
+        {
+          "text": "하반기로 갈수록 COVID-19 신규 확진자가 감소한다는 가정이다.",
+          "quote": "또 다른 변수인 COVID-19는 연초 이후 세계 곳곳에서 신규 확진자가\n\n급증하고 있으나 하반기로 갈수록 감소할 수 있다는 가정.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록할 것으로 추정",
+      "quote": "동사의 2022년 판매대수는 yoy +10.3% 증가한 429만대(가이던스 432만대)를 기록할\n\n것으로 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매 비중이 감소한 차종의 공장에 전기차 생산 라인을 구축해 향후 전기차 판매 확대에 대비한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "향후",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "판매 비중이 감소한 차종의 생산 공장을 전기차 생산 라인으로 전환한다.",
+          "quote": "반면 판매 비중이 감소한 차종을 생산하는 공장에는 전기차 생산 라인을 구축하며 향후\n\n전기차 판매 확대에 대비.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기존 차종 판매 비중 감소 → 해당 공장에 전기차 생산 라인 구축 → 전기차 판매 확대 기반 마련",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 확대에 대비",
+      "quote": "반면 판매 비중이 감소한 차종을 생산하는 공장에는 전기차 생산 라인을 구축하며 향후\n\n전기차 판매 확대에 대비.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매·애널리스트 추정",
+      "period": "2022년",
+      "units": 429,
+      "unit_label": "만대",
+      "yoy_pct": 10.3,
+      "is_forecast": true,
+      "quote": "동사의 2022년 판매대수는 yoy +10.3% 증가한 429만대(가이던스 432만대)를 기록할\n\n것으로 추정.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매·회사 가이던스",
+      "period": "2022년",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사의 2022년 판매대수는 yoy +10.3% 증가한 429만대(가이던스 432만대)를 기록할\n\n것으로 추정.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

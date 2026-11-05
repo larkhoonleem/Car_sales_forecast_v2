@@ -1,0 +1,45 @@
+{
+  "report_idx": "646044",
+  "company": "Hyundai",
+  "date": "2026-01-26",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 가치의 이해보다 상황에 대한 판단이 우선",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646044",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:04+00:00",
+  "input_chars": {
+    "raw": 15000,
+    "cleaned": 2756,
+    "sent": 2756
+  },
+  "usage": {
+    "completion_tokens": 194,
+    "prompt_tokens": 3777,
+    "total_tokens": 3971,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 109,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1733,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "미국 시장점유율 상승과 조지아 공장의 HEV 생산 전환을 언급했으나, 판매량·생산·믹스 변화에 대한 원인과 결과를 연결한 전망은 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

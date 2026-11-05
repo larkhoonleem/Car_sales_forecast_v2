@@ -1,0 +1,304 @@
+{
+  "report_idx": "651120",
+  "company": "Kia",
+  "date": "2026-07-27",
+  "brokerage": "iM증권",
+  "title": "기아(000270) 본업과 미래 사업에서 모두 기대되는 26.2H",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651120",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:37:47+00:00",
+  "input_chars": {
+    "raw": 14717,
+    "cleaned": 5458,
+    "sent": 5458
+  },
+  "usage": {
+    "completion_tokens": 6354,
+    "prompt_tokens": 5218,
+    "total_tokens": 11572,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2844,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3174,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "up",
+  "summary": "26.2H에는 유럽 신규 EV의 판매 물량이 본격화되고 HMGMA의 스포티지 HEV 생산이 확대될 전망이며, 26.2Q에는 유럽·인도·국내 판매 호조가 미국의 역기저 부진을 상쇄했다.",
+  "chains": [
+    {
+      "claim": "26.2H 유럽에서 EV2·EV4 등 신규 EV의 판매 물량이 본격적으로 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2H",
+      "region": "유럽",
+      "segment": "EV2·EV4 등 신규 EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "25.4Q 이후 EV2·EV4 등 신규 EV가 출시됐다.",
+          "quote": "무엇보다 EV2, EV4 등의 25.4Q 이후 출시된 신규 EV의 판매 볼륨에서 26.2H 본격적으로 발생될 물량 효과가 여러 비용 증분을 상쇄할 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "25.4Q 이후 신규 EV 출시 → 26.2H 판매 물량 효과 본격화 → 유럽 EV 판매량 증가",
+      "conditions_risks": [
+        {
+          "text": "유럽 인센티브는 높아지지만 기아는 통제 가능한 수준으로 판단한다.",
+          "quote": "단 기아는 유럽 권역에서의 인센티브가 높아지되, 통제 가능한 수준이라는 입장이고무엇보다 EV2, EV4 등의 25.4Q 이후 출시된 신규 EV의 판매 볼륨에서 26.2H 본격적으로 발생될 물량 효과가 여러 비용 증분을 상쇄할 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상쇄할 수 있을 것이다",
+      "quote": "무엇보다 EV2, EV4 등의 25.4Q 이후 출시된 신규 EV의 판매 볼륨에서 26.2H 본격적으로 발생될 물량 효과가 여러 비용 증분을 상쇄할 수 있을 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "서유럽 EV 시장의 인센티브가 상승한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "서유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "서유럽에서 중국 EV 업체와의 경쟁이 점차 격화되고 있다.",
+          "quote": "둘째, EV 산업 수요는서유럽 중심으로 이뤄지는데, 해당 시장은 중국 EV 업체와의 경쟁이 점차 격화되고있다. 이에 공격적인 프로모션 정책이 불가피하고, 인센티브 또한 상승할 수밖에 없다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 EV 업체와의 경쟁 격화 → 공격적인 프로모션 불가피 → EV 인센티브 상승",
+      "conditions_risks": [
+        {
+          "text": "기아는 유럽 인센티브 상승이 통제 가능한 수준이라고 본다.",
+          "quote": "단 기아는 유럽 권역에서의 인센티브가 높아지되, 통제 가능한 수준이라는 입장이고무엇보다 EV2, EV4 등의 25.4Q 이후 출시된 신규 EV의 판매 볼륨에서 26.2H 본격적으로 발생될 물량 효과가 여러 비용 증분을 상쇄할 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승할 수밖에 없다",
+      "quote": "둘째, EV 산업 수요는서유럽 중심으로 이뤄지는데, 해당 시장은 중국 EV 업체와의 경쟁이 점차 격화되고있다. 이에 공격적인 프로모션 정책이 불가피하고, 인센티브 또한 상승할 수밖에 없다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA에서 스포티지 HEV 생산이 본격화되고 증산이 진행된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "26.06 이후",
+      "region": "미국",
+      "segment": "스포티지 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "26.06 이후 HMGMA에서 스포티지 HEV 생산이 시작됐다.",
+          "quote": "또한 26.06 이후 HMGMA에서 스포티지 HEV가 본격적으로 생산되고 있는데, 증산 속도에 따라 HEV 이익 기여도 또한 시장 기대 대비 더 높아질 수 있다는 점을 고려해야 할 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA의 스포티지 HEV 생산 개시 → 생산량 증대 → HEV 생산 확대",
+      "conditions_risks": [
+        {
+          "text": "생산 확대 효과는 증산 속도에 좌우된다.",
+          "quote": "또한 26.06 이후 HMGMA에서 스포티지 HEV가 본격적으로 생산되고 있는데, 증산 속도에 따라 HEV 이익 기여도 또한 시장 기대 대비 더 높아질 수 있다는 점을 고려해야 할 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "더 높아질 수 있다는 점을 고려해야 할 것이다",
+      "quote": "또한 26.06 이후 HMGMA에서 스포티지 HEV가 본격적으로 생산되고 있는데, 증산 속도에 따라 HEV 이익 기여도 또한 시장 기대 대비 더 높아질 수 있다는 점을 고려해야 할 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.2Q 텔룰라이드 판매에서 HEV 믹스가 52.6%까지 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "26.2Q",
+      "region": "미국",
+      "segment": "텔룰라이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "26.02부터 텔룰라이드 하이브리드 파워트레인 트림 판매가 시작됐다.",
+          "quote": "특히 26.02부터 하이브리드 파워트레인 트림을 판매 중인 텔룰라이드의 이익기여도 높음 (26.2Q 텔룰라이드 판매대수 37,614대, HEV 믹스 52.6%).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔룰라이드 HEV 트림 판매 개시 → HEV 선택 가능 물량 확대 → 텔룰라이드 HEV 믹스 52.6%",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "특히 26.02부터 하이브리드 파워트레인 트림을 판매 중인 텔룰라이드의 이익기여도 높음 (26.2Q 텔룰라이드 판매대수 37,614대, HEV 믹스 52.6%).",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.2Q 미국 도매 판매는 전년 동기 대비 1.1% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.2Q",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "전년 동기의 높은 판매 기저가 감소의 주된 배경이었다.",
+          "quote": "미국의 경우 전년 동기 높은 기저의 영향이 컸고, 유럽: EV2~4를 중심으로 한 중소형 세그먼트 차량 판매 호조, 인도: 셀토스, 소넷 등의 판매 호조를 통해 B 세그먼트 이하 차량 중심의 산업 수요 대응.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년 동기 높은 판매 기저 → YoY 성장률 부담 → 미국 도매 판매 1.1% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 컸고",
+      "quote": "26.2Q 도매 판매 85.2만대 (+4.5% YoY)를 기록했고, 주요 지역별내용은 다음과 같음 (이하 26.2Q 도매 판매 YoY, 미국 -1.1%, 유럽 +10.0%, 인도 +19.3%).",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.2Q 유럽 도매 판매는 전년 동기 대비 10.0% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2Q",
+      "region": "유럽",
+      "segment": "EV2~4·중소형",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV2~4 중심의 중소형 차량 판매가 호조를 보였다.",
+          "quote": "미국의 경우 전년 동기 높은 기저의 영향이 컸고, 유럽: EV2~4를 중심으로 한 중소형 세그먼트 차량 판매 호조, 인도: 셀토스, 소넷 등의 판매 호조를 통해 B 세그먼트 이하 차량 중심의 산업 수요 대응.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV2~4 중심 중소형 차량 판매 호조 → 유럽 판매 증가 → 도매 판매 10.0% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "26.2Q 도매 판매 85.2만대 (+4.5% YoY)를 기록했고, 주요 지역별내용은 다음과 같음 (이하 26.2Q 도매 판매 YoY, 미국 -1.1%, 유럽 +10.0%, 인도 +19.3%).",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.2Q 인도 도매 판매는 전년 동기 대비 19.3% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2Q",
+      "region": "인도",
+      "segment": "셀토스·소넷 및 B 세그먼트 이하",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "셀토스·소넷 판매 호조로 B 세그먼트 이하 산업 수요에 대응했다.",
+          "quote": "미국의 경우 전년 동기 높은 기저의 영향이 컸고, 유럽: EV2~4를 중심으로 한 중소형 세그먼트 차량 판매 호조, 인도: 셀토스, 소넷 등의 판매 호조를 통해 B 세그먼트 이하 차량 중심의 산업 수요 대응.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "B 세그먼트 이하 산업 수요 → 셀토스·소넷 판매 호조 → 인도 도매 판매 19.3% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "26.2Q 도매 판매 85.2만대 (+4.5% YoY)를 기록했고, 주요 지역별내용은 다음과 같음 (이하 26.2Q 도매 판매 YoY, 미국 -1.1%, 유럽 +10.0%, 인도 +19.3%).",
+      "quote_verified": true
+    },
+    {
+      "claim": "엔진 밸브 부품 업체 화재에 따른 기아의 생산 차질은 그룹사 대비 미미했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "26.2Q",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "엔진 밸브 부품 업체에서 화재가 발생했다.",
+          "quote": "무엇보다 엔진 벨브 부품 업체 화재에 따른 생산 차질 영향이 그룹사 대비미미했고, EV 중심의 국내 시장 성장 기록 (국내 도매 판매 +8.6% YoY).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "엔진 밸브 부품 업체 화재 → 부품 공급 및 생산 차질 → 기아 생산 영향은 그룹사 대비 제한적",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "그룹사 대비미미했고",
+      "quote": "무엇보다 엔진 벨브 부품 업체 화재에 따른 생산 차질 영향이 그룹사 대비미미했고, EV 중심의 국내 시장 성장 기록 (국내 도매 판매 +8.6% YoY).",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.2Q 국내 도매 판매는 EV를 중심으로 전년 동기 대비 8.6% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.2Q",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "국내 판매 성장이 EV 중심으로 나타났다.",
+          "quote": "무엇보다 엔진 벨브 부품 업체 화재에 따른 생산 차질 영향이 그룹사 대비미미했고, EV 중심의 국내 시장 성장 기록 (국내 도매 판매 +8.6% YoY).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 중심의 국내 수요 성장 → 국내 도매 판매 확대 → 전년 동기 대비 8.6% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "무엇보다 엔진 벨브 부품 업체 화재에 따른 생산 차질 영향이 그룹사 대비미미했고, EV 중심의 국내 시장 성장 기록 (국내 도매 판매 +8.6% YoY).",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

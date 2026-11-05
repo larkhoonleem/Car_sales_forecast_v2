@@ -1,0 +1,45 @@
+{
+  "report_idx": "618307",
+  "company": "Kia",
+  "date": "2023-01-30",
+  "brokerage": "유진투자증권",
+  "title": "현대오토에버(307950) 현대/기아 수익성 강화 → 밸류체인 최대 수혜는 현대오토에버",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=618307",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:37+00:00",
+  "input_chars": {
+    "raw": 5809,
+    "cleaned": 1172,
+    "sent": 1172
+  },
+  "usage": {
+    "completion_tokens": 191,
+    "prompt_tokens": 2820,
+    "total_tokens": 3011,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 102,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 776,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "현대차그룹의 소프트웨어 기반 차량 확대와 커넥티드카 서비스 가입 차량 증가를 다루지만, 차량 판매량·생산·재고·차종 믹스에 미치는 인과 영향은 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

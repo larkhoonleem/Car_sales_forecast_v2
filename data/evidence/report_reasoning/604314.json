@@ -1,0 +1,83 @@
+{
+  "report_idx": "604314",
+  "company": "Hyundai",
+  "date": "2022-01-26",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380)빛 바랜 분기 최대 매출",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604314",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:25+00:00",
+  "input_chars": {
+    "raw": 15249,
+    "cleaned": 1347,
+    "sent": 1347
+  },
+  "usage": {
+    "completion_tokens": 1972,
+    "prompt_tokens": 2867,
+    "total_tokens": 4839,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 823,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "mixed",
+  "summary": "4Q21 판매량은 반도체 부족으로 16% 감소했으나, 표상 2022년 글로벌 판매볼륨은 427만대로 전년보다 소폭 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "4Q21 판매량이 전년동기 대비 16% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족으로 판매가 16% 감소",
+          "quote": "매출 31.0조원 (+6% YoY, 이하 YoY)으로 반도체 부족에 의한 판매 감소 (-16%)에도 불구, 우호적 환율  인센티브 감소  SUV/Luxury 판매 비중 증가를 통한 ASP 상승 (내수 +5%, 수출 +13%)으로 역대 최대 규모가 기록됐다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 차량 공급 제약 → 판매량 16% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "반도체 부족에 의한 판매량 감소에도 ASP 상승 통해 역대 최대 분기 매출 기록",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "2022E",
+      "units": 4270.0,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  1,024.9  1,010.4  888.4  998.9  992.9  1,061.7  1,025.6  1,131.4  3,922.7  4,211.6  4,270.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

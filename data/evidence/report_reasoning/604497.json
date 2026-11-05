@@ -1,0 +1,215 @@
+{
+  "report_idx": "604497",
+  "company": "Kia",
+  "date": "2022-01-28",
+  "brokerage": "카카오페이증권",
+  "title": "기아(000270)4Q21 리뷰: ASP 상승세. 기대되는 2022년 실적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604497",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:00+00:00",
+  "input_chars": {
+    "raw": 10789,
+    "cleaned": 1482,
+    "sent": 1482
+  },
+  "usage": {
+    "completion_tokens": 3606,
+    "prompt_tokens": 3085,
+    "total_tokens": 6691,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1977,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1041,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "기아는 2022년 글로벌 도매판매 증가를 목표로 하며, 반도체 공급 영향으로 판매 증가가 하반기에 집중되고 믹스 개선의 중요성이 커질 것으로 봤다.",
+  "chains": [
+    {
+      "claim": "2022년 판매대수 증가폭은 상반기보다 하반기에 클 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "상반기 반도체 공급 여부가 실적과 판매 회복 시점을 좌우한다.",
+          "quote": "상반기에도 반도체 공급여부가 실적을 좌우할 것이고 판매대수 증가폭은하반기에 클 것으로 보고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상반기 반도체 공급 제약 → 판매 회복 지연 → 판매대수 증가폭이 하반기에 확대",
+      "conditions_risks": [
+        {
+          "text": "상반기 반도체 공급 여부가 판매 회복의 변수다.",
+          "quote": "상반기에도 반도체 공급여부가 실적을 좌우할 것이고 판매대수 증가폭은하반기에 클 것으로 보고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "클 것으로 보고 있다",
+      "quote": "상반기에도 반도체 공급여부가 실적을 좌우할 것이고 판매대수 증가폭은하반기에 클 것으로 보고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년에는 인센티브와 가격 인상보다 믹스 개선의 비중이 커질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2021년까지는 인센티브와 가격 인상의 영향이 컸지만 2022년에는 믹스 개선으로 무게중심이 이동한다.",
+          "quote": "2021년까지는 인센티브/가격인상의 영향이 컸다면, 2022년에는 믹스개선에 무게가 옮겨질 것으로 보고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인센티브·가격 인상 중심 효과 축소 → 판매 전략의 무게중심 이동 → 믹스 개선 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "옮겨질 것으로 보고 있다",
+      "quote": "2021년까지는 인센티브/가격인상의 영향이 컸다면, 2022년에는 믹스개선에 무게가 옮겨질 것으로 보고 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매(회사 목표)",
+      "period": "2022년",
+      "units": 3150,
+      "unit_label": "천대",
+      "yoy_pct": 13.5,
+      "is_forecast": true,
+      "quote": "도매판매 목표는 13.5% 증가한 315만대로 국내/북미/유럽/인도에서 5%/17%/6%/34%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 판매(회사 목표)",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 5,
+      "is_forecast": true,
+      "quote": "도매판매 목표는 13.5% 증가한 315만대로 국내/북미/유럽/인도에서 5%/17%/6%/34%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매(회사 목표)",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 17,
+      "is_forecast": true,
+      "quote": "도매판매 목표는 13.5% 증가한 315만대로 국내/북미/유럽/인도에서 5%/17%/6%/34%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매(회사 목표)",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "도매판매 목표는 13.5% 증가한 315만대로 국내/북미/유럽/인도에서 5%/17%/6%/34%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매(회사 목표)",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 34,
+      "is_forecast": true,
+      "quote": "도매판매 목표는 13.5% 증가한 315만대로 국내/북미/유럽/인도에서 5%/17%/6%/34%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "1Q22F",
+      "units": 720,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매  690  754  684  649  720  750  795  835  2,821  2,607  2,777  3,100  3,290",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2Q22F",
+      "units": 750,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매  690  754  684  649  720  750  795  835  2,821  2,607  2,777  3,100  3,290",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "3Q22F",
+      "units": 795,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매  690  754  684  649  720  750  795  835  2,821  2,607  2,777  3,100  3,290",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q22F",
+      "units": 835,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매  690  754  684  649  720  750  795  835  2,821  2,607  2,777  3,100  3,290",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2022F",
+      "units": 3100,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매  690  754  684  649  720  750  795  835  2,821  2,607  2,777  3,100  3,290",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023F",
+      "units": 3290,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매  690  754  684  649  720  750  795  835  2,821  2,607  2,777  3,100  3,290",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

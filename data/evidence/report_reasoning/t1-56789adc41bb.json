@@ -1,0 +1,221 @@
+{
+  "report_idx": "t1-56789adc41bb",
+  "company": "미국 시장",
+  "date": "2023-08-28",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility:  August US auto sales trends remain familiar",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility--august-us-auto-sales-trends-remain-familiar-301911105.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:29+00:00",
+  "input_chars": {
+    "raw": 3677,
+    "cleaned": 3677,
+    "sent": 3677
+  },
+  "usage": {
+    "completion_tokens": 3773,
+    "prompt_tokens": 2907,
+    "total_tokens": 6680,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2048,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 871,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "2023년 8월 미국 경량차 판매는 전년 대비 18% 증가할 전망이지만, 높은 금리·신용 긴축·신차 가격이 소비자를 압박하고 노사협상은 공급 위험을 높이는 한편 신차 출시와 생산 확대는 BEV 판매를 촉진할 전망이다.",
+  "chains": [
+    {
+      "claim": "판매일이 2일 늘어도 8월 경량차 판매는 7월 대비 3% 증가에 그칠 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 8월",
+      "region": "미국",
+      "segment": "미국 전체 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "7월보다 판매일이 2일 많지만 판매량 증가율은 3%로 예상된다.",
+          "quote": "The projected August result would be up 18% year over year, however compared to the month-prior result, growth would be a milder 3% even with two more selling days.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 2일 증가 → 8월 총판매 기회 확대 → 전월 대비 판매량 3% 증가에 그침",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "would be",
+      "quote": "The projected August result would be up 18% year over year, however compared to the month-prior result, growth would be a milder 3% even with two more selling days.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 금리와 신용 긴축, 완만하게만 둔화하는 신차 가격이 신차 판매를 압박한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "신차 구매능력 문제가 빠르게 해소되지 않는 가운데 금리 상승, 신용 긴축, 높은 가격 수준이 소비자 부담으로 남는다.",
+          "quote": "\"New vehicle affordability concerns will not be quick to rectify,\" reports Chris Hopson, principal analyst at S&P Global Mobility. \"Rising interest rates, credit tightening and new vehicle pricing levels slowly decelerating remain pressure points for consumers.\"",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 상승·신용 긴축·신차 가격의 느린 둔화 → 소비자 구매능력 압박 → 신차 판매 하방 압력",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will not be quick to rectify",
+      "quote": "\"New vehicle affordability concerns will not be quick to rectify,\" reports Chris Hopson, principal analyst at S&P Global Mobility. \"Rising interest rates, credit tightening and new vehicle pricing levels slowly decelerating remain pressure points for consumers.\"",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국·캐나다 노조 협상은 북미 차량 공급을 감소시킬 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2023년 잔여 기간",
+      "region": "북미",
+      "segment": "북미 차량 공급",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "노조 협상이 진행되면서 북미 차량 공급 차질 가능성이 제기됐다.",
+          "quote": "Various risk factors beyond the US consumer also remain prevalent in the outlook for the remainder of 2023, including the potential for North American vehicle supply disruptions as union negotiations emerge.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW·Unifor 노사협상 → 생산 중단 가능성 → 북미 차량 공급 차질",
+      "conditions_risks": [
+        {
+          "text": "UAW와 Unifor의 계약은 2023년 9월 중순 만료될 예정이다.",
+          "quote": "\"The greatest threat to the forecast in the near-term surrounds the union negotiations between the United Auto Workers (UAW) in the US and Unifor in Canada with their respective contracts set to expire in mid-September 2023,\" said Joe Langley, associate director at S&P Global Mobility.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "the potential for",
+      "quote": "Various risk factors beyond the US consumer also remain prevalent in the outlook for the remainder of 2023, including the potential for North American vehicle supply disruptions as union negotiations emerge.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규·부분변경 BEV 출시와 공격적인 생산 확대가 연말까지 BEV 판매를 촉진할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 잔여 기간",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신규·부분변경 BEV가 지속적으로 출시될 예정이다.",
+          "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, a sustained churn of new and refreshed BEVs and aggressive BEV production expectations will continue to promote BEV sales as the year progresses.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "공격적인 BEV 생산 계획이 판매를 뒷받침할 것으로 예상된다.",
+          "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, a sustained churn of new and refreshed BEVs and aggressive BEV production expectations will continue to promote BEV sales as the year progresses.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규·부분변경 BEV 출시 및 공격적 생산 확대 → 제품 선택지와 공급 증가 → BEV 판매 촉진",
+      "conditions_risks": [
+        {
+          "text": "테슬라의 향후 가격 변화가 BEV 판매 흐름에 영향을 줄 수 있다.",
+          "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, a sustained churn of new and refreshed BEVs and aggressive BEV production expectations will continue to promote BEV sales as the year progresses.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to promote",
+      "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, a sustained churn of new and refreshed BEVs and aggressive BEV production expectations will continue to promote BEV sales as the year progresses.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경량차",
+      "period": "2023년 8월",
+      "units": 1340000,
+      "unit_label": "대",
+      "yoy_pct": 18,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility expects US light vehicle sales in August to remain steadfast in a challenging environment, with a volume estimate of 1.34 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 SAAR",
+      "period": "2023년 8월",
+      "units": 15.2,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This translates to a seasonally adjusted annual rate (SAAR) of 15.2 million units, down from a July 2023 reading of 15.7 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량 트럭 SAAR",
+      "period": "2023년 8월",
+      "units": 12.1,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.1\t12.6\t10.4",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2023년 8월",
+      "units": 3.1,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.1\t3.1\t2.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차",
+      "period": "2023년",
+      "units": 15.4,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility analysts project calendar year 2023 total light vehicle sales of 15.4 million units.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

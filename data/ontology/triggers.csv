@@ -1,0 +1,8 @@
+series,target,condition,threshold,patterns,heuristics,note
+days_supply,*,below,30,P17;P21,H3;H4,재고일수 1개월 미만 → 공급 부족: 판매가 잠재수요를 밑돌고 인센티브가 줄어든다
+days_supply,*,above,90,P16;P48,H4,재고일수 3개월 초과 → 재고 과잉: 할인 확대 또는 감산
+incentive_per_unit,*,yoy_above,20,P13;P28,H5,대당 인센티브 급증 → 수요 약화·경쟁 심화 신호
+incentive_per_unit,*,yoy_below,-20,P37,H4,대당 인센티브 급감 → 공급 부족 또는 가격 결정력 회복
+msrp_base,*,yoy_above,5,P30,H9,MSRP 5% 넘게 인상 → 구매여력 악화
+auto_loan_rate,industry,yoy_above,10,P25,H9,자동차 대출금리 상승 → 월 납입액 증가로 판매 위축
+auto_loan_rate,industry,yoy_below,-10,P41,H9,자동차 대출금리 하락 → 판매 회복 여건

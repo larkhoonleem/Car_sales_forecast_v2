@@ -1,0 +1,210 @@
+{
+  "report_idx": "599931",
+  "company": "Kia",
+  "date": "2021-10-28",
+  "brokerage": "이베스트증권",
+  "title": "기아(000270)3Q21 Review: 부진한 업황 불구 실적 호조",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:06:59+00:00",
+  "input_chars": {
+    "raw": 16009,
+    "cleaned": 1084,
+    "sent": 1084
+  },
+  "usage": {
+    "completion_tokens": 3190,
+    "prompt_tokens": 2786,
+    "total_tokens": 5976,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1556,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 742,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "3Q21 전체 판매는 감소했지만 중국 제외 판매는 증가했으며, 반도체 공급차질의 점진적 해소로 4Q21 중국 제외 판매와 11~12월 생산량이 반등할 것으로 전망했다.",
+  "chains": [
+    {
+      "claim": "4Q21 중국 제외 판매량이 전분기 대비 8.8% 증가한 71.4만대를 기록할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "중국 제외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급차질이 점진적으로 해소되고 있다.",
+          "quote": "반도체 공급차질분이 점진적으로 해소되고 있는 것으로 판단되며, 11월~12월 들어서는 생산량이 크게 증가하며 이익모멘텀 재개를 예상해 볼 수 있는 시점이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급차질의 점진적 해소 → 생산량 증가 → 중국 제외 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록할 것으로 예측되며",
+      "quote": "4Q21의 ex-China 판매실적은 QoQ +8.8%인 71.4 만대를 기록할 것으로 예측되며, 영업이익은 1.53조원(YoY +19%)으로 추정한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "11~12월 생산량이 크게 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2021년 11월~12월",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급차질이 점진적으로 해소되고 있다.",
+          "quote": "반도체 공급차질분이 점진적으로 해소되고 있는 것으로 판단되며, 11월~12월 들어서는 생산량이 크게 증가하며 이익모멘텀 재개를 예상해 볼 수 있는 시점이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급차질 해소 → 생산 제약 완화 → 생산량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "크게 증가하며",
+      "quote": "반도체 공급차질분이 점진적으로 해소되고 있는 것으로 판단되며, 11월~12월 들어서는 생산량이 크게 증가하며 이익모멘텀 재개를 예상해 볼 수 있는 시점이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전 세계 생산차질 완화로 인센티브 비용 증가와 공급과잉 재개 우려가 발생할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전 세계적으로 생산차질이 완화되고 있다.",
+          "quote": "전세계적으로 생산차질 완화로 인센티브 비용 증가와 공급과잉 재개등 우려사항이 공존하고 있으나, 생산재개 속도는 여전히 업체마다 차별화되어 나타나고 있어 단기간 내에 실적훼손요인으로 발전되기는 어렵다고 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산차질 완화 → 공급 확대 및 공급과잉 재개 → 인센티브 비용 증가 우려",
+      "conditions_risks": [
+        {
+          "text": "업체별 생산재개 속도가 달라 단기간 내 실적 훼손 요인으로 발전하기는 어렵다.",
+          "quote": "생산재개 속도는 여전히 업체마다 차별화되어 나타나고 있어 단기간 내에 실적훼손요인으로 발전되기는 어렵다고 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "우려사항이 공존하고 있으나",
+      "quote": "전세계적으로 생산차질 완화로 인센티브 비용 증가와 공급과잉 재개등 우려사항이 공존하고 있으나, 생산재개 속도는 여전히 업체마다 차별화되어 나타나고 있어 단기간 내에 실적훼손요인으로 발전되기는 어렵다고 판단된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매목표",
+      "period": "2021",
+      "units": 290,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사는 전일 실적발표 컨퍼런스를 통해 2021년 연간 290만대 판매목표를 유지했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매 기대 범위 하단",
+      "period": "4Q21",
+      "units": 73,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "역산시 중국제외 기준으로 73~74만대 수준이 예상되는 수준이며, 2Q21의 판매수치를 넘어선다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매 기대 범위 상단",
+      "period": "4Q21",
+      "units": 74,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "역산시 중국제외 기준으로 73~74만대 수준이 예상되는 수준이며, 2Q21의 판매수치를 넘어선다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매",
+      "period": "4Q21",
+      "units": 71.4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4Q21의 ex-China 판매실적은 QoQ +8.8%인 71.4 만대를 기록할 것으로 예측되며, 영업이익은 1.53조원(YoY +19%)으로 추정한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매대수(표 범위 미명시, 1열)",
+      "period": "미명시",
+      "units": 2881,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매대수(천대)  2,881  3,221  2,858  3,230  0.8  -0.3",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매대수(표 범위 미명시, 2열)",
+      "period": "미명시",
+      "units": 3221,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매대수(천대)  2,881  3,221  2,858  3,230  0.8  -0.3",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매대수(표 범위 미명시, 3열)",
+      "period": "미명시",
+      "units": 2858,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매대수(천대)  2,881  3,221  2,858  3,230  0.8  -0.3",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매대수(표 범위 미명시, 4열)",
+      "period": "미명시",
+      "units": 3230,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매대수(천대)  2,881  3,221  2,858  3,230  0.8  -0.3",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

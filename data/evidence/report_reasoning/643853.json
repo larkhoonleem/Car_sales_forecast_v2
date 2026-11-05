@@ -1,0 +1,545 @@
+{
+  "report_idx": "643853",
+  "company": "Hyundai",
+  "date": "2025-09-24",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 미국 산업시찰 후기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=643853",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:23+00:00",
+  "input_chars": {
+    "raw": 19052,
+    "cleaned": 8402,
+    "sent": 8402
+  },
+  "usage": {
+    "completion_tokens": 6047,
+    "prompt_tokens": 6928,
+    "total_tokens": 12975,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1103,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 4884,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 40,
+    "verified": 40
+  },
+  "volume_stance": "up",
+  "summary": "글로벌 생산거점 증설과 북미 HEV·유럽 BEV·제네시스 및 SUV 라인업 확대를 통해 중장기 생산능력, 판매량과 시장점유율이 증가할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "HMGMA 생산능력이 2028년까지 50만대로 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2028년까지",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HMGMA에 20만대 생산능력을 추가한다.",
+          "quote": "HMGMA는 기존 생산능력 30만대에서 20만대를 추가해, 생산능력 50만대까지 확장할계획으로 추가 20만대 라인은 2028년까지 확대할 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "20만대 라인 증설 → HMGMA 생산능력 30만대에서 50만대로 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확장할계획",
+      "quote": "HMGMA는 기존 생산능력 30만대에서 20만대를 추가해, 생산능력 50만대까지 확장할계획으로 추가 20만대 라인은 2028년까지 확대할 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 푸네 공장의 생산능력이 25만대 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2030년까지",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "인도 푸네 공장에서 25만대 생산능력을 확대한다.",
+          "quote": "HMGMA 50만대 외에도인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력이 2030년까지 120만대 늘어날 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "푸네 공장 증설 → 인도 생산능력 25만대 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘어날 예정이다",
+      "quote": "HMGMA 50만대 외에도인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력이 2030년까지 120만대 늘어날 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "울산 신공장의 생산능력이 20만대 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2030년까지",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "울산 신공장에서 20만대 생산능력을 확대한다.",
+          "quote": "HMGMA 50만대 외에도인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력이 2030년까지 120만대 늘어날 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "울산 신공장 증설 → 국내 생산능력 20만대 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘어날 예정이다",
+      "quote": "HMGMA 50만대 외에도인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력이 2030년까지 120만대 늘어날 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "사우디아라비아 등 CKD 물량이 25만대 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2030년까지",
+      "region": "사우디아라비아 등",
+      "segment": "CKD",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "사우디아라비아 등에서 CKD 물량을 25만대 증설한다.",
+          "quote": "HMGMA 50만대 외에도인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력이 2030년까지 120만대 늘어날 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "CKD 거점 증설 → CKD 생산물량 25만대 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘어날 예정이다",
+      "quote": "HMGMA 50만대 외에도인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력이 2030년까지 120만대 늘어날 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 생산능력이 2030년까지 총 120만대 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2030년까지",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HMGMA, 인도 푸네, 울산 신공장과 CKD 생산능력을 확충한다.",
+          "quote": "HMGMA 50만대 외에도 인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력은 2030년까지 120만대 늘어날 예정입니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국·인도·국내 공장 및 CKD 증설 → 글로벌 생산거점 확대 → 전체 생산능력 120만대 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘어날 예정입니다",
+      "quote": "HMGMA 50만대 외에도 인도 푸네 공장/울산 신공장에서 각각 25만대/20만대 생산능력을 확대할 뿐 아니라, 사우디아라비아 등 CKD 물량 증설이 25만대 추가로 확대되면서 전체 생산능력은 2030년까지 120만대 늘어날 예정입니다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 하이브리드 투입으로 HMGMA 가동률이 상승한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 HMGMA에 하이브리드 모델을 투입한다.",
+          "quote": "현재 생산량은 월 1만대 수준이나, 2026년하이브리드 모델 투입으로 가동률은 점차 올라올 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "IRA 전기차 구매 보조금 중단과 하이브리드 라인업 확대 전략이 HEV 투입을 뒷받침한다.",
+          "quote": "9월부로 IRA에 따른 전기차 구매 보조금이 중단되고 현대차의 하이브리드 라인업 확대전략을 감안했을 때, 내년에는 하이브리드 차종 투입이 가능할 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 전기차 보조금 중단·HEV 라인업 확대 → HMGMA에 HEV 모델 투입 → 가동률 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "점차 올라올 전망이다",
+      "quote": "현재 생산량은 월 1만대 수준이나, 2026년하이브리드 모델 투입으로 가동률은 점차 올라올 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA가 HEV와 EV 수요에 맞춰 생산 믹스를 유연하게 조정할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "향후",
+      "region": "미국",
+      "segment": "HEV·EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "HEV 생산은 큰 추가 설비 없이 조립 공정 일부만 추가하면 된다.",
+          "quote": "HEV 라인은 큰 추가 설비 없이 조립 공정 일부만 추가하면 되기에, 향후 HEV와 EV 시장 수요에 맞춰 유연하게 대응이 가능할 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 전환에 필요한 추가 설비가 적음 → 수요에 따른 HEV·EV 혼류 생산 → 생산 믹스의 유연성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대응이 가능할 것이다",
+      "quote": "HEV 라인은 큰 추가 설비 없이 조립 공정 일부만 추가하면 되기에, 향후 HEV와 EV 시장 수요에 맞춰 유연하게 대응이 가능할 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미에서 HEV 중심으로 판매량이 증가하고 믹스가 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "중장기",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "북미 성장의 중심 차종으로 HEV를 제시했다.",
+          "quote": "중장기적으로 북미/유럽/인도 중심 판매량 성장이 예상되며, 북미는 HEV, 유럽은 BEV 중심으로 판매량 증대 및 믹스 개선이 나타날 것으로 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 HEV 판매 확대 → 북미 판매량 증가 → 고부가 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "나타날 것으로 기대된다",
+      "quote": "중장기적으로 북미/유럽/인도 중심 판매량 성장이 예상되며, 북미는 HEV, 유럽은 BEV 중심으로 판매량 증대 및 믹스 개선이 나타날 것으로 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 BEV 중심으로 판매량이 증가하고 믹스가 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "중장기",
+      "region": "유럽",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "유럽 성장의 중심 차종으로 BEV를 제시했다.",
+          "quote": "중장기적으로 북미/유럽/인도 중심 판매량 성장이 예상되며, 북미는 HEV, 유럽은 BEV 중심으로 판매량 증대 및 믹스 개선이 나타날 것으로 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 BEV 판매 확대 → 유럽 판매량 증가 → 전동화 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "나타날 것으로 기대된다",
+      "quote": "중장기적으로 북미/유럽/인도 중심 판매량 성장이 예상되며, 북미는 HEV, 유럽은 BEV 중심으로 판매량 증대 및 믹스 개선이 나타날 것으로 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 판매량이 중장기적으로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "중장기",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인도 내수를 확대하고 인도를 수출 허브로 활용한다.",
+          "quote": "인도는 내수 확대와 더불어 수출 허브 역할도 할 것이고, 중남미와동남아에서는 현지화 전략을 취할 것이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "북미·유럽과 함께 인도를 중장기 판매 성장 지역으로 제시했다.",
+          "quote": "중장기적으로 북미/유럽/인도 중심 판매량 성장이 예상되며, 북미는 HEV, 유럽은 BEV 중심으로 판매량 증대 및 믹스 개선이 나타날 것으로 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 내수 확대·수출 허브화 → 인도 생산 및 판매 기반 확대 → 판매량 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매량 성장이 예상되며",
+      "quote": "중장기적으로 북미/유럽/인도 중심 판매량 성장이 예상되며, 북미는 HEV, 유럽은 BEV 중심으로 판매량 증대 및 믹스 개선이 나타날 것으로 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국과 유럽에서 제네시스 HEV를 통해 시장점유율이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2026년 이후",
+      "region": "미국·유럽",
+      "segment": "제네시스 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "제네시스 첫 HEV 모델을 2026년에 출시한다.",
+          "quote": "특히, Entry부터 시작해 Luxury 모델까지 SUV 중심으로 하이브리드 라인업을 18종 이상으로 확장할 계획, 제네시스 첫 HEV 모델은 2026년에 출시될 예정이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "프리미엄 HEV 강자인 렉서스와 경쟁 가능한 모델이 생긴다.",
+          "quote": "프리미엄 라인에서 하이브리드 강자였던 렉서스와 경쟁할 수 있는 모델이 생긴다는 점에서 미국과 유럽 중심으로 M/S 확대및 브랜드 가치 향상이 나타날 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 첫 HEV 출시 → 프리미엄 HEV 시장에서 렉서스와 경쟁 → 미국·유럽 시장점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "나타날 것이다",
+      "quote": "프리미엄 라인에서 하이브리드 강자였던 렉서스와 경쟁할 수 있는 모델이 생긴다는 점에서 미국과 유럽 중심으로 M/S 확대및 브랜드 가치 향상이 나타날 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 중심 HEV 라인업 확대가 판매 믹스를 개선한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "SUV·HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "Entry부터 Luxury까지 SUV 중심 HEV 라인업을 18종 이상으로 확대한다.",
+          "quote": "특히, Entry부터 시작해 Luxury 모델까지 SUV 중심으로 하이브리드 라인업을 18종 이상으로 확장할 계획, 제네시스 첫 HEV 모델은 2026년에 출시될 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 중심 HEV 라인업 18종 이상 확대 → HEV·SUV 판매 선택지 증가 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "확장할 계획",
+      "quote": "특히, Entry부터 시작해 Luxury 모델까지 SUV 중심으로 하이브리드 라인업을 18종 이상으로 확장할 계획, 제네시스 첫 HEV 모델은 2026년에 출시될 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 제네시스와 하이브리드 출시를 통해 판매량이 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "제네시스·HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에 아직 완전히 출시하지 않은 제네시스와 하이브리드를 전개한다.",
+          "quote": "유럽은 규제 대응력을 통해 M/S를 확대해나갈 것이며, 제네시스와 하이브리드를 완전히 런칭하지 않았기에 이를 통한 판매량증대가 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스·하이브리드 유럽 출시 → 제품군 확대 → 유럽 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매량증대가 기대된다",
+      "quote": "유럽은 규제 대응력을 통해 M/S를 확대해나갈 것이며, 제네시스와 하이브리드를 완전히 런칭하지 않았기에 이를 통한 판매량증대가 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 규제 대응력을 바탕으로 시장점유율이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "유럽 규제 대응력을 강화한다.",
+          "quote": "유럽은 규제 대응력을 통해 M/S를 확대해나갈 것이며, 제네시스와 하이브리드를 완전히 런칭하지 않았기에 이를 통한 판매량증대가 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 규제 대응력 → 규제 환경에 맞는 판매 경쟁력 강화 → 시장점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "확대해나갈 것이며",
+      "quote": "유럽은 규제 대응력을 통해 M/S를 확대해나갈 것이며, 제네시스와 하이브리드를 완전히 런칭하지 않았기에 이를 통한 판매량증대가 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 대형 SUV와 픽업트럭 출시를 통해 판매량이 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "대형 SUV·픽업트럭",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "현대차에 없던 대형 SUV와 픽업트럭을 출시한다.",
+          "quote": "현대차가 가지고 있지 않은 대형 SUV와 픽업 트럭 출시를 통한 판매량 증대를 도모할 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대형 SUV·픽업트럭 신규 출시 → 미보유 세그먼트 진입 → 미국 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "도모할 수 있을 것이다",
+      "quote": "현대차가 가지고 있지 않은 대형 SUV와 픽업 트럭 출시를 통한 판매량 증대를 도모할 수 있을 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GM 공동개발 차량을 북미·중남미에서 80만대 이상 판매하는 것이 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2028년부터",
+      "region": "북미·중남미",
+      "segment": "공동개발 차량",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "GM과 공동개발한 차량을 2028년부터 출시한다.",
+          "quote": "GM과의 협업을 통한 차량은 2028년부터 출시될 예정이며, 양사 공동 개발 차량을 북미/ 중남미 중심으로 80만대 이상을 판매하는 것이 목표다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "중남미 소형 승용·SUV·픽업과 북미 전기상용 밴 등 역할을 분담한다.",
+          "quote": "중남미 내 소형 승용/소형 SUV/소형 픽업트럭은 현대차가, 중형 픽업트럭은 GM이 개발을 주도할 계획이며, 북미 내 전기상용 밴은 현대차가 주도한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GM과 차종별 공동개발 → 2028년부터 북미·중남미에 신차 출시 → 80만대 이상 판매 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매하는 것이 목표다",
+      "quote": "GM과의 협업을 통한 차량은 2028년부터 출시될 예정이며, 양사 공동 개발 차량을 북미/ 중남미 중심으로 80만대 이상을 판매하는 것이 목표다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 현지 생산 확대에 따라 한국 생산 물량은 타 지역 수출에 집중된다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "국내·타 지역",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "미국 현지 생산 확대는 한국 생산 이전이 아닌 성장 전략이다.",
+          "quote": "현지 생산 확대는 한국 생산 이전이 아닌 성장 전략이며, 한국 생산 물량은 타 지역 수출에 집중할 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 현지 생산능력 확대 → 한국 생산을 미국으로 이전하지 않음 → 한국 생산 물량을 타 지역 수출로 재배치",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "집중할 것이다",
+      "quote": "현지 생산 확대는 한국 생산 이전이 아닌 성장 전략이며, 한국 생산 물량은 타 지역 수출에 집중할 것이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2030년",
+      "units": 555,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "현대차는 글로벌 판매 목표 2030년 555만로 유지했는데, 관세로 인한 불확실성을 감안했을 때는 공격적인 가이던스라 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 공동개발 차량 북미·중남미 판매",
+      "period": "2028년부터",
+      "units": 80,
+      "unit_label": "만대 이상",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "GM과의 협업을 통한 차량은 2028년부터 출시될 예정이며, 양사 공동 개발 차량을 북미/ 중남미 중심으로 80만대 이상을 판매하는 것이 목표다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,286 @@
+{
+  "report_idx": "626542",
+  "company": "Hyundai",
+  "date": "2023-12-19",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) Corporate Day 후기 : 유연 생산/하 이브리드 판매 확대로 성장 지속",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=626542",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:37+00:00",
+  "input_chars": {
+    "raw": 10416,
+    "cleaned": 1414,
+    "sent": 1414
+  },
+  "usage": {
+    "completion_tokens": 3562,
+    "prompt_tokens": 2949,
+    "total_tokens": 6511,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1300,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 905,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "up",
+  "summary": "내연기관·하이브리드 판매 확대와 유연생산체제를 바탕으로 4분기 판매가 112만대를 상회하고 2024년에도 판매 성장이 지속될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "4Q24 판매량이 112만대를 상회할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "10~11월 판매량이 37만대로 연중 가장 높은 수준을 유지했다.",
+          "quote": "10, 11월 판매대수 37만대를 달성해 연중 가장 높은 수준 유지 되고 있음. 4분기 판매 실적은 112만대를 상회할 것으로 기대됨",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "10~11월 판매량이 연중 최고 수준 유지 → 4분기 판매량 112만대 상회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대됨",
+      "quote": "10, 11월 판매대수 37만대를 달성해 연중 가장 높은 수준 유지 되고 있음. 4분기 판매 실적은 112만대를 상회할 것으로 기대됨",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 전체 판매량이 전년 대비 성장할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 수요 위축과 전기차 판매 부진 우려에도 내연기관·하이브리드 판매가 확대된다.",
+          "quote": "24년 판매 올해 대비 성장할 것으로 전망. 글로벌 수요 위축, 전기차 판매 부진에 대한 우려있지만 내연기관, 하이브리드 차량 판매 확대로 성장 지속할 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내연기관·하이브리드 차량 판매 확대 → 글로벌 수요 위축과 전기차 부진 영향 상쇄 → 전체 판매 성장",
+      "conditions_risks": [
+        {
+          "text": "글로벌 수요 위축과 전기차 판매 부진 우려가 있다.",
+          "quote": "글로벌 수요 위축, 전기차 판매 부진에 대한 우려있지만 내연기관, 하이브리드 차량 판매 확대로 성장 지속할 것",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "24년 판매 올해 대비 성장할 것으로 전망. 글로벌 수요 위축, 전기차 판매 부진에 대한 우려있지만 내연기관, 하이브리드 차량 판매 확대로 성장 지속할 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "볼륨 하이브리드 모델 출시로 하이브리드 판매가 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "볼륨 하이브리드 모델 출시가 예정돼 있다.",
+          "quote": "볼륨 하이브리드 모델 출시와 유연생산체제 구축으로 전동화 지연에 따른 영향 크지 않으며 24년 판매 성장지속할 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "볼륨 하이브리드 모델 출시 → 하이브리드 판매 확대 → 2024년 판매 성장 지속",
+      "conditions_risks": [
+        {
+          "text": "전동화 흐름이 지연될 수 있다.",
+          "quote": "볼륨 하이브리드 모델 출시와 유연생산체제 구축으로 전동화 지연에 따른 영향 크지 않으며 24년 판매 성장지속할 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장지속할 것",
+      "quote": "볼륨 하이브리드 모델 출시와 유연생산체제 구축으로 전동화 지연에 따른 영향 크지 않으며 24년 판매 성장지속할 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전동화가 지연돼도 유연생산을 통해 생산 차종을 전환할 수 있어 판매 영향이 크지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "내연기관·HEV·EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "환경규제 완화 가능성에 대응해 생산 전환책을 준비하고 있다.",
+          "quote": "규제 완화는 하나의 시나리오로 대응책 준비 중. 현대차/기아는 혼류 생산/유연 생산이 강점으로 북미 공장 생산 전환도 즉시 가능함.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "북미 공장의 혼류·유연생산을 통해 즉시 생산 전환이 가능하다.",
+          "quote": "현대차/기아는 혼류 생산/유연 생산이 강점으로 북미 공장 생산 전환도 즉시 가능함. 전동화 흐름 지연된다 하더라도 전혀 문제 없음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "환경규제 완화 또는 전동화 지연 → 북미 공장의 생산 차종 즉시 전환 → 전동화 지연에 따른 판매 영향 최소화",
+      "conditions_risks": [
+        {
+          "text": "환경규제 완화와 전동화 흐름 지연을 시나리오로 상정한다.",
+          "quote": "규제 완화는 하나의 시나리오로 대응책 준비 중. 현대차/기아는 혼류 생산/유연 생산이 강점으로 북미 공장 생산 전환도 즉시 가능함.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전혀 문제 없음",
+      "quote": "현대차/기아는 혼류 생산/유연 생산이 강점으로 북미 공장 생산 전환도 즉시 가능함. 전동화 흐름 지연된다 하더라도 전혀 문제 없음",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 미국 전기차 인센티브가 상승해 1만달러 수준이다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4분기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "4분기 계절성으로 인센티브가 상승했다.",
+          "quote": "4분기 계절성으로 인해 상승 추세지만 전기차 1만달러, 내연기관차 1~2천달러 내외로 아직 판매비중 높은 내연기관차 수익성 훼손되고 있지 않음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4분기 계절성 → 미국 전기차 인센티브 상승 → 1만달러 수준",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승 추세",
+      "quote": "4분기 계절성으로 인해 상승 추세지만 전기차 1만달러, 내연기관차 1~2천달러 내외로 아직 판매비중 높은 내연기관차 수익성 훼손되고 있지 않음",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 미국 내연기관차 인센티브가 상승해 1~2천달러 수준이다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4분기",
+      "region": "미국",
+      "segment": "내연기관차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "4분기 계절성으로 인센티브가 상승했다.",
+          "quote": "4분기 계절성으로 인해 상승 추세지만 전기차 1만달러, 내연기관차 1~2천달러 내외로 아직 판매비중 높은 내연기관차 수익성 훼손되고 있지 않음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4분기 계절성 → 미국 내연기관차 인센티브 상승 → 1~2천달러 수준",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승 추세",
+      "quote": "4분기 계절성으로 인해 상승 추세지만 전기차 1만달러, 내연기관차 1~2천달러 내외로 아직 판매비중 높은 내연기관차 수익성 훼손되고 있지 않음",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 전기차 판매 확대를 위한 과도한 인센티브 지급을 지양할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "시장점유율 확대보다 수익성을 우선한다.",
+          "quote": "M/S 늘리는 것도 중요하지만 제1 목표는 수익성. 과도한 인센티브를 지급하면서까지 판매를 늘리는 전략을 취하지 않을 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수익성 우선 전략 → 과도한 전기차 인센티브 억제 → 인센티브를 통한 무리한 판매 확대 지양",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "취하지 않을 계획",
+      "quote": "M/S 늘리는 것도 중요하지만 제1 목표는 수익성. 과도한 인센티브를 지급하면서까지 판매를 늘리는 전략을 취하지 않을 계획",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전체 판매",
+      "period": "4Q24",
+      "units": 112,
+      "unit_label": "만대 초과",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4분기 판매 실적은 112만대를 상회할 것으로 기대됨",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 판매",
+      "period": "2023년",
+      "units": null,
+      "unit_label": "30~31만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "23년 목표는 33만대 였지만 현실적으로 30~31만대 수준 그칠 것.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 판매",
+      "period": "2024년",
+      "units": 40,
+      "unit_label": "만대 전후",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "24년에는 40만대 전후로 판매할 수 있을 것",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

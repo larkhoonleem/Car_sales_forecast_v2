@@ -1,0 +1,111 @@
+{
+  "report_idx": "645927",
+  "company": "Hyundai",
+  "date": "2026-01-22",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) Re-rating의 선두주자",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=645927",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:14+00:00",
+  "input_chars": {
+    "raw": 11609,
+    "cleaned": 2342,
+    "sent": 2342
+  },
+  "usage": {
+    "completion_tokens": 1829,
+    "prompt_tokens": 3481,
+    "total_tokens": 5310,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1187,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1437,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 5,
+    "verified": 5
+  },
+  "volume_stance": "mixed",
+  "summary": "25.4Q 전체 도매판매는 전년 동기보다 소폭 감소하지만, 2026년에는 미국 펠리세이드·제네시스 판매 확대와 HEV 판매 호조로 차종 믹스가 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "펠리세이드와 제네시스의 미국 판매 확대로 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "펠리세이드·제네시스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "펠리세이드 및 제네시스의 미국 판매 확대",
+          "quote": "1) 펠리세이드 및 제네시스 미국 판매 확대에 따른 믹스 개선",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "펠리세이드·제네시스 미국 판매 확대 → 고부가 차종 비중 상승 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망하며",
+      "quote": "현대차 2026년 매출액 205.9조원 (+10.3%YoY), 영업이익 13.2조원 (+10.3% YoY)을 전망하며 근거는아래와 같다. 1) 펠리세이드 및 제네시스 미국 판매 확대에 따른 믹스 개선",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 판매 호조로 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "26.1Q 이후",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 판매 호조",
+          "quote": "HEV 판매 호조에 따른 믹스 개선 효과",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 판매 호조 → HEV 판매 비중 상승 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망이다",
+      "quote": "즉 관세인하에 따른 이익 레벨 회복, HEV 판매 호조에 따른 믹스 개선 효과 등 26.1Q를기점으로 동사 이익 레벨에 대한 시장 우려는 전반적으로 감소할 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "전체 도매",
+      "period": "25.4Q",
+      "units": 102.9,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "25.4Q 전체 도매 판매 대수는 102.9만대로 전년 동기 106.3만대 대비소폭 감소했으나, HEV를 중심으로 한 북미 판매 증가분에 따른 영향이 이를상쇄할 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

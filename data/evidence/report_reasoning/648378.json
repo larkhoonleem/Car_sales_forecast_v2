@@ -1,0 +1,159 @@
+{
+  "report_idx": "648378",
+  "company": "Kia",
+  "date": "2026-04-14",
+  "brokerage": "LS증권",
+  "title": "기아(000270) HEV와 EV 모두 좋아지는 중",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648378",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:53+00:00",
+  "input_chars": {
+    "raw": 12303,
+    "cleaned": 1197,
+    "sent": 1197
+  },
+  "usage": {
+    "completion_tokens": 2591,
+    "prompt_tokens": 2879,
+    "total_tokens": 5470,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 835,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 4
+  },
+  "volume_stance": "up",
+  "summary": "2026~2027년 전체 판매량은 소폭 증가하고, 유럽의 EV 신차 효과와 텔루라이드 2세대 판매 본격화로 EV 판매 및 고급 차종 믹스가 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "유럽 중심의 EV 판매량이 크게 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q26",
+      "region": "유럽",
+      "segment": "EV5·EV3 등 EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에서 EV5·EV3 등 신차가 약 1만대의 추가 판매를 창출했다.",
+          "quote": "1분기 EV 판매량은 8.7만대(+62.8%)를 기록했는데, 유럽 내 EV5/EV3 등 신차 효과로 약 1만대 판매가 증가한 부분이 크게 기여했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 내 EV5·EV3 등 신차 효과 → 약 1만대 판매 증가 → 1분기 EV 판매량 8.7만대, 전년 대비 62.8% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "1분기 EV 판매량은 8.7만대(+62.8%)를 기록했는데, 유럽 내 EV5/EV3 등 신차 효과로 약 1만대 판매가 증가한 부분이 크게 기여했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "텔루라이드 2세대의 판매 본격화로 차종 믹스 개선이 강해질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "텔루라이드 2세대",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드 2세대 판매가 본격화된다.",
+          "quote": "텔루라이드 2세대 판매 본격화로 믹스 개선은 점차 강해질 것이며, 텔루라이드 판매 목표(18만 대) 달성 시, 손익 효과는 +1조원일 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 2세대 판매 본격화 → 텔루라이드 판매 비중 확대 → 차종 믹스 개선 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "믹스 개선은 점차 강해질 것이며",
+      "quote": "텔루라이드 2세대 판매 본격화로 믹스 개선은 점차 강해질 것이며, 텔루라이드 판매 목표(18만 대) 달성 시, 손익 효과는 +1조원일 것으로 예상된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "전체 판매량",
+      "period": "2026E",
+      "units": 3087,
+      "unit_label": "천대",
+      "yoy_pct": 1.1,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,054  3,087  3,118  754  794  764  741  755  803  777  752\n\nyoy  1.4%  1.1%  1.0%  0.5%  2.3%  2.6%  -1.1%  1.4%  1.1%  1.7%  1.5%",
+      "quote_verified": false
+    },
+    {
+      "scope": "전체 판매량",
+      "period": "2027E",
+      "units": 3118,
+      "unit_label": "천대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,054  3,087  3,118  754  794  764  741  755  803  777  752\n\nyoy  1.4%  1.1%  1.0%  0.5%  2.3%  2.6%  -1.1%  1.4%  1.1%  1.7%  1.5%",
+      "quote_verified": false
+    },
+    {
+      "scope": "전체 판매량",
+      "period": "1Q26E",
+      "units": 755,
+      "unit_label": "천대",
+      "yoy_pct": 1.4,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,054  3,087  3,118  754  794  764  741  755  803  777  752\n\nyoy  1.4%  1.1%  1.0%  0.5%  2.3%  2.6%  -1.1%  1.4%  1.1%  1.7%  1.5%",
+      "quote_verified": false
+    },
+    {
+      "scope": "전체 판매량",
+      "period": "2Q26E",
+      "units": 803,
+      "unit_label": "천대",
+      "yoy_pct": 1.1,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,054  3,087  3,118  754  794  764  741  755  803  777  752\n\nyoy  1.4%  1.1%  1.0%  0.5%  2.3%  2.6%  -1.1%  1.4%  1.1%  1.7%  1.5%",
+      "quote_verified": false
+    },
+    {
+      "scope": "전체 판매량",
+      "period": "3Q26E",
+      "units": 777,
+      "unit_label": "천대",
+      "yoy_pct": 1.7,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,054  3,087  3,118  754  794  764  741  755  803  777  752\n\nyoy  1.4%  1.1%  1.0%  0.5%  2.3%  2.6%  -1.1%  1.4%  1.1%  1.7%  1.5%",
+      "quote_verified": false
+    },
+    {
+      "scope": "전체 판매량",
+      "period": "4Q26E",
+      "units": 752,
+      "unit_label": "천대",
+      "yoy_pct": 1.5,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,054  3,087  3,118  754  794  764  741  755  803  777  752\n\nyoy  1.4%  1.1%  1.0%  0.5%  2.3%  2.6%  -1.1%  1.4%  1.1%  1.7%  1.5%",
+      "quote_verified": false
+    }
+  ],
+  "dropped_chains": []
+}

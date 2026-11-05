@@ -1,0 +1,83 @@
+{
+  "report_idx": "630409",
+  "company": "Hyundai",
+  "date": "2024-04-26",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 호실적과 주주환원, 이제 확인의 시간",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=630409",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:31+00:00",
+  "input_chars": {
+    "raw": 14760,
+    "cleaned": 1153,
+    "sent": 1153
+  },
+  "usage": {
+    "completion_tokens": 721,
+    "prompt_tokens": 2808,
+    "total_tokens": 3529,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 347,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 764,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "up",
+  "summary": "아산공장 가동 재개와 영업일수 증가로 현대차 판매량이 1Q24 96만대에서 2Q24 105만대로 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "전체 판매량이 1Q24 96만대에서 2Q24 105만대로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "아산공장 가동 재개와 영업일수 증가",
+          "quote": "판매량은 아산공장 가동 재개 및 영업일수 증가로 1Q24 96만대에서 2Q24 105만대로 늘어난다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아산공장 가동 재개 및 영업일수 증가 → 판매 가능 물량 확대 → 전체 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘어난다",
+      "quote": "판매량은 아산공장 가동 재개 및 영업일수 증가로 1Q24 96만대에서 2Q24 105만대로 늘어난다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전체 판매",
+      "period": "2Q24",
+      "units": 105,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매량은 아산공장 가동 재개 및 영업일수 증가로 1Q24 96만대에서 2Q24 105만대로 늘어난다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,66 @@
+{
+  "report_idx": "611730",
+  "company": "Hyundai",
+  "date": "2022-07-22",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 환율과 ASP 개선이 이끈 실적 서프라이즈",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611730",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:56+00:00",
+  "input_chars": {
+    "raw": 20968,
+    "cleaned": 1390,
+    "sent": 1390
+  },
+  "usage": {
+    "completion_tokens": 608,
+    "prompt_tokens": 3010,
+    "total_tokens": 3618,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 398,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 966,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 2,
+    "verified": 2
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q22 연결 도매판매는 93.9만대를 기록했고 3Q22 97만대, 4Q22 103만대를 전망했으나, 하반기 경기침체와 수요 둔화 우려도 제기했다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "연결 도매판매",
+      "period": "3Q22",
+      "units": 97,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2) 판매량(3Q22 97만대/4Q22 103만대)",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 도매판매",
+      "period": "4Q22",
+      "units": 103,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2) 판매량(3Q22 97만대/4Q22 103만대)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

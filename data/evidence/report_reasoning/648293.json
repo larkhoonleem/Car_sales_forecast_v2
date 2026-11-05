@@ -1,0 +1,318 @@
+{
+  "report_idx": "648293",
+  "company": "Kia",
+  "date": "2026-04-10",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) 2026 CEO Investor Day Review",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648293",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:52+00:00",
+  "input_chars": {
+    "raw": 12804,
+    "cleaned": 1664,
+    "sent": 1664
+  },
+  "usage": {
+    "completion_tokens": 3921,
+    "prompt_tokens": 3066,
+    "total_tokens": 6987,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1231,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1022,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "up",
+  "summary": "기아는 권역별 수요에 맞춘 제품·파워트레인 믹스 확대와 신차 라인업 확충을 통해 글로벌 판매를 2026년 335만대에서 2030년 413만대로 늘리는 목표를 제시했다.",
+  "chains": [
+    {
+      "claim": "권역별 맞춤형 제품 및 파워트레인 믹스 확대로 2030년 글로벌 판매 413만대를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "권역별 시장 니즈에 맞는 제품 비중 확대",
+          "quote": "권역별 시장 니즈에 맞는 제품 비중을 확대하고, 친환경차 수요에 맞게 각 권역별 파워트레인 믹스를 유연하게 확대하는 방향성 추진.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "친환경차 수요에 맞춰 권역별 파워트레인 믹스를 유연하게 확대",
+          "quote": "권역별 시장 니즈에 맞는 제품 비중을 확대하고, 친환경차 수요에 맞게 각 권역별 파워트레인 믹스를 유연하게 확대하는 방향성 추진.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "권역별 시장 니즈 및 친환경차 수요 → 맞춤형 제품 비중·파워트레인 믹스 확대 → 글로벌 판매 413만대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매목표를 제시",
+      "quote": "2026년 글로벌 335만 대 판매를 거쳐, 2030년 413만대(CAGR 5.4%) 판매목표를 제시.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 xHEV 비중을 47%까지 확대해 2030년 102만대 판매를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "xHEV 비중을 47%, 47.4만대까지 확대",
+          "quote": "미국은 ’30년 102만대 판매 목표(M/S 6.2%) 제시. 이를 위해 xHEV 비중을 47%(47.4만대)까지 확대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "xHEV 비중 확대 → 미국 판매 확대 → 2030년 102만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표(M/S 6.2%) 제시",
+      "quote": "미국은 ’30년 102만대 판매 목표(M/S 6.2%) 제시. 이를 위해 xHEV 비중을 47%(47.4만대)까지 확대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 HEV 라인업을 4차종에서 8차종으로 확대해 2030년 45만대 판매를 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미국 HEV 라인업을 기존 4차종에서 8차종으로 확대",
+          "quote": "[그림3] 기아 미국 HEV 라인업 – 2030년까지 기존 4차종에서 8 차종 확대, 45만대 판매(전체 판매 비중 44%) 추진",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 라인업 4차종→8차종 확대 → HEV 판매 기반 확장 → 45만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "추진",
+      "quote": "[그림3] 기아 미국 HEV 라인업 – 2030년까지 기존 4차종에서 8 차종 확대, 45만대 판매(전체 판매 비중 44%) 추진",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 EV 비중을 66%로 확대해 2030년 총 74.6만대 판매를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "EV 비중을 66%, 49.4만대까지 확대",
+          "quote": "반면 유럽은 EV 비중을 66%(49.4만 대)로 확대하여 2030년 74.6만대를 판매하는 EV 리더십 중심의 판매 목표를 제시.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 비중 확대 → EV 리더십 중심 판매 확대 → 유럽 총판매 74.6만대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 목표를 제시",
+      "quote": "반면 유럽은 EV 비중을 66%(49.4만 대)로 확대하여 2030년 74.6만대를 판매하는 EV 리더십 중심의 판매 목표를 제시.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도에서 셀토스·쏘넷 등 B-SUV 주력 모델을 중심으로 2030년 판매를 41만대로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "인도",
+      "segment": "B-SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "셀토스와 쏘넷 등 주력 B-SUV 모델 중심의 판매 전략",
+          "quote": "특히 인도의 경우셀토스, 쏘넷 등 주력 B-SUV 모델을 중심으로 단일 국가로는 41만대(M/S 7.6%) 목표로 판매 확대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "셀토스·쏘넷 등 주력 B-SUV 모델 집중 → 인도 판매 확대 → 41만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표로 판매 확대",
+      "quote": "특히 인도의 경우셀토스, 쏘넷 등 주력 B-SUV 모델을 중심으로 단일 국가로는 41만대(M/S 7.6%) 목표로 판매 확대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 eLCV 수요 급증에 대응해 PBV 라인업을 순차 출시하고 연간 23.2만대 판매를 달성한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2030년까지 글로벌 eLCV 수요가 100만대로 급증할 전망",
+          "quote": "2030년까지 글로벌 eLCV 수요가 100만대까지 급증할 것으로 전망됨에 따라, 현재 PV5에서 2027년 PV7, 2029년 PV9 순차출시하여 풀 라인업을 완성하고, 연간 23.2만대의 PBV 판매를 달성.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "PV5에 이어 2027년 PV7, 2029년 PV9를 순차 출시해 풀 라인업 완성",
+          "quote": "현재 PV5에서 2027년 PV7, 2029년 PV9 순차출시하여 풀 라인업을 완성하고, 연간 23.2만대의 PBV 판매를 달성.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 eLCV 수요 급증 → PV7·PV9 순차 출시 및 PBV 풀 라인업 완성 → 연간 PBV 23.2만대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망됨에 따라",
+      "quote": "2030년까지 글로벌 eLCV 수요가 100만대까지 급증할 것으로 전망됨에 따라, 현재 PV5에서 2027년 PV7, 2029년 PV9 순차출시하여 풀 라인업을 완성하고, 연간 23.2만대의 PBV 판매를 달성.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2026년",
+      "units": 335,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2026년 글로벌 335만 대 판매를 거쳐, 2030년 413만대(CAGR 5.4%) 판매목표를 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2030년",
+      "units": 413,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2026년 글로벌 335만 대 판매를 거쳐, 2030년 413만대(CAGR 5.4%) 판매목표를 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매",
+      "period": "2030년",
+      "units": 102,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "미국은 ’30년 102만대 판매 목표(M/S 6.2%) 제시. 이를 위해 xHEV 비중을 47%(47.4만대)까지 확대.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 xHEV 판매",
+      "period": "2030년",
+      "units": 47.4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "미국은 ’30년 102만대 판매 목표(M/S 6.2%) 제시. 이를 위해 xHEV 비중을 47%(47.4만대)까지 확대.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 HEV 판매",
+      "period": "2030년",
+      "units": 45,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "[그림3] 기아 미국 HEV 라인업 – 2030년까지 기존 4차종에서 8 차종 확대, 45만대 판매(전체 판매 비중 44%) 추진",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "2030년",
+      "units": 74.6,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "반면 유럽은 EV 비중을 66%(49.4만 대)로 확대하여 2030년 74.6만대를 판매하는 EV 리더십 중심의 판매 목표를 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV 판매",
+      "period": "2030년",
+      "units": 49.4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "반면 유럽은 EV 비중을 66%(49.4만 대)로 확대하여 2030년 74.6만대를 판매하는 EV 리더십 중심의 판매 목표를 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "신흥시장 판매",
+      "period": "2030년",
+      "units": 148,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "신흥시장은 2030년 148만대 판매(M/S 6.6%)를 목표로 하고, 특히 인도의 경우셀토스, 쏘넷 등 주력 B-SUV 모델을 중심으로 단일 국가로는 41만대(M/S 7.6%) 목표로 판매 확대.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "2030년",
+      "units": 41,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "특히 인도의 경우셀토스, 쏘넷 등 주력 B-SUV 모델을 중심으로 단일 국가로는 41만대(M/S 7.6%) 목표로 판매 확대.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PBV 연간 판매",
+      "period": "2030년",
+      "units": 23.2,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년까지 글로벌 eLCV 수요가 100만대까지 급증할 것으로 전망됨에 따라, 현재 PV5에서 2027년 PV7, 2029년 PV9 순차출시하여 풀 라인업을 완성하고, 연간 23.2만대의 PBV 판매를 달성.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

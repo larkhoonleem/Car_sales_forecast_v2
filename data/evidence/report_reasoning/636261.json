@@ -1,0 +1,181 @@
+{
+  "report_idx": "636261",
+  "company": "Hyundai",
+  "date": "2024-11-04",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 멀지 않은 곳에 답이 있을 수 있다",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:50+00:00",
+  "input_chars": {
+    "raw": 11752,
+    "cleaned": 1048,
+    "sent": 1048
+  },
+  "usage": {
+    "completion_tokens": 3322,
+    "prompt_tokens": 2703,
+    "total_tokens": 6025,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1923,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 659,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 13,
+    "verified": 13
+  },
+  "volume_stance": "up",
+  "summary": "2025년 판매는 소비 둔화와 미국 대선 불확실성에도 낮은 기저, 미국 신공장 및 신차 효과로 증가하되 북미 성장세는 둔화될 전망이다.",
+  "chains": [
+    {
+      "claim": "2024년 1~9월 글로벌 판매는 중국 포함 시 가이던스에 미달했지만 중국 제외 시 가이던스에 부합했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 1~9월",
+      "region": "글로벌·중국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국 포함 판매는 전년 대비 1.6% 감소해 가이던스 0.6% 증가에 미달했지만, 중국 제외 판매는 0.7% 증가해 가이던스 0.9% 증가에 부합했다.",
+          "quote": "'24년 1~9월 판매는 전년대비 -1.6% 감소하며 연초 제시한 가이던스(yoy +0.6%)에 미치\n\n지 못하고 있으나 중국을 제외할 경우 +0.7%로 가이던스(yoy +0.9%)에 부합하는 중.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 포함 → 글로벌 판매 전년 대비 1.6% 감소 → 연초 가이던스 미달; 중국 제외 → 0.7% 증가 → 가이던스 부합",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "미치지 못하고 있으나",
+      "quote": "'24년 1~9월 판매는 전년대비 -1.6% 감소하며 연초 제시한 가이던스(yoy +0.6%)에 미치\n\n지 못하고 있으나 중국을 제외할 경우 +0.7%로 가이던스(yoy +0.9%)에 부합하는 중.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 글로벌 판매는 전년 대비 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "낮은 전년 기저가 판매 증가에 긍정적으로 작용한다.",
+          "quote": "'25년 판매, 기저+신공장+신차 효과로 전년대비 증가 예상",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "미국 신공장이 판매 확대에 기여한다.",
+          "quote": "'25년 판매, 기저+신공장+신차 효과로 전년대비 증가 예상",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "아이오닉9과 펠리세이드 등 신차 효과가 판매에 긍정적으로 작용한다.",
+          "quote": "낮은 기저와 미국 신공장, 아이오닉9 및 펠리세이드 등 신차 효과가\n\n판매에 긍정적 영향을 가져올 것으로 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "전년부터 이어진 소비 둔화가 판매에 부정적으로 작용한다.",
+          "quote": "'25년 판매는\n\n전년부터 나타나고 있는 소비 둔화와 미국 대선 결과에 따른 불확실성이 부정적 영향을 미\n\n칠 것으로 사료되지만",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "미국 대선 결과에 따른 불확실성이 판매에 부정적으로 작용한다.",
+          "quote": "'25년 판매는\n\n전년부터 나타나고 있는 소비 둔화와 미국 대선 결과에 따른 불확실성이 부정적 영향을 미\n\n칠 것으로 사료되지만",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 기저·미국 신공장·아이오닉9 및 펠리세이드 출시 → 판매 확대 효과 → 소비 둔화와 미국 대선 불확실성의 부정적 영향을 상쇄 → 전년 대비 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 예상",
+      "quote": "'25년 판매, 기저+신공장+신차 효과로 전년대비 증가 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 북미 판매 성장세는 다소 둔화될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "북미는 상대적으로 판매 기저가 높다.",
+          "quote": "권역별로는 상대적으로 기저가 높은 북미 권역\n\n판매 성장이 다소 둔화될 수는 있지만",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 높은 북미 판매 기저 → 전년 대비 성장 여력 축소 → 판매 성장세 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "다소 둔화될 수는 있지만",
+      "quote": "권역별로는 상대적으로 기저가 높은 북미 권역\n\n판매 성장이 다소 둔화될 수는 있지만",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 국내 판매는 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "2024년 공장 전환에 따른 생산 이슈가 해소된다.",
+          "quote": "국내는 '24년 공장 전환에 따른 생산 이슈가 해소되\n\n고 신차 효과가 반영되며 증가 전망.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "신차 효과가 국내 판매에 반영된다.",
+          "quote": "국내는 '24년 공장 전환에 따른 생산 이슈가 해소되\n\n고 신차 효과가 반영되며 증가 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공장 전환에 따른 생산 이슈 해소·신차 효과 반영 → 공급 및 판매 여건 개선 → 국내 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 전망",
+      "quote": "국내는 '24년 공장 전환에 따른 생산 이슈가 해소되\n\n고 신차 효과가 반영되며 증가 전망.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

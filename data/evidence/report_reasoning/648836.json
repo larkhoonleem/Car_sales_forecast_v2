@@ -1,0 +1,328 @@
+{
+  "report_idx": "648836",
+  "company": "Kia",
+  "date": "2026-04-27",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) 시장 리스크 상쇄할 경쟁력 확인, 미래 사업 영향력 지속 확대",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648836",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:30+00:00",
+  "input_chars": {
+    "raw": 12039,
+    "cleaned": 1354,
+    "sent": 1354
+  },
+  "usage": {
+    "completion_tokens": 3578,
+    "prompt_tokens": 2940,
+    "total_tokens": 6518,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1123,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 896,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "up",
+  "summary": "1Q 유럽·인도의 신차 효과와 2Q 이후 북미 신차 투입을 바탕으로 2026년 판매 확대를 전망하나, 중동 사태에 따른 물량 감소 위험은 상존한다.",
+  "chains": [
+    {
+      "claim": "2026년 글로벌 도매 판매 335만대 목표의 달성 가시성이 높아졌다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "글로벌 수요 둔화와 원자재가 상승에도 1Q 판매 경쟁력이 견조했다.",
+          "quote": "글로벌 수요 둔화, 원자재가 인상 등 매크로 불확실성 높은 상황에서동사의 1Q26 실적은 견조한 판매/이익 경쟁력을 증명.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2026년 도매 판매 목표는 335만대, 전년 대비 6.8% 증가다.",
+          "quote": "’26년 사업계획목표인 도매 판매 335만대(+6.8%), 매출액 122.3조원(+7.2%)과 영업이익 10.2조원(+12.4%, OPM 8.3%) 목표 달성에 있어",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "1Q의 견조한 판매 경쟁력 확인 → 연간 사업계획 목표 달성 가시성 상승 → 2026년 도매 판매 335만대 목표",
+      "conditions_risks": [
+        {
+          "text": "중동 사태에 따른 물량 감소와 원가 상승 영향이 상존한다.",
+          "quote": "중동 사태에 따른 물량감소 및 원가상승 영향 상존하나 목표 달성도 가시성은 높아졌다고 판단.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표 달성도 가시성은 높아졌다고 판단",
+      "quote": "중동 사태에 따른 물량감소 및 원가상승 영향 상존하나 목표 달성도 가시성은 높아졌다고 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q 유럽 판매량이 신차 효과를 중심으로 양호했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q26",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에서 신차 효과가 발생했다.",
+          "quote": "1Q 유럽과 인도 시장에서의 판매량은 신차 효과 중심으로 양호한 실적을 기록.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시 효과 → 유럽 판매량의 양호한 실적",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "양호한 실적을 기록",
+      "quote": "1Q 유럽과 인도 시장에서의 판매량은 신차 효과 중심으로 양호한 실적을 기록.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q 유럽 신규 전기차 판매 추이가 긍정적이었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q26",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV4와 EV5 등 신규 전기차가 판매됐다.",
+          "quote": "유럽은 1Q EV4, EV5 등 신규 전기차 판매량 추이 긍정적이었고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV4·EV5 등 신규 전기차 출시 → 신규 EV 판매량의 긍정적 추이",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "긍정적이었고",
+      "quote": "유럽은 1Q EV4, EV5 등 신규 전기차 판매량 추이 긍정적이었고",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매량이 2년간의 감소세를 끝내고 2026년 증가세로 전환할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "3월 슬로바키아에서 EV2 양산을 시작했다.",
+          "quote": "3월슬로바키아 EV2 양산 시작에 따라 2년간 지속되었던 유럽 감소세는 올해기점으로 증가세 전환 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "슬로바키아 EV2 양산 시작 → 유럽 판매 확대 → 2년간의 감소세에서 증가세로 전환",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가세 전환 전망",
+      "quote": "3월슬로바키아 EV2 양산 시작에 따라 2년간 지속되었던 유럽 감소세는 올해기점으로 증가세 전환 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q부터 북미 신차 효과로 판매가 증가하고 하반기에는 높은 증가세를 보일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q26 및 하반기",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2Q 텔루라이드 판매 본격화, 스포티지 HEV 메타플랜트 투입, 셀토스 출시가 예정됐다.",
+          "quote": "북미는 2Q 텔루라이드 본격 판매 시작, 스포티지HEV 메타플랜트 투입, 그리고 셀토스 출시 통해 하반기 높은 판매 증가세 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 본격 판매·스포티지 HEV 현지공장 투입·셀토스 출시 → 북미 신차 효과 확대 → 하반기 판매 증가세 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높은 판매 증가세 전망",
+      "quote": "북미는 2Q 텔루라이드 본격 판매 시작, 스포티지HEV 메타플랜트 투입, 그리고 셀토스 출시 통해 하반기 높은 판매 증가세 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q 인도 판매량이 전년 동기 대비 11.6% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q26",
+      "region": "인도",
+      "segment": "셀토스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 셀토스가 3.2만대 판매됐다.",
+          "quote": "인도 또한 1Q 신형 셀토스 3.2만대 판매하면서전년 동기 대비 11.6% 볼륨 증가 시현.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 셀토스 3.2만대 판매 → 인도 전체 볼륨 11.6% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 시현",
+      "quote": "인도 또한 1Q 신형 셀토스 3.2만대 판매하면서전년 동기 대비 11.6% 볼륨 증가 시현.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 인도 판매 물량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "인도",
+      "segment": "셀토스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "연중 셀토스 신차 효과가 이어질 전망이다.",
+          "quote": "연중 셀토스 신차 효과 모멘텀으로물량 증가 및 믹스 개선 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "셀토스 신차 효과 모멘텀 지속 → 인도 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "물량 증가 및 믹스 개선 전망",
+      "quote": "연중 셀토스 신차 효과 모멘텀으로물량 증가 및 믹스 개선 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 인도 판매 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년",
+      "region": "인도",
+      "segment": "셀토스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "셀토스 신차 효과가 연중 지속될 전망이다.",
+          "quote": "연중 셀토스 신차 효과 모멘텀으로물량 증가 및 믹스 개선 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "셀토스 신차 효과 모멘텀 지속 → 셀토스 판매 기여 확대 → 인도 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "믹스 개선 전망",
+      "quote": "연중 셀토스 신차 효과 모멘텀으로물량 증가 및 믹스 개선 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q 북미·유럽의 경쟁 심화로 인센티브가 2,150억원 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q26",
+      "region": "북미·유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미와 유럽의 경쟁이 심화됐다.",
+          "quote": "북미/유럽 경쟁 심화에 따른 인센티브 2,150억원 증가가 이익 감소 요인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미·유럽 경쟁 심화 → 판매 촉진 비용 확대 → 인센티브 2,150억원 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가",
+      "quote": "북미/유럽 경쟁 심화에 따른 인센티브 2,150억원 증가가 이익 감소 요인.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "1Q26",
+      "units": 78.0,
+      "unit_label": "만대",
+      "yoy_pct": 3.7,
+      "is_forecast": false,
+      "quote": "글로벌 도매 기준 1Q 판매량 78.0만대(+3.7%)로 산업수요 역성장속에서도 판매 성장을 시현.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2026년",
+      "units": 335,
+      "unit_label": "만대",
+      "yoy_pct": 6.8,
+      "is_forecast": true,
+      "quote": "’26년 사업계획목표인 도매 판매 335만대(+6.8%), 매출액 122.3조원(+7.2%)과 영업이익 10.2조원(+12.4%, OPM 8.3%) 목표 달성에 있어",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 신형 셀토스",
+      "period": "1Q26",
+      "units": 3.2,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "인도 또한 1Q 신형 셀토스 3.2만대 판매하면서전년 동기 대비 11.6% 볼륨 증가 시현.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

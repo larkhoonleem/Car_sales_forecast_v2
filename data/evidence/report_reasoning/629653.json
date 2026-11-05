@@ -1,0 +1,280 @@
+{
+  "report_idx": "629653",
+  "company": "Kia",
+  "date": "2024-04-08",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [1Q24 Preview] 고수익 xEV 물량 확대 통해 수요 둔화 대응",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629653",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:57+00:00",
+  "input_chars": {
+    "raw": 12798,
+    "cleaned": 1137,
+    "sent": 1137
+  },
+  "usage": {
+    "completion_tokens": 4239,
+    "prompt_tokens": 2793,
+    "total_tokens": 7032,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2044,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 749,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 19,
+    "verified": 19
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q24 판매는 BEV 수요 둔화와 HEV 공급 부족으로 감소하지만, 2Q부터 HEV 공급 확대와 카니발 HEV·EV3·EV6 PE 출시로 SUV/HEV 및 xEV 물량이 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "1Q24 전체 판매 물량이 전년 대비 1.0% 감소한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "BEV 판매 수요가 둔화됐다.",
+          "quote": "1Q 물량 감소에는 BEV 판매 둔화 영향도 있으나 HEV 수요 증가 대비 공급 부족 영향도 존재.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "HEV 수요 증가에 비해 공급이 부족했다.",
+          "quote": "1Q 물량 감소에는 BEV 판매 둔화 영향도 있으나 HEV 수요 증가 대비 공급 부족 영향도 존재.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 판매 둔화 및 HEV 공급 부족 → 1Q 판매 물량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향도 존재",
+      "quote": "1Q24 판매 물량 감소(76.8만대 YoY -1.0%)에도 불구, 긍정적 환율 효과와 ASP 상승(+12.2%)에 따라 1Q 매출액 26.2조원(+10.6% YoY) 기록하며 시장 컨센서스(24.8조원)와 당사 추정치(25.1조원)를 크게 상회.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q EV 인센티브 비용이 2,850억원으로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 판매가 둔화됐다.",
+          "quote": "EV 판매 둔화에따른 인센티브(2850억원)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 판매 둔화 → 판매 촉진을 위한 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "EV 판매 둔화에따른 인센티브(2850억원)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q부터 HEV 공급 확대를 통해 HEV 판매 물량이 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q부터",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HEV 수요 대응을 위해 공급을 확대한다.",
+          "quote": "따라서 2Q HEV 중심 공급 확대 등을 통해 수요에 대응하고 신형 카니발 HEV의 북미 판매가 더해지면 SUV/HEV 중심의 물량 증대 효과가 점진적으로 개선될 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 공급 확대 → 증가한 HEV 수요 대응 → HEV 판매 물량 증대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "점진적으로 개선될 전망",
+      "quote": "따라서 2Q HEV 중심 공급 확대 등을 통해 수요에 대응하고 신형 카니발 HEV의 북미 판매가 더해지면 SUV/HEV 중심의 물량 증대 효과가 점진적으로 개선될 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 카니발 HEV의 북미 판매로 북미 SUV/HEV 물량이 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q부터",
+      "region": "북미",
+      "segment": "카니발 HEV·SUV/HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 카니발 HEV의 북미 판매가 시작된다.",
+          "quote": "따라서 2Q HEV 중심 공급 확대 등을 통해 수요에 대응하고 신형 카니발 HEV의 북미 판매가 더해지면 SUV/HEV 중심의 물량 증대 효과가 점진적으로 개선될 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 카니발 HEV 북미 판매 → 북미 HEV·SUV 판매 추가 → SUV/HEV 물량 증대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "점진적으로 개선될 전망",
+      "quote": "따라서 2Q HEV 중심 공급 확대 등을 통해 수요에 대응하고 신형 카니발 HEV의 북미 판매가 더해지면 SUV/HEV 중심의 물량 증대 효과가 점진적으로 개선될 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중대형 HEV 판매 확대로 제품 믹스가 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q부터",
+      "region": "글로벌",
+      "segment": "중대형 HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "주력 HEV 모델 대다수가 고수익 중대형급이다.",
+          "quote": "또한, 이들 주력 HEV 모델 대다수는 고수익 중대형급 모델이라는 점에서 ASP 상향 및 제품 Mix 개선 효과도 기대 가능.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고수익 중대형급 HEV 물량 확대 → 중대형 차급 판매 비중 상승 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대 가능",
+      "quote": "또한, 이들 주력 HEV 모델 대다수는 고수익 중대형급 모델이라는 점에서 ASP 상향 및 제품 Mix 개선 효과도 기대 가능.",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 수요 둔화로 BEV 판매 물량에 하방 압력이 지속된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q부터",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "BEV 수요 둔화가 불가피하다.",
+          "quote": "BEV의 경우 수요 둔화 불가피하나, 경제형 모델 EV3, EV6 PE 등 신차 출시를 통해 물량 효과 및 xEV 판매 확대에 기여할 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 시장 수요 둔화 → BEV 판매 물량 감소 압력",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "수요 둔화 불가피",
+      "quote": "BEV의 경우 수요 둔화 불가피하나, 경제형 모델 EV3, EV6 PE 등 신차 출시를 통해 물량 효과 및 xEV 판매 확대에 기여할 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV3와 EV6 PE 출시가 xEV 판매 물량 확대에 기여한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q부터",
+      "region": "글로벌",
+      "segment": "xEV·EV3·EV6 PE",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "경제형 EV3와 EV6 PE를 출시한다.",
+          "quote": "BEV의 경우 수요 둔화 불가피하나, 경제형 모델 EV3, EV6 PE 등 신차 출시를 통해 물량 효과 및 xEV 판매 확대에 기여할 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV6 PE 신차 출시 → 경제형·상품성 개선 모델 판매 추가 → xEV 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "BEV 수요 둔화가 불가피하다.",
+          "quote": "BEV의 경우 수요 둔화 불가피하나, 경제형 모델 EV3, EV6 PE 등 신차 출시를 통해 물량 효과 및 xEV 판매 확대에 기여할 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기여할 것으로 예상",
+      "quote": "BEV의 경우 수요 둔화 불가피하나, 경제형 모델 EV3, EV6 PE 등 신차 출시를 통해 물량 효과 및 xEV 판매 확대에 기여할 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "고트림·고사양 및 북미·유럽 판매 비중 확대로 제품 믹스가 개선된다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "북미·유럽",
+      "segment": "고트림·고사양",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "고트림·고사양 제품 판매 비중과 북미·유럽 권역 비중이 확대됐다.",
+          "quote": "시장 불확실성 속에서 견조한 고트림/고사양 제품 판매 비중 증가, 북미/유럽권역 비중 확대를 통한 ASP/Mix 효과 극대화 흐름은 동사의 브랜드력과 수익창출 기반이 한단계 도약했음을 의미.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고트림·고사양 판매 비중 및 북미·유럽 비중 확대 → 고부가 판매 구성 강화 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "효과 극대화 흐름",
+      "quote": "시장 불확실성 속에서 견조한 고트림/고사양 제품 판매 비중 증가, 북미/유럽권역 비중 확대를 통한 ASP/Mix 효과 극대화 흐름은 동사의 브랜드력과 수익창출 기반이 한단계 도약했음을 의미.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매 물량",
+      "period": "1Q24",
+      "units": 76.8,
+      "unit_label": "만대",
+      "yoy_pct": -1.0,
+      "is_forecast": true,
+      "quote": "1Q24 판매 물량 감소(76.8만대 YoY -1.0%)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

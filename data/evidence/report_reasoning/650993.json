@@ -1,0 +1,317 @@
+{
+  "report_idx": "650993",
+  "company": "Hyundai",
+  "date": "2026-07-24",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 2Q26 Review: 연간 가이던스 유지, 미래 전략은 8월 CID에서",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650993",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:37:07+00:00",
+  "input_chars": {
+    "raw": 14901,
+    "cleaned": 1560,
+    "sent": 1560
+  },
+  "usage": {
+    "completion_tokens": 3929,
+    "prompt_tokens": 3100,
+    "total_tokens": 7029,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 939,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1056,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "mixed",
+  "summary": "미국은 HEV 판매 확대로 점유율 방어가 예상되고 국내는 신차와 생산 정상화로 회복 가능하지만, 유럽은 신차 출시 지연으로 하반기 물량 회복이 제한적이며 연간 판매목표 미달 가능성도 존재한다.",
+  "chains": [
+    {
+      "claim": "2분기 엔진 부품 공급 차질로 생산과 판매 물량이 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "엔진 부품 공급 차질",
+          "quote": "엔진 부품공급 차질로 생산 감소했을 뿐 아니라 제네시스 등 고가 차종 영향 커 믹스도 악화됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "엔진 부품 공급 차질 → 생산 감소 → 판매 물량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "볼 수 있음",
+      "quote": "주요 이익 감소 원인은 물량 감소와 믹스 악화로 볼 수 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2분기 제네시스 등 고가 차종의 생산 차질 영향으로 판매 믹스가 악화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "제네시스 등 고가 차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "엔진 부품 공급 차질과 고가 차종 영향",
+          "quote": "엔진 부품공급 차질로 생산 감소했을 뿐 아니라 제네시스 등 고가 차종 영향 커 믹스도 악화됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "엔진 부품 공급 차질 → 제네시스 등 고가 차종 생산 영향 확대 → 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "엔진 부품공급 차질로 생산 감소했을 뿐 아니라 제네시스 등 고가 차종 영향 커 믹스도 악화됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 중국산 EV 침투에 따른 가격 경쟁 심화로 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2분기",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국산 EV 침투로 유럽 가격 경쟁 심화",
+          "quote": "중국산 EV침투로 가격 경쟁 심화된 유럽 시장의 인센티브 증가 영향이 컸고 엔진 부품공급 차질로 생산 감소했을 뿐 아니라 제네시스 등 고가 차종 영향 커 믹스도 악화됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국산 EV 침투 → 가격 경쟁 심화 → 유럽 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 컸고",
+      "quote": "중국산 EV침투로 가격 경쟁 심화된 유럽 시장의 인센티브 증가 영향이 컸고 엔진 부품공급 차질로 생산 감소했을 뿐 아니라 제네시스 등 고가 차종 영향 커 믹스도 악화됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 HEV 수요 확대가 현대차의 시장점유율을 방어했다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 수요 확대",
+          "quote": "HEV 수요 확대가 시장 점유율을 방어.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 수요 확대 → HEV 판매 호조 → 미국 시장점유율 방어",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "미국 시장 수요 정체되고 있으나 동사는 시장점유율 6.3%(+0.2%p yoy)로 5분기 연속 6%대 유지. HEV 수요 확대가 시장 점유율을 방어.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 미국에서 하이브리드 판매 확대로 시장점유율 방어가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "market_share",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "하이브리드 판매 확대",
+          "quote": "하반기에도 하이브리드 판매 확대를 기반으로 점유율방어 지속할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하이브리드 판매 확대 → 미국 판매 기반 강화 → 시장점유율 방어 지속",
+      "conditions_risks": [
+        {
+          "text": "미국 시장 수요가 정체되고 있다.",
+          "quote": "미국 시장 수요 정체되고 있으나 동사는 시장점유율 6.3%(+0.2%p yoy)로 5분기 연속 6%대 유지.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "하반기에도 하이브리드 판매 확대를 기반으로 점유율방어 지속할 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 도매 판매가 전년 대비 10.9% 감소한 것은 내연기관차 노후화와 중국 전기차의 공격적 진입 때문이다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "기존 내연기관차 모델 노후화",
+          "quote": "기존 내연기관차 모델 노후화와 중국전기차의 공격적인 시장 진입이 원인.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "중국 전기차의 공격적인 시장 진입",
+          "quote": "기존 내연기관차 모델 노후화와 중국전기차의 공격적인 시장 진입이 원인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내연기관차 모델 노후화·중국 전기차 진입 → 제품 경쟁력 및 판매 경쟁 심화 → 유럽 도매 판매 10.9% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "원인",
+      "quote": "유럽 시장의 수요 개선에도 불구하고 동사의 도매 판매는 전년비 10.9% 감소하는 등 부진. 기존 내연기관차 모델 노후화와 중국전기차의 공격적인 시장 진입이 원인.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽은 아이오닉 3와 신형 투싼 출시로 반전을 추진하지만 출시 시점이 늦어 하반기 물량 회복은 제한적일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "아이오닉 3·신형 투싼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하반기 아이오닉 3 및 4분기 신형 투싼 출시",
+          "quote": "하반기 아이오닉 3, 4분기 신형 투싼출시를 통해 반전을 도모할 전망이나 신차 출시 시점이 늦어 하반기 물량회복은 제한적일 것.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "신차 출시 시점이 늦음",
+          "quote": "하반기 아이오닉 3, 4분기 신형 투싼출시를 통해 반전을 도모할 전망이나 신차 출시 시점이 늦어 하반기 물량회복은 제한적일 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉 3·신형 투싼 출시 → 판매 반전 도모 → 늦은 출시 시점으로 하반기 기여 기간 축소 → 물량 회복 제한",
+      "conditions_risks": [
+        {
+          "text": "신차 출시 시점이 늦어 하반기 판매 기여 기간이 제한된다.",
+          "quote": "신차 출시 시점이 늦어 하반기 물량회복은 제한적일 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "제한적일 것",
+      "quote": "하반기 아이오닉 3, 4분기 신형 투싼출시를 통해 반전을 도모할 전망이나 신차 출시 시점이 늦어 하반기 물량회복은 제한적일 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 도매와 소매 판매는 엔진밸브 공급 차질로 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "엔진밸브 공급 차질",
+          "quote": "국내 시장은 엔진밸브 공급 차질 등으로 인해 도매/소매 모두 부진.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "엔진밸브 공급 차질 → 생산 제약 → 국내 도매·소매 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "국내 시장은 엔진밸브 공급 차질 등으로 인해 도매/소매 모두 부진.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 국내 판매는 그랜저 HEV와 아반떼 풀체인지 출시 및 생산 정상화로 회복 가능할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "국내",
+      "segment": "그랜저 HEV·아반떼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "그랜저 HEV와 아반떼 풀체인지 등 주요 신차 출시",
+          "quote": "하반기 그랜저 HEV, 아반떼 풀체인지 등 주요 신차 출시와생산 정상화를 통해 판매 회복 가능할 전망",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "생산 정상화",
+          "quote": "하반기 그랜저 HEV, 아반떼 풀체인지 등 주요 신차 출시와생산 정상화를 통해 판매 회복 가능할 전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 신차 출시·생산 정상화 → 공급 및 신차 수요 확대 → 국내 판매 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "회복 가능할 전망",
+      "quote": "하반기 그랜저 HEV, 아반떼 풀체인지 등 주요 신차 출시와생산 정상화를 통해 판매 회복 가능할 전망",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

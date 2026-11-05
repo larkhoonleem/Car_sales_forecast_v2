@@ -1,0 +1,156 @@
+{
+  "report_idx": "648253",
+  "company": "Kia",
+  "date": "2026-04-10",
+  "brokerage": "LS증권",
+  "title": "기아(000270) CEO Investor Day 후기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648253",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:30+00:00",
+  "input_chars": {
+    "raw": 4860,
+    "cleaned": 876,
+    "sent": 876
+  },
+  "usage": {
+    "completion_tokens": 2434,
+    "prompt_tokens": 2567,
+    "total_tokens": 5001,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1291,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 523,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "mixed",
+  "summary": "2030년 글로벌 판매 413만대를 목표로 하되 EV 목표는 축소하고, 미국 중심의 HEV 라인업 및 현지 생산 확대를 통해 HEV 판매 비중과 생산 믹스를 높일 계획이다.",
+  "chains": [
+    {
+      "claim": "미국 시장에서 HEV 판매 비중이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드·셀토스에 이어 K5·K4·픽업트럭 HEV를 추가해 라인업을 4차종에서 8차종으로 확대할 계획",
+          "quote": "미국 시장을 중심으로 전 차종 HEV 라인업 구성 및 판매 비중을 확대할 예정, 텔루라이드와 셀토스에 이어 향후 K5/K4/픽업트럭 HEV 차종을 추가해 4차종 → 8차종으로확대할 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 차종 추가 → HEV 라인업 4차종에서 8차종으로 확대 → 미국 HEV 판매 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대할 예정",
+      "quote": "미국 시장을 중심으로 전 차종 HEV 라인업 구성 및 판매 비중을 확대할 예정, 텔루라이드와 셀토스에 이어 향후 K5/K4/픽업트럭 HEV 차종을 추가해 4차종 → 8차종으로확대할 계획이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 현지 생산이 2025년 87만대에서 2030년 102만대로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2030년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 영향을 줄이기 위해 미국 현지 생산을 확대",
+          "quote": "관세 영향은 1) 미국 현지 생산 확대(2025년 87만대 → 2030년 102만대), 2) 수익성이 좋은 HEV와 SUV 현지 생산 확대를 통해 축소해 나갈 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 영향 → 미국 현지 생산 확대 대응 → 생산량 87만대에서 102만대로 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "축소해 나갈 것으로 예상된다",
+      "quote": "관세 영향은 1) 미국 현지 생산 확대(2025년 87만대 → 2030년 102만대), 2) 수익성이 좋은 HEV와 SUV 현지 생산 확대를 통해 축소해 나갈 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 현지 생산에서 HEV와 SUV 비중이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "HEV·SUV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 영향을 축소하기 위해 수익성이 좋은 HEV와 SUV의 현지 생산을 확대",
+          "quote": "관세 영향은 1) 미국 현지 생산 확대(2025년 87만대 → 2030년 102만대), 2) 수익성이 좋은 HEV와 SUV 현지 생산 확대를 통해 축소해 나갈 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 영향 → 수익성이 좋은 HEV·SUV 현지 생산 확대 → 미국 생산 믹스에서 HEV·SUV 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "축소해 나갈 것으로 예상된다",
+      "quote": "관세 영향은 1) 미국 현지 생산 확대(2025년 87만대 → 2030년 102만대), 2) 수익성이 좋은 HEV와 SUV 현지 생산 확대를 통해 축소해 나갈 것으로 예상된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2030년",
+      "units": 413,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 글로벌 판매 목표 2030년 413만대를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 100,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "파워트레인별로 살펴보면 EV 판매 목표는 2025년 25만대 → 2030년 100만대로 작년에 제시한 2030년 126만대에서 축소됐다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2030년",
+      "units": 115,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "다만, HEV 판매 계획은 2030년 115 만대로 기존 목표 판매량(107만대) 대비 7% 확대됐다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

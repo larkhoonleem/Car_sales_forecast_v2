@@ -1,0 +1,333 @@
+{
+  "report_idx": "604296",
+  "company": "Hyundai",
+  "date": "2022-01-26",
+  "brokerage": "키움증권",
+  "title": "현대차(005380)아쉬운 수익성과 희망적 가이던스",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:07:41+00:00",
+  "input_chars": {
+    "raw": 18510,
+    "cleaned": 1753,
+    "sent": 1753
+  },
+  "usage": {
+    "completion_tokens": 4439,
+    "prompt_tokens": 3235,
+    "total_tokens": 7674,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1617,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1191,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 25,
+    "verified": 25
+  },
+  "volume_stance": "up",
+  "summary": "차량용 반도체 수급 정상화와 산업 수요 회복으로 2022년 글로벌 판매가 432만대로 증가하고, E-GMP 전기차와 제네시스 확대에 따라 전동화·제품 믹스도 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "2022년 글로벌 판매는 432만대로 전년 대비 11% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량용 반도체 수급 정상화와 산업 수요 회복을 고려해 판매 목표를 제시했다.",
+          "quote": "차량용 반도체 수급 정상화, 산업 수요 회복 등을 고려해, 22년 글로벌 판매 432만대 (YoY 11%), 영업이익 8조원 수준을 가이던스로 제시했습니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 수급 정상화·산업 수요 회복 → 글로벌 판매 증가 → 2022년 432만대 판매",
+      "conditions_risks": [
+        {
+          "text": "차량용 반도체 수급난이 일부 이어지고 있다.",
+          "quote": "차량용 반도체 수급난이 일부 이어지고 있으나, 생산은 작년 3분기를 기점으로 저점을 통과했으며 가동률은 지속적인 개선세를 보일 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가이던스로 제시했습니다",
+      "quote": "차량용 반도체 수급 정상화, 산업 수요 회복 등을 고려해, 22년 글로벌 판매 432만대 (YoY 11%), 영업이익 8조원 수준을 가이던스로 제시했습니다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "주요 시장의 견조한 판매 흐름이 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "주요 시장",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "변수 안정화가 주요 시장의 견조한 판매 지속을 뒷받침한다.",
+          "quote": "변수 안정화에 따라 주요 시장 내 견조한 판매와 전동화/제품 믹스 개선도 이어질 것으로 기대합니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "변수 안정화 → 주요 시장 판매 여건 개선 → 견조한 판매 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이어질 것으로 기대합니다",
+      "quote": "변수 안정화에 따라 주요 시장 내 견조한 판매와 전동화/제품 믹스 개선도 이어질 것으로 기대합니다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산은 저점을 통과했으며 가동률이 지속적으로 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "3Q22 전후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 수급난이 일부 지속되지만 생산은 2021년 3분기에 저점을 통과했다.",
+          "quote": "차량용 반도체 수급난이 일부 이어지고 있으나, 생산은 작년 3분기를 기점으로 저점을 통과했으며 가동률은 지속적인 개선세를 보일 것이다. (3Q22 전후완전 정상화 전망)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 수급 정상화 진행 → 생산 저점 통과 → 가동률 개선 및 완전 정상화",
+      "conditions_risks": [
+        {
+          "text": "차량용 반도체 수급난이 일부 이어지고 있다.",
+          "quote": "차량용 반도체 수급난이 일부 이어지고 있으나, 생산은 작년 3분기를 기점으로 저점을 통과했으며 가동률은 지속적인 개선세를 보일 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속적인 개선세를 보일 것이다",
+      "quote": "차량용 반도체 수급난이 일부 이어지고 있으나, 생산은 작년 3분기를 기점으로 저점을 통과했으며 가동률은 지속적인 개선세를 보일 것이다. (3Q22 전후완전 정상화 전망)",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 제네시스 판매 비중 상승이 제품 믹스 개선에 기여했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "제네시스 판매 비중이 전분기보다 0.7%p 상승한 5.8%를 기록했다.",
+          "quote": "반면 제네시스 판매 비중 5.8% (QoQ 0.7%p), 미국 시장 점유율 4.9% 달성, 유럽 권역 내 친환경차판매 확대 등 믹스 개선과 친환경차 판매 호조세는 지속 되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 판매 비중 상승 → 고급차 비중 확대 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 되었다",
+      "quote": "반면 제네시스 판매 비중 5.8% (QoQ 0.7%p), 미국 시장 점유율 4.9% 달성, 유럽 권역 내 친환경차판매 확대 등 믹스 개선과 친환경차 판매 호조세는 지속 되었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 친환경차 판매 확대가 믹스 개선과 친환경차 판매 호조를 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q21",
+      "region": "유럽",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "유럽 권역 내 친환경차 판매가 확대됐다.",
+          "quote": "반면 제네시스 판매 비중 5.8% (QoQ 0.7%p), 미국 시장 점유율 4.9% 달성, 유럽 권역 내 친환경차판매 확대 등 믹스 개선과 친환경차 판매 호조세는 지속 되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 친환경차 판매 확대 → 친환경차 비중 상승 → 믹스 개선 및 판매 호조 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 되었다",
+      "quote": "반면 제네시스 판매 비중 5.8% (QoQ 0.7%p), 미국 시장 점유율 4.9% 달성, 유럽 권역 내 친환경차판매 확대 등 믹스 개선과 친환경차 판매 호조세는 지속 되었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "E-GMP 전기차 판매 본격화로 전동화·제품 믹스 개선이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "E-GMP 전기차 판매가 본격화된다.",
+          "quote": "주요 시장 내 견조한 판매와 E-GMP 전기차 판매 본격화 및 제네시스 확대로 인한 전동화/제품 믹스 개선 흐름도지속될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "E-GMP 전기차 판매 본격화 → 전기차 판매 비중 확대 → 전동화·제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것이다",
+      "quote": "주요 시장 내 견조한 판매와 E-GMP 전기차 판매 본격화 및 제네시스 확대로 인한 전동화/제품 믹스 개선 흐름도지속될 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 확대로 제품 믹스 개선이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "제네시스 판매 확대가 예상된다.",
+          "quote": "주요 시장 내 견조한 판매와 E-GMP 전기차 판매 본격화 및 제네시스 확대로 인한 전동화/제품 믹스 개선 흐름도지속될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 확대 → 제네시스 판매 비중 상승 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것이다",
+      "quote": "주요 시장 내 견조한 판매와 E-GMP 전기차 판매 본격화 및 제네시스 확대로 인한 전동화/제품 믹스 개선 흐름도지속될 것이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2022년",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": 11,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매목표를 432만대로 제시했으며 (YoY 11%, 내수, 북미, 유럽, 아중동 각각 YoY 0.7%, 20%, 3.9% 28.7% 등)",
+      "quote_verified": true
+    },
+    {
+      "scope": "내수 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "미제시",
+      "yoy_pct": 0.7,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매목표를 432만대로 제시했으며 (YoY 11%, 내수, 북미, 유럽, 아중동 각각 YoY 0.7%, 20%, 3.9% 28.7% 등)",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "미제시",
+      "yoy_pct": 20,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매목표를 432만대로 제시했으며 (YoY 11%, 내수, 북미, 유럽, 아중동 각각 YoY 0.7%, 20%, 3.9% 28.7% 등)",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "미제시",
+      "yoy_pct": 3.9,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매목표를 432만대로 제시했으며 (YoY 11%, 내수, 북미, 유럽, 아중동 각각 YoY 0.7%, 20%, 3.9% 28.7% 등)",
+      "quote_verified": true
+    },
+    {
+      "scope": "아중동 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "미제시",
+      "yoy_pct": 28.7,
+      "is_forecast": true,
+      "quote": "동사는 2022년 판매목표를 432만대로 제시했으며 (YoY 11%, 내수, 북미, 유럽, 아중동 각각 YoY 0.7%, 20%, 3.9% 28.7% 등)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차 판매",
+      "period": "2022년",
+      "units": 56.4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "(22년 친환경차 판매 목표 56.4만대, 전기차 22만대. 1분기중 CEO Investor Day 통해 전략 재공유)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매",
+      "period": "2022년",
+      "units": 22,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "(22년 친환경차 판매 목표 56.4만대, 전기차 22만대. 1분기중 CEO Investor Day 통해 전략 재공유)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "1Q22",
+      "units": 99,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "1분기 글로벌 판매 99만대, 연결 89만대를 전망하며, (QoQ 각 3.5%) 영업이익을 1.79조원으로 전망한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 판매",
+      "period": "1Q22",
+      "units": 89,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "1분기 글로벌 판매 99만대, 연결 89만대를 전망하며, (QoQ 각 3.5%) 영업이익을 1.79조원으로 전망한다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

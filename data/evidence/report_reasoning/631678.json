@@ -1,0 +1,158 @@
+{
+  "report_idx": "631678",
+  "company": "Hyundai",
+  "date": "2024-05-30",
+  "brokerage": "하이투자증권",
+  "title": "한온시스템(018880) 2H24: 벤츠, 현대차 조지아 물량 Up!",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=631678",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:00+00:00",
+  "input_chars": {
+    "raw": 7435,
+    "cleaned": 736,
+    "sent": 736
+  },
+  "usage": {
+    "completion_tokens": 1354,
+    "prompt_tokens": 2557,
+    "total_tokens": 3911,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 483,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 513,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "up",
+  "summary": "2분기 성수기 물량 회복에 이어 4분기 Mercedes-Benz 및 현대차그룹 미국 조지아 전동화 공장 물량이 추가되면서 하반기 생산 물량과 믹스가 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "계절적 성수기로 2분기 물량 효과가 회복된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2분기 계절적 성수기",
+          "quote": "2분기는 계절적 성수기로 물량 효과가 회복되며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "계절적 성수기 → 고객사 물량 증가 → 물량 효과 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복되며",
+      "quote": "2분기는 계절적 성수기로 물량 효과가 회복되며",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 Mercedes-Benz 물량이 추가된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "Mercedes-Benz",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "Mercedes-Benz 물량 추가",
+          "quote": "4분기에는 Mercedes-Benz의 물량, 현대차그룹 미국 조지아 전동화 공장 물량이더해짐.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Mercedes-Benz 물량 투입 → 4분기 공급·생산 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "물량이더해짐",
+      "quote": "4분기에는 Mercedes-Benz의 물량, 현대차그룹 미국 조지아 전동화 공장 물량이더해짐.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 현대차그룹 미국 조지아 전동화 공장 물량이 추가된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4분기",
+      "region": "미국",
+      "segment": "전동화 차량",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "현대차그룹 미국 조지아 전동화 공장 물량 투입",
+          "quote": "4분기에는 Mercedes-Benz의 물량, 현대차그룹 미국 조지아 전동화 공장 물량이더해짐.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 조지아 전동화 공장 물량 투입 → 4분기 공급·생산 물량 증가",
+      "conditions_risks": [
+        {
+          "text": "조지아 전동화 공장은 하이브리드 혼류 생산을 검토 중이다.",
+          "quote": "현대차그룹의전동화 공장은 하이브리드 혼류 생산을 검토하고 있는 상황이지만",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "물량이더해짐",
+      "quote": "4분기에는 Mercedes-Benz의 물량, 현대차그룹 미국 조지아 전동화 공장 물량이더해짐.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Mercedes-Benz향 시스템 단위 공급으로 공급 믹스가 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "Mercedes-Benz",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "Mercedes-Benz향 시스템 단위 공급 시작",
+          "quote": "특히 Mercedes-Benz향으로는 시스템 단위 공급이 시작되기 때문에 믹스 개선에 긍정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시스템 단위 공급 시작 → 시스템 공급 비중 확대 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "긍정적",
+      "quote": "특히 Mercedes-Benz향으로는 시스템 단위 공급이 시작되기 때문에 믹스 개선에 긍정적.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

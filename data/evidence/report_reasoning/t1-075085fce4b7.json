@@ -1,0 +1,557 @@
+{
+  "report_idx": "t1-075085fce4b7",
+  "company": "미국 시장",
+  "date": "2024-07-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast for July 2024",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2024-7-26-jd-power-globaldata-us-automotive-forecast-for-july-2024",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:44:03+00:00",
+  "input_chars": {
+    "raw": 10543,
+    "cleaned": 10543,
+    "sent": 10543
+  },
+  "usage": {
+    "completion_tokens": 7362,
+    "prompt_tokens": 4522,
+    "total_tokens": 11884,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1960,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2486,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 43,
+    "verified": 39
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 7월 판매는 6월 소프트웨어 장애에 따른 이연 수요로 증가하지만 리스 만기 감소 등이 상승을 제약하며, 글로벌 판매는 금리 인하와 가격 인하에 힘입어 성장하되 EV 점유율 전망은 하향 조정됐다.",
+  "chains": [
+    {
+      "claim": "미국 7월 신차 판매는 6월에서 이연된 거래로 부풀려졌다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 7월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "6월 소프트웨어 장애로 처리하지 못한 거래가 7월로 이연됐다.",
+          "quote": "“While the top line sales results are impressive, they are being inflated by sales that would have otherwise occurred in June.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "6월 소프트웨어 장애 → 딜러의 거래 처리 제한 → 6월 판매의 7월 이연 → 7월 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are being inflated",
+      "quote": "The delay occurred because of the software outages in June that limited many dealers’ ability to process transactions, thus affecting the June sales pace.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 7월 판매 속도는 통상보다 작은 할인 증가 등 수요 요인으로 제약받았다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 7월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "딜러와 완성차 업체의 할인 증가폭이 계절적 통상 수준보다 작았다.",
+          "quote": "“The July sales pace would be stronger still were it not for a combination of factors that are affecting consumer demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "통상보다 작은 할인 증가 등 → 소비자 수요 제약 → 7월 판매 속도 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "would be stronger still were it not",
+      "quote": "While discounts from dealers and OEMs grew in July from June, the increases were slightly smaller than is typical, since July is historically when manufacturers start to elevate discounts on prior model-year vehicles.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 신규 리스 판매 기회는 과거 리스 감소에 따라 줄었다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 7월",
+      "region": "미국",
+      "segment": "리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "3년 전 리스 감소로 현재 딜러에 복귀하는 리스 고객이 줄었다.",
+          "quote": "Fewer leases three years ago mean that fewer lessees are returning to dealers to buy or lease a new vehicle today.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "7월 만기 리스 물량은 6월보다 7.5% 감소했다.",
+          "quote": "The volume of leases expiring decreased 7.5% in July from June, following a 14.4% drop in June from May.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3년 전 리스 감소 → 현재 리스 만기·복귀 고객 감소 → 신규 리스 판매 기회 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "mean that",
+      "quote": "With fewer lease customers returning to market, there are fewer opportunities for new lease sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 7월 신차 재고는 모델연도 전환으로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 7월",
+      "region": "미국",
+      "segment": "신차 재고",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2025년형 모델 전환 시점이 차량 가용성에 일시적 차질을 일으켰다.",
+          "quote": "This is mostly due to the timing of 2025 model-year transition which creates temporary disruptions in vehicle availability.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년형 모델 전환 → 차량 가용성의 일시적 차질 → 7월 재고 감소",
+      "conditions_risks": [
+        {
+          "text": "가용성 차질은 일시적인 것으로 설명됐다.",
+          "quote": "This is mostly due to the timing of 2025 model-year transition which creates temporary disruptions in vehicle availability.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "mostly due to",
+      "quote": "Overall inventory is down 6.7% from the end of June.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 7월 소매 판매에서 리스 비중은 전년보다 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 7월",
+      "region": "미국",
+      "segment": "리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 특가의 가용성이 확대됐다.",
+          "quote": "\"One of the drivers of higher incentive spending from a year ago is the increased availability of lease deals, and leasing is growing accordingly from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 특가 확대 → 리스 이용 증가 → 소매 판매 내 리스 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to",
+      "quote": "This month, leasing is expected to account for 23.7% of retail sales, up 4 percentage points from 19.8% in July 2023.”",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 8월 판매는 노동절 주말의 보고기간 편입으로 이례적으로 강할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 8월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "대형 판매 행사인 노동절 주말이 통상적인 9월이 아니라 8월 판매 보고기간에 포함된다.",
+          "quote": "This year, the Labor Day holiday weekend will fall within the August sales reporting period.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "노동절 주말의 8월 편입 → 높은 쇼핑·판매 활동이 8월에 집계 → 8월 판매 강세",
+      "conditions_risks": [
+        {
+          "text": "강세 폭은 제조사와 딜러의 공격적 할인 활용 정도에 좌우된다.",
+          "quote": "The key question is the extent to which manufacturers and dealers will attempt to leverage elevated shopping activity through aggressive discounts.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "are likely to be unusually strong",
+      "quote": "August results this year are likely to be unusually strong and will skew typical year-over-year comparisons.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 대중시장 EV 소매 판매는 제품 가용성 확대로 63% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "대중시장 EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "실질적인 EV 대안을 보유한 주류 소비자 비율이 1월 38%에서 56%로 상승했다.",
+          "quote": "This is primarily due to increasing product availability as the percentage of mainstream shoppers who have viable EV alternatives has jumped to 56% from 38% in January.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 제품 가용성 확대 → 선택 가능한 대안을 가진 주류 소비자 증가 → 대중시장 EV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "primarily due to",
+      "quote": "While premium segment retail sales are down 13%—driven by Tesla’s 22% decline—the mass market segment is up 63%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 프리미엄 EV 소매 판매는 테슬라 판매 감소로 13% 줄었다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "프리미엄 EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "테슬라 판매가 22% 감소했다.",
+          "quote": "While premium segment retail sales are down 13%—driven by Tesla’s 22% decline—the mass market segment is up 63%.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "테슬라 판매 22% 감소 → 프리미엄 EV 부문 판매 13% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "driven by",
+      "quote": "While premium segment retail sales are down 13%—driven by Tesla’s 22% decline—the mass market segment is up 63%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 대중시장 EV의 가용성과 구매여건 개선은 주류 소비자 유입을 늘릴 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "대중시장 EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "대중시장 EV의 가용성과 구매여건이 개선되고 있다.",
+          "quote": "“As availability and affordability continue improving in the mass market segment, EVs will attract more mainstream shoppers, but growth in charging infrastructure remains a critical part of the equation.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 가용성·구매여건 개선 → 주류 소비자의 EV 선택 확대 → EV 판매 믹스 상승",
+      "conditions_risks": [
+        {
+          "text": "충전 인프라 확충이 핵심 전제다.",
+          "quote": "“As availability and affordability continue improving in the mass market segment, EVs will attract more mainstream shoppers, but growth in charging infrastructure remains a critical part of the equation.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will attract",
+      "quote": "“As availability and affordability continue improving in the mass market segment, EVs will attract more mainstream shoppers, but growth in charging infrastructure remains a critical part of the equation.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 2024년 EV 소매 점유율 전망은 12%에서 9%로 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "2024년",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "소비자 관심, 제품 가용성, 구매여건, 충전 인프라와 소유자 만족도를 종합한 EV 지수 분석이 반영됐다.",
+          "quote": "Net of analyzing the J.D. Power EV Index, which tracks monthly consumer interest, product availability, affordability, charging infrastructure and owner satisfaction, the biannually updated J.D. Power EV retail share forecast for 2024 has been reduced to 9% from 12%.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 지수의 수요·가용성·구매여건·충전 인프라 분석 → 채택 속도 재평가 → 2024년 EV 소매 점유율 전망 하향",
+      "conditions_risks": [
+        {
+          "text": "대중시장 소비자는 가격 동등성이 지속되고 충전 접근성이 개선된다는 확신이 필요하다.",
+          "quote": "Mass market shoppers need confidence that price parity will stick, and that charging accessibility will continue to improve.”",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has been reduced",
+      "quote": "Net of analyzing the J.D. Power EV Index, which tracks monthly consumer interest, product availability, affordability, charging infrastructure and owner satisfaction, the biannually updated J.D. Power EV retail share forecast for 2024 has been reduced to 9% from 12%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "서유럽의 6월 신차 판매는 중앙은행 금리 인하의 긍정적 효과로 2.8% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "서유럽",
+      "segment": "서유럽 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "중앙은행의 금리 인하가 긍정적인 영향을 미쳤다.",
+          "quote": "Western Europe gained 2.8% as the rate cut by the central bank has had a positive effect.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중앙은행 금리 인하 → 소비 여건 개선 → 서유럽 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has had a positive effect",
+      "quote": "Western Europe gained 2.8% as the rate cut by the central bank has had a positive effect.",
+      "quote_verified": true
+    },
+    {
+      "claim": "동유럽의 6월 신차 판매는 러시아 회복 지속과 터키 판매 강세로 17.9% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "동유럽",
+      "segment": "동유럽 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "러시아 시장이 계속 회복했고 터키 판매가 강했다.",
+          "quote": "Eastern Europe grew 17.9% on continued recovery in Russia and strong sales in Turkey.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아 시장 회복·터키 판매 강세 → 동유럽 전체 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "on continued recovery",
+      "quote": "Eastern Europe grew 17.9% on continued recovery in Russia and strong sales in Turkey.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 글로벌 자동차 판매는 금리 인하와 가격 인하에 힘입어 전년보다 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "예상되는 금리 인하와 차량 가격 인하가 소비자에게 긍정적인 환경을 조성한다.",
+          "quote": "Despite the adjustments, 2024 remains on track to be a strong year for auto sales, with anticipated rate cuts and pricing reductions creating a positive atmosphere for consumers.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인하·차량 가격 인하 → 소비자 구매 환경 개선 → 글로벌 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "금리 인하와 가격 인하가 실제로 이어지는 것이 전제다.",
+          "quote": "Despite the adjustments, 2024 remains on track to be a strong year for auto sales, with anticipated rate cuts and pricing reductions creating a positive atmosphere for consumers.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "remains on track",
+      "quote": "Despite the adjustments, 2024 remains on track to be a strong year for auto sales, with anticipated rate cuts and pricing reductions creating a positive atmosphere for consumers.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2024년 7월",
+      "units": 1340500,
+      "unit_label": "대",
+      "yoy_pct": 2.8,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for July 2024, including retail and non-retail transactions, are projected to reach 1,340,500, a 2.8% increase from July 2023, according to a joint forecast from J.D. Power and GlobalData.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2024년 7월",
+      "units": 16.7,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 16.7 million units, up 0.7 million units from July 2023 and the highest in more than three years.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2024년 7월",
+      "units": 1135300,
+      "unit_label": "대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles are expected to reach 1,135,300, a 5% increase from July 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 판매 SAAR",
+      "period": "2024년 7월",
+      "units": 13.7,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.7 million units\t11.9 million units\t12.8 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2024년 7월",
+      "units": 205212,
+      "unit_label": "대",
+      "yoy_pct": -8.1,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 205,212 units in July, down 8.1% from July 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2024년 7월",
+      "units": 92,
+      "unit_label": "백만 대 초과",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "\"July is looking to post the strongest selling rate of the year, exceeding a 92-million-unit selling rate. Positive year-over-year growth of 3% is projected, with China and Japan returning to neutral volume levels.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2024년",
+      "units": 88.7,
+      "unit_label": "백만 대",
+      "yoy_pct": 2.2,
+      "is_forecast": true,
+      "quote": "\"The global outlook for 2024 has been revised slightly downward again by 200,000 units, with the forecast now standing at 88.7 million units, a 2.2% increase from 2023.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": [
+    {
+      "claim": "미국 6월 신차 판매는 사이버 공격으로 4.2% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "사이버 공격과 소프트웨어 장애가 딜러의 거래 처리를 제한했다.",
+          "quote": "The United States had a 4.2% decrease due to the cyberattack and Japan experienced a 4.8% drop due to vehicle shortages.",
+          "quote_verified": false
+        }
+      ],
+      "mechanism": "사이버 공격·소프트웨어 장애 → 딜러 거래 처리 제한 → 6월 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "due to",
+      "quote": "The United States had a 4.2% decrease due to the cyberattack and Japan experienced a 4.8% drop due to vehicle shortages.",
+      "quote_verified": false,
+      "drop_reason": "원문 인용 확인 불가"
+    },
+    {
+      "claim": "일본의 6월 신차 판매는 차량 부족으로 4.8% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "일본",
+      "segment": "일본 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량 공급이 부족했다.",
+          "quote": "The United States had a 4.2% decrease due to the cyberattack and Japan experienced a 4.8% drop due to vehicle shortages.",
+          "quote_verified": false
+        }
+      ],
+      "mechanism": "차량 부족 → 판매 가능한 물량 제한 → 6월 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "due to",
+      "quote": "The United States had a 4.2% decrease due to the cyberattack and Japan experienced a 4.8% drop due to vehicle shortages.",
+      "quote_verified": false,
+      "drop_reason": "원문 인용 확인 불가"
+    }
+  ]
+}

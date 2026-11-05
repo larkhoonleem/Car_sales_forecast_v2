@@ -1,0 +1,243 @@
+{
+  "report_idx": "606039",
+  "company": "Hyundai",
+  "date": "2022-03-03",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380) 온도차가 있었던 EV 전략 발표",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=606039",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:28+00:00",
+  "input_chars": {
+    "raw": 9960,
+    "cleaned": 2335,
+    "sent": 2335
+  },
+  "usage": {
+    "completion_tokens": 3504,
+    "prompt_tokens": 3558,
+    "total_tokens": 7062,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1467,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1514,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "up",
+  "summary": "현대차는 기존 공장 활용·전용공장 설립과 수요지 현지생산 확대를 통해 글로벌 EV 판매를 2026년 84만대, 2030년 187만대로 늘릴 계획이다.",
+  "chains": [
+    {
+      "claim": "기존 공장 활용과 전용공장 설립을 통해 2030년 글로벌 EV 판매 187만대를 달성할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "기존 공장 활용과 전용공장 설립의 두 가지 방식으로 EV 생산능력을 확대한다.",
+          "quote": "현대차는 2030년 EV 187만대 달성을 위해 기존 공장 활용 및 전용공장 설립 등 두가지로 접근.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "수요 지역 중심으로 EV 현지생산을 최적화한다.",
+          "quote": "-2030년 전기차 187만대 달성을 위해 수요 지역 현지생산 최적화 추진",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기존 공장 활용·전용공장 설립 및 수요지 현지생산 최적화 → EV 생산기반 확대 → 글로벌 EV 판매 187만대 달성",
+      "conditions_risks": [
+        {
+          "text": "미국 EV 전용공장 투자에 대한 구체적인 계획은 제시되지 않았다.",
+          "quote": "기대했던 미국에서의 EV 전용공장 투자 관련해서는 구체적인 언급이 없었음.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성을 위해",
+      "quote": "현대차는 2030년 EV 187만대 달성을 위해 기존 공장 활용 및 전용공장 설립 등 두가지로 접근.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 GV70 전기차 현지생산을 시작한 뒤 생산을 확대할 방침이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "올해 말 이후",
+      "region": "미국",
+      "segment": "GV70 전기차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "알라바마 공장에서 GV70 전기차 생산을 시작하고 추후 확대한다.",
+          "quote": "미국에서는 올해 말 알라바마 공장에서 GV70 전기차를 생산하고 추후확대할 방침으로 밝혔으나, 기대했던 미국에서의 EV 전용공장 투자 관련해서는 구체적인 언급이 없었음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "알라바마 공장에 GV70 전기차 투입 → 미국 현지 EV 생산 개시 → 추후 생산 확대",
+      "conditions_risks": [
+        {
+          "text": "미국 EV 전용공장 투자에 대한 구체적인 언급은 없었다.",
+          "quote": "기대했던 미국에서의 EV 전용공장 투자 관련해서는 구체적인 언급이 없었음.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "추후확대할 방침",
+      "quote": "미국에서는 올해 말 알라바마 공장에서 GV70 전기차를 생산하고 추후확대할 방침으로 밝혔으나, 기대했던 미국에서의 EV 전용공장 투자 관련해서는 구체적인 언급이 없었음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 체코공장의 내연기관 생산 비중을 줄이고 EV 생산 비중을 점진적으로 확대할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "코나EV 생산에 이어 아이오닉5 투입을 검토한다.",
+          "quote": "유럽은 체코공장에서 내연기관 비중을 줄이고 EV 생산 비중을 점진적으로 확대(코나EV 생산 중이고 아이오닉5 투입 검토 중)하며, 그외 지역에서도 EV 현지생산을 강화할 계획으로 밝힘",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "체코공장 내연기관 비중 축소·EV 차종 투입 → EV 생산 비중의 점진적 확대",
+      "conditions_risks": [
+        {
+          "text": "아이오닉5 투입은 검토 단계다.",
+          "quote": "아이오닉5 투입 검토 중",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "점진적으로 확대",
+      "quote": "유럽은 체코공장에서 내연기관 비중을 줄이고 EV 생산 비중을 점진적으로 확대(코나EV 생산 중이고 아이오닉5 투입 검토 중)하며, 그외 지역에서도 EV 현지생산을 강화할 계획으로 밝힘",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽과 미국 이외 지역에서도 EV 현지생산을 강화할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "기타 지역",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "기타 지역의 EV 현지생산을 강화한다.",
+          "quote": "유럽은 체코공장에서 내연기관 비중을 줄이고 EV 생산 비중을 점진적으로 확대(코나EV 생산 중이고 아이오닉5 투입 검토 중)하며, 그외 지역에서도 EV 현지생산을 강화할 계획으로 밝힘",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 지역 현지생산 전략 → 기타 지역 EV 생산기반 강화 → 현지 EV 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "강화할 계획",
+      "quote": "유럽은 체코공장에서 내연기관 비중을 줄이고 EV 생산 비중을 점진적으로 확대(코나EV 생산 중이고 아이오닉5 투입 검토 중)하며, 그외 지역에서도 EV 현지생산을 강화할 계획으로 밝힘",
+      "quote_verified": true
+    },
+    {
+      "claim": "E-GMP 기반 아이오닉5와 GV60 출시가 동반되며 2021년 글로벌 EV 판매가 14.1만대로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "전기차 전용 플랫폼 E-GMP를 출시하고 아이오닉5와 GV60를 투입했다.",
+          "quote": "-현대차 글로벌 전기차 판매대수는 2020년 9.8만대에서 44% 증가한 2021년 14.1만대(판매비중 4%) 기록, 전기차 전용 플랫폼 E-GMP 런칭을 통해 아이오닉5, GV60를출시함",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "E-GMP 런칭 → 아이오닉5·GV60 출시 → 글로벌 EV 판매 44% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "통해",
+      "quote": "-현대차 글로벌 전기차 판매대수는 2020년 9.8만대에서 44% 증가한 2021년 14.1만대(판매비중 4%) 기록, 전기차 전용 플랫폼 E-GMP 런칭을 통해 아이오닉5, GV60를출시함",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2026년",
+      "units": 84,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "현대차는 전일 2022 CEO 인베스터 데이를 통해 글로벌 전기차 판매목표를 2026년 84만대(판매비중 17%), 2030년 187만대(판매비중 36%)로 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 187,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "현대차는 전일 2022 CEO 인베스터 데이를 통해 글로벌 전기차 판매목표를 2026년 84만대(판매비중 17%), 2030년 187만대(판매비중 36%)로 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2022년",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "-2022년 연간 가이던스: 도매판매 432만대, 매출성장 13~14%, 영업이익률 5.5~6.5%, 자동차 투자 9.2조원, 자동차 FCF -0.5~+1.0조원, 주당배당금은 전년동등 수준 이상",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 차종당 판매대수",
+      "period": "2030년",
+      "units": 11,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "특히 2030년 EV 영업이익률은 전기차 볼륨(차종당 판매대수를 2021년 2만대에서 2030년 11만대) 확대 및 차세대 배터리를 통해 10% 이상 달성하겠다는계획.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,338 @@
+{
+  "report_idx": "603632",
+  "company": "Kia",
+  "date": "2022-01-12",
+  "brokerage": "하이투자증권",
+  "title": "기아(000270)사라진 기저효과, 회복세는 아쉬우나",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=603632",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:18:52+00:00",
+  "input_chars": {
+    "raw": 8987,
+    "cleaned": 1470,
+    "sent": 1470
+  },
+  "usage": {
+    "completion_tokens": 3643,
+    "prompt_tokens": 2949,
+    "total_tokens": 6592,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 452,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 905,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 25,
+    "verified": 25
+  },
+  "volume_stance": "mixed",
+  "summary": "4Q21에는 차량용 반도체 쇼티지와 미국 한파·물류 차질로 생산·해외판매 회복이 기대에 못 미쳤지만, 2022년 하반기부터 스포티지·텔루라이드와 미국 EV6 출시가 판매 모멘텀을 높일 전망이다.",
+  "chains": [
+    {
+      "claim": "4Q21 생산 및 판매량 회복세가 기대에 미치지 못했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지 영향이 4Q21에도 지속됐다.",
+          "quote": "또한 12 월부터는 차량용 반도체 쇼티지 완화에 따른 특근 개시로 생산 및 판매량의 회복세가기대되었으나, 4Q21 에도 여전히 차량용 반도체 쇼티지 영향권에서 벗어나지 못했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 지속 → 특근 개시에도 공급 제약 잔존 → 생산 및 판매량 회복세가 기대에 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대되었으나",
+      "quote": "또한 12 월부터는 차량용 반도체 쇼티지 완화에 따른 특근 개시로 생산 및 판매량의 회복세가기대되었으나, 4Q21 에도 여전히 차량용 반도체 쇼티지 영향권에서 벗어나지 못했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 수출 차종인 스포티지·셀토스·쏘울의 12월 판매가 전년 대비 크게 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 12월",
+      "region": "미국",
+      "segment": "스포티지·셀토스·쏘울",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "미국 폭설 및 한파가 물류 차질을 일으켜 12월 판매에 부정적으로 작용했다.",
+          "quote": "미국시장에서의 폭설 및 한파로 인한 물류 차질 역시 동사 12 월 판매실적에 비우호적으로작용했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "해당 차종은 국내 및 멕시코 공장에서 생산해 미국에 수출한다.",
+          "quote": "특히 국내 및 멕시코 공장에서 생산하여 미국시장에 수출로 대응하고 있는스포티지, 셀토스, 쏘울의 전년 대비 판매실적이 크게 역성장한 것으로 파악된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 폭설·한파 → 수출 물류 차질 → 스포티지·셀토스·쏘울의 미국 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악된다",
+      "quote": "특히 국내 및 멕시코 공장에서 생산하여 미국시장에 수출로 대응하고 있는스포티지, 셀토스, 쏘울의 전년 대비 판매실적이 크게 역성장한 것으로 파악된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "12월 해외판매가 16.1만 대로 전년 대비 9.9%, 전월 대비 7.3% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 12월",
+      "region": "해외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지가 지속됐고 미국 폭설·한파로 물류 차질이 발생했다.",
+          "quote": "미국시장에서의 폭설 및 한파로 인한 물류 차질 역시 동사 12 월 판매실적에 비우호적으로작용했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "미국 수출 차종의 판매가 전년 대비 크게 역성장했다.",
+          "quote": "특히 국내 및 멕시코 공장에서 생산하여 미국시장에 수출로 대응하고 있는스포티지, 셀토스, 쏘울의 전년 대비 판매실적이 크게 역성장한 것으로 파악된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 제약 및 미국 물류 차질 → 미국 수출 차종 판매 감소 → 해외판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이에 따라",
+      "quote": "이에 따라 12 월 내수 판매는 4.8 만 대(YoY +23.0%, MoM +3.8%)의 호실적을 기록했으나 해외판매는 16.1 만 대(YoY -9.9%, MoM -7.3%)를 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 스포티지 출시로 미국 판매 모멘텀이 강화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q22 이후",
+      "region": "미국",
+      "segment": "스포티지",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 스포티지가 1Q22 중 미국에서 판매 개시될 예정이다.",
+          "quote": "동사의 주요 볼륨 모델인 스포티지 신형(NQ5)은 미국, 유럽 등 선진 시장에서 1Q22 중 판매개시가 예정되어 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 스포티지 1Q22 판매 개시 → 신차 효과 발생 → 미국 판매 모멘텀 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예정되어 있다",
+      "quote": "동사의 주요 볼륨 모델인 스포티지 신형(NQ5)은 미국, 유럽 등 선진 시장에서 1Q22 중 판매개시가 예정되어 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 스포티지 출시로 유럽 판매 모멘텀이 강화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q22 이후",
+      "region": "유럽",
+      "segment": "스포티지",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 스포티지가 1Q22 중 유럽에서 판매 개시될 예정이다.",
+          "quote": "동사의 주요 볼륨 모델인 스포티지 신형(NQ5)은 미국, 유럽 등 선진 시장에서 1Q22 중 판매개시가 예정되어 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 스포티지 1Q22 판매 개시 → 신차 효과 발생 → 유럽 판매 모멘텀 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예정되어 있다",
+      "quote": "동사의 주요 볼륨 모델인 스포티지 신형(NQ5)은 미국, 유럽 등 선진 시장에서 1Q22 중 판매개시가 예정되어 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년부터 국내 스포티지의 연간 신차 효과가 본격 반영될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "국내",
+      "segment": "스포티지",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "국내 스포티지 판매가 3Q21부터 시작돼 2022년에는 연간 판매 기간이 온전히 반영된다.",
+          "quote": "국내에서도 3Q21 부터 판매가 개시됐기 때문에 본격적인 스포티지 full-year 신차효과 반영은 2022 년부터 시작될 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3Q21 국내 판매 개시 → 2022년 판매 기간의 연간 반영 → 스포티지 신차 효과 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시작될 것으로 판단한다",
+      "quote": "국내에서도 3Q21 부터 판매가 개시됐기 때문에 본격적인 스포티지 full-year 신차효과 반영은 2022 년부터 시작될 것으로 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "텔루라이드 페이스리프트 출시가 하반기 미국 판매 모멘텀을 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 하반기",
+      "region": "미국",
+      "segment": "텔루라이드",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드 페이스리프트 모델이 2022년 하반기 출시될 예정이다.",
+          "quote": "미국시장에서 ‘21 년 12 월누계 9.4 만 대 판매실적을 기록하며 스포티지, 쏘렌토의 성적을 상회한 텔루라이드의페이스리프트 모델 역시 2022 년 하반기 중 출시 예정이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "텔루라이드는 2021년 12월 누계 9.4만 대로 스포티지와 쏘렌토 판매를 상회했다.",
+          "quote": "미국시장에서 ‘21 년 12 월누계 9.4 만 대 판매실적을 기록하며 스포티지, 쏘렌토의 성적을 상회한 텔루라이드의페이스리프트 모델 역시 2022 년 하반기 중 출시 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매 기반이 강한 텔루라이드의 페이스리프트 출시 → 신차 효과 → 하반기 미국 판매 모멘텀 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "출시 예정이다",
+      "quote": "미국시장에서 ‘21 년 12 월누계 9.4 만 대 판매실적을 기록하며 스포티지, 쏘렌토의 성적을 상회한 텔루라이드의페이스리프트 모델 역시 2022 년 하반기 중 출시 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "상반기까지 차량 판매 회복이 반도체 쇼티지 영향으로 제약될 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 상반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "상반기까지 차량용 반도체 쇼티지 영향에서 완전히 벗어나기 어려울 가능성이 있다.",
+          "quote": "비록 상반기까지는 차량용 반도체 쇼티지 영향권에서 완전히 벗어나기 어려울 가능성이높지만 하반기부터는 주요 신차 출시에 따른 모멘텀을 기대할 수 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 지속 → 생산·공급 제약 잔존 → 상반기 판매 회복 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "어려울 가능성이높지만",
+      "quote": "비록 상반기까지는 차량용 반도체 쇼티지 영향권에서 완전히 벗어나기 어려울 가능성이높지만 하반기부터는 주요 신차 출시에 따른 모멘텀을 기대할 수 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "주요 신차 출시로 하반기 판매 모멘텀이 강화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하반기부터 주요 신차가 출시된다.",
+          "quote": "비록 상반기까지는 차량용 반도체 쇼티지 영향권에서 완전히 벗어나기 어려울 가능성이높지만 하반기부터는 주요 신차 출시에 따른 모멘텀을 기대할 수 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 신차 출시 → 신차 효과 발생 → 하반기 판매 모멘텀 강화",
+      "conditions_risks": [
+        {
+          "text": "상반기까지 차량용 반도체 쇼티지 영향에서 완전히 벗어나기 어려울 수 있다.",
+          "quote": "비록 상반기까지는 차량용 반도체 쇼티지 영향권에서 완전히 벗어나기 어려울 가능성이높지만 하반기부터는 주요 신차 출시에 따른 모멘텀을 기대할 수 있다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대할 수 있다",
+      "quote": "비록 상반기까지는 차량용 반도체 쇼티지 영향권에서 완전히 벗어나기 어려울 가능성이높지만 하반기부터는 주요 신차 출시에 따른 모멘텀을 기대할 수 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6의 미국 판매 개시가 미국 EV 판매 모멘텀을 뒷받침할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 상반기",
+      "region": "미국",
+      "segment": "EV6·EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "E-GMP 기반 EV6가 상반기 중 미국에서 판매될 예정이다.",
+          "quote": "더 나아가 E-GMP 기반의 EV6 역시 상반기 중 미국 판매가 예정되어 있기에 최대 BEV 격전지로 급부상하고있는 미국시장에 본격 진입하며 동사의 신차 모멘텀을 뒷받침해줄 수 있을 것으로 전망한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "미국이 최대 BEV 격전지로 급부상하고 있다.",
+          "quote": "더 나아가 E-GMP 기반의 EV6 역시 상반기 중 미국 판매가 예정되어 있기에 최대 BEV 격전지로 급부상하고있는 미국시장에 본격 진입하며 동사의 신차 모멘텀을 뒷받침해줄 수 있을 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 미국 판매 개시 → BEV 핵심 시장 본격 진입 → 미국 EV 신차 판매 모멘텀 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "뒷받침해줄 수 있을 것으로 전망한다",
+      "quote": "더 나아가 E-GMP 기반의 EV6 역시 상반기 중 미국 판매가 예정되어 있기에 최대 BEV 격전지로 급부상하고있는 미국시장에 본격 진입하며 동사의 신차 모멘텀을 뒷받침해줄 수 있을 것으로 전망한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,482 @@
+{
+  "report_idx": "599739",
+  "company": "Hyundai",
+  "date": "2021-10-27",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380)판매 가이던스 낮췄으나 자동차부문 매출과 수익성 향상 전망",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599739",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:27+00:00",
+  "input_chars": {
+    "raw": 13222,
+    "cleaned": 2593,
+    "sent": 2593
+  },
+  "usage": {
+    "completion_tokens": 6025,
+    "prompt_tokens": 3771,
+    "total_tokens": 9796,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1527,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3768,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 36,
+    "verified": 36
+  },
+  "volume_stance": "mixed",
+  "summary": "코로나19와 반도체 부족으로 2021년 판매 목표는 하향됐지만, 4분기 수급 개선과 SUV·전기차·제네시스 신차 효과로 판매 회복 및 믹스 개선을 전망한다.",
+  "chains": [
+    {
+      "claim": "2021년 글로벌 도매판매 목표를 416만대에서 400만대로 하향했다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "코로나19 장기화와 반도체 수급 차질",
+          "quote": "코로나19 장기화 및 반도체 수급 차질 영향으로 2021년 도매 판매 목표를 기존 416 만대에서 400만대로 낮춰 잡음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "코로나19 장기화 및 반도체 수급 차질 → 생산·공급 제약 → 2021년 도매판매 목표 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "낮춰 잡음",
+      "quote": "코로나19 장기화 및 반도체 수급 차질 영향으로 2021년 도매 판매 목표를 기존 416 만대에서 400만대로 낮춰 잡음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 글로벌 도매판매가 전년동기 대비 9.9% 감소한 89.9만대를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 칩 부족에 따른 생산차질",
+          "quote": "현대차의 2021년 3분기 영업실적은 반도체 칩 부족에 따른 생산차질로 낮아진 컨센서스에 부합. 3분기 글로벌 도매판매는 89.9만대로 전년동기비 9.9% 감소했으나 믹스개선에 힘입어 매출액은 28.9조원으로 전년동기비 4.7% 증가했음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 칩 부족 → 생산차질 → 글로벌 도매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "현대차의 2021년 3분기 영업실적은 반도체 칩 부족에 따른 생산차질로 낮아진 컨센서스에 부합. 3분기 글로벌 도매판매는 89.9만대로 전년동기비 9.9% 감소했으나 믹스개선에 힘입어 매출액은 28.9조원으로 전년동기비 4.7% 증가했음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 도매판매가 3분기 대비 15~20% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "동남아 코로나 확산 완화에 따라 3분기보다 반도체 수급이 개선될 전망",
+          "quote": "동남아 지역 코로나 확산은 9월을 넘어서부터 완화되고 있으나 반도체 업체의 라인 정상화까지는 추가적인 시간이 필요. 이에 따라 4분기에도 반도체 공급부족의 영향이 지속 및 내년까지 이어질 것으로 보임.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "3분기보다 수급이 개선돼 4분기 도매판매가 15~20% 증가할 것으로 예상",
+          "quote": "3분기보다는 수급이 개선될 것으로 판단하고 있으며, 4분기에는 3분기 대비 15~20%의 도매판매 증가를 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "동남아 코로나 확산 완화 → 반도체 수급 개선 → 생산차질 완화 → 전분기 대비 도매판매 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 업체 라인 정상화에 시간이 필요해 공급 부족이 내년까지 이어질 수 있다.",
+          "quote": "이에 따라 4분기에도 반도체 공급부족의 영향이 지속 및 내년까지 이어질 것으로 보임.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "예상",
+      "quote": "3분기보다는 수급이 개선될 것으로 판단하고 있으며, 4분기에는 3분기 대비 15~20%의 도매판매 증가를 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 누계 글로벌 전기차 판매가 전년동기 대비 40% 증가한 9.9만대를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q21 누계",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉5의 유럽 판매와 코나EV의 유럽 판매 호조",
+          "quote": "아이오닉5는 유럽까지 판매되며 누적 판매량이 3만대를 넘었고, 유럽에서 여전히 높은 코나EV 판매 호조가 전기차 판매 증가를 견인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉5 유럽 판매 확대 및 코나EV 판매 호조 → 글로벌 전기차 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "견인",
+      "quote": "3분기 누계 글로벌 전기차 판매는 9.9만대로 전년동기비 40% 증가. 아이오닉5는 유럽까지 판매되며 누적 판매량이 3만대를 넘었고, 유럽에서 여전히 높은 코나EV 판매 호조가 전기차 판매 증가를 견인.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 미국 자동차 산업수요가 전년동기 대비 13% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q21",
+      "region": "미국",
+      "segment": "전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 시장의 재고 부족 심화",
+          "quote": "3분기 미국은 재고부족 현상이 심화되며 산업수요가 전년비 13% 감소했으나 현대차는산타크루즈, GV70, GV80 등 SUV 중심의 판매가 확대되면서 소매판매가 19.4만대로 11% 증가했고, 점유율도 5.7%로 1%p 개선됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 심화 → 구매 가능한 차량 감소 → 미국 산업수요 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "3분기 미국은 재고부족 현상이 심화되며 산업수요가 전년비 13% 감소했으나 현대차는산타크루즈, GV70, GV80 등 SUV 중심의 판매가 확대되면서 소매판매가 19.4만대로 11% 증가했고, 점유율도 5.7%로 1%p 개선됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 현대차 미국 소매판매가 19.4만대로 11% 증가하고 점유율이 1%p 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q21",
+      "region": "미국",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "산타크루즈·GV70·GV80 등 SUV 중심의 판매 확대",
+          "quote": "3분기 미국은 재고부족 현상이 심화되며 산업수요가 전년비 13% 감소했으나 현대차는산타크루즈, GV70, GV80 등 SUV 중심의 판매가 확대되면서 소매판매가 19.4만대로 11% 증가했고, 점유율도 5.7%로 1%p 개선됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산타크루즈·GV70·GV80 등 SUV 판매 확대 → 미국 소매판매 및 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "3분기 미국은 재고부족 현상이 심화되며 산업수요가 전년비 13% 감소했으나 현대차는산타크루즈, GV70, GV80 등 SUV 중심의 판매가 확대되면서 소매판매가 19.4만대로 11% 증가했고, 점유율도 5.7%로 1%p 개선됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 미국 시장의 수요 회복이 일부 지연될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "미국",
+      "segment": "전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 불균형에 따른 생산차질 지속",
+          "quote": "4분기에도 반도체 수급 불균형에 따른생산차질이 지속된다고 보고 있고 수요 회복세가 일부 지연될 것으로 전망하고 있으나내년에는 대기수요 및 코로나19 안정세로 미국 시장 산업수요는 더욱 회복될 것으로전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 불균형 → 생산차질 지속 → 공급 제약 → 미국 수요 회복 지연",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망하고 있으나",
+      "quote": "4분기에도 반도체 수급 불균형에 따른생산차질이 지속된다고 보고 있고 수요 회복세가 일부 지연될 것으로 전망하고 있으나내년에는 대기수요 및 코로나19 안정세로 미국 시장 산업수요는 더욱 회복될 것으로전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 미국 자동차 산업수요가 더욱 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "미국",
+      "segment": "전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "대기수요와 코로나19 안정세",
+          "quote": "4분기에도 반도체 수급 불균형에 따른생산차질이 지속된다고 보고 있고 수요 회복세가 일부 지연될 것으로 전망하고 있으나내년에는 대기수요 및 코로나19 안정세로 미국 시장 산업수요는 더욱 회복될 것으로전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대기수요 및 코로나19 안정세 → 자동차 구매수요 회복 → 미국 산업수요 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망",
+      "quote": "4분기에도 반도체 수급 불균형에 따른생산차질이 지속된다고 보고 있고 수요 회복세가 일부 지연될 것으로 전망하고 있으나내년에는 대기수요 및 코로나19 안정세로 미국 시장 산업수요는 더욱 회복될 것으로전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 판매가 2022년에 2021년 대비 약 10% 이상 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "GV60 계약 호조와 신형 G90 출시 등 제네시스 신차 모멘텀",
+          "quote": "최근 출시한 제네시스 첫 전용 전기차 모델인 GV60의 계약 일주만에 1만대를 돌파하였고, 연말에는 제네시스 플래그쉽 모델인 신형 G90의 출시가 예정되어 있음.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "제네시스 판매 모멘텀이 2022년에도 지속될 전망",
+          "quote": "이에 제네시스 판매모멘텀은 2022년에도 지속되어 올해 대비 약 10% 이상 증가할 것으로 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV60 계약 호조 및 신형 G90 출시 → 제네시스 신차 판매 모멘텀 지속 → 2022년 판매 10% 이상 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망",
+      "quote": "이에 제네시스 판매모멘텀은 2022년에도 지속되어 올해 대비 약 10% 이상 증가할 것으로 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년부터 유럽에서 제네시스 판매가 본격 확대될 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "유럽",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "미국 시장에서 제네시스가 성공적으로 안착",
+          "quote": "미국시장에서의 성공적인 안착을 바탕으로 내년부터 유럽과 중국시장에서 본격적인 판매 확대기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 시장의 성공적인 안착 → 해외 확장 기반 확보 → 유럽 제네시스 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "미국시장에서의 성공적인 안착을 바탕으로 내년부터 유럽과 중국시장에서 본격적인 판매 확대기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년부터 중국에서 제네시스 판매가 본격 확대될 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "중국",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "미국 시장에서 제네시스가 성공적으로 안착",
+          "quote": "미국시장에서의 성공적인 안착을 바탕으로 내년부터 유럽과 중국시장에서 본격적인 판매 확대기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 시장의 성공적인 안착 → 해외 확장 기반 확보 → 중국 제네시스 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "미국시장에서의 성공적인 안착을 바탕으로 내년부터 유럽과 중국시장에서 본격적인 판매 확대기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스는 2030년경부터 전기차와 수소차만 판매할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2030년경",
+      "region": "글로벌",
+      "segment": "제네시스 EV·수소차",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "2025년부터 제네시스 전동화 모델만 출시",
+          "quote": "제네시스는 2025년 전동화 모델만 출시하여 2030년경부터 전기차/수소차 모델만 판매할 계획.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년부터 전동화 모델만 출시 → 내연기관 신차 축소 → 2030년경 EV·수소차 판매 비중 100%",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획",
+      "quote": "제네시스는 2025년 전동화 모델만 출시하여 2030년경부터 전기차/수소차 모델만 판매할 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스는 2030년 연간 40만대 판매를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "제네시스 EV·수소차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "8개의 전기차·수소차 라인업 완성 계획",
+          "quote": "2030년 럭셔리 EV 시장내 Top-tier 입지를 달성하기 위해 8개의 전기차와 수소 라인업을 완성하여 연간 40만대의 판매를 목표하고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "8개 전기차·수소차 라인업 완성 → 럭셔리 EV 시장 입지 강화 → 연간 40만대 판매 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표하고 있음",
+      "quote": "2030년 럭셔리 EV 시장내 Top-tier 입지를 달성하기 위해 8개의 전기차와 수소 라인업을 완성하여 연간 40만대의 판매를 목표하고 있음.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2021년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "코로나19 장기화 및 반도체 수급 차질 영향으로 2021년 도매 판매 목표를 기존 416 만대에서 400만대로 낮춰 잡음.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q21E",
+      "units": 1078,
+      "unit_label": "천대",
+      "yoy_pct": -6.7,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  878  767  1,025  1,155  1,031  1,109  1,022  1,078  3,796  4,240  4,409\n\n소매판매  -17.9  -32.8  -4.9  -2.8  17.4  44.6  -0.3  -6.7  -15.2  11.7  4.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2021E",
+      "units": 4240,
+      "unit_label": "천대",
+      "yoy_pct": 11.7,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  878  767  1,025  1,155  1,031  1,109  1,022  1,078  3,796  4,240  4,409\n\n소매판매  -17.9  -32.8  -4.9  -2.8  17.4  44.6  -0.3  -6.7  -15.2  11.7  4.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2022E",
+      "units": 4409,
+      "unit_label": "천대",
+      "yoy_pct": 4.0,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  878  767  1,025  1,155  1,031  1,109  1,022  1,078  3,796  4,240  4,409\n\n소매판매  -17.9  -32.8  -4.9  -2.8  17.4  44.6  -0.3  -6.7  -15.2  11.7  4.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매 목표",
+      "period": "2025년",
+      "units": 56,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2025년 전기차 판매목표 56만대는 시장 환경 대비 보수적이어서 전동화 가속화 전략을 수립 중.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 제네시스 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 10.0,
+      "is_forecast": true,
+      "quote": "이에 제네시스 판매모멘텀은 2022년에도 지속되어 올해 대비 약 10% 이상 증가할 것으로 전망.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 제네시스 판매 목표",
+      "period": "2030년",
+      "units": 40,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 럭셔리 EV 시장내 Top-tier 입지를 달성하기 위해 8개의 전기차와 수소 라인업을 완성하여 연간 40만대의 판매를 목표하고 있음.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,132 @@
+{
+  "report_idx": "611750",
+  "company": "Kia",
+  "date": "2022-07-25",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 낮은 재고 · 높은 대기 수요의 힘",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611750",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:10+00:00",
+  "input_chars": {
+    "raw": 14215,
+    "cleaned": 1105,
+    "sent": 1105
+  },
+  "usage": {
+    "completion_tokens": 1756,
+    "prompt_tokens": 2740,
+    "total_tokens": 4496,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 858,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 696,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "down",
+  "summary": "반도체·물류·부품 공급 차질로 2Q22 중국 제외 판매량이 감소했으며, 110만대의 대기 수요를 바탕으로 하반기에도 낮은 재고가 이어질 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q22 중국 제외 연결 판매량이 전년 동기 대비 1% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q22",
+      "region": "글로벌(중국 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족, 물류 대란, 중국·유럽발 부품 공급 차질",
+          "quote": "반도체 부족, 물류 대란, 중국  유럽으로부터의 부품 공급 차질 등의 영향으로 연결 기준 (중국 제외) 판매량은 전년 동기 대비 -1% 줄었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족·물류 대란·중국 및 유럽발 부품 공급 차질 → 차량 공급 제약 → 중국 제외 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "등의 영향으로",
+      "quote": "반도체 부족, 물류 대란, 중국  유럽으로부터의 부품 공급 차질 등의 영향으로 연결 기준 (중국 제외) 판매량은 전년 동기 대비 -1% 줄었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "소비자 인도 물량 감소로 재고 부족과 초과 수요가 더욱 강화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2Q22",
+      "region": "글로벌(중국 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "공급 차질에 따른 소비자 인도 물량 감소",
+          "quote": "그러나 이 같은 소비자인도 물량 감소는 재고 부족과 초과 수요 상황을 더욱 강화했고, 판매 가격을 극단적으로 끌어올렸다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 인도 물량 감소 → 가용 재고 축소 → 재고 부족과 초과 수요 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "더욱 강화했고",
+      "quote": "그러나 이 같은 소비자인도 물량 감소는 재고 부족과 초과 수요 상황을 더욱 강화했고, 판매 가격을 극단적으로 끌어올렸다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 대기 수요를 기반으로 하반기에도 낮은 재고 흐름이 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 대기 수요가 5개월치인 110만대에 달함",
+          "quote": "하반기에도낮은 재고 흐름이 이어질 전망이다. 현재 기아의 글로벌 대기 수요는 5개월치 (110 만대)에 달한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "글로벌 재고가 18일로 최적 재고 70~80일보다 낮고, 주요 글로벌 업체 중 최저 수준",
+          "quote": "글로벌 재고는 18일 (vs. 최적 재고 70-80일)에 불과하며, 이는 순수 BEV 생산 업체를 제외한 글로벌 자동차 업체 중 가장 낮은 수준이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 대기 수요 110만대 → 차량 공급 대비 높은 초과 수요 지속 → 하반기 낮은 재고 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어질 전망이다",
+      "quote": "호실적 전개의 핵심 근거는 높은 대기 수요에 기반한 낮은 재고이다. 하반기에도낮은 재고 흐름이 이어질 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

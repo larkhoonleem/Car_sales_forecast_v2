@@ -1,0 +1,562 @@
+{
+  "report_idx": "t1-134c21c7ab6c",
+  "company": "미국 시장",
+  "date": "2025-10-23",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData Automotive Forecast October 2025",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2025-10-23-jd-power-globaldata-automotive-forecast-october-2025",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:46:27+00:00",
+  "input_chars": {
+    "raw": 12664,
+    "cleaned": 12664,
+    "sent": 12664
+  },
+  "usage": {
+    "completion_tokens": 5597,
+    "prompt_tokens": 4998,
+    "total_tokens": 10595,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1497,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2962,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 46,
+    "verified": 46
+  },
+  "volume_stance": "mixed",
+  "summary": "2025년 10월 미국 판매는 세액공제 종료에 따른 EV 구매 선반영의 반작용과 비EV의 가격·인센티브 부담으로 감소하지만, 중국 지원 연장과 유럽 실적 개선으로 2025년 글로벌 전망은 상향됐다.",
+  "chains": [
+    {
+      "claim": "9월 미국 EV 판매가 구매 선반영으로 크게 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 9월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 EV 세액공제의 9월 30일 종료를 앞두고 소비자들이 구매를 앞당겼다.",
+          "quote": "The expiration of federal EV credits on Sept. 30 caused EV shoppers to pull ahead their purchases, driving a significant increase in EV sales and inflating the overall industry sales pace.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 세액공제 종료 임박 → EV 구매 선반영 → 9월 EV 판매 급증",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "caused",
+      "quote": "The expiration of federal EV credits on Sept. 30 caused EV shoppers to pull ahead their purchases, driving a significant increase in EV sales and inflating the overall industry sales pace.",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 미국 전체 신차 판매 속도가 하락한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 10월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "EV 세액공제 종료 전 구매 선반영의 반작용으로 EV 판매가 급감한다.",
+          "quote": "October’s results reflect a notable, but expected decline in the new-vehicle sales pace, due almost entirely to sales of electric vehicles.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "전월 대비 업계 판매 속도 감소분 120만 대 중 EV가 100만 대를 차지한다.",
+          "quote": "On a volume basis, EVs account for 1.0 million of the 1.2 million-unit decline in the industry sales pace compared with a month ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "세액공제 종료 전 EV 구매 선반영 → 10월 EV 수요 공백 → 미국 전체 판매 속도 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expected decline",
+      "quote": "October’s results reflect a notable, but expected decline in the new-vehicle sales pace, due almost entirely to sales of electric vehicles.",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 미국 EV 판매와 소매 판매 비중이 급락한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2025년 10월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 EV 세액공제 종료 후 선반영 구매의 반작용이 발생했다.",
+          "quote": "Now that the federal EV credit has expired, the industry is dealing with the consequences of those accelerated purchases.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "EV 소매 비중이 9월 12.9%에서 10월 5.2%로 하락한다.",
+          "quote": "In October, EVs represent just 5.2% of new-vehicle retail sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 세액공제 종료 → 앞당겨진 구매의 반작용 → EV 판매 및 비중 급락",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "dealing with the consequences",
+      "quote": "Now that the federal EV credit has expired, the industry is dealing with the consequences of those accelerated purchases.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제조사의 가격 인하와 할인 확대가 EV 판매의 추가 하락을 억제한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 10월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제조사들이 세액공제 상실을 상쇄하기 위해 EV 가격을 낮추고 할인을 확대한다.",
+          "quote": "Actions by multiple manufacturers to reduce EV prices and increase discounts to offset the loss of the federal credit are helping to maintain EV affordability, thereby preventing an even larger decline in EV sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 가격 인하·할인 확대 → 세액공제 상실 일부 상쇄 및 구매여력 유지 → EV 판매 추가 감소 방지",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are helping",
+      "quote": "Actions by multiple manufacturers to reduce EV prices and increase discounts to offset the loss of the federal credit are helping to maintain EV affordability, thereby preventing an even larger decline in EV sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "비EV 판매 속도도 둔화한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 10월",
+      "region": "미국",
+      "segment": "비EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "높은 거래가격과 제한적인 인센티브가 구매여력을 압박한다.",
+          "quote": "For non-EVs, elevated transaction prices and restrained incentives are also contributing to the softer sales pace.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "월평균 금융 납입액이 10월 기준 사상 최고인 758달러에 이른다.",
+          "quote": "Affordability pressures remain, with monthly finance payments reaching a record for the month of October at $758.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 거래가격·제한적 인센티브 → 구매여력 압박 → 비EV 판매 속도 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributing to",
+      "quote": "For non-EVs, elevated transaction prices and restrained incentives are also contributing to the softer sales pace.",
+      "quote_verified": true
+    },
+    {
+      "claim": "업계 평균 인센티브 지출이 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 10월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "할인 수준이 높은 EV의 판매 비중이 감소한다.",
+          "quote": "The decline in manufacturers’ incentive spending is due almost entirely to reduced EV sales, since EVs typically have much higher discounts than non-EVs.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 판매 감소 → 고할인 차량의 판매 비중 축소 → 업계 평균 인센티브 지출 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "due almost entirely",
+      "quote": "The decline in manufacturers’ incentive spending is due almost entirely to reduced EV sales, since EVs typically have much higher discounts than non-EVs.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 하락과 높은 중고차 가격이 신차 수요를 지지한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리가 소폭 하락하고 중고차 가격은 높은 수준을 유지한다.",
+          "quote": "Interest rates have edged lower and used-vehicle prices remain strong, thereby helping consumers with a trade-in.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "중고차 가격 상승으로 10월 평균 트레이드인 순자산이 전년 대비 386달러 증가한 8,378달러다.",
+          "quote": "The rise in used-vehicle prices is good news for new-vehicle buyers with a trade-in, as average trade-in equity in October is up $386 year over year to $8,378.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 하락·중고차 가격 상승 → 트레이드인 구매자의 구매여력 개선 → 신차 수요 지지",
+      "conditions_risks": [
+        {
+          "text": "높은 기존 대출잔액이 트레이드인 순자산 증가 효과를 일부 상쇄한다.",
+          "quote": "That increase is partially offset by higher loan balances on vehicles being traded in.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "helping",
+      "quote": "Also, there are some positives for new-vehicle demand. Interest rates have edged lower and used-vehicle prices remain strong, thereby helping consumers with a trade-in.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연말 미국 판매는 보수적인 인센티브 전략에 제약될 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 잔여 기간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "판매 궤적은 제조사가 연말 판촉기에 수요를 얼마나 적극적으로 자극하는지에 달려 있다.",
+          "quote": "As manufacturers balance profitability with volume, the trajectory of sales will depend on how aggressively they choose to stimulate demand—especially during the holiday sales period.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "대부분의 지표는 연말까지 비교적 보수적인 전략을 가리킨다.",
+          "quote": "For now, most indicators point to relatively conservative strategies for the balance of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "보수적인 제조사 판촉·인센티브 전략 → 수요 자극 제한 → 연말 판매 제약",
+      "conditions_risks": [
+        {
+          "text": "11~12월 리스 만기가 전년 동기보다 약 15% 적다.",
+          "quote": "However, the number of leases set to expire in November and December are projected to be nearly 15% lower than the same period in 2024 and 48% lower than in 2023.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will depend",
+      "quote": "For now, most indicators point to relatively conservative strategies for the balance of the year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전통 하이브리드 판매 비중이 상승한다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 10월",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "PHEV 비중 급락 이후 완성차업체와 소비자의 관심이 전통 하이브리드로 이동했다.",
+          "quote": "As a result, automakers and consumers are turning their attention to traditional hybrids, which have gained traction.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "HEV 비중이 전년 10월보다 2.0%포인트 높은 14.2%로 상승했다.",
+          "quote": "Hybrid market share has risen to 14.2% month-to-date, up 2.0 percentage points from last October, a near all-time high.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PHEV 급락·전동화 시장 재조정 → 업체와 소비자의 전통 HEV 관심 확대 → HEV 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "As a result",
+      "quote": "As a result, automakers and consumers are turning their attention to traditional hybrids, which have gained traction.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 자동차 시장의 인센티브가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 9월",
+      "region": "중국",
+      "segment": "중국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 정부가 제조사 가격전쟁 속 과도한 할인을 억제하기 위해 개입했다.",
+          "quote": "The Chinese government has intervened in its domestic market to discourage excessive discounting amid a price war between manufacturers, resulting in lower incentives in September.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "정부의 과도한 할인 억제 개입 → 제조사 할인 축소 → 인센티브 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "resulting in",
+      "quote": "The Chinese government has intervened in its domestic market to discourage excessive discounting amid a price war between manufacturers, resulting in lower incentives in September.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 차량 판매량이 견조하게 유지된다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "중국",
+      "segment": "중국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 정부가 트레이드인 지원 제도를 계속 운영한다.",
+          "quote": "Still, the government continues to support sales through a trade-in scheme, keeping volumes healthy.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "정부 트레이드인 지원 → 차량 교체 수요 지원 → 판매량 견조",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "keeping volumes healthy",
+      "quote": "Still, the government continues to support sales through a trade-in scheme, keeping volumes healthy.",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 글로벌 경차 판매가 전년 대비 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 10월",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미와 CIS의 판매 감소가 다른 지역의 안정적이거나 소폭 증가한 판매를 상쇄한다.",
+          "quote": "Although many regions are likely to see stable volumes or slight increases in year-over-year terms, declines in North America and the Commonwealth of Independent States (CIS) are expected to result in a modest global year-over-year decrease.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미·CIS 판매 감소 → 다른 지역의 안정·소폭 증가 상쇄 → 글로벌 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to result",
+      "quote": "October global sales are expected to decrease 2.3% from October 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "러시아 자동차 판매가 금융 여건의 압박을 받는다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 10월",
+      "region": "러시아",
+      "segment": "러시아 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "자동차 금융 압력이 판매를 제약한다.",
+          "quote": "Pressures on auto financing are constraining sales in Russia.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "자동차 금융 압력 → 구매자 자금조달 제약 → 러시아 판매 감소 압력",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are constraining",
+      "quote": "Pressures on auto financing are constraining sales in Russia.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 글로벌 경차 판매 전망이 상향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 정부의 시장 지원이 연장됐다.",
+          "quote": "However, the extension of government support to the Chinese market and a more upbeat set of recent results in Europe has led to upward revisions to the global light-vehicle forecast.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "유럽의 최근 실적이 이전보다 긍정적이었다.",
+          "quote": "However, the extension of government support to the Chinese market and a more upbeat set of recent results in Europe has led to upward revisions to the global light-vehicle forecast.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 정부 지원 연장·유럽 실적 개선 → 지역 판매 전망 개선 → 글로벌 경차 전망 상향",
+      "conditions_risks": [
+        {
+          "text": "미국과 중국 간 희토류 수출 관련 무역 긴장이 다시 고조되고 있다.",
+          "quote": "Trade tensions between the United States and China appear to be on the rise again, as disagreements over the export of rare earth minerals ramp up.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has led to upward revisions",
+      "quote": "However, the extension of government support to the Chinese market and a more upbeat set of recent results in Europe has led to upward revisions to the global light-vehicle forecast.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 10월",
+      "units": 1249826,
+      "unit_label": "대",
+      "yoy_pct": -6.9,
+      "is_forecast": true,
+      "quote": "Total Sales 1,249,826 units (6.9% lower than October 2024)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 10월",
+      "units": 1051414,
+      "unit_label": "대",
+      "yoy_pct": -5.9,
+      "is_forecast": true,
+      "quote": "Retail Sales 1,051,414 units (5.9% lower than October 2024)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 총판매 SAAR",
+      "period": "2025년 10월",
+      "units": 15.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.1 million units, down 1.1 million units from October 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매판매 SAAR",
+      "period": "2025년 10월",
+      "units": 12.7,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 12.7 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2025년 10월",
+      "units": 198412,
+      "unit_label": "대",
+      "yoy_pct": -12.1,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 198,412 units in October, down 12.1% from October 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2025년 10월",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -2.3,
+      "is_forecast": true,
+      "quote": "October global sales are expected to decrease 2.3% from October 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2025년 10월",
+      "units": 91.3,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The global selling rate is expected to reach 91.3 million units in October, down from a rate of 93.8 million units in October 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 총판매",
+      "period": "2025년",
+      "units": 91.2,
+      "unit_label": "백만 대",
+      "yoy_pct": 2.7,
+      "is_forecast": true,
+      "quote": "We now see total 2025 sales at 91.2 million units, representing growth of 2.7% year over year.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

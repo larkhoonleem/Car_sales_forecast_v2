@@ -1,0 +1,149 @@
+{
+  "report_idx": "604329",
+  "company": "Hyundai",
+  "date": "2022-01-26",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380)아쉬움과 기대감이 공존하는 구간",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604329",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:30+00:00",
+  "input_chars": {
+    "raw": 12876,
+    "cleaned": 3258,
+    "sent": 3258
+  },
+  "usage": {
+    "completion_tokens": 2985,
+    "prompt_tokens": 4041,
+    "total_tokens": 7026,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1718,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1997,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "mixed",
+  "summary": "4Q21에는 차량용 반도체 쇼티지 장기화로 글로벌 도매판매가 감소했지만, 2022년에는 친환경차·BEV 판매 확대와 글로벌 도매판매 432만 대를 목표로 제시했다.",
+  "chains": [
+    {
+      "claim": "차량용 반도체 쇼티지 장기화로 4Q21 글로벌 도매판매 물량이 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지 장기화가 물량 감소를 초래했다.",
+          "quote": "당사는 4Q21 Preview 에서 동사가 YoY, QoQ 모두 증익을 보일 것으로 전망했으나, 차량용 반도체 쇼티지 장기화에 따른 물량감소로 인해 자동차 부문에서 전년 동기 대비 약 5,630 억 원의 감익이 발생하며수익성 악화의 주요 원인으로 작용했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 장기화 → 차량 공급 물량 감소 → 글로벌 도매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주요 원인으로 작용했다",
+      "quote": "당사는 4Q21 Preview 에서 동사가 YoY, QoQ 모두 증익을 보일 것으로 전망했으나, 차량용 반도체 쇼티지 장기화에 따른 물량감소로 인해 자동차 부문에서 전년 동기 대비 약 5,630 억 원의 감익이 발생하며수익성 악화의 주요 원인으로 작용했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 중심의 판매 믹스 개선으로 미국 시장의 인센티브 감소 추세가 지속됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "4Q21",
+      "region": "미국",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미국 소매판매에서 제네시스 비중이 4Q20 2.8%에서 4Q21 9.1%로 상승했다.",
+          "quote": "미국 시장 제네시스 판매 비중은 소매 기준 4Q21 9.1%(4Q20 2.8%)를 기록했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 판매 비중 상승 → 판매 믹스 개선 → 미국 시장 인센티브 감소 추세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "것으로 판단한다",
+      "quote": "첫째, 제네시스 중심의 판매 Mix 개선으로 인해미국 시장에서의 인센티브 감소 추세가 지속되면서 매출 차감 요인이 완화된것으로 판단한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매·중국 포함",
+      "period": "4Q21",
+      "units": 96.1,
+      "unit_label": "만대",
+      "yoy_pct": -15.7,
+      "is_forecast": false,
+      "quote": "4Q21 글로벌 도매판매는 중국 포함 96.1 만 대(YoY -15.7%), 중국 제외 86.3 만 대(YoY -13.6%)를 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매·중국 제외",
+      "period": "4Q21",
+      "units": 86.3,
+      "unit_label": "만대",
+      "yoy_pct": -13.6,
+      "is_forecast": false,
+      "quote": "4Q21 글로벌 도매판매는 중국 포함 96.1 만 대(YoY -15.7%), 중국 제외 86.3 만 대(YoY -13.6%)를 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "친환경차 판매 목표",
+      "period": "2022",
+      "units": 56.4,
+      "unit_label": "만대",
+      "yoy_pct": 33.8,
+      "is_forecast": true,
+      "quote": "동사는 이번 4Q21 실적 컨퍼런스콜을 통해 ‘22 년 판매 목표치를친환경차 56.4 만 대(YoY +33.8%), BEV 22 만 대(YoY +56.3%)로 제시하며, 보다구체적인 전동화 사업 전략 업데이트는 CEO Investor Day 를 통해 공유하겠다고공식적으로 밝힌 바 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "BEV 판매 목표",
+      "period": "2022",
+      "units": 22,
+      "unit_label": "만대",
+      "yoy_pct": 56.3,
+      "is_forecast": true,
+      "quote": "동사는 이번 4Q21 실적 컨퍼런스콜을 통해 ‘22 년 판매 목표치를친환경차 56.4 만 대(YoY +33.8%), BEV 22 만 대(YoY +56.3%)로 제시하며, 보다구체적인 전동화 사업 전략 업데이트는 CEO Investor Day 를 통해 공유하겠다고공식적으로 밝힌 바 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2022",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매 432 만 대, 연결기준 매출액 성장률 13~14% 및 영업이익률 5.5~6.5%, 자동차 투자계획 9.2 조 원, 자동차 FCF -0.5~+1.0 조 원, 주당배당금 전년 동등 수준 이상(‘21 년보통주 중간배당 1,000 원 / 기말배당 4,000 원)이 주요 골자다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

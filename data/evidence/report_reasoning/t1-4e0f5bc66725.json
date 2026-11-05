@@ -1,0 +1,251 @@
+{
+  "report_idx": "t1-4e0f5bc66725",
+  "company": "미국 시장",
+  "date": "2024-06-26",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility:  US auto sales advance again in June",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility--us-auto-sales-advance-again-in-june-302183146.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:35+00:00",
+  "input_chars": {
+    "raw": 3497,
+    "cleaned": 3497,
+    "sent": 3497
+  },
+  "usage": {
+    "completion_tokens": 3653,
+    "prompt_tokens": 2863,
+    "total_tokens": 6516,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 827,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "mixed",
+  "summary": "인센티브와 재고 증가로 6월 및 2분기 판매 속도는 개선되지만, 구매 여력 우려와 둔화하는 재고 증가로 향후 수개월은 현 추세에 머물며 BEV 비중은 신차 출시로 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "인센티브와 재고 증가에 힘입어 2분기 월별 판매 속도가 매월 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 2분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인센티브와 재고 수준이 증가하고 있다.",
+          "quote": "Supported by growing incentive and inventory levels, the monthly sales pace will have advanced every month in the second quarter and the estimated 16.0 million-unit SAAR average projected for the period would be the highest quarterly mark since Q2 2021.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인센티브 확대·재고 증가 → 차량 구매 및 공급 여건 개선 → 2분기 월별 판매 속도 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will have advanced",
+      "quote": "Supported by growing incentive and inventory levels, the monthly sales pace will have advanced every month in the second quarter and the estimated 16.0 million-unit SAAR average projected for the period would be the highest quarterly mark since Q2 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "딜러 관리 소프트웨어 사이버 공격과 일부 토요타·렉서스 차량의 판매 중단이 6월 판매 진전을 일부 저해할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장·토요타·렉서스",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "딜러 관리 소프트웨어 사이버 공격이 발생했다.",
+          "quote": "While recent events such as the dealer management software cyberattack and stop-sale announcement on certain Toyota and Lexus vehicles could hamper some of the progress realized earlier in the month, June US auto sales are expected to follow-up the notable May advance with another solid result.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "일부 토요타·렉서스 차량에 판매 중단이 발표됐다.",
+          "quote": "While recent events such as the dealer management software cyberattack and stop-sale announcement on certain Toyota and Lexus vehicles could hamper some of the progress realized earlier in the month, June US auto sales are expected to follow-up the notable May advance with another solid result.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "사이버 공격·일부 차량 판매 중단 → 딜러 판매 활동 및 판매 가능 물량 제약 → 6월 판매 진전 일부 저해",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could hamper",
+      "quote": "While recent events such as the dealer management software cyberattack and stop-sale announcement on certain Toyota and Lexus vehicles could hamper some of the progress realized earlier in the month, June US auto sales are expected to follow-up the notable May advance with another solid result.",
+      "quote_verified": true
+    },
+    {
+      "claim": "구매 여력 우려와 재고 증가세 둔화로 2024년 하반기 판매 전망은 혼조세를 보인다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2024년 하반기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "신차 구매 여력에 대한 우려가 지속되고 있다.",
+          "quote": "Mixed signals regarding the outlook for the second half of the year remain entrenched though, as new vehicle affordability concerns remain prevalent, and inventories are not expected to advance as strongly as they have done over the past 12 months.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "재고는 지난 12개월만큼 강하게 증가하지 않을 전망이다.",
+          "quote": "Mixed signals regarding the outlook for the second half of the year remain entrenched though, as new vehicle affordability concerns remain prevalent, and inventories are not expected to advance as strongly as they have done over the past 12 months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 구매 여력 우려·재고 증가세 둔화 → 수요와 공급 측 지원 약화 → 하반기 판매 전망 혼조",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "Mixed signals regarding the outlook",
+      "quote": "Mixed signals regarding the outlook for the second half of the year remain entrenched though, as new vehicle affordability concerns remain prevalent, and inventories are not expected to advance as strongly as they have done over the past 12 months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "혼재된 신차 수요 신호로 향후 수개월 판매량은 현재 추세에서 크게 변하지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신차 수요 환경에서 혼재된 신호가 지속되고 있다.",
+          "quote": "Mixed signals continue to prevail within the new vehicle demand environment, and we do not expect sales volumes over the next several months to dynamically change from the current trend.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 수요 환경의 혼재된 신호 → 뚜렷한 방향성 부재 → 판매량이 현재 추세에서 크게 변하지 않음",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we do not expect",
+      "quote": "Mixed signals continue to prevail within the new vehicle demand environment, and we do not expect sales volumes over the next several months to dynamically change from the current trend.",
+      "quote_verified": true
+    },
+    {
+      "claim": "예정된 신형 전기차 출시가 향후 여러 기간의 BEV 판매 비중 상승을 지원할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "향후 여러 기간 및 2024년 하반기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "쉐보레 이쿼녹스 EV, 혼다 프롤로그, 피아트 500e와 이후 지프 왜고니어 S, 폭스바겐 ID. Buzz가 출시될 예정이다.",
+          "quote": "BEV share is expected to advance over the next several periods, assisted by the the roll outs of vehicles such as the Chevrolet Equinox EV, Honda Prologue and Fiat 500e, all scheduled for launch over the next few months, followed by new BEVs such as the Jeep Wagoneer S and Volkswagen ID. Buzz slated for release in the second half of 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "다수의 신형 BEV 출시 → BEV 선택지 확대 → BEV 판매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to advance",
+      "quote": "BEV share is expected to advance over the next several periods, assisted by the the roll outs of vehicles such as the Chevrolet Equinox EV, Honda Prologue and Fiat 500e, all scheduled for launch over the next few months, followed by new BEVs such as the Jeep Wagoneer S and Volkswagen ID. Buzz slated for release in the second half of 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 경량차 총판매",
+      "period": "2024년 6월",
+      "units": 1402300,
+      "unit_label": "대",
+      "yoy_pct": 1,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects new light vehicle sales volume in June 2024 to reach 1.40 million units, up approximately 1% year over year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 경량차 총판매 SAAR",
+      "period": "2024년 6월",
+      "units": 16.2,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This volume would translate to an estimated sales pace of 16.2 million units (seasonally adjusted annual rate: SAAR), which would be the highest monthly mark for this metric since May 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량 트럭 판매 SAAR",
+      "period": "2024년 6월",
+      "units": 13,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.0\t12.8\t12.9",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 SAAR",
+      "period": "2024년 6월",
+      "units": 3.2,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.2\t3.1\t3.2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 경량차 평균 SAAR",
+      "period": "2024년 2분기",
+      "units": 16,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Supported by growing incentive and inventory levels, the monthly sales pace will have advanced every month in the second quarter and the estimated 16.0 million-unit SAAR average projected for the period would be the highest quarterly mark since Q2 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 판매",
+      "period": "2024년",
+      "units": 16,
+      "unit_label": "백만 대",
+      "yoy_pct": 2,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects calendar year 2024 new vehicle sales volume to reach approximately 16.0 million units, growth of over 2%, or an incremental 374,000 units, from the 2023 level.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

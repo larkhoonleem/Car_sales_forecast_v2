@@ -1,0 +1,239 @@
+{
+  "report_idx": "599922",
+  "company": "Kia",
+  "date": "2021-10-28",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270)3Q21Review: 기대치 상회, 4분기 전망도 긍정적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599922",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:18:00+00:00",
+  "input_chars": {
+    "raw": 11785,
+    "cleaned": 868,
+    "sent": 868
+  },
+  "usage": {
+    "completion_tokens": 3158,
+    "prompt_tokens": 2617,
+    "total_tokens": 5775,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1183,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 573,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 14
+  },
+  "volume_stance": "up",
+  "summary": "3분기 도매 판매는 생산 차질로 기대에 미치지 못했지만, 2022년 글로벌 신차 출시와 텔루라이드 증산 물량 출고로 판매 모멘텀이 이어질 전망이다.",
+  "chains": [
+    {
+      "claim": "3분기 도매 판매가 기대에 미치지 못했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "생산 차질로 도매 판매가 기대치를 하회했다.",
+          "quote": "생산 차질로 인해 도매 판매가 기대에 미치지 못했으나 ASP 상승(내수 2Q 2,830 만원 → 3Q 2,990 만원, 수출 2Q 18,700달러 → 3Q 19,600달러) 효과로 양호한 수익성을 거둠",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 차질 → 출고 제약 → 도매 판매 기대치 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대에 미치지 못했으나",
+      "quote": "생산 차질로 인해 도매 판매가 기대에 미치지 못했으나 ASP 상승(내수 2Q 2,830 만원 → 3Q 2,990 만원, 수출 2Q 18,700달러 → 3Q 19,600달러) 효과로 양호한 수익성을 거둠",
+      "quote_verified": true
+    },
+    {
+      "claim": "상위 트림과 첨단전장 사양 중심으로 판매 믹스가 개선되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "상위 트림·첨단전장 사양",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "같은 차급에서도 상위 트림과 첨단전장 사양을 선택하는 고객이 증가했다.",
+          "quote": "단순히 고급차가 많이 팔릴 뿐 아니라 같은 차급 내에서도 상위 트림과 첨단전장 사양을 선택하는 고객들이 늘고 있기 때문.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고객의 상위 트림·첨단전장 사양 선택 증가 → 옵션 및 트림 고급화 → 판매 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘고 있기 때문",
+      "quote": "신차 가격의 지속적인 상승은 인센티브 하락, 판매 믹스 개선, 옵션 및 트림 선택의 고급화가견인하고 있음. 단순히 고급차가 많이 팔릴 뿐 아니라 같은 차급 내에서도 상위 트림과 첨단전장 사양을 선택하는 고객들이 늘고 있기 때문.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 신차 공급이 회복되면 인센티브가 다시 상승할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 신차 공급 회복이 인센티브 상승 요인이다.",
+          "quote": "글로벌 신차 공급이 회복돼 인센티브가 다시상승하더라도 구조적 신차 가격 상승 효과가 더 크기 때문에 현재의 고마진율이 유지될 수 있을 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 신차 공급 회복 → 차량 공급 부족 완화 → 인센티브 재상승",
+      "conditions_risks": [
+        {
+          "text": "글로벌 신차 공급이 회복되는 경우의 조건부 전망이다.",
+          "quote": "글로벌 신차 공급이 회복돼 인센티브가 다시상승하더라도 구조적 신차 가격 상승 효과가 더 크기 때문에 현재의 고마진율이 유지될 수 있을 것",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상승하더라도",
+      "quote": "글로벌 신차 공급이 회복돼 인센티브가 다시상승하더라도 구조적 신차 가격 상승 효과가 더 크기 때문에 현재의 고마진율이 유지될 수 있을 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 스포티지의 글로벌 출시로 신차 판매 모멘텀이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "스포티지",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "국내에서 호평받는 스포티지가 2022년 글로벌 시장에 출시된다.",
+          "quote": "국내 시장에서 호평을받고 있는 스포티지가 2022 년 중 글로벌 시장에 출시되며 텔루라이드 증산 물량 출고도 본격화 될 전망임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 시장의 호평 → 2022년 스포티지 글로벌 출시 → 신차 판매 모멘텀 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "지속될 전망임",
+      "quote": "동사의 올해 실적을 견인한 신차 모멘텀은 2022년에도 지속될 전망임. 국내 시장에서 호평을받고 있는 스포티지가 2022 년 중 글로벌 시장에 출시되며 텔루라이드 증산 물량 출고도 본격화 될 전망임.",
+      "quote_verified": true
+    },
+    {
+      "claim": "텔루라이드 증산 물량의 출고가 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "텔루라이드",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "텔루라이드 증산 물량이 출고 증가로 이어질 전망이다.",
+          "quote": "국내 시장에서 호평을받고 있는 스포티지가 2022 년 중 글로벌 시장에 출시되며 텔루라이드 증산 물량 출고도 본격화 될 전망임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 증산 → 출고 가능 물량 증가 → 출고 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격화 될 전망임",
+      "quote": "국내 시장에서 호평을받고 있는 스포티지가 2022 년 중 글로벌 시장에 출시되며 텔루라이드 증산 물량 출고도 본격화 될 전망임.",
+      "quote_verified": true
+    },
+    {
+      "claim": "니로와 EV4 출시로 2022년 친환경차 신차 판매 모멘텀이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 상반기",
+      "region": "글로벌",
+      "segment": "니로·EV4",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "친환경차 전용 니로와 E-GMP 기반 전기 SUV EV4가 2022년 상반기 출시될 예정이다.",
+          "quote": "친환경차 전용 모델인 니로, E-GMP 기반의 전기 SUV EV4 등이 내년 상반기새롭게 출시될 예정임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "니로·EV4 신규 출시 → 친환경차 라인업 확대 → 신차 판매 모멘텀 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "출시될 예정임",
+      "quote": "동사의 올해 실적을 견인한 신차 모멘텀은 2022년에도 지속될 전망임. 친환경차 전용 모델인 니로, E-GMP 기반의 전기 SUV EV4 등이 내년 상반기새롭게 출시될 예정임.",
+      "quote_verified": false
+    },
+    {
+      "claim": "생산 차질에 따른 EV6 글로벌 출시 지연으로 EV 시장 점유율이 주춤했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV·EV6",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "생산 차질이 EV6의 글로벌 출시를 지연시켰다.",
+          "quote": "EV6 출시에도 불구하고 생산 차질로 인한 글로벌 출시 지연으로 EV 시장 점유율이 주춤한 상황이지만 4 분기 이후 본격적인 상승세가 나타날 것으로 기대됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 차질 → EV6 글로벌 출시 지연 → EV 시장 점유율 정체",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주춤한 상황",
+      "quote": "EV6 출시에도 불구하고 생산 차질로 인한 글로벌 출시 지연으로 EV 시장 점유율이 주춤한 상황이지만 4 분기 이후 본격적인 상승세가 나타날 것으로 기대됨.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

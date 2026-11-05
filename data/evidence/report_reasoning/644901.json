@@ -1,0 +1,460 @@
+{
+  "report_idx": "644901",
+  "company": "Hyundai",
+  "date": "2025-11-25",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 다채로운 믹스 개선 요소에 휴머노이드로 방점",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644901",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:02+00:00",
+  "input_chars": {
+    "raw": 25035,
+    "cleaned": 9711,
+    "sent": 9711
+  },
+  "usage": {
+    "completion_tokens": 4583,
+    "prompt_tokens": 7580,
+    "total_tokens": 12163,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 408,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 5536,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 37,
+    "verified": 37
+  },
+  "volume_stance": "up",
+  "summary": "미국의 강한 HEV 수요와 신형 펠리세이드·제네시스 HEV 출시, 인도의 GST 인하 및 신차 효과를 바탕으로 2026년 생산·판매와 SUV·HEV·프리미엄 믹스 개선을 전망한다.",
+  "chains": [
+    {
+      "claim": "SUV 중심의 믹스 재편과 제네시스 리브랜딩으로 2024년 글로벌 도매판매가 413만대에 도달했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "SUV 중심 믹스 재편 및 제네시스 리브랜딩",
+          "quote": "SUV 중심의 믹스 재편 및 제네시스 리브랜딩을 통해 2024년 도매판매 413만대를 달성하는데 이르렀다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 중심의 믹스 재편 및 제네시스 리브랜딩 → 상품·브랜드 경쟁력 강화 → 글로벌 도매판매 413만대 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성하는데 이르렀다",
+      "quote": "SUV 중심의 믹스 재편 및 제네시스 리브랜딩을 통해 2024년 도매판매 413만대를 달성하는데 이르렀다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA 가동으로 2025년 10월 누적 미국 공장 출고가 전년 동기 대비 19.4% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년 10월",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2024년 10월 HMGMA 신규 공장 가동 시작",
+          "quote": "2024년 10월부로 HMGMA 신규 공장 가동이 시작되었다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "미국 공장 합산 출고 318,906대, 전년 동기 대비 19.4% 증가",
+          "quote": "2025년 10월 기준 현대차 미국 공장 합산 출고 대수는 318,906대로 전년 동기 대비 19.4% 증가하며 HMGMA 가동 효과가 관찰되고있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA 신규 가동 → 미국 현지 생산능력 확대 → 미국 공장 합산 출고 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가동 효과가 관찰되고있다",
+      "quote": "2025년 10월 기준 현대차 미국 공장 합산 출고 대수는 318,906대로 전년 동기 대비 19.4% 증가하며 HMGMA 가동 효과가 관찰되고있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 강한 하이브리드 수요와 HEV 혼류 생산으로 HMGMA 생산 대수 확대가 가속화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026년부터",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 내 하이브리드 수요가 가파름",
+          "quote": "현대차는 앨래배마 공장 HEV 생산 대수를 늘림과 동시에 HMGMA HEV 혼류 생산을 검토하고 있으며, 미국 내 가파른 하이브리드수요를 감안하면 이는 HMGMA 생산 대수 확대를 가속화할 것으로 판단된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "HMGMA에서 HEV 혼류 생산 검토",
+          "quote": "현대차는 HMGMA 내 HEV 혼류 생산 또한검토 중이고, 높은 HEV 수요에 힘입어 HMGMA 가동률 상승에 기여할 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV 수요 증가 → HMGMA HEV 혼류 생산 → HMGMA 생산 대수 및 가동률 상승",
+      "conditions_risks": [
+        {
+          "text": "HMGMA는 전기차 중심으로 설계돼 미국 전기차 수요 둔화에 취약하다.",
+          "quote": "HMGMA는 본디 전기차 생산을 먼저 염두에 두고 설계된 공장이기에, 최근 미국 내에서 관찰되고 있는 전기차 수요 둔화에 취약하다는 비판을마주하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가속화할 것으로 판단된다",
+      "quote": "현대차는 앨래배마 공장 HEV 생산 대수를 늘림과 동시에 HMGMA HEV 혼류 생산을 검토하고 있으며, 미국 내 가파른 하이브리드수요를 감안하면 이는 HMGMA 생산 대수 확대를 가속화할 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "앨래배마 공장의 싼타페 HEV 생산 확대 기조가 2026년에도 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "싼타페 HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 HEV 수요에 대응해 싼타페 HEV 생산을 확대",
+          "quote": "이미 올해부터 현대차는 앨래배마 공장 싼타페 HEV 생산대수를 큰 폭으로 늘린 것으로 추정되며, 이와 같은 기조는 2026년에도 이어질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV 수요 증가 → 앨래배마 공장의 싼타페 HEV 증산 → 2026년 생산 확대 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이어질 전망이다",
+      "quote": "이미 올해부터 현대차는 앨래배마 공장 싼타페 HEV 생산대수를 큰 폭으로 늘린 것으로 추정되며, 이와 같은 기조는 2026년에도 이어질 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "더 올 뉴 펠리세이드를 중심으로 HMGMA의 HEV 생산이 2026년부터 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026년부터",
+      "region": "미국",
+      "segment": "더 올 뉴 펠리세이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HEV 파워트레인을 탑재한 더 올 뉴 펠리세이드 생산",
+          "quote": "HMGMA의 경우에는 HEV PT가 탑재된 더 올 뉴팰리세이드를 중심으로 당장 2026년부터 HEV 차량 생산이 본격화될 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "HEV 혼류 생산을 위한 추가 설비 필요가 크지 않음",
+          "quote": "실제로 HMGMA 내 HEV 혼류 생산을 위한 추가 설비는 크게 필요하지 않다고알려져 있으며, 이에 따라 HEV 생산 확대 규모 또한 예상 대비 클 가능성도",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "펠리세이드 HEV 투입 및 낮은 추가 설비 부담 → HMGMA 혼류 생산 용이 → HEV 생산 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격화될 전망이다",
+      "quote": "HMGMA의 경우에는 HEV PT가 탑재된 더 올 뉴팰리세이드를 중심으로 당장 2026년부터 HEV 차량 생산이 본격화될 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 펠리세이드의 미국 판매가 본격화되면서 HEV와 SUV 믹스가 동시에 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년부터",
+      "region": "미국",
+      "segment": "펠리세이드 HEV·SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 펠리세이드 미국 출시 및 HEV 파워트레인 제공",
+          "quote": "2026년부터 신형 펠리세이드가 미국에서 본격적으로 판매될 것이며, HEV PT를제공함에 따라 HEV+SUV 믹스를 동시에 높여갈 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 펠리세이드 출시 및 HEV 파워트레인 제공 → 중대형 HEV SUV 판매 확대 → HEV·SUV 믹스 동반 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높여갈 수 있을 것이다",
+      "quote": "2026년부터 신형 펠리세이드가 미국에서 본격적으로 판매될 것이며, HEV PT를제공함에 따라 HEV+SUV 믹스를 동시에 높여갈 수 있을 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "싼타페 판매 증가가 투싼의 판매 감소를 상쇄하며 미국 HEV 판매 성장을 견인했다.",
+      "causal_type": "result_explanation",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "올해",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "싼타페 성장으로 투싼 역성장을 전부 만회",
+          "quote": "최근 HEV 성장을 견인하고 있는 차종은단연 싼타페인데, 올해로 국한해서 보면 투싼의 역성장을 온전히 만회하고 있는상황이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "싼타페 HEV 판매 증가 → 투싼 판매 감소 상쇄 → 미국 HEV 판매 성장 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "온전히 만회하고 있는상황이다",
+      "quote": "최근 HEV 성장을 견인하고 있는 차종은단연 싼타페인데, 올해로 국한해서 보면 투싼의 역성장을 온전히 만회하고 있는상황이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 차종을 2030년까지 18개로 확대해 미국 HEV 경쟁력을 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2030년까지",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "차세대 하이브리드 플랫폼 TMED-Ⅱ 기반 차종 확대",
+          "quote": "현대차는 차세대 하이브리드 플랫폼 TMED-Ⅱ를 바탕으로 2030년까지 하이브리드 차종을 18개로 확대해 제품",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "Toyota·Lexus보다 현대차의 미국 HEV 라인업이 제한적",
+          "quote": "현재 현대차가 미국 내 판매 중인 하이브리드 차량은 엘란트라, 소나타, 투싼, 싼타페 등으로 이루어져 있다. 반면 Toyota의 경우 Corolla, RAV4 등을중심으로 약 16개 하이브리드 차량을 미국에서 판매 중이며, Lexus도 8개 이상의하이브리드 차량을 판매 중이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "TMED-Ⅱ 기반 HEV 차종 확대 → 제품 다변화 및 경쟁사 대비 라인업 격차 축소 → 미국 HEV 경쟁력 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "높아질 전망이다",
+      "quote": "다변화에 나설 예정인 바, 이를 통한 동사 하이브리드 경쟁력은 높아질 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 프리미엄 브랜드 성장 둔화가 제네시스의 시장점유율 확대 기회가 될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "관세 이슈 이후 미국 프리미엄 브랜드 성장세 둔화",
+          "quote": "다만 관세 이슈 이후 미국 내 프리미엄 브랜드들의 성장세가 크게둔화되고 있는 상황이고, 이는 제네시스 시장 점유율 확대의 기회라고 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 프리미엄 경쟁 브랜드 성장 둔화 → 제네시스의 상대적 판매 기회 확대 → 시장점유율 상승 가능",
+      "conditions_risks": [
+        {
+          "text": "제네시스는 경쟁사보다 업력이 짧고 제품 포지셔닝이 모호하다.",
+          "quote": "현대차그룹은 제네시스 판매 권역확대를 목표하고 있으나 현재로서는 경쟁 업체 대비 제품 포지셔닝이 모호한것이 사실이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기회라고 판단된다",
+      "quote": "다만 관세 이슈 이후 미국 내 프리미엄 브랜드들의 성장세가 크게둔화되고 있는 상황이고, 이는 제네시스 시장 점유율 확대의 기회라고 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 HEV의 미국 출시로 프리미엄 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "제네시스 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 제네시스 HEV 미국 판매 목표",
+          "quote": "현대차는 2026년 제네시스 HEV 미국판매를 목표하고 있고, 이에 따른 프리미엄 믹스 개선 또한 가능할 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 HEV 미국 출시 → 제네시스 판매 확대 → 프리미엄 차종 믹스 상승",
+      "conditions_risks": [
+        {
+          "text": "미국 프리미엄 HEV 시장에서 Lexus가 강한 지위를 보유한다.",
+          "quote": "미국내 프리미엄 브랜드는 HEV 차량을 일부 판매 중이나, 이 중 60% 이상을 Lexus가 차지하고 있어 그 규모가 크지 않다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 전망이다",
+      "quote": "현대차는 2026년 제네시스 HEV 미국판매를 목표하고 있고, 이에 따른 프리미엄 믹스 개선 또한 가능할 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 프리미엄 HEV 시장의 SUV 중심 수요를 고려하면 제네시스의 GV80~90 중심 판매 전략이 유효할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "제네시스 GV80~90 HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Lexus의 세단 판매 감소를 SUV가 상쇄할 만큼 프리미엄 HEV 수요가 SUV 중심",
+          "quote": "바로 Lexus Sedan HEV나 ICE 모두 판매대수가 감소분을 SUV가 상쇄하고 있다는점이다. 이처럼 미국 프리미엄 HEV 시장 또한 SUV 중심의 수요를 보여주고",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "제네시스 GV80~90 중심 판매 전략",
+          "quote": "있으며, 제네시스 또한 GV 80~90 중심의 판매 전략이 유효할 것으로 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 프리미엄 HEV의 SUV 중심 수요 → GV80~90 중심 판매 전략 → 제네시스 SUV·HEV 믹스 확대",
+      "conditions_risks": [
+        {
+          "text": "세단 HEV 및 내연기관 판매 감소가 나타나고 있다.",
+          "quote": "바로 Lexus Sedan HEV나 ICE 모두 판매대수가 감소분을 SUV가 상쇄하고 있다는점이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "유효할 것으로 판단된다",
+      "quote": "있으며, 제네시스 또한 GV 80~90 중심의 판매 전략이 유효할 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 신차 출시와 기술 경쟁력으로 북미 시장점유율이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2026년",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하이브리드 신차 출시",
+          "quote": "이는 1) 하이브리드 신차 출시 및 기술 경쟁력에 따른 북미 M/S 증가, 2) 스마트카 자체개발 가능성 남아있는 유일한 레거시 완성차 OEM이라는 점에 근거하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "하이브리드 기술 경쟁력",
+          "quote": "이는 1) 하이브리드 신차 출시 및 기술 경쟁력에 따른 북미 M/S 증가, 2) 스마트카 자체개발 가능성 남아있는 유일한 레거시 완성차 OEM이라는 점에 근거하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하이브리드 신차 출시 및 기술 경쟁력 → 북미 HEV 판매 경쟁력 강화 → 북미 시장점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "M/S 증가",
+      "quote": "이는 1) 하이브리드 신차 출시 및 기술 경쟁력에 따른 북미 M/S 증가, 2) 스마트카 자체개발 가능성 남아있는 유일한 레거시 완성차 OEM이라는 점에 근거하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GST 인하에 따른 업황 반등과 신차 출시 효과로 2026년 인도 판매 여건이 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "GST 인하",
+          "quote": "매출액의 경우 1) 펠리세이드 및제네시스 미국 판매 확대에 따른 믹스 개선 2) GST 인하에 따른 인도 업황 반등및 신차 출시 효과 등에 기인하고,",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "인도 신차 출시 효과",
+          "quote": "매출액의 경우 1) 펠리세이드 및제네시스 미국 판매 확대에 따른 믹스 개선 2) GST 인하에 따른 인도 업황 반등및 신차 출시 효과 등에 기인하고,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GST 인하 및 신차 출시 → 인도 자동차 업황 반등 → 판매 여건 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망하며",
+      "quote": "당사는 현대차 2026년 매출액 199.4조원 (+6.6%YoY), 영업이익 14.1조원 (+13.7% YoY)을 전망하며 근거는 아래와 같다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

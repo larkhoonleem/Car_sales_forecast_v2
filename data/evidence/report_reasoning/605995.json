@@ -1,0 +1,104 @@
+{
+  "report_idx": "605995",
+  "company": "Kia",
+  "date": "2022-03-02",
+  "brokerage": "키움증권",
+  "title": "기아(000270) 이견도 편견도 없는 저평가",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=605995",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:05+00:00",
+  "input_chars": {
+    "raw": 13727,
+    "cleaned": 1350,
+    "sent": 1350
+  },
+  "usage": {
+    "completion_tokens": 1550,
+    "prompt_tokens": 2891,
+    "total_tokens": 4441,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 847,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 5,
+    "verified": 5
+  },
+  "volume_stance": "up",
+  "summary": "부품 수급 정상화와 3월 생산 증가에 따라 2022년 판매가 순차적으로 회복될 전망이다.",
+  "chains": [
+    {
+      "claim": "2022년 연간 판매가 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "부품 수급 정상화가 연간 판매 회복을 견인",
+          "quote": "연간 영업실적은 부품 수급 정상화에 따른 판매 회복에 동행할 것이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "부품 수급난이 2021년 3분기에 저점을 지나 2022년 중 지속적으로 개선",
+          "quote": "부품 수급난은 지난해 3분기를 기점으로 저점을 지났으며, 연중 지속적인 개선세를 보일 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부품 수급난 완화 및 정상화 → 차량 공급 여건 개선 → 판매 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "동행할 것이다",
+      "quote": "연간 영업실적은 부품 수급 정상화에 따른 판매 회복에 동행할 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3월 생산 증가에 따라 판매가 순차적으로 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 3월 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "3월 생산이 1~2월 대비 약 10~15% 증가할 전망",
+          "quote": "3월 생산은 1, 2월 대비 약 10-15% 증가할 것으로 전망된다. 판매도 이에 따라 순차적으로 회복될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3월 생산 10~15% 증가 → 출고 가능 물량 확대 → 판매의 순차적 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망된다",
+      "quote": "3월 생산은 1, 2월 대비 약 10-15% 증가할 것으로 전망된다. 판매도 이에 따라 순차적으로 회복될 것이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

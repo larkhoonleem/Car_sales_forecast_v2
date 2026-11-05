@@ -1,0 +1,137 @@
+{
+  "report_idx": "608153",
+  "company": "Hyundai",
+  "date": "2022-04-26",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) [1Q22 Review] 제품 Mix 개선의 힘",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=608153",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:31+00:00",
+  "input_chars": {
+    "raw": 6002,
+    "cleaned": 2062,
+    "sent": 2062
+  },
+  "usage": {
+    "completion_tokens": 2477,
+    "prompt_tokens": 3305,
+    "total_tokens": 5782,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1631,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1261,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "up",
+  "summary": "차량용 반도체 부족 완화와 인도네시아 공장 가동으로 생산이 늘고, 전기차 라인업 및 현지 생산 확대로 글로벌 전기차 판매와 미국 전기차 M/S 상승세가 이어질 전망이다.",
+  "chains": [
+    {
+      "claim": "생산 정상화가 가속화되고 증산이 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2H22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족의 점진적 완화",
+          "quote": "여전히 불확실성이 상존하나 차량용 반도체 부족의 점진적 완화와 금번 실적 발표로 견조한 수익성이 확인된 점을 고려",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "인도네시아 공장 가동과 차량용 반도체 부족 완화에 따른 증산",
+          "quote": "인도네시아 공장 가동, 차량용 반도체 부족 완화에 따른 증산,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도네시아 공장 가동 및 차량용 반도체 부족 완화 → 생산 제약 완화 → 증산 및 생산 정상화 가속화",
+      "conditions_risks": [
+        {
+          "text": "불확실성이 여전히 상존한다.",
+          "quote": "여전히 불확실성이 상존하나 차량용 반도체 부족의 점진적 완화와 금번 실적 발표로 견조한 수익성이 확인된 점을 고려",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대되는",
+      "quote": "특히 생산 정상화 가속화 및 기저 효과가 기대되는 2H22부터 실적 모멘텀이 강화될 것으로 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 전기차 판매 호조가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "GV70과 아이오닉6 등 전기차 라인업 확대",
+          "quote": "GV70, 아이오닉6 등 전기차 라인업 확대 감안 시 판매 호조 지속 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV70·아이오닉6 등 전기차 라인업 확대 → 판매 가능한 전기차 차종 확대 → 전기차 판매 호조 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 호조 지속 예상",
+      "quote": "GV70, 아이오닉6 등 전기차 라인업 확대 감안 시 판매 호조 지속 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 전기차 M/S 상승 추세가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "향후",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "미국 현지 생산 확대",
+          "quote": "특히 전기차 판매가 高 성장 중인 미국시장에서 전기차 M/S가 크게 상승하고 있는 점은 고무적인 요인(향후 현지 생산 확대를 통해 M/S 상승 추세 지속 기대)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 현지 생산 확대 → 현지 전기차 공급 확대 → 미국 전기차 M/S 상승 추세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승 추세 지속 기대",
+      "quote": "특히 전기차 판매가 高 성장 중인 미국시장에서 전기차 M/S가 크게 상승하고 있는 점은 고무적인 요인(향후 현지 생산 확대를 통해 M/S 상승 추세 지속 기대)",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

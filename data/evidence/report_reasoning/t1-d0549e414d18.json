@@ -1,0 +1,412 @@
+{
+  "report_idx": "t1-d0549e414d18",
+  "company": "미국 시장",
+  "date": "2021-07-28",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive Forecast July 2021",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-7-28-jd-power-and-lmc-automotive-forecast-july-2021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:41+00:00",
+  "input_chars": {
+    "raw": 9648,
+    "cleaned": 9648,
+    "sent": 9648
+  },
+  "usage": {
+    "completion_tokens": 5111,
+    "prompt_tokens": 4389,
+    "total_tokens": 9500,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1967,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2353,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 32,
+    "verified": 32
+  },
+  "volume_stance": "mixed",
+  "summary": "미국과 글로벌 신차 판매는 재고·반도체 부족으로 단기 판매속도가 약화되지만, 2021년 글로벌 판매는 전년 대비 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "재고 부족으로 2021년 7월 미국 신차 판매속도가 연초보다 낮아진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 7월",
+      "region": "미국",
+      "segment": "미국 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "판매 가능한 차량 재고가 지나치게 적다.",
+          "quote": "Too few vehicles in inventory mean the sales pace in July is well below the levels seen earlier this year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부족한 차량 재고 → 판매 가능한 차량 제약 → 7월 판매속도 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "mean",
+      "quote": "Too few vehicles in inventory mean the sales pace in July is well below the levels seen earlier this year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "비소매·플리트 판매 감소로 2021년 7월 미국 전체 신차 판매가 2019년 7월보다 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 7월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "수익성이 낮은 비소매·플리트 판매가 감소한다.",
+          "quote": "a 12.4% decrease from July 2019 due to the decline of less-profitable non-retail/fleet sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "비소매·플리트 판매 감소 → 전체 판매량 감소 → 2019년 7월 대비 12.4% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to reach",
+      "quote": "a 12.4% decrease from July 2019 due to the decline of less-profitable non-retail/fleet sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족으로 제조사와 소매업체의 할인·인센티브가 축소된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2021년 7월",
+      "region": "미국",
+      "segment": "미국 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 재고가 부족해 제조사와 소매업체가 할인을 줄이고 있다.",
+          "quote": "Conversely, the lack of inventory is driving the price of the vehicles to record highs as manufacturers and retailers continue to dial back discounts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 → 판매자 협상력 상승 → 할인·인센티브 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is driving",
+      "quote": "Conversely, the lack of inventory is driving the price of the vehicles to record highs as manufacturers and retailers continue to dial back discounts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고가 의미 있게 개선되지 않아 2021년 8월 미국 신차 판매속도가 억제된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 8월",
+      "region": "미국",
+      "segment": "미국 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고가 개선되지 않아 많은 소비자가 원하는 차량을 찾지 못한다.",
+          "quote": "Inventory levels will not improve meaningfully in August and the sales pace will be depressed as many shoppers fail to find their desired vehicle.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 개선 부재 → 원하는 차량을 찾지 못하는 소비자 증가 → 판매속도 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to continue",
+      "quote": "Inventory levels will not improve meaningfully in August and the sales pace will be depressed as many shoppers fail to find their desired vehicle.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족으로 2021년 6월 주요 시장의 판매 회복속도가 기대에 못 미쳤다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "지속된 반도체 부족이 주요 시장의 회복속도를 낮췄다.",
+          "quote": "The ongoing chip shortage cut into the recovery pace of major markets in June as the selling rate stood unchanged from May at 82.9 million units.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "전년 대비 성장에도 불구하고 성장률은 기대를 밑돌고 정체됐다.",
+          "quote": "While the rate was up 4.5 million units from June 2020, growth was below expectations and has flattened out.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 차량 공급 제약 → 주요 시장 판매 회복속도 둔화 및 기대 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "cut into",
+      "quote": "While the rate was up 4.5 million units from June 2020, growth was below expectations and has flattened out.",
+      "quote_verified": true
+    },
+    {
+      "claim": "부진한 수요로 중국 경량차 판매가 전년 대비 13% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "중국",
+      "segment": "중국 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 수요가 부진해 주요 시장 중 성과가 가장 나빴다.",
+          "quote": "Demand in China and South Korea was sluggish, making these two markets the worst performing major markets. China was down 13% from a year ago and South Korea was down 20%.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 부진 → 판매 실적 약화 → 전년 대비 13% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was sluggish",
+      "quote": "Demand in China and South Korea was sluggish, making these two markets the worst performing major markets. China was down 13% from a year ago and South Korea was down 20%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "부진한 수요로 한국 경량차 판매가 전년 대비 20% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "한국",
+      "segment": "한국 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "한국 수요가 부진해 주요 시장 중 성과가 가장 나빴다.",
+          "quote": "Demand in China and South Korea was sluggish, making these two markets the worst performing major markets. China was down 13% from a year ago and South Korea was down 20%.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 부진 → 판매 실적 약화 → 전년 대비 20% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was sluggish",
+      "quote": "Demand in China and South Korea was sluggish, making these two markets the worst performing major markets. China was down 13% from a year ago and South Korea was down 20%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족으로 미국과 서유럽의 경량차 판매량 회복이 제약된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "미국·서유럽",
+      "segment": "경량차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족의 영향이 본격화돼 판매량을 추가로 제한하고 있다.",
+          "quote": "The United States and Western Europe continue to recover but the effect of chip shortages is taking hold and further constraining volume.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 차량 공급 제약 → 미국·서유럽 판매량 회복 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is taking hold",
+      "quote": "The United States and Western Europe continue to recover but the effect of chip shortages is taking hold and further constraining volume.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족이 해소되지 않으면 향후 수개월간 주요 시장의 판매 회복이 더 약화될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "향후 수개월",
+      "region": "글로벌",
+      "segment": "주요 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 부족이 주요 시장의 판매속도에 영향을 주고 있다.",
+          "quote": "Lack of inventory is clearly affecting selling rates in key markets.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "즉각적인 해결책이 없어 상황 악화와 회복 압력 재개 위험이 커지고 있다.",
+          "quote": "With no immediate remedy in sight, there’s an increasing risk that the situation will worsen in coming months and put renewed pressure on the post-pandemic recovery.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 지속 → 판매속도 약화 → 팬데믹 이후 판매 회복에 추가 압력",
+      "conditions_risks": [
+        {
+          "text": "재고 부족에 대한 즉각적인 해결책이 없다.",
+          "quote": "With no immediate remedy in sight, there’s an increasing risk that the situation will worsen in coming months and put renewed pressure on the post-pandemic recovery.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "there’s an increasing risk",
+      "quote": "With no immediate remedy in sight, there’s an increasing risk that the situation will worsen in coming months and put renewed pressure on the post-pandemic recovery.",
+      "quote_verified": true
+    },
+    {
+      "claim": "지속적인 공급 차질로 2021년 글로벌 경량차 판매 전망이 100만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "지속적인 차질로 2021년 전망이 더 큰 폭으로 하향 조정됐다.",
+          "quote": "Continued disruption has triggered a more pronounced cut to the 2021 outlook.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "연간 판매 전망이 8,640만 대로 100만 대 축소됐다.",
+          "quote": "Global light-vehicle sales are now expected to grow 11%, with volume cut to 86.4 million units for the year, a reduction of 1.0 million units.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지속적인 공급 차질 → 판매 회복 제약 → 2021년 글로벌 전망 100만 대 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has triggered",
+      "quote": "Continued disruption has triggered a more pronounced cut to the 2021 outlook.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2021년 7월",
+      "units": 1187300,
+      "unit_label": "대",
+      "yoy_pct": 3.7,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles this month are expected to reach 1,187,300 units, a 3.7% increase compared with July 2020, but an 8.7% decrease compared with July 2019 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2021년 7월",
+      "units": 1319300,
+      "unit_label": "대",
+      "yoy_pct": 2.7,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for July 2021, including retail and non-retail transactions, are projected to reach 1,319,300 units, a 2.7% increase from July 2020 but a 12.4% decrease from July 2019 due to the decline of less-profitable non-retail/fleet sales.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2021년 7월",
+      "units": 13.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.1 million units\t13.5 million units\t14.2 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2021년 7월",
+      "units": 15,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.0 million units, up 0.4 million units from 2020 but down 1.9 million units from 2019.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플리트 판매",
+      "period": "2021년 7월",
+      "units": 132000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 132,000 units in July, down 5.3% from June 2020 and down 35.5% from July 2019 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2021년 7월",
+      "units": 6.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Despite an expected selling rate increase to 83.5 million units, global light-vehicle demand in July is expected to post the first year-over-year decline since November 2020 with volume at 6.6 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2021년 7월",
+      "units": 83.5,
+      "unit_label": "백만 대 연환산",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Despite an expected selling rate increase to 83.5 million units, global light-vehicle demand in July is expected to post the first year-over-year decline since November 2020 with volume at 6.6 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2021년",
+      "units": 86.4,
+      "unit_label": "백만 대",
+      "yoy_pct": 11,
+      "is_forecast": true,
+      "quote": "Global light-vehicle sales are now expected to grow 11%, with volume cut to 86.4 million units for the year, a reduction of 1.0 million units.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

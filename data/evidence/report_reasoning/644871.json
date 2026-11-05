@@ -1,0 +1,151 @@
+{
+  "report_idx": "644871",
+  "company": "Kia",
+  "date": "2025-11-24",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 하이브리드 성장의 답답함이 뚫린다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644871",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:41+00:00",
+  "input_chars": {
+    "raw": 9932,
+    "cleaned": 1525,
+    "sent": 1525
+  },
+  "usage": {
+    "completion_tokens": 2271,
+    "prompt_tokens": 3034,
+    "total_tokens": 5305,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 990,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "up",
+  "summary": "유럽의 강한 EV 수요와 신차 출시, 미국의 HEV 공급 확대 및 경쟁사 가격 인상에 따른 시장 재편을 바탕으로 2026년 판매 성장과 미국 점유율 상승을 전망한다.",
+  "chains": [
+    {
+      "claim": "미국 자동차 시장에서 기아의 시장점유율이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "26년과 27년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 수입차 관세율이 15%로 동일하게 적용된다.",
+          "quote": "15%의 수입차 관세가 부과되는 미국 자동차시장은 현대차그룹과 도요타로 급격한 시장 재편이 이뤄질 가능성 높다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "이익 체력이 약한 닛산과 스텔란티스 등이 먼저 가격을 인상할 경우 현대차그룹과 도요타 중심으로 시장이 재편될 가능성이 높다.",
+          "quote": "이익 체력이 약한 닛산, 스텔란티스 등이 먼저 가격 인상을 실시할 경우 15%의 수입차 관세가 부과되는 미국 자동차시장은 현대차그룹과 도요타로 급격한 시장 재편이 이뤄질 가능성 높다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "15% 수입차 관세 → 이익 체력이 약한 경쟁사의 선제 가격 인상 → 현대차그룹·도요타 중심 시장 재편 → 기아 미국 시장점유율 상승",
+      "conditions_risks": [
+        {
+          "text": "닛산과 스텔란티스 등 이익 체력이 약한 업체가 먼저 가격을 인상하는 경우다.",
+          "quote": "이익 체력이 약한 닛산, 스텔란티스 등이 먼저 가격 인상을 실시할 경우 15%의 수입차 관세가 부과되는 미국 자동차시장은 현대차그룹과 도요타로 급격한 시장 재편이 이뤄질 가능성 높다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능성 높다",
+      "quote": "15% 관세 시대에서 재편될 미국 시장 점유율 상승은 26년과 27년 실적의 업사이드 요인이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 HEV 공급 확대와 신차 출시로 기아의 성장이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "쏘렌토·카니발·스포티지 등 기존 HEV의 공급을 확대한다.",
+          "quote": "미국에서는 쏘렌토, 카니발, 스포티지 등 HEV 공급 확대, 그리고 텔루라이드 하이브리드까지 출시되며, 26 년형 기아의 지속적인 성장이 기대된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "텔루라이드 하이브리드를 출시한다.",
+          "quote": "미국에서는 쏘렌토, 카니발, 스포티지 등 HEV 공급 확대, 그리고 텔루라이드 하이브리드까지 출시되며, 26 년형 기아의 지속적인 성장이 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기존 HEV 공급 확대와 텔루라이드 하이브리드 출시 → 미국 HEV 판매 기회 확대 → 2026년 성장 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "미국에서는 쏘렌토, 카니발, 스포티지 등 HEV 공급 확대, 그리고 텔루라이드 하이브리드까지 출시되며, 26 년형 기아의 지속적인 성장이 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 강한 EV 수요와 EV 신차 모멘텀으로 기아의 성장이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26년",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽의 EV 수요가 여전히 강하다.",
+          "quote": "여전히 EV 수요가 강한 유럽에서는 EV신차 모멘텀(EV3 신차 모멘텀 유지, EV4, EV5, PBV런칭)",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EV3의 신차 모멘텀이 유지되고 EV4·EV5·PBV가 출시된다.",
+          "quote": "여전히 EV 수요가 강한 유럽에서는 EV신차 모멘텀(EV3 신차 모멘텀 유지, EV4, EV5, PBV런칭)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽의 강한 EV 수요와 EV3 모멘텀 유지·EV4·EV5·PBV 출시 → EV 판매 확대 → 2026년 성장 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "여전히 EV 수요가 강한 유럽에서는 EV신차 모멘텀(EV3 신차 모멘텀 유지, EV4, EV5, PBV런칭), 미국에서는 쏘렌토, 카니발, 스포티지 등 HEV 공급 확대, 그리고 텔루라이드 하이브리드까지 출시되며, 26 년형 기아의 지속적인 성장이 기대된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

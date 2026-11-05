@@ -1,0 +1,76 @@
+{
+  "report_idx": "636806",
+  "company": "Hyundai",
+  "date": "2024-11-19",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 미 관세 Worst Case 고려해도 너무 싼 주가",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=636806",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:09+00:00",
+  "input_chars": {
+    "raw": 9707,
+    "cleaned": 1336,
+    "sent": 1336
+  },
+  "usage": {
+    "completion_tokens": 862,
+    "prompt_tokens": 2941,
+    "total_tokens": 3803,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 897,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 글로벌 판매량은 전년 대비 감소가 예상되지만 미국향 수출량은 증가할 것으로 추정되며, 판매량 변화의 원인은 별도로 제시되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q24",
+      "units": 1095,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,022  1,060  1,046  1,090  1,007  1,057  1,047  1,095  3,891  3,943  4,218  4,133",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2024",
+      "units": 4133,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,022  1,060  1,046  1,090  1,007  1,057  1,047  1,095  3,891  3,943  4,218  4,133",
+      "quote_verified": true
+    },
+    {
+      "scope": "한국산 미국향 수출량",
+      "period": "2024",
+      "units": 594,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "24 년 추정 수출량은 59.4 만대로 추정 수출액은 25.3 조원에달한다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

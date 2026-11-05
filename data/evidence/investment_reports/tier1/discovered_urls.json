@@ -1,0 +1,588 @@
+{
+ "edmunds": [
+  {
+   "url": "https://www.prnewswire.com/news-releases/on-the-road-to-normal-new-vehicle-sales-expected-to-lift-slightly-in-q1-according-to-edmunds-301784356.html",
+   "title": "On the Road to Normal: New Vehicle Sales Expected to Lift Slightly in Q1, According to Edmunds",
+   "date": "2023-03-29"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/2023-predictions-edmunds-experts-forecast-14-8-million-new-vehicles-will-be-sold-in-new-year-301703314.html",
+   "title": "2023 Predictions: Edmunds Experts Forecast 14.8 Million New Vehicles Will Be Sold in New Year",
+   "date": "2022-12-14"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-lift-slightly-in-q2-but-remain-down-year-over-year-according-to-edmunds-301576810.html",
+   "title": "New Vehicle Sales Expected to Lift Slightly in Q2 but Remain Down Year Over Year, According to Edmunds",
+   "date": "2022-06-28"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-drop-in-the-first-quarter-according-to-edmunds-301513649.html",
+   "title": "New Vehicle Sales Expected to Drop in the First Quarter, According to Edmunds",
+   "date": "2022-03-30"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/edmunds-experts-see-significant-pent-up-consumer-demand-forecast-15-2-million-new-vehicles-will-be-sold-in-2022--301446436.html",
+   "title": "Edmunds Experts See Significant Pent-Up Consumer Demand, Forecast 15.2 Million New Vehicles Will Be Sold in 2022",
+   "date": "2021-12-16"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-drop-in-the-third-quarter-according-to-edmunds-301387718.html",
+   "title": "New Vehicle Sales Expected to Drop in the Third Quarter, According to Edmunds",
+   "date": "2021-09-29"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-stay-strong-in-the-second-quarter-according-to-edmunds-301322013.html",
+   "title": "New Vehicle Sales Expected to Stay Strong in the Second Quarter, According to Edmunds",
+   "date": "2021-06-29"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-see-a-lift-in-the-first-quarter-according-to-edmunds-301258471.html",
+   "title": "New Vehicle Sales Expected to See a Lift in the First Quarter, According to Edmunds",
+   "date": "2021-03-30"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/edmunds-experts-forecast-15-5-million-new-vehicles-will-be-sold-in-2021--301212364.html",
+   "title": "Edmunds Experts Forecast 15.5 Million New Vehicles Will Be Sold in 2021",
+   "date": "2021-01-21"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-3-26-new-vehicle-sales-expected-to-dip-in-q1-amid-ongoing-affordability-challenges-according-to-edmunds",
+   "title": "",
+   "date": "2026-03-26"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2025-9-26-edmunds-forecasts-strongest-q3-new-vehicle-sales-since-2019",
+   "title": "",
+   "date": "2025-09-26"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2025-6-26-strong-april-and-may-keep-q2-new-vehicle-sales-afloat-despite-june-slowdown-according-to-edmunds",
+   "title": "",
+   "date": "2025-06-26"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2026-9-30-new-vehicle-sales-expected-to-dip-slightly-in-q3-amid-economic-headwinds-according-to-edmunds",
+   "title": "",
+   "date": "2026-09-30"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2024-3-28-new-vehicle-sales-expected-to-lift-slightly-in-q1-despite-affordability-challenges-according-to-edmunds",
+   "title": "",
+   "date": "2024-03-28"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2024-9-25-new-vehicle-sales-expected-to-dip-slightly-in-q3-according-to-edmunds",
+   "title": "",
+   "date": "2024-09-25"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2024-12-17-uncharted-territory-edmunds-forecasts-162-million-new-vehicle-sales-in-2025-amid-policy-uncertainty-ongoing-affordability-challenges",
+   "title": "",
+   "date": "2024-12-17"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2025-3-27-new-vehicle-sales-expected-to-lift-slightly-in-q1-driven-by-a-strong-march-according-to-edmunds",
+   "title": "",
+   "date": "2025-03-27"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2023-6-29-pent-up-demand-expected-to-prop-up-new-vehicle-sales-in-q2-according-to-edmunds",
+   "title": "",
+   "date": "2023-06-29"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2024-6-27-new-vehicle-sales-expected-to-remain-flat-in-q2-despite-ongoing-affordability-hurdles-and-a-challenging-june-according-to-edmunds",
+   "title": "",
+   "date": "2024-06-27"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2023-12-13-2024-predictions-edmunds-experts-expect-clashing-market-forces-in-new-year-forecast-157-million-new-vehicles-will-be-sold",
+   "title": "",
+   "date": "2023-12-13"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/gnwcq-2023-9-27-new-vehicle-sales-expected-to-stay-healthy-in-q3-ahead-of-uaw-strike-impact-according-to-edmunds",
+   "title": "",
+   "date": "2023-09-27"
+  }
+ ],
+ "jdpower": [
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-5-27-jd-power-and-lmc-automotive-us-automotive-forecast-may-2021",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-7-28-jd-power-and-lmc-automotive-forecast-july-2021",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-11-24-jd-power-and-lmc-automotive-us-automotive-forecast-november-2021",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-5-25-jd-power-and-lmc-automotive-us-automotive-forecast-may-2023",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-6-23-jd-power-globaldata-automotive-forecast-june-2023",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-7-27-jd-power-globaldata-us-automotive-forecast-for-july-2023",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-9-28-jd-power-globaldata-us-automotive-forecast-for-september-2023",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-10-26-jd-power-globaldata-us-automotive-forecast-october-2023",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-11-22-jd-power-globaldata-forecast-november-2023",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-12-21-jd-power-globaldata-us-automotive-forecast-for-december-2023",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-1-26-jd-power-globaldata-us-automotive-forecast-for-january-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-2-22-jd-power-globaldata-us-automotive-forecast-for-february-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-3-21-jd-power-globaldata-us-automotive-forecast-for-march-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-4-25-jd-power-globaldata-us-automotive-forecast-for-april-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-5-23-jd-power-globaldata-us-automotive-forecast-for-may-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-6-26-jd-power-globaldata-us-automotive-forecast-for-june-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-7-26-jd-power-globaldata-us-automotive-forecast-for-july-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-8-29-jd-power-globaldata-us-automotive-forecast-for-august-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-9-26-jd-power-globaldata-automotive-forecast-september-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-10-24-jd-power-globaldata-us-automotive-forecast-for-october-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-11-27-jd-power-globaldata-automotive-forecast-november-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2024-12-19-jd-power-globaldata-automotive-forecast-december-2024",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-1-23-jd-power-globaldata-automotive-forecast-january-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-2-20-jd-power-globaldata-automotive-forecast-february-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-3-26-jd-power-globaldata-automotive-forecast-march-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-4-24-jd-power-globaldata-automotive-forecast-april-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-5-22-jd-power-globaldata-automotive-forecast-may-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-7-23-jd-power-globaldata-automotive-forecast-july-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-9-25-jd-power-globaldata-automotive-forecast-september-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-10-23-jd-power-globaldata-automotive-forecast-october-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-11-20-jd-power-globaldata-automotive-forecast-november-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-12-26-jd-power-globaldata-forecast-december-2025",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2026-1-23-jd-power-globaldata-automotive-forecast-january-2026",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2026-3-26-jd-power-globaldata-us-automotive-forecast-for-march-2026",
+   "title": "",
+   "date": ""
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-4-28-jd-power-and-lmc-automotive-us-automotive-forecast-for-april-2021",
+   "title": "",
+   "date": "2021-04-28"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-6-25-jd-power-and-lmc-automotive-us-automotive-forecast-for-june-2021",
+   "title": "",
+   "date": "2021-06-25"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-8-26-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2021",
+   "title": "",
+   "date": "2021-08-26"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-10-27-jd-power-and-lmc-automotive-us-automotive-forecast-for-october-2021",
+   "title": "",
+   "date": "2021-10-27"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2021-12-23-jd-power-and-lmc-automotive-us-automotive-forecast-for-december-2021",
+   "title": "",
+   "date": "2021-12-23"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2022-1-26-jd-power-and-lmc-automotive-us-automotive-forecast-for-january-2022",
+   "title": "",
+   "date": "2022-01-26"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2022-8-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2022",
+   "title": "",
+   "date": "2022-08-24"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2022-11-23-jd-power-and-lmc-automotive-us-automotive-forecast-for-november-2022",
+   "title": "",
+   "date": "2022-11-23"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2022-12-21-jd-power-lmc-automotive-us-automotive-forecast-for-december-2022",
+   "title": "",
+   "date": "2022-12-21"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-2-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-february-2023",
+   "title": "",
+   "date": "2023-02-24"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2023-3-23-jd-power-and-lmc-automotive-us-automotive-forecast-for-march-2023",
+   "title": "",
+   "date": "2023-03-23"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2026-3-31-jd-power-maintains-2026-new-vehicle-sales-forecast-asserts-ongoing-industry-resilience",
+   "title": "",
+   "date": "2026-03-31"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2026-3-26-jd-power-globaldata-us-automotive-forecast-for-march-2026",
+   "title": "",
+   "date": "2026-03-26"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-12-26-jd-power-globaldata-forecast-december-2025",
+   "title": "",
+   "date": "2025-12-26"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-10-23-jd-power-globaldata-automotive-forecast-october-2025",
+   "title": "",
+   "date": "2025-10-23"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-7-23-jd-power-globaldata-automotive-forecast-july-2025",
+   "title": "",
+   "date": "2025-07-23"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-9-25-jd-power-globaldata-automotive-forecast-september-2025",
+   "title": "",
+   "date": "2025-09-25"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-8-21-august-new-vehicle-sales-climb-82-as-consumer-spending-reaches-record-546-billion-ev-share-hits-all-time-high",
+   "title": "",
+   "date": "2025-08-21"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-11-20-jd-power-globaldata-automotive-forecast-november-2025",
+   "title": "",
+   "date": "2025-11-20"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2026-1-23-jd-power-globaldata-automotive-forecast-january-2026",
+   "title": "",
+   "date": "2026-01-23"
+  },
+  {
+   "url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+   "title": "",
+   "date": "2025-06-25"
+  }
+ ],
+ "spglobal_mobility": [
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-auto-sales-motor-along-in-august-302538932.html",
+   "title": "S&P Global Mobility: U.S. Auto Sales Motor Along in August",
+   "date": "2025-08-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-auto-sales-expected-to-post-modest-gains-in-july-302519335.html",
+   "title": "S&P Global Mobility: U.S. auto sales expected to post modest gains in July",
+   "date": "2025-08-01"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-projects-moderate-us-auto-sales-for-june-2025-at-1-27-million-units-302494877.html",
+   "title": "S&P Global Mobility projects moderate U.S. auto sales for June 2025 at 1.27 million units",
+   "date": "2025-06-30"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-pace-of-may-us-auto-sales-to-decelerate-from-march-and-april-surge-302467021.html",
+   "title": "S&P Global Mobility: Pace of May U.S. auto sales to decelerate from March and April surge",
+   "date": "2025-05-28"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-march-2025-us-auto-sales-potentially-ride-one-last-wave-302414514.html",
+   "title": "S&P Global Mobility: March 2025 US auto sales potentially ride one last wave",
+   "date": "2025-03-28"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2025-us-auto-sales-to-improve-mildly-302387838.html",
+   "title": "S&P Global Mobility: February 2025 US auto sales to improve mildly",
+   "date": "2025-02-27"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2025-us-auto-sales-begin-year-on-positive-note-302362297.html",
+   "title": "S&P Global Mobility: January 2025 US auto sales begin year on positive note",
+   "date": "2025-01-28"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-forecasts-89-6m-auto-sales-worldwide-in-2025--302337415.html",
+   "title": "S&P Global Mobility forecasts 89.6M auto sales worldwide in 2025",
+   "date": "2024-12-20"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-solid-finish-to-close-out-2024-us-auto-sales-302336164.html",
+   "title": "S&P Global Mobility: Solid finish to close out 2024 US auto sales",
+   "date": "2024-12-19"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility--us-auto-sales-showing-signs-of-progress-302315585.html",
+   "title": "S&P Global Mobility:  U.S. auto sales showing signs of progress",
+   "date": "2024-11-25"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility--us-auto-sales-volume-to-hold-steady-in-october-302288869.html",
+   "title": "S&P Global Mobility:  U.S. auto sales volume to hold steady in October",
+   "date": "2024-10-28"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-september-us-auto-sales--smaller-volume-little-change-to-underlying-dynamics-302260065.html",
+   "title": "S&P Global Mobility: September U.S. auto sales - smaller volume, little change to underlying dynamics",
+   "date": "2024-09-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility--august-sales--big-volume-but-little-change-to-underlying-dynamics-302231617.html",
+   "title": "S&P Global Mobility:  August sales - big volume, but little change to underlying dynamics",
+   "date": "2024-08-27"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-july-sales-to-realize-bounce-from-june-impacts-302205415.html",
+   "title": "S&P Global Mobility: July sales to realize bounce from June impacts",
+   "date": "2024-07-24"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility--us-auto-sales-advance-again-in-june-302183146.html",
+   "title": "S&P Global Mobility:  US auto sales advance again in June",
+   "date": "2024-06-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-may-us-auto-sales-to-progress-mildly-302158070.html",
+   "title": "S&P Global Mobility: May U.S. auto sales to progress mildly",
+   "date": "2024-05-29"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-april-auto-sales-to-sustain-spring-volume-push-302130235.html",
+   "title": "S&P Global Mobility: April auto sales to sustain spring volume push",
+   "date": "2024-04-29"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-march-2024-us-auto-sales-reflect-uneasy-progress-302098972.html",
+   "title": "S&P Global Mobility: March 2024 US auto sales reflect uneasy progress",
+   "date": "2024-03-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2024-us-auto-sales-to-bounce-mildly-302072658.html",
+   "title": "S&P Global Mobility: February 2024 US auto sales to bounce mildly",
+   "date": "2024-02-27"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2024-us-auto-sales-feel-the-chill-302043256.html",
+   "title": "S&P Global Mobility: January 2024 US auto sales feel the chill",
+   "date": "2024-01-24"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-december-auto-sales-wrap-up-year-on-a-familiar-note-302021832.html",
+   "title": "S&P Global Mobility: December auto sales wrap up year on a familiar note",
+   "date": "2023-12-22"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-forecasts-88-3m-auto-sales-in-2024--302015649.html",
+   "title": "S&P Global Mobility forecasts 88.3M auto sales in 2024",
+   "date": "2023-12-14"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-november-us-auto-sales-stay-the-course-projection-of-1-23-million-units-301998145.html",
+   "title": "S&P Global Mobility: November US auto sales stay the course; projection of 1.23 million units",
+   "date": "2023-11-27"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-october-us-auto-sales-reflect-uneasiness-and-volatility-projection-of-1-2-million-units-301967336.html",
+   "title": "S&P Global Mobility: October US auto sales reflect uneasiness and volatility; projection of 1.2 million units",
+   "date": "2023-10-25"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-september-us-auto-sales-reflect-pressures-of-current-market-conditions-projection-of-1-3-million-units-301939478.html",
+   "title": "S&P Global Mobility: September US auto sales reflect pressures of current market conditions; projection of 1.3 million units",
+   "date": "2023-09-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility--august-us-auto-sales-trends-remain-familiar-301911105.html",
+   "title": "S&P Global Mobility:  August US auto sales trends remain familiar",
+   "date": "2023-08-28"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility--us-auto-sales-progress-again-in-july-301884176.html",
+   "title": "S&P Global Mobility:  US auto sales progress again in July",
+   "date": "2023-07-24"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-auto-sales-advance-again-in-june-301863546.html",
+   "title": "S&P Global Mobility: US auto sales advance again in June",
+   "date": "2023-06-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-growing-inventories-and-falling-prices-but-us-auto-sales-growth-still-progressing-slowly-301833309.html",
+   "title": "S&P Global Mobility: Growing inventories and falling prices, but US auto sales growth still progressing slowly",
+   "date": "2023-05-24"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-progress-of-us-auto-sales-remains-unsteady-301807297.html",
+   "title": "S&P Global Mobility: Progress of US auto sales remains unsteady",
+   "date": "2023-04-25"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-auto-sales-sustain-muted-progress-in-march-301780273.html",
+   "title": "S&P Global Mobility: US auto sales sustain muted progress in March",
+   "date": "2023-03-23"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2023-us-auto-sales-holding-the-line-301754500.html",
+   "title": "S&P Global Mobility: February 2023 US auto sales holding the line",
+   "date": "2023-02-23"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2023-us-auto-sales-highlight-mixed-messaging-301731501.html",
+   "title": "S&P Global Mobility: January 2023 US Auto Sales Highlight Mixed Messaging",
+   "date": "2023-01-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-december-auto-sales-wrap-up-year-on-a-familiar-note-301708401.html",
+   "title": "S&P Global Mobility: December auto sales wrap up year on a familiar note",
+   "date": "2022-12-21"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-forecasts-83-6m-units-in-2023-as-light-vehicle-market-cautiously-recovers-301707219.html",
+   "title": "S&P Global Mobility forecasts 83.6M units in 2023 as light vehicle market cautiously recovers",
+   "date": "2022-12-20"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-november-auto-sales-continue-previous-three-month-trend-301685203.html",
+   "title": "S&P Global Mobility: November auto sales continue previous three-month trend",
+   "date": "2022-11-22"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-predicts-strong-monthly-saar-for-october-301657520.html",
+   "title": "S&P Global Mobility predicts strong monthly SAAR for October",
+   "date": "2022-10-24"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-supply-constraints-lack-of-inventory-cap-us-light-vehicle-sales-in-september-301633137.html",
+   "title": "S&P Global Mobility: Supply Constraints, Lack of Inventory Cap US Light Vehicle Sales in September",
+   "date": "2022-09-26"
+  },
+  {
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-monthly-light-vehicle-sales-preview-august-2022-us-light-vehicle-sales-to-mark-first-yoy-gain-in-12-months-according-to-sp-global-mobility-projection-301613106.html",
+   "title": "S&P Global Mobility US Monthly Light Vehicle Sales Preview, August 2022: US Light Vehicle Sales to mark first YOY gain in 12 months, according to S&P Global Mobility projection",
+   "date": "2022-08-26"
+  }
+ ]
+}

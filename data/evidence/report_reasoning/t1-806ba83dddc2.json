@@ -1,0 +1,185 @@
+{
+  "report_idx": "t1-806ba83dddc2",
+  "company": "미국 시장",
+  "date": "2025-01-28",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: January 2025 US auto sales begin year on positive note",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2025-us-auto-sales-begin-year-on-positive-note-302362297.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:00+00:00",
+  "input_chars": {
+    "raw": 2302,
+    "cleaned": 2302,
+    "sent": 2302
+  },
+  "usage": {
+    "completion_tokens": 2736,
+    "prompt_tokens": 2623,
+    "total_tokens": 5359,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1535,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 587,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 13,
+    "verified": 13
+  },
+  "volume_stance": "mixed",
+  "summary": "2025년 1월 미국 신차 판매는 전년보다 높은 수준이지만 2024년 12월 판매 호조의 후유증과 악천후로 전월보다 둔화하며, BEV 점유율은 인센티브 변경 가능성 속에 전월 수준을 유지할 전망이다.",
+  "chains": [
+    {
+      "claim": "2025년 1월 미국 자동차 판매 속도는 2024년 11~12월보다 완만하게 둔화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 1월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2024년 12월의 강한 판매 마감에 따른 후유증이 1월 판매 속도를 낮춘다.",
+          "quote": "Contributors to the chill of the January sales pace include an expected hangover from the solid closeout to sales in December 2024",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "미국 여러 지역의 악천후가 1월 판매 속도를 낮춘다.",
+          "quote": "combined with some inclement weather effects in various parts of the country.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2024년 12월 판매 호조의 후유증 및 지역별 악천후 → 1월 구매·판매 활동 약화 → 판매 속도 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to decelerate",
+      "quote": "January 2025 auto sales are expected to decelerate from the quickening realized in December, but sustain some of the Q4 2024 progress",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 진입 시점의 미국 소매 광고 재고는 낮아졌다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 진입 시점",
+      "region": "미국",
+      "segment": "미국 전체 시장 재고",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2024년 말 강한 판매 마감이 재고를 소진했다.",
+          "quote": "Inventory levels are also lower entering 2025, following the strong sales close to 2024",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "2024년 12월 예정된 생산 감소가 재고를 낮췄다.",
+          "quote": "and lower production levels that were scheduled in December.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2024년 말 판매 호조 및 12월 생산 감소 → 차량 재고 소진·보충 축소 → 2025년 진입 재고 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are also lower",
+      "quote": "Inventory levels are also lower entering 2025, following the strong sales close to 2024 and lower production levels that were scheduled in December.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 1월 BEV 점유율은 전월과 유사한 9.0%를 기록할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "2025년 1월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "완성차 업체·딜러·소비자가 BEV 인센티브 변경 가능성을 검토하고 있다.",
+          "quote": "as automakers, dealers and consumers consider the potential changes to BEV incentives to begin the new year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 인센티브 변경 가능성에 대한 시장 참여자들의 검토 → 단기 구매·판매 판단의 관망 → 1월 BEV 점유율 전월 수준 유지",
+      "conditions_risks": [
+        {
+          "text": "BEV 인센티브가 변경될 가능성이 있다.",
+          "quote": "the potential changes to BEV incentives to begin the new year.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is expected to reach",
+      "quote": "January BEV share is expected to reach 9.0%, similar to the month prior reading",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경량차 판매량(NSA)",
+      "period": "2025년 1월",
+      "units": 1150600,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total Light Vehicle\tUnits, NSA\t1,150,600\t1,070,520\t1,488,577",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 판매 속도(SAAR)",
+      "period": "2025년 1월",
+      "units": 16.2,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In millions, SAAR\t16.2\t15.0\t16.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매 속도(SAAR)",
+      "period": "2025년 1월",
+      "units": 13.1,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.1\t12.0\t13.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 속도(SAAR)",
+      "period": "2025년 1월",
+      "units": 3.1,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.1\t3.0\t3.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

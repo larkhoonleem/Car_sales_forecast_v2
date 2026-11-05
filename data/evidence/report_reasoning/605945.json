@@ -1,0 +1,93 @@
+{
+  "report_idx": "605945",
+  "company": "Hyundai",
+  "date": "2022-02-28",
+  "brokerage": "하이투자증권",
+  "title": "현대차(00538)EV Shift 선두 주자로 발돋움 기대",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=605945",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:04+00:00",
+  "input_chars": {
+    "raw": 9188,
+    "cleaned": 1438,
+    "sent": 1438
+  },
+  "usage": {
+    "completion_tokens": 2171,
+    "prompt_tokens": 2918,
+    "total_tokens": 5089,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1538,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 874,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 4,
+    "verified": 4
+  },
+  "volume_stance": "mixed",
+  "summary": "4Q21 글로벌 도매판매는 차량용 반도체 쇼티지 장기화로 감소했지만, 2022년 친환경차와 BEV 판매 목표는 각각 전년 대비 33.8%, 56.3% 증가로 제시됐다.",
+  "chains": [
+    {
+      "claim": "4Q21 글로벌 도매판매가 중국 포함 15.7%, 중국 제외 13.6% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌(중국 포함·제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지 장기화로 판매 물량이 감소했다.",
+          "quote": "차량용 반도체 쇼티지 장기화에 따른 물량 감소",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 장기화 → 판매 가능 물량 감소 → 글로벌 도매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록했다",
+      "quote": "차량용 반도체 쇼티지 장기화에 따른 물량 감소로 인해자동차 부문에서 전년 동기 대비 약 5,630 억 원의 감익이 발생하며 수익성 악화의주요 원인으로 작용했다. 4Q21 글로벌 도매판매는 중국 포함 96.1 만 대(YoY - 15.7%), 중국 제외 86.3 만 대(YoY -13.6%)를 기록했다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "친환경차 판매 목표",
+      "period": "2022",
+      "units": 56.4,
+      "unit_label": "만 대",
+      "yoy_pct": 33.8,
+      "is_forecast": true,
+      "quote": "동사는 이번 4Q21 실적 컨퍼런스콜을 통해 ‘22 년 판매 목표치를 친환경차 56.4 만 대(YoY +33.8%), BEV 22 만 대(YoY +56.3%)로 제시하며, 보다 구체적인전동화 사업 전략 업데이트는 CEO Investor Day 를 통해 공유하겠다고 공식적으로밝힌 바 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "BEV 판매 목표",
+      "period": "2022",
+      "units": 22,
+      "unit_label": "만 대",
+      "yoy_pct": 56.3,
+      "is_forecast": true,
+      "quote": "동사는 이번 4Q21 실적 컨퍼런스콜을 통해 ‘22 년 판매 목표치를 친환경차 56.4 만 대(YoY +33.8%), BEV 22 만 대(YoY +56.3%)로 제시하며, 보다 구체적인전동화 사업 전략 업데이트는 CEO Investor Day 를 통해 공유하겠다고 공식적으로밝힌 바 있다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

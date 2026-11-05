@@ -1,0 +1,454 @@
+{
+  "report_idx": "642757",
+  "company": "Kia",
+  "date": "2025-07-28",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 수익성 하락보다는 MS 확대가 긍정적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642757",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:21+00:00",
+  "input_chars": {
+    "raw": 13729,
+    "cleaned": 3285,
+    "sent": 3285
+  },
+  "usage": {
+    "completion_tokens": 5535,
+    "prompt_tokens": 4092,
+    "total_tokens": 9627,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1862,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2048,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 37,
+    "verified": 37
+  },
+  "volume_stance": "up",
+  "summary": "유럽의 신차 사이클 전 판매 감소에도 불구하고, 하반기 미국에서 HEV 공급 확대와 ICE·HEV 중심 판매, 생산지·판매지 조정 및 신차 효과를 통해 소매판매와 시장점유율이 확대될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "유럽 판매가 신차 사이클을 앞두고 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q25",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 사이클 도래 전 공백으로 판매 감소",
+          "quote": "유럽은신차 사이클 전 판매 감소를 보였고, 인도는 전년 수준 판매량을 유지했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 사이클 전 공백 → 기존 차종 판매 약화 → 유럽 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소를 보였고",
+      "quote": "유럽은신차 사이클 전 판매 감소를 보였고, 인도는 전년 수준 판매량을 유지했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 HEV 판매를 전년 대비 100% 이상 확대할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "전년에는 HEV 공급이 원활하지 않았고 미국 HEV 수요가 많았음",
+          "quote": "근거는 HEV가 작년에 원활하게 공급되지 않음. HEV Gross가 약 70% 미국시장에서 나왔고, 하반기에는 전년대비 100% 이상 늘려갈 계획",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "IRA 전기차 보조금 폐지 이후 HEV 판매에 추가 탄력 예상",
+          "quote": "하반기 HEV 미국 판매를 YoY 100% 이상 계획하고 있으며, IRA 전기차 보조금 폐지되는 10월부터는 더 탄력 받을 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년 HEV 공급 부족과 높은 수요 → 하반기 공급·판매 확대 → 미국 HEV 판매 100% 이상 증가; EV 보조금 폐지 → HEV 상대 경쟁력 강화 → 추가 판매 탄력",
+      "conditions_risks": [
+        {
+          "text": "IRA 전기차 보조금이 10월부터 폐지되는 경우",
+          "quote": "IRA 전기차 보조금 폐지되는 10월부터는 더 탄력 받을 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획하고 있으며, 더 탄력 받을 것으로 전망한다",
+      "quote": "하반기 HEV 미국 판매를 YoY 100% 이상 계획하고 있으며, IRA 전기차 보조금 폐지되는 10월부터는 더 탄력 받을 것으로 전망한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 하반기 소매판매가 7~8% 증가하고 시장점유율이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "ICE와 HEV 중심으로 소매판매를 늘려 시장점유율 확대 계획",
+          "quote": "시장 환경은 부정적이지만 하반기의 소매판매는 ICE와 HEV 위주로 늘리면서 MS를 늘릴계획",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "HEV의 전년 공급 부족을 해소하고 하반기 판매를 100% 이상 확대할 계획",
+          "quote": "근거는 HEV가 작년에 원활하게 공급되지 않음. HEV Gross가 약 70% 미국시장에서 나왔고, 하반기에는 전년대비 100% 이상 늘려갈 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 공급 확대와 ICE·HEV 중심 판매 → 소매판매 7~8% 증가 → 미국 시장점유율 확대",
+      "conditions_risks": [
+        {
+          "text": "하반기 미국 산업 수요가 10% 감소할 것으로 예상되는 부정적 시장 환경",
+          "quote": "대부분의 전망 기관처럼 하반기 수요 환경을 10% 산업 수요가 빠질 것으로 예상 - 소매판매는 7~8% 증가할 것으로 복 있음",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘릴계획",
+      "quote": "시장 환경은 부정적이지만 하반기의 소매판매는 ICE와 HEV 위주로 늘리면서 MS를 늘릴계획",
+      "quote_verified": true
+    },
+    {
+      "claim": "IRA 보조금 폐지 이후 미국 EV 판매가 영향을 받을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "9/1 이후",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 전기차 보조금 폐지",
+          "quote": "9/1 IRA 보조금 폐지가 되면, EV 판매에 영향이 있을 것으로 예상하는데, 그만큼 규제 비용도 완화될 것으로 예측",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 전기차 보조금 폐지 → EV 구매 지원 축소 → EV 판매 영향",
+      "conditions_risks": [
+        {
+          "text": "IRA 보조금 폐지가 시행되는 경우",
+          "quote": "9/1 IRA 보조금 폐지가 되면, EV 판매에 영향이 있을 것으로 예상하는데, 그만큼 규제 비용도 완화될 것으로 예측",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "영향이 있을 것으로 예상",
+      "quote": "9/1 IRA 보조금 폐지가 되면, EV 판매에 영향이 있을 것으로 예상하는데, 그만큼 규제 비용도 완화될 것으로 예측",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 EV와 HEV 믹스를 탄력적으로 조정할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "EV·HEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 보조금 폐지에 따른 규제 비용 완화",
+          "quote": "규제 비용이 낮아지면 EV 와 HEV 믹스를 탄력적으로 조정하여 장점인 혼류생산체제를 최대한 발휘할 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 폐지 → 규제 비용 완화 → 혼류생산체제 활용 → EV·HEV 믹스 탄력 조정",
+      "conditions_risks": [
+        {
+          "text": "규제 비용이 낮아지는 경우",
+          "quote": "규제 비용이 낮아지면 EV 와 HEV 믹스를 탄력적으로 조정하여 장점인 혼류생산체제를 최대한 발휘할 계획",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "조정하여 장점인 혼류생산체제를 최대한 발휘할 계획",
+      "quote": "규제 비용이 낮아지면 EV 와 HEV 믹스를 탄력적으로 조정하여 장점인 혼류생산체제를 최대한 발휘할 계획",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 생산 수출 물량 2.5만대를 미국 판매로 전환할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "자동차 관세 대응을 위해 생산지와 판매지를 조정",
+          "quote": "비가격 조치는 생산지 와 판매지 조정. 미국 생산하여 캐나다/아중동으로 수출하는 물량 2.5만대를 미국으로 돌릴 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 자동차 관세 대응 → 생산지·판매지 조정 → 캐나다·아중동 수출 물량 2.5만대의 미국 판매 전환 → 미국 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "미국으로 돌릴 것",
+      "quote": "비가격 조치는 생산지 와 판매지 조정. 미국 생산하여 캐나다/아중동으로 수출하는 물량 2.5만대를 미국으로 돌릴 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 대응을 위해 미국 인센티브를 축소 운용한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 비용을 만회하기 위해 인센티브를 축소하고 부품 관세 환급을 활용",
+          "quote": "인센티브 축소 운용, 미국 생산 차종에 대한 자동차 부품 환급 등 25%~30%에 가까운관세 만회 방안이 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "자동차 관세 부담 → 관세 만회 대응 → 미국 인센티브 축소 운용",
+      "conditions_risks": [
+        {
+          "text": "경쟁 환경에 따라 인센티브 절감 폭이 달라질 수 있음",
+          "quote": "인센티브 사업계획 대비 $500 절감하고 있지만 경쟁 환경을 봐야 함",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회 방안이 있음",
+      "quote": "인센티브 축소 운용, 미국 생산 차종에 대한 자동차 부품 환급 등 25%~30%에 가까운관세 만회 방안이 있음",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 추가 인센티브 부담은 신차 효과로 상쇄돼 상반기보다 악화되지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "스포티지PE·EV4·EV5",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "독일과 프랑스 시장 부진으로 일부 인센티브 추가 집행 계획",
+          "quote": "다만 유럽은 독일, 프랑스가 어려운 상황이라 일부 인센티브 추가 집행 계획이 있지만, 스포티지PE, EV4, EV5 신차 효과로 상쇄할 것으로 예상",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "스포티지PE, EV4, EV5 신차 효과가 추가 인센티브를 상쇄",
+          "quote": "다만 유럽은 독일, 프랑스가 어려운 상황이라 일부 인센티브 추가 집행 계획이 있지만, 스포티지PE, EV4, EV5 신차 효과로 상쇄할 것으로 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "독일·프랑스 시장 부진 → 일부 인센티브 추가 집행 → 스포티지PE·EV4·EV5 신차 효과로 상쇄 → 상반기 대비 인센티브 악영향 추가 확대 제한",
+      "conditions_risks": [
+        {
+          "text": "독일과 프랑스 시장이 어려운 상황",
+          "quote": "다만 유럽은 독일, 프랑스가 어려운 상황이라 일부 인센티브 추가 집행 계획이 있지만, 스포티지PE, EV4, EV5 신차 효과로 상쇄할 것으로 예상",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상쇄할 것으로 예상",
+      "quote": "상반기 대비 인센티브에 대한 악영향은 더 없을 것으로 판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "카니발이 하반기 미국 시장점유율 확대에 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "카니발",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 수요와 카니발 공급 요청이 많았지만 상반기에 적절히 대응하지 못함",
+          "quote": "HEV 수요는 많고 카니발 공급 요청이 많았지만 적절히 대응하지 못했음",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "카니발은 시장점유율을 2~3위까지 높일 수 있는 전략 차종",
+          "quote": "카니발의 경우 마켓쉐어를 2~3 위까지 끌어올릴 수 있는 전략 차종. 이런 부분이 하반기에기여될 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 카니발·HEV 수요와 미충족 공급 요청 → 하반기 대응 확대 → 카니발 시장점유율 상승 및 미국 MS 확대 기여",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "하반기에기여될 것",
+      "quote": "카니발의 경우 마켓쉐어를 2~3 위까지 끌어올릴 수 있는 전략 차종. 이런 부분이 하반기에기여될 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "K4의 양호한 판매 수요가 하반기에도 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "K4",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "상반기 신규 출시 후 판매 수요가 양호함",
+          "quote": "K4는 올 상반기 신규 런칭 됐고, 판매 수요 좋고 하반기에 이어질 것으로 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상반기 K4 신규 출시 → 양호한 판매 수요 형성 → 하반기 판매 수요 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어질 것으로 판단",
+      "quote": "K4는 올 상반기 신규 런칭 됐고, 판매 수요 좋고 하반기에 이어질 것으로 판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "한국의 대미 자동차 관세율이 낮아지면 기아의 미국 시장점유율에 상승 여력이 생길 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "한국의 대미 자동차 관세율이 12.5~15%로 낮아질 가능성",
+          "quote": "한국도 현대차 그룹의 대미 투자 210 억불, 삼성전자 반도체 투자, 정부의 LNG 수입확대 등을 통해 12.5~15%의관세율을 기대한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대미 자동차 관세율 하향 조정 → 관세 부담 완화 → 미국 시장점유율 상승 여력",
+      "conditions_risks": [
+        {
+          "text": "한국의 대미 자동차 관세율이 하향 조정되는 경우",
+          "quote": "관세율 하향 조정시 실적 및 미국시장 MS 업사이드 기대",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "MS 업사이드 기대",
+      "quote": "관세율 하향 조정시 실적 및 미국시장 MS 업사이드 기대",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 802,
+      "unit_label": "천대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  772  815  802  794  3,086  3,088  3,182  3,296",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 794,
+      "unit_label": "천대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  772  815  802  794  3,086  3,088  3,182  3,296",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 3182,
+      "unit_label": "천대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  760  794  764  771  772  815  802  794  3,086  3,088  3,182  3,296",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2026E",
+      "units": 3296,
+      "unit_label": "천대",
+      "yoy_pct": 3.6,
+      "is_forecast": true,
+      "quote": "%YoY  -1.0%  -1.8  -1.9%  5.3%  1.6%  2.6%  5.0%  3.0%  6.3%  0.1%  3.0%  3.6%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,241 @@
+{
+  "report_idx": "648721",
+  "company": "Hyundai",
+  "date": "2026-04-24",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 1Q26 Review: 관세 & 판매보증충당금 영향",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648721",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:12+00:00",
+  "input_chars": {
+    "raw": 14711,
+    "cleaned": 1213,
+    "sent": 1213
+  },
+  "usage": {
+    "completion_tokens": 2779,
+    "prompt_tokens": 2871,
+    "total_tokens": 5650,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1272,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 827,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "고유가로 HEV 판매와 SUV 중심 믹스는 개선됐지만, 수요 감소·IRA 세액공제 폐지로 인센티브가 늘고 안전 공업 화재로 일부 생산 차질이 발생했다.",
+  "chains": [
+    {
+      "claim": "수요 감소와 IRA 세액공제 폐지로 인센티브 비용이 전년 대비 3천억원 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1분기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "수요 감소",
+          "quote": "2)수요 감소와 IRA 세액공제 폐지로 인센티브 비용 전년비 3천억원 증가",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "IRA 세액공제 폐지",
+          "quote": "2)수요 감소와 IRA 세액공제 폐지로 인센티브 비용 전년비 3천억원 증가",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 감소·IRA 세액공제 폐지 → 인센티브 확대 필요 → 인센티브 비용 전년 대비 3천억원 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가",
+      "quote": "2)수요 감소와 IRA 세액공제 폐지로 인센티브 비용 전년비 3천억원 증가",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 HEV 판매가 전년 대비 27% 증가하고 17.8%를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1분기",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "고유가로 HEV 수요가 증가했다.",
+          "quote": "고유가 영향으로 HEV 수요 증가에 따른 판매 성장세 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고유가 → HEV 수요 증가 → HEV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속",
+      "quote": "1분기 HEV 판매는 전년비 27% 증가한 17.8%를기록하였으며 미국 시장 비중은 24.8%에 달함. 고유가 영향으로 HEV 수요 증가에 따른 판매 성장세 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "고유가에 따른 수요 증가로 HEV 판매 성장세가 지속된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "고유가 영향으로 HEV 수요가 증가한다.",
+          "quote": "고유가 영향으로 HEV 수요 증가에 따른 판매 성장세 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고유가 → HEV 수요 증가 → HEV 판매 성장세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속",
+      "quote": "고유가 영향으로 HEV 수요 증가에 따른 판매 성장세 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 HEV 판매 비중이 24.8%에 달했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1분기",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "고유가로 HEV 수요가 증가했다.",
+          "quote": "고유가 영향으로 HEV 수요 증가에 따른 판매 성장세 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고유가 → HEV 수요 증가 → 미국 HEV 판매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "달함",
+      "quote": "1분기 HEV 판매는 전년비 27% 증가한 17.8%를기록하였으며 미국 시장 비중은 24.8%에 달함. 고유가 영향으로 HEV 수요 증가에 따른 판매 성장세 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 SUV 판매 비중 상승으로 차종 믹스 개선이 지속됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1분기",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "글로벌 SUV 판매 비중이 상승했다.",
+          "quote": "글로벌 SUV 판매 비중 상승하며 믹스 개선 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 SUV 판매 비중 상승 → 고부가 차종 비중 확대 → 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속",
+      "quote": "글로벌 SUV 판매 비중 상승하며 믹스 개선 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "안전 공업 화재로 일부 생산 차질이 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "1분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전 공업 화재가 발생했다.",
+          "quote": "1)안전 공업 화재 영향으로 일부 생산 차질 발생하였으나 대체품 개발해 테스트 중으로 일부는 4월 중 정상화될 것으로 보임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안전 공업 화재 → 부품 공급 차질 → 일부 생산 차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "발생하였으나",
+      "quote": "1)안전 공업 화재 영향으로 일부 생산 차질 발생하였으나 대체품 개발해 테스트 중으로 일부는 4월 중 정상화될 것으로 보임.",
+      "quote_verified": true
+    },
+    {
+      "claim": "대체품 개발과 테스트를 통해 일부 생산이 4월 중 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4월",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "화재 영향에 대응해 대체품을 개발하고 테스트 중이다.",
+          "quote": "1)안전 공업 화재 영향으로 일부 생산 차질 발생하였으나 대체품 개발해 테스트 중으로 일부는 4월 중 정상화될 것으로 보임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대체품 개발·테스트 → 부품 공급 대체 → 일부 생산 정상화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "정상화될 것으로 보임",
+      "quote": "1)안전 공업 화재 영향으로 일부 생산 차질 발생하였으나 대체품 개발해 테스트 중으로 일부는 4월 중 정상화될 것으로 보임.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

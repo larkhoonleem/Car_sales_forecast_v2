@@ -1,0 +1,232 @@
+{
+  "report_idx": "t1-b4ee5212286f",
+  "company": "미국 시장",
+  "date": "2026-09-28",
+  "brokerage": "S&P Global Mobility",
+  "title": "U.S. VEHICLE SALES UNLIKELY TO REGAIN PRE-PANDEMIC LEVELS THIS DECADE, MOBILITY GLOBAL FORECAST SHOWS",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/us-vehicle-sales-unlikely-to-regain-pre-pandemic-levels-this-decade-mobility-global-forecast-shows-302891669.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:47:15+00:00",
+  "input_chars": {
+    "raw": 6785,
+    "cleaned": 6785,
+    "sent": 6785
+  },
+  "usage": {
+    "completion_tokens": 4567,
+    "prompt_tokens": 3397,
+    "total_tokens": 7964,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2714,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1361,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "down",
+  "summary": "미국 신차 판매는 공급망 차질과 지속적인 구매력 부담으로 2030년까지 팬데믹 이전 수준을 회복하지 못하는 반면, 비용·편의성을 중시하는 수요로 하이브리드 생산 비중은 확대될 전망이다.",
+  "chains": [
+    {
+      "claim": "미국 경량차 판매는 구매력 부담으로 2030년까지 팬데믹 이전의 연간 약 1,700만 대 수준을 회복하지 못할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026~2030",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "구매력 문제가 시장이 과거 판매 수준과 잠재력에 미달하는 주된 원인이다.",
+          "quote": "But right now, the main reason Mobility Global doesn't see the market returning to those previous levels and remaining below its potential is the affordability issue.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "미국 시장이 팬데믹 이전 판매량으로 복귀하지 않을 것으로 전망한다.",
+          "quote": "\"We don't see the U.S. returning to pre-pandemic levels of volumes,\" said Peter Nagle, Associate Director for Americas Demand Forecasting.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 구매력 부담 지속 → 소비자의 신차 구매 제약 → 미국 경량차 판매가 팬데믹 이전 수준에 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "doesn't see the market returning",
+      "quote": "But right now, the main reason Mobility Global doesn't see the market returning to those previous levels and remaining below its potential is the affordability issue.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 자동차 판매는 공급망 부족의 영향으로 팬데믹 이후 침체 상태를 이어왔다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "팬데믹 이후",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급망 부족이 팬데믹 이후 시장 침체의 일부 원인이었다.",
+          "quote": "The U.S. automotive market has remained depressed since the pandemic with some of that due to supply chain shortages.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 부족 → 차량 공급 제약 → 미국 자동차 시장 판매 침체",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "some of that due to",
+      "quote": "The U.S. automotive market has remained depressed since the pandemic with some of that due to supply chain shortages.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 규제 완화에 따른 제품계획 재작성으로 BEV 프로그램 취소가 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "최근 1년",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "배출가스 및 연비 규제 완화로 완성차 업체들이 제품계획을 신속히 재작성했다.",
+          "quote": "As emissions and fuel economy rules loosened, automakers rewrote product plans almost overnight.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "제품계획 변경의 결과로 BEV 프로그램 취소가 이어졌다.",
+          "quote": "\"The resulting wave of battery-electric vehicle (BEV) cancellations may leave some suppliers wary of chasing future BEV programs,\" said Eric Anderson, Associate Director for Light Vehicle Powertrain Forecasting.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "배출가스·연비 규제 완화 → 완성차 업체의 제품계획 재작성 → BEV 프로그램 취소",
+      "conditions_risks": [
+        {
+          "text": "BEV 취소가 향후 BEV 프로그램 참여에 대한 공급업체의 경계심을 높일 수 있다.",
+          "quote": "\"The resulting wave of battery-electric vehicle (BEV) cancellations may leave some suppliers wary of chasing future BEV programs,\" said Eric Anderson, Associate Director for Light Vehicle Powertrain Forecasting.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "may leave some suppliers wary",
+      "quote": "As emissions and fuel economy rules loosened, automakers rewrote product plans almost overnight.",
+      "quote_verified": true
+    },
+    {
+      "claim": "소비자의 비용·편의성·생활방식 고려로 내연기관차와 하이브리드는 시장의 중심을 유지하고, 북미 FHEV 조립량과 비중은 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2027~2030",
+      "region": "북미",
+      "segment": "FHEV·내연기관차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소비자가 비용, 편의성, 생활방식을 고려하면서 내연기관차와 하이브리드가 시장의 중심을 유지할 전망이다.",
+          "quote": "The internal combustion engine vehicles and hybrids, however, the analysts said, are expected to remain central to the market as consumers continue to weigh cost, convenience and lifestyle in choosing their next car.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "북미 FHEV 조립량은 2027년 300만 대를 넘고, 2030년에는 전체 경량차 조립의 약 3분의 1에 이를 전망이다.",
+          "quote": "Mobility Global forecasts North American assembly of full hybrid electric vehicles (FHEVs) to surpass 3 million units in 2027 — a 25% annual increase — with nearly a third of all North American light vehicle assembly expected to be FHEV by 2030.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자의 비용·편의성·생활방식 중시 → 내연기관차·하이브리드 선택 지속 → FHEV 조립량 및 생산 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to remain central",
+      "quote": "The internal combustion engine vehicles and hybrids, however, the analysts said, are expected to remain central to the market as consumers continue to weigh cost, convenience and lifestyle in choosing their next car.",
+      "quote_verified": true
+    },
+    {
+      "claim": "자동차 산업의 지역화·탈세계화로 완성차 업체의 현지 생산이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "글로벌 완성차 업체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "자동차 산업이 북미·유럽·아시아의 3개 지역권으로 분화되면서 판매 지역 내 생산 필요성이 커진다.",
+          "quote": "\"The auto industry is moving toward three major regional islands,\" said Joe Langley, Director of Research and Analysis. \"North America, Europe and Asia, and automakers will increasingly have to build where they sell and design for the regions they serve.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지역화·탈세계화 → 북미·유럽·아시아 중심의 시장 분화 → 판매 지역 내 현지 생산 확대",
+      "conditions_risks": [
+        {
+          "text": "비용 상승이 지역별 생산체계 구축을 어렵게 할 수 있다.",
+          "quote": "The difficult part is doing that while costs continue to rise.\"",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will increasingly have to build where they sell",
+      "quote": "\"The auto industry is moving toward three major regional islands,\" said Joe Langley, Director of Research and Analysis. \"North America, Europe and Asia, and automakers will increasingly have to build where they sell and design for the regions they serve.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2026",
+      "units": 16.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The latest Mobility Global forecast projects U.S. light-vehicle sales will reach 16.1M in 2026, remaining well below pre-pandemic levels through 2030.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2030",
+      "units": 16.4,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "According to Mobility Global's latest forecast, U.S. light-vehicle sales are expected to reach 16.1 million units in 2026 and only 16.4 million by the end of the decade, remaining well below the roughly 17 million annual sales levels that defined the market before the pandemic.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

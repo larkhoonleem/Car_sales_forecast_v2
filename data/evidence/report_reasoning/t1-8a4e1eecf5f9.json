@@ -1,0 +1,366 @@
+{
+  "report_idx": "t1-8a4e1eecf5f9",
+  "company": "미국 시장",
+  "date": "2022-03-23",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "March Sales Pace Remains Constrained by Low Inventory; Incentive Spending Hits Record Low but Record Profitability Endures",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2022-3-23-march-sales-pace-remains-constrained-by-low-inventory-incentive-spending-hits-record-low-but-record-profitability-endures",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:36+00:00",
+  "input_chars": {
+    "raw": 9041,
+    "cleaned": 9041,
+    "sent": 9041
+  },
+  "usage": {
+    "completion_tokens": 4693,
+    "prompt_tokens": 4248,
+    "total_tokens": 8941,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2048,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2212,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 29,
+    "verified": 29
+  },
+  "volume_stance": "down",
+  "summary": "미국 3월 신차 판매는 극도로 낮은 재고로 전년 대비 급감하고, 글로벌 판매도 공급망 차질·우크라이나 전쟁·인플레이션으로 약화돼 2022년 전망이 하향 조정됐다.",
+  "chains": [
+    {
+      "claim": "미국 3월 신차 소매 판매 속도는 전년 수준에 접근하지 못한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 3월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고가 90만 대 미만으로 제한됐다.",
+          "quote": "This year, with fewer than 900,000 units in inventory, it will be impossible for the sale pace to even approach last year’s level.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "90만 대 미만의 낮은 재고 → 판매 가능한 차량 부족 → 소매 판매 속도가 전년 수준을 크게 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "it will be impossible",
+      "quote": "This year, with fewer than 900,000 units in inventory, it will be impossible for the sale pace to even approach last year’s level.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 3월 제조사 할인은 사상 최저 수준으로 낮아진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 3월",
+      "region": "미국",
+      "segment": "신차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "수요가 강한 가운데 재고가 극도로 제한됐다.",
+          "quote": "Given the strong demand and extremely constrained inventory situation, it should be no surprise that manufacturer discounts are at their lowest level ever, while prices and profitability set records for the month of March.”",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "강한 수요와 극도로 제한된 재고 → 할인 필요성 감소 → 제조사 할인 사상 최저",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "it should be no surprise",
+      "quote": "Given the strong demand and extremely constrained inventory situation, it should be no surprise that manufacturer discounts are at their lowest level ever, while prices and profitability set records for the month of March.”",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스 차량 딜 부족이 차량당 인센티브 지출 감소에 기여한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 3월",
+      "region": "미국",
+      "segment": "리스 차량",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 차량에 제공되는 딜이 부족하다.",
+          "quote": "One of the factors contributing to the reduction in incentive sending is the lack of deals for vehicles that are leased.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 차량 딜 부족 → 리스 관련 판촉 지출 축소 → 평균 인센티브 지출 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributing to",
+      "quote": "One of the factors contributing to the reduction in incentive sending is the lack of deals for vehicles that are leased.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 4월 자동차 산업의 판매 속도는 계속 공급 제약을 받는다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 4월",
+      "region": "미국",
+      "segment": "신차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "글로벌 사태가 역사적으로 낮은 재고와 생산 수준을 가중한다.",
+          "quote": "In April, with inventory and production levels still projected to be at historical lows compounded by global events, the overall industry sales pace will continue to be supply constrained.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "제조사의 조달·생산·유통 실적이 판매 속도를 좌우한다.",
+          "quote": "Therefore, April’s sales pace will be dictated mostly by manufacturers’ procurement, production and distribution efforts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 사태와 낮은 재고·생산 → 조달·생산·유통 물량 제한 → 산업 판매 속도 제약",
+      "conditions_risks": [
+        {
+          "text": "재고와 생산 수준이 역사적 저점에 머문다는 전망",
+          "quote": "In April, with inventory and production levels still projected to be at historical lows compounded by global events, the overall industry sales pace will continue to be supply constrained.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to be supply constrained",
+      "quote": "Therefore, April’s sales pace will be dictated mostly by manufacturers’ procurement, production and distribution efforts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 경차 판매는 공급망 문제와 기초 수요 약화로 억제된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급망 문제가 판매를 제한한다.",
+          "quote": "Sales continue to be held back by supply chain issues, though we are seeing some erosion of underlying demand as the economic outlook deteriorates.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "경제 전망 악화로 기초 수요가 일부 약화된다.",
+          "quote": "Sales continue to be held back by supply chain issues, though we are seeing some erosion of underlying demand as the economic outlook deteriorates.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 차질과 경제 전망 악화 → 차량 공급 제한 및 기초 수요 약화 → 글로벌 판매 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continue to be held back",
+      "quote": "Sales continue to be held back by supply chain issues, though we are seeing some erosion of underlying demand as the economic outlook deteriorates.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 3월 경차 판매량과 판매 연율은 크게 하락한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 3월",
+      "region": "글로벌",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "우크라이나 전쟁의 추가 영향이 발생한다.",
+          "quote": "March is expected to suffer from the added effect of the war in Ukraine and an increase in inflationary pressure on consumers worldwide.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "전 세계 소비자에 대한 인플레이션 압력이 높아진다.",
+          "quote": "March is expected to suffer from the added effect of the war in Ukraine and an increase in inflationary pressure on consumers worldwide.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "우크라이나 전쟁과 인플레이션 압력 상승 → 공급·소비 여건 악화 → 글로벌 판매량과 판매 연율 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to suffer",
+      "quote": "March is expected to suffer from the added effect of the war in Ukraine and an increase in inflationary pressure on consumers worldwide.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 경차 판매 전망이 전월 전망보다 320만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "경차 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급 부족에 따른 기존 차질 장기화와 우크라이나 전쟁이 시장 변동성을 높였다.",
+          "quote": "The compound of extending existing disruptions from supply shortages and the war in Ukraine has created a volatile market, causing to make a substantial downgrade to the 2022 outlook.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 부족 장기화와 우크라이나 전쟁 → 시장 변동성 확대 → 2022년 판매 전망 대폭 하향",
+      "conditions_risks": [
+        {
+          "text": "추가 위험이 현실화되면 연간 판매량이 2021년보다 낮아질 수 있다.",
+          "quote": "The revision cuts the growth rate to just 1% from 2021 and additional risk for the remainder of the year could push volume down below the 2021 level, potentially affecting the recovery pattern over the medium-term.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "could push volume down below",
+      "quote": "The compound of extending existing disruptions from supply shortages and the war in Ukraine has created a volatile market, causing to make a substantial downgrade to the 2022 outlook.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2022년 3월",
+      "units": 1044464,
+      "unit_label": "대",
+      "yoy_pct": -27.8,
+      "is_forecast": true,
+      "quote": "Retail Sales 1,044,464 units (-27.8% lower than March 2021)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2022년 1분기",
+      "units": 2829000,
+      "unit_label": "대",
+      "yoy_pct": -14.8,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales in Q1 2022 are projected to reach 2,829,000 units, a 14.8% decrease from Q1 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2022년 3월",
+      "units": 1188263,
+      "unit_label": "대",
+      "yoy_pct": -28.9,
+      "is_forecast": true,
+      "quote": "Total Sales 1,188,263 units (-28.9% lower March 2021)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2022년 1분기",
+      "units": 3228000,
+      "unit_label": "대",
+      "yoy_pct": -18.4,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales in Q1 2022 are projected to reach 3,228,000 units, an 18.4% decrease from Q1 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2022년 3월",
+      "units": 11.2,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 11.2 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2022년 3월",
+      "units": 12.7,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 12.7 million units, down 5.1 million units from 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플리트 판매",
+      "period": "2022년 3월",
+      "units": 143800,
+      "unit_label": "대",
+      "yoy_pct": -35.9,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 143,800 units in March, down 35.9% from March 2021 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년 3월",
+      "units": 7.1,
+      "unit_label": "백만 대",
+      "yoy_pct": -15,
+      "is_forecast": true,
+      "quote": "Volume is currently projected at 7.1 million units, down 15% from March 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매 연율",
+      "period": "2022년 3월",
+      "units": 74,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The selling rate is projected to be 74.0 million units, a drop of 4 million units from February and a staggering 14 million units lower than March 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년",
+      "units": 82.6,
+      "unit_label": "백만 대",
+      "yoy_pct": 1,
+      "is_forecast": true,
+      "quote": "Global light-vehicle sales are forecast at 82.6 million units in 2022, down 4% or 3.2 million units from our forecast last month.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

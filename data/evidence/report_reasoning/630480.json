@@ -1,0 +1,153 @@
+{
+  "report_idx": "630480",
+  "company": "Kia",
+  "date": "2024-04-29",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 1Q24Review: 믿기지 않는 마진율",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=630480",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:57+00:00",
+  "input_chars": {
+    "raw": 13511,
+    "cleaned": 823,
+    "sent": 823
+  },
+  "usage": {
+    "completion_tokens": 1518,
+    "prompt_tokens": 2601,
+    "total_tokens": 4119,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 452,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 557,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q24에는 경쟁 심화와 수요 둔화로 EV 판매를 축소한 반면 수요가 증가한 HEV 판매를 강화했으며, 미국 판매 감소는 수익성 중심 정책의 결과로 설명했다.",
+  "chains": [
+    {
+      "claim": "1Q24 EV 판매 증가율은 전년 대비 7.9%에 그쳤고 판매를 축소했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 시장의 경쟁 심화와 수요 둔화",
+          "quote": "1분기 EV 판매는 전년비 7.9% 증가에 그쳤지만 HEV 판매는 31% 증가. 경쟁 심화와 수요 둔화 현상이 나타나는 EV 판매는 축소하고 수요가 증가하는 HEV 판매를 강화.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 시장 경쟁 심화와 수요 둔화 → EV 판매 축소 → 판매 증가율이 전년 대비 7.9%에 그침",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가에 그쳤지만",
+      "quote": "1분기 EV 판매는 전년비 7.9% 증가에 그쳤지만 HEV 판매는 31% 증가. 경쟁 심화와 수요 둔화 현상이 나타나는 EV 판매는 축소하고 수요가 증가하는 HEV 판매를 강화.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q24 HEV 판매는 전년 대비 31% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 수요 증가에 대응해 판매를 강화",
+          "quote": "1분기 EV 판매는 전년비 7.9% 증가에 그쳤지만 HEV 판매는 31% 증가. 경쟁 심화와 수요 둔화 현상이 나타나는 EV 판매는 축소하고 수요가 증가하는 HEV 판매를 강화.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 수요 증가 → HEV 판매 강화 → 판매량 전년 대비 31% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "1분기 EV 판매는 전년비 7.9% 증가에 그쳤지만 HEV 판매는 31% 증가. 경쟁 심화와 수요 둔화 현상이 나타나는 EV 판매는 축소하고 수요가 증가하는 HEV 판매를 강화.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 판매를 축소하고 HEV 판매를 강화해 인센티브 증가를 최소화했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "1Q24",
+      "region": "글로벌",
+      "segment": "EV·HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "수요가 둔화된 EV 대신 수요가 증가한 HEV 판매를 강화",
+          "quote": "경쟁 심화와 수요 둔화 현상이 나타나는 EV 판매는 축소하고 수요가 증가하는 HEV 판매를 강화. 인센티브 증가를 최소화하고 수익성 개선에 도움",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 둔화 EV 판매 축소 및 수요 증가 HEV 판매 강화 → 수요에 맞춘 차종 믹스 조정 → 인센티브 증가 최소화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "경쟁 심화와 수요 둔화 현상이 나타나는 EV 판매는 축소하고 수요가 증가하는 HEV 판매를 강화. 인센티브 증가를 최소화하고 수익성 개선에 도움",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q24 미국 시장 판매가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "판매량 확대보다 수익성을 우선하는 정책을 철저히 시행",
+          "quote": "1분기 미국 시장 판매 감소로 시장의 우려가 있었지만 오히려 수익성 중심 정책을 철저하게 펼친 것이 그 원인으로보임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수익성 중심 정책 시행 → 판매량 확대를 제한 → 미국 시장 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "그 원인으로보임",
+      "quote": "1분기 미국 시장 판매 감소로 시장의 우려가 있었지만 오히려 수익성 중심 정책을 철저하게 펼친 것이 그 원인으로보임.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

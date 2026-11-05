@@ -1,0 +1,45 @@
+{
+  "report_idx": "637240",
+  "company": "Kia",
+  "date": "2024-12-04",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 기아 업데이트",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=637240",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:15+00:00",
+  "input_chars": {
+    "raw": 1472,
+    "cleaned": 679,
+    "sent": 679
+  },
+  "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 2541,
+    "total_tokens": 2610,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 497,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "차량 판매량·생산·재고·인센티브·차종 믹스·지역별 판매에 관한 전망이나 인과 논리를 다루지 않은 보고서다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,111 @@
+{
+  "report_idx": "635293",
+  "company": "Hyundai",
+  "date": "2024-10-07",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) Hello Google",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635293",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:02+00:00",
+  "input_chars": {
+    "raw": 18386,
+    "cleaned": 3841,
+    "sent": 3841
+  },
+  "usage": {
+    "completion_tokens": 2072,
+    "prompt_tokens": 4051,
+    "total_tokens": 6123,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1275,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2007,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "up",
+  "summary": "Waymo와의 공급 계약으로 2025년 말부터 미국 메타플랜트에서 로보택시용 IONIQ5 생산·공급이 시작되지만, 기존 양산 계획 변경 여부와 공급 물량은 아직 확인이 필요하다.",
+  "chains": [
+    {
+      "claim": "2025년 말부터 미국 메타플랜트에서 Waymo 로보택시용 IONIQ5를 생산·공급한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년말부터",
+      "region": "미국",
+      "segment": "IONIQ5 로보택시",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "현대차가 Waymo와 IONIQ5 로보택시 공급 계약을 체결했다.",
+          "quote": "2024년 10월현대차와의 협력 발표. IONIQ5를 활용한 Robotaxi Fleet 공급 계약 체결",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "미국 조지아 BEV 전용 메타플랜트가 2024년 10월 가동을 시작한다.",
+          "quote": "현대차 메타플랜트 (2024년 10월 가동 시작하는 미국 조지아 BEV 전용 신 공장) 에서 Waymo Robotaxi에 특화된 IONIQ5를 2025년말부터 생산  공급한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Waymo와 IONIQ5 로보택시 공급 계약 체결 → 미국 메타플랜트에서 전용 차량 생산 → 2025년 말부터 Waymo에 공급",
+      "conditions_risks": [
+        {
+          "text": "Waymo 물량이 기존 양산 계획을 변경하는지와 2026년 이후 연도별 공급 물량은 확인되지 않았다.",
+          "quote": "이번 발표로\n\n기존 양산 계획에 변경이 있는지 궁금하다. Waymo 와 계약한 공급 기간과 2026 년 이후\n\n예정된 연도별 공급 물량이 어느 정도인지 알고 싶다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추가 확인 필요 사안 (4p 참고)이 많지만",
+      "quote": "현대차 메타플랜트 (2024년 10월 가동 시작하는 미국 조지아 BEV 전용 신 공장) 에서 Waymo Robotaxi에 특화된 IONIQ5를 2025년말부터 생산  공급한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "스마트카 위탁생산은 메타플랜트의 제조공장 가동률을 개선한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "스마트카 위탁생산",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "메타플랜트에서 스마트카 위탁생산 사업을 전개한다.",
+          "quote": "스마트카 위탁 생산을 통한 제조공장 가동률 개선 외에, 파운드리 비즈니스 전개를 통해\n\n기술적으로 얻을 수 있는 부분은 무엇인가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "스마트카 위탁생산 물량 확보 → 메타플랜트 생산량 증가 → 제조공장 가동률 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "무엇인가",
+      "quote": "스마트카 위탁 생산을 통한 제조공장 가동률 개선 외에, 파운드리 비즈니스 전개를 통해\n\n기술적으로 얻을 수 있는 부분은 무엇인가.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

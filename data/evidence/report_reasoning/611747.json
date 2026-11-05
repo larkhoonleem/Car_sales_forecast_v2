@@ -1,0 +1,753 @@
+{
+  "report_idx": "611747",
+  "company": "Hyundai",
+  "date": "2022-07-25",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380) 재고 부족이 가져온 나비효과",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611747",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:45+00:00",
+  "input_chars": {
+    "raw": 17671,
+    "cleaned": 5540,
+    "sent": 5540
+  },
+  "usage": {
+    "completion_tokens": 8487,
+    "prompt_tokens": 5475,
+    "total_tokens": 13962,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1262,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3431,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 63,
+    "verified": 63
+  },
+  "volume_stance": "mixed",
+  "summary": "반도체 수급 개선과 생산 확대는 현대차 도매판매 회복을 이끌지만, 대외 불확실성으로 글로벌 산업 수요 전망은 하향 조정되고 SUV·친환경차 중심의 판매 믹스 확대가 예상된다.",
+  "chains": [
+    {
+      "claim": "2분기 글로벌 산업 수요와 도소매판매가 전년 동기 대비 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 불균형",
+          "quote": "2분기 반도체수급 불균형으로 글로벌 산업수요와 도소매판매가 전년동기비 감소했으나, 점진적인생산확대로 연결기준 글로벌 도매판매(중국 제외)는 93.9만대를 기록하며 +0.3% 소폭 상승 전환했음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 불균형 → 생산·공급 제약 → 글로벌 산업 수요와 도소매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소했으나",
+      "quote": "2분기 반도체수급 불균형으로 글로벌 산업수요와 도소매판매가 전년동기비 감소했으나, 점진적인생산확대로 연결기준 글로벌 도매판매(중국 제외)는 93.9만대를 기록하며 +0.3% 소폭 상승 전환했음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2분기 중국 제외 글로벌 도매판매가 93.9만대로 전년 동기 대비 0.3% 증가 전환했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2분기",
+      "region": "글로벌(중국 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "점진적인 생산 확대",
+          "quote": "2분기 반도체 수급 불균형으로 글로벌 산업수요와 도소매판매가 전년동기비 감소했으나, 점진적인 생산확대로 연결기준 글로벌 도매판매(중국 제외)는 93.9만대로 +0.3% 소폭 상승 전환함.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "점진적인 생산 확대 → 공급 물량 증가 → 중국 제외 글로벌 도매판매 증가 전환",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "소폭 상승 전환함",
+      "quote": "2분기 반도체 수급 불균형으로 글로벌 산업수요와 도소매판매가 전년동기비 감소했으나, 점진적인 생산확대로 연결기준 글로벌 도매판매(중국 제외)는 93.9만대로 +0.3% 소폭 상승 전환함.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족에 따른 판매 볼륨 감소 영향이 점차 축소되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "칩 부족이 지속되지만 점진적으로 개선",
+          "quote": "1) 칩부족에 따른 볼륨 감소가 더디지만 개선되고 있기 때문으로 파악.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "칩 부족 개선 → 생산 제약 완화 → 판매 볼륨 감소 영향 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "파악",
+      "quote": "1) 칩부족에 따른 볼륨 감소가 더디지만 개선되고 있기 때문으로 파악.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급망 이슈 속 고부가가치 차종 중심으로 판매 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "고부가가치 차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급망 이슈로 고부가가치 차종에 물량을 우선 할당하고 판매 집중",
+          "quote": "환율상승의 도움도 있었지만 공급망이슈로 고부가가치 차종에 우선적으로 물량을 할당하고 판매에 집중한 효과로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 이슈 → 제한된 물량을 고부가가치 차종에 우선 배정 → 고부가가치 차종 판매 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "효과로 판단",
+      "quote": "환율상승의 도움도 있었지만 공급망이슈로 고부가가치 차종에 우선적으로 물량을 할당하고 판매에 집중한 효과로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족과 고부가가치 차종 중심 판매로 인센티브가 축소됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "재고 부족과 공급망 이슈",
+          "quote": "2) 재고부족이 가져온 나비효과 때문으로 파악. 환율상승의 도움도 있었지만 공급망이슈로 고부가가치 차종에 우선적으로 물량을 할당하고 판매에 집중한 효과로 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "믹스 개선과 인센티브 축소 효과 발생",
+          "quote": "매출과 영업이익에서 믹스개선과 인센트비 축소 등의 효과가 각각 2.5조원, 1조원으로 가장 큰 기여를 했음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족·공급망 이슈 → 고부가가치 차종 우선 판매 → 판매 인센티브 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "때문으로 파악",
+      "quote": "2) 재고부족이 가져온 나비효과 때문으로 파악. 환율상승의 도움도 있었지만 공급망이슈로 고부가가치 차종에 우선적으로 물량을 할당하고 판매에 집중한 효과로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV와 제네시스 중심으로 판매 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "SUV·제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "SUV와 제네시스 중심의 믹스 개선 및 인센티브 축소",
+          "quote": "영업이익 증감사유를 보면 볼륨(-0.2조원), 기타판관비(-0.5조원) 등의 부정적 효과를 환율효과(+0.6 조원)가 상쇄한 가운데 SUV와 제네시스 중심의 믹스 개선 및 인센티브 축소 등의 효과(+1.0조원) 등으로 영업이익이 전년동기비 58% 증가함.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV·제네시스 중심 판매 → 고부가 차종 비중 상승 → 판매 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "중심의 믹스 개선",
+      "quote": "영업이익 증감사유를 보면 볼륨(-0.2조원), 기타판관비(-0.5조원) 등의 부정적 효과를 환율효과(+0.6 조원)가 상쇄한 가운데 SUV와 제네시스 중심의 믹스 개선 및 인센티브 축소 등의 효과(+1.0조원) 등으로 영업이익이 전년동기비 58% 증가함.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 자동차 판매 회복이 예상보다 더디게 진행되고 있다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아·우크라이나 전쟁과 중국 코로나19 봉쇄",
+          "quote": "코로나19 이후 대기 수요 증가로 전반적인 글로벌 수요는 견조한 흐름을 보이고 있으나 러시아 우크라이나전쟁과 중국 내 코로나19 봉쇄 여파로 반도체를 포함한 차량용 부품 및 원자재 공급차질 등 완성차 공급 부족 현상이 지속되고 있어 글로벌 자동차 판매 회복은 예상보다더디게 진행되고 있음.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "차량용 부품 및 원자재 공급 차질과 완성차 공급 부족 지속",
+          "quote": "코로나19 이후 대기 수요 증가로 전반적인 글로벌 수요는 견조한 흐름을 보이고 있으나 러시아 우크라이나전쟁과 중국 내 코로나19 봉쇄 여파로 반도체를 포함한 차량용 부품 및 원자재 공급차질 등 완성차 공급 부족 현상이 지속되고 있어 글로벌 자동차 판매 회복은 예상보다더디게 진행되고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전쟁·중국 봉쇄 → 부품 및 원자재 공급 차질 → 완성차 공급 부족 지속 → 글로벌 자동차 판매 회복 지연",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상보다더디게 진행되고 있음",
+      "quote": "코로나19 이후 대기 수요 증가로 전반적인 글로벌 수요는 견조한 흐름을 보이고 있으나 러시아 우크라이나전쟁과 중국 내 코로나19 봉쇄 여파로 반도체를 포함한 차량용 부품 및 원자재 공급차질 등 완성차 공급 부족 현상이 지속되고 있어 글로벌 자동차 판매 회복은 예상보다더디게 진행되고 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 자동차 산업 수요 전망을 8천만 대 이상에서 7천만 대 중후반으로 하향 조정했다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "인플레이션 확대와 금리 인상",
+          "quote": "이와 함께 최근 인플레이션 확대 및 금리 인상 코로나19 재확산세 등 대외 불확실성이확대되고 있어 올해 글로벌 산업 수요는 연초 8천만 대 이상으로 회복될 것으로 전망하였으나 7천만 대 중후반으로 조정이 불가피할 것으로 사료됨.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "코로나19 재확산과 대외 불확실성 확대",
+          "quote": "이와 함께 최근 인플레이션 확대 및 금리 인상 코로나19 재확산세 등 대외 불확실성이확대되고 있어 올해 글로벌 산업 수요는 연초 8천만 대 이상으로 회복될 것으로 전망하였으나 7천만 대 중후반으로 조정이 불가피할 것으로 사료됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인플레이션·금리 인상·코로나19 재확산 → 대외 불확실성 확대 → 글로벌 산업 수요 전망 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "조정이 불가피할 것으로 사료됨",
+      "quote": "이와 함께 최근 인플레이션 확대 및 금리 인상 코로나19 재확산세 등 대외 불확실성이확대되고 있어 올해 글로벌 산업 수요는 연초 8천만 대 이상으로 회복될 것으로 전망하였으나 7천만 대 중후반으로 조정이 불가피할 것으로 사료됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신흥국 자동차 산업 수요가 선진국보다 빠르게 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "인도·아중동·아세안",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "정부의 적극적인 소비 부양책",
+          "quote": "신흥국의 경우에는 정부의 적극적인 소비 부양책 제시와 산유국 중심 경기 회복으로 인도와 아중동 아세안을 중심으로 자동차 산업 수요 회복이 선진국보다빠를 것으로 예상됨.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "산유국 중심의 경기 회복",
+          "quote": "신흥국의 경우에는 정부의 적극적인 소비 부양책 제시와 산유국 중심 경기 회복으로 인도와 아중동 아세안을 중심으로 자동차 산업 수요 회복이 선진국보다빠를 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비 부양책·산유국 경기 회복 → 자동차 구매 수요 증가 → 신흥국 산업 수요의 빠른 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "예상됨",
+      "quote": "신흥국의 경우에는 정부의 적극적인 소비 부양책 제시와 산유국 중심 경기 회복으로 인도와 아중동 아세안을 중심으로 자동차 산업 수요 회복이 선진국보다빠를 것으로 예상됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 생산을 점진적으로 확대해 선진국의 대기 수요를 충족할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "하반기",
+      "region": "선진국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "선진국의 누적 대기 수요",
+          "quote": "현대차는 최근의 경제 대외 변수들은 면밀하게 주시하여 수요 변화에 적극적으로 대응하는 한편 하반기 점진적인 생산 확대를 통해 선진국의 수요 충족을 위해 노력하도록 하겠음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "선진국 대기 수요 → 점진적인 생산 확대 → 수요 충족 물량 증가",
+      "conditions_risks": [
+        {
+          "text": "경제 대외 변수와 수요 변화를 면밀히 주시",
+          "quote": "현대차는 최근의 경제 대외 변수들은 면밀하게 주시하여 수요 변화에 적극적으로 대응하는 한편 하반기 점진적인 생산 확대를 통해 선진국의 수요 충족을 위해 노력하도록 하겠음.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "노력하도록 하겠음",
+      "quote": "현대차는 최근의 경제 대외 변수들은 면밀하게 주시하여 수요 변화에 적극적으로 대응하는 한편 하반기 점진적인 생산 확대를 통해 선진국의 수요 충족을 위해 노력하도록 하겠음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신흥국에서 SUV 신차 판매를 늘려 시장점유율을 확대할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "하반기",
+      "region": "신흥국",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "SUV 차급 신차 출시",
+          "quote": "또한 신흥국 시장에서는 SUV 차급 신차 출시 등 차별화된 제품의 판매 증대로 수요 증가에 대응하고 시장 점유율을 확대하도록 하겠음.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "신흥국 수요 증가",
+          "quote": "또한 신흥국 시장에서는 SUV 차급 신차 출시 등 차별화된 제품의 판매 증대로 수요 증가에 대응하고 시장 점유율을 확대하도록 하겠음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 신차 출시 → 차별화 제품 판매 증가 → 신흥국 수요 대응 및 시장점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "확대하도록 하겠음",
+      "quote": "또한 신흥국 시장에서는 SUV 차급 신차 출시 등 차별화된 제품의 판매 증대로 수요 증가에 대응하고 시장 점유율을 확대하도록 하겠음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "상반기 미국 자동차 시장 판매가 전년 대비 약 18% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "상반기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "연준의 금리 인상",
+          "quote": "미국 자동차 시장은 상반기 연준의 금리 인상 속 글로벌 공급 리스크와 심화됨에 따라전년 대비 약 18% 감소.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "글로벌 공급 리스크 심화",
+          "quote": "미국 자동차 시장은 상반기 연준의 금리 인상 속 글로벌 공급 리스크와 심화됨에 따라전년 대비 약 18% 감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상·글로벌 공급 리스크 심화 → 구매 및 공급 여건 악화 → 미국 자동차 시장 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소",
+      "quote": "미국 자동차 시장은 상반기 연준의 금리 인상 속 글로벌 공급 리스크와 심화됨에 따라전년 대비 약 18% 감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 미국 자동차 수요 위축이 지속될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "물가 상승과 경기 침체 우려에 따른 구매력 감소",
+          "quote": "하반기에도 물가 상승과 경기 침체 우려가 이어진다면 이에따른 구매력 감소와 금리 인상으로 인한 할부 이자 비용 부담 증가로 자동차 수요 위축이 지속될 수 있는 상황.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "금리 인상에 따른 할부 이자 비용 부담 증가",
+          "quote": "하반기에도 물가 상승과 경기 침체 우려가 이어진다면 이에따른 구매력 감소와 금리 인상으로 인한 할부 이자 비용 부담 증가로 자동차 수요 위축이 지속될 수 있는 상황.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "물가 상승·경기 침체 우려 → 구매력 감소, 금리 인상 → 할부 부담 증가 → 자동차 수요 위축 지속",
+      "conditions_risks": [
+        {
+          "text": "물가 상승과 경기 침체 우려가 이어질 경우",
+          "quote": "하반기에도 물가 상승과 경기 침체 우려가 이어진다면 이에따른 구매력 감소와 금리 인상으로 인한 할부 이자 비용 부담 증가로 자동차 수요 위축이 지속될 수 있는 상황.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "지속될 수 있는 상황",
+      "quote": "하반기에도 물가 상승과 경기 침체 우려가 이어진다면 이에따른 구매력 감소와 금리 인상으로 인한 할부 이자 비용 부담 증가로 자동차 수요 위축이 지속될 수 있는 상황.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 미국에서 픽업과 SUV 선호가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "픽업·SUV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "수요 위축 우려 속에서도 픽업과 SUV 선호 증가",
+          "quote": "그러나 하반기 수요 위축 우려 속에서도 픽업을 비롯한 suv 차종에 대한 선호도는 더욱 증가하고 있으며 가솔린 가격 급등에 따라 친환경차의 성장세 또한 지속될 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "픽업·SUV 선호 증가 → 해당 차종 수요 확대 → 픽업·SUV 판매 믹스 상승",
+      "conditions_risks": [
+        {
+          "text": "하반기 전반적인 수요 위축 우려",
+          "quote": "그러나 하반기 수요 위축 우려 속에서도 픽업을 비롯한 suv 차종에 대한 선호도는 더욱 증가하고 있으며 가솔린 가격 급등에 따라 친환경차의 성장세 또한 지속될 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "더욱 증가하고 있으며",
+      "quote": "그러나 하반기 수요 위축 우려 속에서도 픽업을 비롯한 suv 차종에 대한 선호도는 더욱 증가하고 있으며 가솔린 가격 급등에 따라 친환경차의 성장세 또한 지속될 것으로 예상됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 미국 친환경차 판매 성장세가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "가솔린 가격 급등",
+          "quote": "그러나 하반기 수요 위축 우려 속에서도 픽업을 비롯한 suv 차종에 대한 선호도는 더욱 증가하고 있으며 가솔린 가격 급등에 따라 친환경차의 성장세 또한 지속될 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가솔린 가격 급등 → 친환경차의 상대적 선호 상승 → 친환경차 성장세 지속",
+      "conditions_risks": [
+        {
+          "text": "하반기 전반적인 수요 위축 우려",
+          "quote": "그러나 하반기 수요 위축 우려 속에서도 픽업을 비롯한 suv 차종에 대한 선호도는 더욱 증가하고 있으며 가솔린 가격 급등에 따라 친환경차의 성장세 또한 지속될 것으로 예상됨.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "지속될 것으로 예상됨",
+      "quote": "그러나 하반기 수요 위축 우려 속에서도 픽업을 비롯한 suv 차종에 대한 선호도는 더욱 증가하고 있으며 가솔린 가격 급등에 따라 친환경차의 성장세 또한 지속될 것으로 예상됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2분기 미국 SUV 판매 비중이 75%를 넘어 전년 대비 15%포인트 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기",
+      "region": "미국",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "산타크루즈·투싼·산타페의 안정적인 수요",
+          "quote": "현대차는 산타크루즈, 투싼, 산타페에 대한 안정적인 수요를 바탕으로 2분기 SUV 판매 비중이 75%를 초과하였으며 이는 전년 대비 15%포인트 증가한 수치임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산타크루즈·투싼·산타페의 안정적 수요 → SUV 판매 확대 → SUV 판매 비중 75% 초과",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "안정적인 수요를 바탕으로",
+      "quote": "현대차는 산타크루즈, 투싼, 산타페에 대한 안정적인 수요를 바탕으로 2분기 SUV 판매 비중이 75%를 초과하였으며 이는 전년 대비 15%포인트 증가한 수치임.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 친환경차 수요에 대응해 산타페 HEV 현지 생산을 시작할 예정이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년 10월부터",
+      "region": "미국",
+      "segment": "산타페 HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 친환경차 시장 수요 증가",
+          "quote": "금년 10월부터는 알라바마 공장에서 산타페 HEV를 현지 양산하여 증가하고 있는 친환경차 시장 수요에 즉각 대응할 수 있도록 준비 중임.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "알라바마 공장에서 산타페 HEV 현지 양산",
+          "quote": "금년 10월부터는 알라바마 공장에서 산타페 HEV를 현지 양산하여 증가하고 있는 친환경차 시장 수요에 즉각 대응할 수 있도록 준비 중임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 수요 증가 → 산타페 HEV 현지 양산 → 미국 친환경차 공급 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "준비 중임",
+      "quote": "금년 10월부터는 알라바마 공장에서 산타페 HEV를 현지 양산하여 증가하고 있는 친환경차 시장 수요에 즉각 대응할 수 있도록 준비 중임.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉과 제네시스 EV 신차 투입을 통해 미국 EV 시장점유율 확대를 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2023년 이후",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉6·아이오닉7과 GV60·G80 EV·GV70 EV 투입",
+          "quote": "또한 아이오닉5에 이어 2023년에는 아이오닉6 이후 아이오닉7 판매를 추진하고 있으며, GV60, G80 EV, GV70 EV 순서로제네시스 EV 신규 라인업을 투입하여 미국 전기차 시장 리더십 확보를 추진할 예정임.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉·제네시스 EV 라인업 확대 → EV 판매 차종 다양화 → 미국 EV 시장 리더십 및 점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추진할 예정임",
+      "quote": "또한 아이오닉5에 이어 2023년에는 아이오닉6 이후 아이오닉7 판매를 추진하고 있으며, GV60, G80 EV, GV70 EV 순서로제네시스 EV 신규 라인업을 투입하여 미국 전기차 시장 리더십 확보를 추진할 예정임.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 SUV와 EV 수요에 맞는 차종 중심으로 판매를 확대할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "SUV·EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "SUV 선호와 EV 전환 트렌드",
+          "quote": "하반기 수요 위축 우려 속에서도 SUV 차급 선호 및 EV 전환 트렌드에 발맞춰 고객의니스에 부합하는 차종 중심으로 판매를 확대하여 리스크를 최소화할 수 있도록 노력하겠음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 선호·EV 전환 → 고객 수요에 맞는 차종 집중 → 해당 차종 중심 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "하반기 수요 위축 우려",
+          "quote": "하반기 수요 위축 우려 속에서도 SUV 차급 선호 및 EV 전환 트렌드에 발맞춰 고객의니스에 부합하는 차종 중심으로 판매를 확대하여 리스크를 최소화할 수 있도록 노력하겠음.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "노력하겠음",
+      "quote": "하반기 수요 위축 우려 속에서도 SUV 차급 선호 및 EV 전환 트렌드에 발맞춰 고객의니스에 부합하는 차종 중심으로 판매를 확대하여 리스크를 최소화할 수 있도록 노력하겠음.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 소매판매",
+      "period": "3Q22E",
+      "units": 1019,
+      "unit_label": "천대",
+      "yoy_pct": -0.3,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  1,031  1,109  1,022  981  952  985  1,019  1,106  4,143  4,062  4,278",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q22E",
+      "units": 1106,
+      "unit_label": "천대",
+      "yoy_pct": 12.7,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  1,031  1,109  1,022  981  952  985  1,019  1,106  4,143  4,062  4,278",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2022E",
+      "units": 4062,
+      "unit_label": "천대",
+      "yoy_pct": -1.9,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  1,031  1,109  1,022  981  952  985  1,019  1,106  4,143  4,062  4,278",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2023E",
+      "units": 4278,
+      "unit_label": "천대",
+      "yoy_pct": 5.3,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  1,031  1,109  1,022  981  952  985  1,019  1,106  4,143  4,062  4,278",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "3Q22E",
+      "units": 990,
+      "unit_label": "천대",
+      "yoy_pct": 10.1,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  1,000  1,031  899  961  903  976  990  1,100  3,891  3,969  4,228",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q22E",
+      "units": 1100,
+      "unit_label": "천대",
+      "yoy_pct": 14.5,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  1,000  1,031  899  961  903  976  990  1,100  3,891  3,969  4,228",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2022E",
+      "units": 3969,
+      "unit_label": "천대",
+      "yoy_pct": 2.0,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  1,000  1,031  899  961  903  976  990  1,100  3,891  3,969  4,228",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023E",
+      "units": 4228,
+      "unit_label": "천대",
+      "yoy_pct": 6.5,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  1,000  1,031  899  961  903  976  990  1,100  3,891  3,969  4,228",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 글로벌 도매판매",
+      "period": "3Q22E",
+      "units": 936,
+      "unit_label": "천대",
+      "yoy_pct": 12.4,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  906  936  833  863  845  939  936  1,008  3,538  3,728  3,976",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 글로벌 도매판매",
+      "period": "4Q22E",
+      "units": 1008,
+      "unit_label": "천대",
+      "yoy_pct": 16.8,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  906  936  833  863  845  939  936  1,008  3,538  3,728  3,976",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 글로벌 도매판매",
+      "period": "2022E",
+      "units": 3728,
+      "unit_label": "천대",
+      "yoy_pct": 5.4,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  906  936  833  863  845  939  936  1,008  3,538  3,728  3,976",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 글로벌 도매판매",
+      "period": "2023E",
+      "units": 3976,
+      "unit_label": "천대",
+      "yoy_pct": 6.7,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  906  936  833  863  845  939  936  1,008  3,538  3,728  3,976",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

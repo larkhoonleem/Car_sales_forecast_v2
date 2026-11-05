@@ -1,0 +1,126 @@
+{
+  "report_idx": "616498",
+  "company": "Hyundai",
+  "date": "2022-11-28",
+  "brokerage": "메리츠증권",
+  "title": "SK이노베이션(096770) SK On-현대차 배터리 합작공장 보도",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=616498",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:03+00:00",
+  "input_chars": {
+    "raw": 2214,
+    "cleaned": 1367,
+    "sent": 1367
+  },
+  "usage": {
+    "completion_tokens": 1335,
+    "prompt_tokens": 2883,
+    "total_tokens": 4218,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 469,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 839,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "up",
+  "summary": "현대차·SK On의 합작공장 투자와 IRA의 현지화 요건으로 미국 전기차 생산 기반이 확대되며, 2026년 합작공장 관련 전기차 규모는 30만대로 계획됐다.",
+  "chains": [
+    {
+      "claim": "현대차·SK On이 미국 합작공장을 가동해 2026년 전기차 30만대 규모의 생산 기반을 구축할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "SK On과 현대차가 2.5조원을 투자해 미국 합작공장을 가동할 계획",
+          "quote": "전주 금요일 SK On-현대차는 2.5조원의 투자금액으로 2026년 전기차 30만대및 배터리 20Gw 규모로 미국 소재에 합작 공장을 가동할 계획이 언론 보도됨",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2.5조원 합작 투자 → 미국 합작공장 가동 → 2026년 전기차 30만대 규모의 생산 기반 구축",
+      "conditions_risks": [
+        {
+          "text": "양사의 투자 규모와 공장 위치는 공식 발표되지 않았다.",
+          "quote": "양사간의 투자 규모/공장 위치 등의 공식 발표는 없으나 SK On의 조지아주 1~2공장에 연계한 유휴부지 활용이 가능(추가 투자를 위한 부지 확보)",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가동할 계획이 언론 보도됨",
+      "quote": "전주 금요일 SK On-현대차는 2.5조원의 투자금액으로 2026년 전기차 30만대및 배터리 20Gw 규모로 미국 소재에 합작 공장을 가동할 계획이 언론 보도됨",
+      "quote_verified": true
+    },
+    {
+      "claim": "IRA로 배터리와 전기차 생산의 미국 현지화가 요구된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 IRA가 배터리 셀·소재 및 전기차 생산의 미국 현지화를 요구",
+          "quote": "미국 IRA 법안으로 배터리 셀/소재 및 전기차 생산 또한 미국 현지화가 요구됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 IRA 시행 → 배터리 셀·소재 및 전기차의 현지화 요건 강화 → 미국 내 전기차 생산 확대 요구",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "요구됨",
+      "quote": "미국 IRA 법안으로 배터리 셀/소재 및 전기차 생산 또한 미국 현지화가 요구됨.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 합작공장 관련 전기차 생산 규모",
+      "period": "2026년",
+      "units": 300000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "전주 금요일 SK On-현대차는 2.5조원의 투자금액으로 2026년 전기차 30만대및 배터리 20Gw 규모로 미국 소재에 합작 공장을 가동할 계획이 언론 보도됨",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대/기아차 전기차 생산목표",
+      "period": "2030년까지",
+      "units": 3000000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "현대/기아차의 2030년까지 중장기 전기차 생산목표대수는 300만대로 전기차 시장 선점을 위해 중장기 배터리 Supply-chain Management 전략이 필요.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

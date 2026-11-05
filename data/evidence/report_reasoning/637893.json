@@ -1,0 +1,45 @@
+{
+  "report_idx": "637893",
+  "company": "Hyundai",
+  "date": "2025-01-08",
+  "brokerage": "메리츠증권",
+  "title": "현대제철(004020) 현대차그룹 미국 제철소 투자 업데이트",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=637893",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:18+00:00",
+  "input_chars": {
+    "raw": 2541,
+    "cleaned": 1490,
+    "sent": 1490
+  },
+  "usage": {
+    "completion_tokens": 214,
+    "prompt_tokens": 2999,
+    "total_tokens": 3213,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 139,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 955,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "미국 제철소 투자와 철강 수요를 다룬 보고서로, 차량 판매량·생산·믹스 변화에 관한 인과 논리는 제시되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

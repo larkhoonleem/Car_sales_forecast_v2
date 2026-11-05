@@ -1,0 +1,111 @@
+{
+  "report_idx": "611777",
+  "company": "Kia",
+  "date": "2022-07-25",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 2Q22 영업이익률 10.2%",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611777",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:06+00:00",
+  "input_chars": {
+    "raw": 19995,
+    "cleaned": 1082,
+    "sent": 1082
+  },
+  "usage": {
+    "completion_tokens": 1073,
+    "prompt_tokens": 2810,
+    "total_tokens": 3883,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 382,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 766,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q22에는 반도체 수급 차질로 판매 물량이 감소했지만, 내수 백오더와 낮은 인센티브를 고려하면 단기 판매 둔화 가능성은 제한적이라고 판단했다.",
+  "chains": [
+    {
+      "claim": "반도체 수급 차질로 2Q22 판매 물량이 0.6% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 차질이 지속됐다.",
+          "quote": "반도체 수급 차질에 따른 물량차질(-0.6%) 지속되었으나",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 차질 → 차량 공급 제약 → 판매 물량 0.6% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속되었으나",
+      "quote": "반도체 수급 차질에 따른 물량차질(-0.6%) 지속되었으나",
+      "quote_verified": true
+    },
+    {
+      "claim": "내수 백오더와 낮은 인센티브를 감안하면 단기 판매 수요의 하방 우려는 제한적이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "단기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "내수 백오더가 51만대에 달한다.",
+          "quote": "하지만, 기아의 1) 백오더 물량(내수 51만대), 2) 인센티브(ATP 대비비율 1.8%) 감안 시, 단기 수요/실적 우려 가능성 제한적이라 판단",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "인센티브가 ATP의 1.8%로 낮다.",
+          "quote": "하지만, 기아의 1) 백오더 물량(내수 51만대), 2) 인센티브(ATP 대비비율 1.8%) 감안 시, 단기 수요/실적 우려 가능성 제한적이라 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내수 백오더 51만대와 낮은 인센티브 → 견조한 대기 수요 및 판매 여건 → 단기 판매 둔화 가능성 제한",
+      "conditions_risks": [
+        {
+          "text": "2022년 하반기 수요 둔화 우려와 가동률 차질이 지속되고 있다.",
+          "quote": "2H22 수요 둔화 우려, 가동률 차질 지속에 따른 글로벌 자동차 업종 부진지속.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "제한적이라 판단",
+      "quote": "하지만, 기아의 1) 백오더 물량(내수 51만대), 2) 인센티브(ATP 대비비율 1.8%) 감안 시, 단기 수요/실적 우려 가능성 제한적이라 판단",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

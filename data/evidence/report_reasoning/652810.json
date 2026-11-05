@@ -1,0 +1,355 @@
+{
+  "report_idx": "652810",
+  "company": "Hyundai",
+  "date": "2026-10-08",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) 실적 부진의 깊이는 실적 반등의 강도로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652810",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:37:39+00:00",
+  "input_chars": {
+    "raw": 18082,
+    "cleaned": 1598,
+    "sent": 1598
+  },
+  "usage": {
+    "completion_tokens": 3816,
+    "prompt_tokens": 3074,
+    "total_tokens": 6890,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 730,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1030,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 25,
+    "verified": 25
+  },
+  "volume_stance": "mixed",
+  "summary": "3Q26에는 파업에 따른 생산 차질로 글로벌 판매와 HEV 판매가 감소하지만, 4Q 이후 신차 출시·현지 생산 확대를 통해 국내·북미·유럽 판매와 물량·믹스가 반등할 전망이다.",
+  "chains": [
+    {
+      "claim": "3Q26 글로벌 판매량이 전년 동기 대비 큰 폭으로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "7~8월 파업으로 약 5.5만대의 생산 차질 발생",
+          "quote": "이는 7월과 8월 발생한 파업 영향으로 약 5.5만대 규모의 생산 물량 차질이 발생한 부분에 기인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "7~8월 파업 → 약 5.5만대 생산 차질 → 3Q 글로벌 판매량 전년 대비 11.5% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "특히, 3Q 판매량은 918.7만대(-11.5% 이하 YoY)로 전년 동기 대비 큰 폭 감소하며 매출액에 부정적 영향.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3Q 글로벌 HEV 판매 증가율이 3.4%로 둔화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업이 글로벌 HEV 공급·판매에 영향",
+          "quote": "파업은 기존 물량/믹스 개선에 기여했던글로벌 HEV 판매도 둔화(+3.4%)시키면서 매출에 부정적 영향을 심화.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "파업 → 글로벌 HEV 판매 둔화 → 물량·믹스 개선 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "파업은 기존 물량/믹스 개선에 기여했던글로벌 HEV 판매도 둔화(+3.4%)시키면서 매출에 부정적 영향을 심화.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q부터 현지 수요가 높은 차종의 판매 물량이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q부터",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "파업으로 지연됐던 신차 확대가 4Q부터 본격화",
+          "quote": "4Q부터는 3Q 파업 영향 등으로 지연된 신차 확대 본격화되고, 현지 수요 높은차종 중심의 물량 확대를 통해 매출 회복 및 이익 성장 가시화가 기대.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "현지 수요가 높은 차종 중심으로 물량 확대",
+          "quote": "4Q부터는 3Q 파업 영향 등으로 지연된 신차 확대 본격화되고, 현지 수요 높은차종 중심의 물량 확대를 통해 매출 회복 및 이익 성장 가시화가 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지연된 신차 확대 본격화 → 현지 고수요 차종 중심 공급·판매 확대 → 판매 물량 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "4Q부터는 3Q 파업 영향 등으로 지연된 신차 확대 본격화되고, 현지 수요 높은차종 중심의 물량 확대를 통해 매출 회복 및 이익 성장 가시화가 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아반떼와 투싼 완전변경 모델이 국내 판매 둔화를 점진적으로 만회할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q부터",
+      "region": "국내",
+      "segment": "아반떼·투싼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아반떼와 투싼 FMC 확대",
+          "quote": "아반떼와 투싼 FMC 확대로 국내 및 해외 판매 둔화가 점진적 만회되고, 지난 9월부터 터키에서 아이오닉3 생산이 본격화되면서 유럽에서의 시장 부진 회복이 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아반떼·투싼 FMC 확대 → 신차 효과 → 국내 판매 둔화 점진적 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "점진적 만회되고",
+      "quote": "아반떼와 투싼 FMC 확대로 국내 및 해외 판매 둔화가 점진적 만회되고, 지난 9월부터 터키에서 아이오닉3 생산이 본격화되면서 유럽에서의 시장 부진 회복이 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아반떼와 투싼 완전변경 모델이 해외 판매 둔화를 점진적으로 만회할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q부터",
+      "region": "해외",
+      "segment": "아반떼·투싼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아반떼와 투싼 FMC 확대",
+          "quote": "아반떼와 투싼 FMC 확대로 국내 및 해외 판매 둔화가 점진적 만회되고, 지난 9월부터 터키에서 아이오닉3 생산이 본격화되면서 유럽에서의 시장 부진 회복이 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아반떼·투싼 FMC 확대 → 신차 효과 → 해외 판매 둔화 점진적 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "점진적 만회되고",
+      "quote": "아반떼와 투싼 FMC 확대로 국내 및 해외 판매 둔화가 점진적 만회되고, 지난 9월부터 터키에서 아이오닉3 생산이 본격화되면서 유럽에서의 시장 부진 회복이 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉3 생산 본격화로 유럽 판매 부진이 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "9월부터",
+      "region": "유럽",
+      "segment": "아이오닉3·EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "터키에서 아이오닉3 생산 본격화",
+          "quote": "아반떼와 투싼 FMC 확대로 국내 및 해외 판매 둔화가 점진적 만회되고, 지난 9월부터 터키에서 아이오닉3 생산이 본격화되면서 유럽에서의 시장 부진 회복이 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "터키 아이오닉3 생산 본격화 → 유럽 공급 확대 → 유럽 판매 부진 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "회복이 기대",
+      "quote": "아반떼와 투싼 FMC 확대로 국내 및 해외 판매 둔화가 점진적 만회되고, 지난 9월부터 터키에서 아이오닉3 생산이 본격화되면서 유럽에서의 시장 부진 회복이 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GV80·G80 HEV 출시로 국내 판매와 물량·믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "내년부터",
+      "region": "국내",
+      "segment": "GV80·G80 HEV/제네시스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "GV80과 G80 HEV 모델 출시",
+          "quote": "또한, GV80과 G80 HEV 모델 출시로 내년부터 국내/북미 중심 판매 확대되며 올해 부진했던 물량/믹스 개선에 기여할 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV80·G80 HEV 출시 → 국내 판매 확대 → 부진했던 물량·믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기여할 것으로 기대",
+      "quote": "또한, GV80과 G80 HEV 모델 출시로 내년부터 국내/북미 중심 판매 확대되며 올해 부진했던 물량/믹스 개선에 기여할 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GV80·G80 HEV 출시로 북미 판매와 물량·믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "내년부터",
+      "region": "북미",
+      "segment": "GV80·G80 HEV/제네시스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "GV80과 G80 HEV 모델 출시",
+          "quote": "또한, GV80과 G80 HEV 모델 출시로 내년부터 국내/북미 중심 판매 확대되며 올해 부진했던 물량/믹스 개선에 기여할 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV80·G80 HEV 출시 → 북미 판매 확대 → 부진했던 물량·믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기여할 것으로 기대",
+      "quote": "또한, GV80과 G80 HEV 모델 출시로 내년부터 국내/북미 중심 판매 확대되며 올해 부진했던 물량/믹스 개선에 기여할 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2027년 북미 HEV 현지 생산이 확대되고 공장 가동률이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2027년",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HMGMA에 HEV 신차 생산 투입 예정",
+          "quote": "’27년 HMGMA에서 HEV 신차 생산 투입 예정되어 있어 상대적으로 높은 수요가 지속되는 북미에서의 HEV 현지 생산 확대로 가동률 증가와 관세 부담 완화도 수익성 개선에기여할 것으로 기대.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "북미 HEV 수요가 상대적으로 높은 수준을 지속",
+          "quote": "’27년 HMGMA에서 HEV 신차 생산 투입 예정되어 있어 상대적으로 높은 수요가 지속되는 북미에서의 HEV 현지 생산 확대로 가동률 증가와 관세 부담 완화도 수익성 개선에기여할 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA HEV 신차 생산 투입 및 높은 북미 수요 → HEV 현지 생산 확대 → 가동률 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "예정되어 있어",
+      "quote": "’27년 HMGMA에서 HEV 신차 생산 투입 예정되어 있어 상대적으로 높은 수요가 지속되는 북미에서의 HEV 현지 생산 확대로 가동률 증가와 관세 부담 완화도 수익성 개선에기여할 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2027년 현지 수요 대응형 신차 중심의 생산·판매 확대로 글로벌 물량·믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2027년",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "노후 차종에서 현지 수요 대응 가능한 신차 중심으로 생산·판매 전환",
+          "quote": "최근 환율 추세 고려 시 내년 상반기까지 부정적인 환율 영향확대 가능성 존재하나, 기존 노후 차종에서 현지 수요 대응 가능한 신차 중심생산/판매 확대로 물량/믹스 개선되며 부정적 환율 영향 상쇄 기대.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "현지 수요에 대응 가능한 신차 중심 생산·판매 확대",
+          "quote": "최근 환율 추세 고려 시 내년 상반기까지 부정적인 환율 영향확대 가능성 존재하나, 기존 노후 차종에서 현지 수요 대응 가능한 신차 중심생산/판매 확대로 물량/믹스 개선되며 부정적 환율 영향 상쇄 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "노후 차종에서 현지 수요 대응형 신차로 전환 → 신차 중심 생산·판매 확대 → 물량·믹스 개선",
+      "conditions_risks": [
+        {
+          "text": "내년 상반기까지 부정적인 환율 영향이 확대될 가능성",
+          "quote": "최근 환율 추세 고려 시 내년 상반기까지 부정적인 환율 영향확대 가능성 존재하나, 기존 노후 차종에서 현지 수요 대응 가능한 신차 중심생산/판매 확대로 물량/믹스 개선되며 부정적 환율 영향 상쇄 기대.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix",
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "개선되며 부정적 환율 영향 상쇄 기대",
+      "quote": "최근 환율 추세 고려 시 내년 상반기까지 부정적인 환율 영향확대 가능성 존재하나, 기존 노후 차종에서 현지 수요 대응 가능한 신차 중심생산/판매 확대로 물량/믹스 개선되며 부정적 환율 영향 상쇄 기대.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "3Q26",
+      "units": 918.7,
+      "unit_label": "만대",
+      "yoy_pct": -11.5,
+      "is_forecast": true,
+      "quote": "특히, 3Q 판매량은 918.7만대(-11.5% 이하 YoY)로 전년 동기 대비 큰 폭 감소하며 매출액에 부정적 영향.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

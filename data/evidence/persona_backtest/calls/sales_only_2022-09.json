@@ -1,0 +1,88 @@
+{
+  "arm": "sales_only",
+  "cutoff": "2022-09",
+  "model": "gpt-5.6",
+  "inputs": {},
+  "predictions": [
+    {
+      "target": "Hyundai",
+      "yoy_pct": 11.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2022년 7~9월 합계는 184,431대로 전년 동기보다 약 3.3% 많고, 8~9월 증가율도 각각 +14%, +11%로 개선됐다. 2021년 4분기 기준이 152,446대로 낮아 최근 수준과 통상적인 연말 계절성을 적용하면 약 11% 증가가 예상된다.",
+      "cited": []
+    },
+    {
+      "target": "Kia",
+      "yoy_pct": 8.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2022년 3분기 합계는 184,808대로 전년 동기보다 약 4.4% 증가했으며 8월과 9월도 각각 +22%, +6%였다. 2021년 4분기 합계가 140,386대로 낮지만 최근 월별 변동성이 커 증가 폭은 약 8%로 보수적으로 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Tucson",
+      "yoy_pct": 29.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2022년 7~9월 판매는 전년 대비 각각 +24%, +28%, +31%로 일관되게 증가했다. 2021년 4분기 합계 34,902대에 최근 판매 수준과 연말 계절성을 적용하면 약 29% 증가가 예상된다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Elantra",
+      "yoy_pct": 50.0,
+      "direction": "up",
+      "confidence": "low",
+      "rationale": "8월과 9월 판매가 각각 14,238대와 10,761대로 전년 대비 +30%, +34% 반등했다. 2021년 4분기 기준이 18,316대로 매우 낮아 약 50% 증가가 가능하지만 월별 변동성이 커 불확실성이 높다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_SantaFe",
+      "yoy_pct": 35.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "8월과 9월 판매는 각각 전년 대비 +32%, +40%로 회복됐고 최근 6개월 중 5개월이 9천대 이상이었다. 2021년 4분기 합계가 22,415대로 낮아 최근 수준이 이어지면 약 35% 증가할 것으로 예상된다.",
+      "cited": []
+    },
+    {
+      "target": "Hyundai_Ioniq5",
+      "yoy_pct": 1900.0,
+      "direction": "up",
+      "confidence": "low",
+      "rationale": "전년 4분기 판매는 출시 초기인 2021년 12월의 153대뿐이어서 비교 기준이 극히 작다. 2022년 7~9월의 하락 추세를 반영해도 4분기 수천 대가 예상되므로 전년 동기 대비 약 1,900% 증가로 추정한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Sportage",
+      "yoy_pct": 95.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2022년 7~9월 판매는 각각 전년 대비 +13%, +59%, +88%였고 최근 두 달 모두 1.2만대를 넘었다. 2021년 4분기 합계가 15,823대로 낮아 계절적 둔화를 감안해도 약 95% 증가가 예상된다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Telluride",
+      "yoy_pct": 1.0,
+      "direction": "flat",
+      "confidence": "medium",
+      "rationale": "2022년 3분기 합계는 25,403대로 전년 동기 25,286대와 거의 같았다. 8월의 +18%와 9월의 -9%가 상쇄되는 흐름이어서 2021년 4분기 합계 22,981대 대비 약 1% 증가로 예상한다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_Sorento",
+      "yoy_pct": 32.0,
+      "direction": "up",
+      "confidence": "medium",
+      "rationale": "2022년 7~9월 판매는 전년 대비 각각 +65%, +114%, +79%로 강하게 증가했다. 2021년 4분기 합계 19,530대는 3분기만큼 낮은 비교 기준은 아니므로 증가율이 둔화되더라도 약 32% 성장이 예상된다.",
+      "cited": []
+    },
+    {
+      "target": "Kia_EV6",
+      "yoy_pct": 100.0,
+      "direction": "up",
+      "confidence": "low",
+      "rationale": "2021년 4분기 판매 실적이 없어 엄밀한 전년 동기 대비 증감률은 산출할 수 없다. 다만 2022년 7~9월에 매월 1천대 이상 판매됐으므로 신규 판매 증가를 나타내는 관행적 대체값으로 +100%를 적용한다.",
+      "cited": []
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "report_idx": "632590",
+  "company": "Kia",
+  "date": "2024-07-04",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [2Q24 Preview] HEV와 BEV 투트랙 전략 주효",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=632590",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:21+00:00",
+  "input_chars": {
+    "raw": 12320,
+    "cleaned": 1262,
+    "sent": 1262
+  },
+  "usage": {
+    "completion_tokens": 3192,
+    "prompt_tokens": 2852,
+    "total_tokens": 6044,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1007,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 808,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q24 전체 판매량은 광명 전동화 라인 전환에 따른 소형 차종 단산으로 감소하지만, EV9 신차 효과와 하반기 EV6 PE·EV3 출시로 미국 및 국내·유럽의 BEV/xEV 판매는 확대될 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q24 글로벌 판매량은 전년 동기 대비 1.7% 감소한 79.2만대로 예상된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "광명 공장의 전동화 라인 전환으로 리오·스토닉 등 소형 차종이 단산됐다.",
+          "quote": "1Q에 이어 2Q에서도 전년 동기 대비 판매량은 감소(79.2 만대, -1.7% YoY)하였으나 광명 전동화 라인 전환에 따른 리오/스토닉 등소형 중심 차종의 단산에 따른 영향이며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "광명 전동화 라인 전환 → 리오·스토닉 등 소형 차종 단산 → 글로벌 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상",
+      "quote": "1Q에 이어 2Q에서도 전년 동기 대비 판매량은 감소(79.2 만대, -1.7% YoY)하였으나 광명 전동화 라인 전환에 따른 리오/스토닉 등소형 중심 차종의 단산에 따른 영향이며",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매 경쟁 심화 대응과 전기차 판매 확대를 위해 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "EV 포함 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "판매 경쟁이 점진적으로 심화됐다.",
+          "quote": "점진적인 판매경쟁 심화 대응 및 전기차 판매 확대를 위한 인센티브 증가 상황 속에서",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "전기차 판매 확대를 위해 인센티브를 늘렸다.",
+          "quote": "점진적인 판매경쟁 심화 대응 및 전기차 판매 확대를 위한 인센티브 증가 상황 속에서",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매 경쟁 심화 및 전기차 판매 확대 필요 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 상황",
+      "quote": "점진적인 판매경쟁 심화 대응 및 전기차 판매 확대를 위한 인센티브 증가 상황 속에서",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV와 BEV 투트랙 전략으로 글로벌 xEV 판매 비중이 점진적으로 확대되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "xEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HEV와 BEV를 동시에 확대하는 투트랙 전략이 주효했다.",
+          "quote": "동사는 HEV와 BEV 투트랙 전략이 주효하며 xEV 비중이 점진적으로 확대중.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV·BEV 투트랙 전략 → xEV 대응력 강화 → xEV 판매 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주효하며",
+      "quote": "동사는 HEV와 BEV 투트랙 전략이 주효하며 xEV 비중이 점진적으로 확대중.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q24 미국 BEV 소매 판매량은 1.9만대로 전년 동기 대비 142% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q24",
+      "region": "미국",
+      "segment": "BEV·EV9",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "연초부터 북미에서 EV9 판매가 본격화되며 신차 효과가 발생했다.",
+          "quote": "올해 초 북미 판매 본격화된 EV9 신차효과 등에 따라 미국에서는 소매 기준 2Q BEV 판매량 1.9만대 (+142%) 기록하며 침투율 8.8% 달성.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 EV9 판매 본격화 → 신차 효과 → 미국 BEV 소매 판매량 및 침투율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "신차효과 등에 따라",
+      "quote": "올해 초 북미 판매 본격화된 EV9 신차효과 등에 따라 미국에서는 소매 기준 2Q BEV 판매량 1.9만대 (+142%) 기록하며 침투율 8.8% 달성.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 EV6 PE와 EV3 출시로 국내 BEV 물량과 xEV 판매가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "국내",
+      "segment": "BEV·xEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6 상품성 개선 모델과 경제형 EV3가 출시된다.",
+          "quote": "하반기에는 EV6 PE(상품성 개선) 및경제형 모델인 EV3 국내/유럽 출시 통해 신차 효과를 통한 BEV 물량 증대및 xEV 판매 확대에 기여할 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 상품성 개선 및 경제형 EV3 국내 출시 → 신차 효과 → BEV 물량 증대 및 xEV 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기여할 것으로 예상",
+      "quote": "하반기에는 EV6 PE(상품성 개선) 및경제형 모델인 EV3 국내/유럽 출시 통해 신차 효과를 통한 BEV 물량 증대및 xEV 판매 확대에 기여할 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 EV6 PE와 EV3 출시로 유럽 BEV 물량과 xEV 판매가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "BEV·xEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6 상품성 개선 모델과 경제형 EV3가 출시된다.",
+          "quote": "하반기에는 EV6 PE(상품성 개선) 및경제형 모델인 EV3 국내/유럽 출시 통해 신차 효과를 통한 BEV 물량 증대및 xEV 판매 확대에 기여할 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 상품성 개선 및 경제형 EV3 유럽 출시 → 신차 효과 → BEV 물량 증대 및 xEV 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기여할 것으로 예상",
+      "quote": "하반기에는 EV6 PE(상품성 개선) 및경제형 모델인 EV3 국내/유럽 출시 통해 신차 효과를 통한 BEV 물량 증대및 xEV 판매 확대에 기여할 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "쏘렌토·스포티지 등 주력 SUV가 글로벌 HEV 판매 증가를 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "HEV·쏘렌토·스포티지",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "xEV 중심 글로벌 수요에 쏘렌토·스포티지 등 주력 SUV HEV로 대응했다.",
+          "quote": "HEV 또한 쏘렌토/스포티지 등 주력 SUV 모델 중심 글로벌 판매가 견조하게 증가(8.9만대, +8.1%)하며 xEV 중심 글로벌 수요에 대응.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "xEV 중심 글로벌 수요 → 쏘렌토·스포티지 등 주력 SUV HEV 판매 → 글로벌 HEV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "견조하게 증가",
+      "quote": "HEV 또한 쏘렌토/스포티지 등 주력 SUV 모델 중심 글로벌 판매가 견조하게 증가(8.9만대, +8.1%)하며 xEV 중심 글로벌 수요에 대응.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q24",
+      "units": 79.2,
+      "unit_label": "만대",
+      "yoy_pct": -1.7,
+      "is_forecast": true,
+      "quote": "1Q에 이어 2Q에서도 전년 동기 대비 판매량은 감소(79.2 만대, -1.7% YoY)하였으나 광명 전동화 라인 전환에 따른 리오/스토닉 등소형 중심 차종의 단산에 따른 영향이며",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 BEV 소매",
+      "period": "2Q24",
+      "units": 1.9,
+      "unit_label": "만대",
+      "yoy_pct": 142,
+      "is_forecast": false,
+      "quote": "올해 초 북미 판매 본격화된 EV9 신차효과 등에 따라 미국에서는 소매 기준 2Q BEV 판매량 1.9만대 (+142%) 기록하며 침투율 8.8% 달성.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2Q24",
+      "units": 8.9,
+      "unit_label": "만대",
+      "yoy_pct": 8.1,
+      "is_forecast": false,
+      "quote": "HEV 또한 쏘렌토/스포티지 등 주력 SUV 모델 중심 글로벌 판매가 견조하게 증가(8.9만대, +8.1%)하며 xEV 중심 글로벌 수요에 대응.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

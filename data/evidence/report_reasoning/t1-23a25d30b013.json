@@ -1,0 +1,266 @@
+{
+  "report_idx": "t1-23a25d30b013",
+  "company": "미국 시장",
+  "date": "2026-03-26",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Dip in Q1 Amid Ongoing Affordability Challenges, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/gnwcq-2026-3-26-new-vehicle-sales-expected-to-dip-in-q1-amid-ongoing-affordability-challenges-according-to-edmunds",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:46:43+00:00",
+  "input_chars": {
+    "raw": 3052,
+    "cleaned": 3052,
+    "sent": 3052
+  },
+  "usage": {
+    "completion_tokens": 3680,
+    "prompt_tokens": 3050,
+    "total_tokens": 6730,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1177,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1014,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "down",
+  "summary": "미국 2026년 1분기 신차 판매는 악천후, 지정학적 불확실성, 휘발유 가격 상승, 구매여력 제약과 전년의 관세 대비 선구매 효과로 감소하되, 필요 기반 구매가 시장의 급락을 막을 전망이다.",
+  "chains": [
+    {
+      "claim": "미국 신차 판매는 2026년 1분기에 전년 동기 대비 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "악천후와 지정학적 불확실성이 신차 판매를 압박했다.",
+          "quote": "Between severe weather, geopolitical uncertainty, rising gas prices and ongoing affordability challenges, it’s no surprise sales are down year over year.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "휘발유 가격 상승과 지속적인 구매여력 제약이 판매 감소 요인으로 작용했다.",
+          "quote": "Between severe weather, geopolitical uncertainty, rising gas prices and ongoing affordability challenges, it’s no surprise sales are down year over year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "악천후·지정학적 불확실성·휘발유 가격 상승·구매여력 제약 → 신차 구매 여건 악화 → 전년 동기 대비 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "it’s no surprise",
+      "quote": "Between severe weather, geopolitical uncertainty, rising gas prices and ongoing affordability challenges, it’s no surprise sales are down year over year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 3월의 관세 대비 선구매가 높은 비교 기준을 형성해 2026년 1분기 판매의 전년 대비 감소 폭을 키웠다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "소비자들이 관세에 따른 가격 인상을 예상해 2025년 3월 구매를 앞당겼다.",
+          "quote": "Comparisons are also tougher given the strength of March 2025 new-vehicle sales, which benefited from some shoppers pulling purchases forward in anticipation of tariff-driven price increases,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세발 가격 인상 예상 → 2025년 3월 구매 선행 → 전년 비교 기준 상승 → 2026년 1분기 판매의 전년 대비 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Comparisons are also tougher",
+      "quote": "Comparisons are also tougher given the strength of March 2025 new-vehicle sales, which benefited from some shoppers pulling purchases forward in anticipation of tariff-driven price increases,",
+      "quote_verified": true
+    },
+    {
+      "claim": "필요 기반 구매가 미국 신차 시장을 지탱해 판매의 급격한 붕괴를 막는다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재량적 소비보다 실용적 필요에 따른 구매가 시장을 지탱하고 있다.",
+          "quote": "A 15.9 million SAAR is right in line with our full-year outlook of 16 million and reflects a market being sustained by more practical needs-based purchases rather than discretionary splurges.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "실용적 필요에 따른 구매 지속 → 기초 신차 수요 유지 → 시장 급락 방지 및 연간 1,600만 대 전망 지지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "far from falling off a cliff",
+      "quote": "A 15.9 million SAAR is right in line with our full-year outlook of 16 million and reflects a market being sustained by more practical needs-based purchases rather than discretionary splurges.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차 구매는 고소득층에 집중되는 반면 가격 민감 소비자의 시장 진입은 약화되는 양극화된 구성을 보인다.",
+      "causal_type": "result_explanation",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2026년 1분기",
+      "region": "미국",
+      "segment": "신차 구매자 소득계층 믹스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "고소득 소비자는 구매를 지속하지만 가격 민감 소비자는 진입장벽이 커지고 있다.",
+          "quote": "Caldwell notes that Q1 new-car sales reflect an increasingly K-shaped market, where higher-income shoppers continue to buy while more price-sensitive buyers face mounting barriers to entry.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "저가 차량 선택지가 제한돼 가격 민감 소비자의 부담이 특히 크다.",
+          "quote": "But shoppers looking for lower-priced vehicles are feeling the squeeze the most, especially given how limited those options are in today’s new-vehicle market,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제한된 저가 차량 선택지와 구매여력 제약 → 가격 민감 소비자의 진입장벽 확대·고소득층 구매 지속 → 구매자 믹스의 양극화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "increasingly K-shaped market",
+      "quote": "Caldwell notes that Q1 new-car sales reflect an increasingly K-shaped market, where higher-income shoppers continue to buy while more price-sensitive buyers face mounting barriers to entry.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2026년 1분기",
+      "units": 3693459,
+      "unit_label": "대",
+      "yoy_pct": -6.3,
+      "is_forecast": true,
+      "quote": "Industry\t3,693,459\t3,941,029\t4,048,186\t-6.3%\t-8.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2026년 1분기",
+      "units": 15900000,
+      "unit_label": "대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "A 15.9 million SAAR is right in line with our full-year outlook of 16 million and reflects a market being sustained by more practical needs-based purchases rather than discretionary splurges.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2026년",
+      "units": 16000000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "A 15.9 million SAAR is right in line with our full-year outlook of 16 million and reflects a market being sustained by more practical needs-based purchases rather than discretionary splurges.",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 미국 신차 판매",
+      "period": "2026년 1분기",
+      "units": 625793,
+      "unit_label": "대",
+      "yoy_pct": -9.8,
+      "is_forecast": true,
+      "quote": "GM\t625,793\t693,466\t703,072\t-9.8%\t-11.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 신차 판매",
+      "period": "2026년 1분기",
+      "units": 568737,
+      "unit_label": "대",
+      "yoy_pct": -0.3,
+      "is_forecast": true,
+      "quote": "Toyota\t568,737\t570,717\t653,243\t-0.3%\t-12.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 신차 판매",
+      "period": "2026년 1분기",
+      "units": 448329,
+      "unit_label": "대",
+      "yoy_pct": -10.6,
+      "is_forecast": true,
+      "quote": "Ford\t448,329\t501,301\t545,239\t-10.6%\t-17.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 신차 판매",
+      "period": "2026년 1분기",
+      "units": 417708,
+      "unit_label": "대",
+      "yoy_pct": -0.6,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t417,708\t420,205\t462,847\t-0.6%\t-9.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 신차 판매",
+      "period": "2026년 1분기",
+      "units": 337604,
+      "unit_label": "대",
+      "yoy_pct": -4.0,
+      "is_forecast": true,
+      "quote": "Honda\t337,604\t351,577\t332,578\t-4.0%\t1.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 신차 판매",
+      "period": "2026년 1분기",
+      "units": 291348,
+      "unit_label": "대",
+      "yoy_pct": -1.0,
+      "is_forecast": true,
+      "quote": "Stellantis\t291,348\t294,270\t332,716\t-1.0%\t-12.4%",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산 미국 신차 판매",
+      "period": "2026년 1분기",
+      "units": 242072,
+      "unit_label": "대",
+      "yoy_pct": -9.4,
+      "is_forecast": true,
+      "quote": "Nissan\t242,072\t267,220\t214,250\t-9.4%\t13.0%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

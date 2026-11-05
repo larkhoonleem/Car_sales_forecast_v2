@@ -1,0 +1,548 @@
+{
+  "report_idx": "t1-094822d9428d",
+  "company": "미국 시장",
+  "date": "2025-01-23",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData Automotive Forecast January 2025",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2025-1-23-jd-power-globaldata-automotive-forecast-january-2025",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:09+00:00",
+  "input_chars": {
+    "raw": 9959,
+    "cleaned": 9959,
+    "sent": 9959
+  },
+  "usage": {
+    "completion_tokens": 5725,
+    "prompt_tokens": 4373,
+    "total_tokens": 10098,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1636,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2337,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 45,
+    "verified": 45
+  },
+  "volume_stance": "up",
+  "summary": "미국 신차 판매는 할인 확대에 힘입어 2025년 1월과 연중 증가하겠지만, 12월의 재고 소진 및 EV 구매 선행 효과가 사라져 1월 판매 속도는 둔화하고 관세는 하방 위험으로 제시된다.",
+  "chains": [
+    {
+      "claim": "미국 신차 판매는 할인 확대에 힘입어 증가하며, 이 흐름은 2025년에도 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제조사와 소매업체의 할인 확대가 판매 증가를 가능하게 했다.",
+          "quote": "The market dynamics in January are consistent with those observed throughout 2024: rising sales enabled by rising discounts from manufacturers and retailers.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제조사·소매업체 할인 확대 → 구매 여건 개선 → 신차 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "연방 EV 세액공제, 연비 기준 및 신규 수입 관세 변경 가능성이 흐름을 방해할 수 있다.",
+          "quote": "Several factors could disrupt this dynamic, including the potential for changes to federal electric vehicle tax credits, fuel economy standards and new import tariffs.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "This dynamic is expected to persist throughout 2025.",
+      "quote": "This dynamic is expected to persist throughout 2025.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 1월 미국 판매 속도는 2024년 12월보다 약해질 전망이다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 1월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "1월은 통상 연중 판매량이 가장 낮은 달이다.",
+          "quote": "While the decline from the December sales pace is notable, it is important to recognize that January is typically the lowest sales volume month of the year.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "12월 제조사 인센티브가 2024년형 재고 소진을 촉진했다.",
+          "quote": "December’s strong sales pace was fueled by manufacturer incentives aimed at clearing 2024 model-year inventory.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "정부 EV 리베이트 변경 가능성으로 2025년에 발생할 EV 구매가 12월로 앞당겨졌다.",
+          "quote": "Additionally, speculation on changes to the availability of government rebates for electric vehicles encouraged many EV purchases that would otherwise have occurred at some point in 2025.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "1월의 계절적 저점 + 12월 재고 소진 인센티브와 EV 구매 선행 → 12월 판매 집중 → 1월 판매 속도 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "explain the relative strength of December and relative softness of the sales pace in January",
+      "quote": "In combination, these factors explain the relative strength of December and relative softness of the sales pace in January.",
+      "quote_verified": true
+    },
+    {
+      "claim": "딜러 재고 증가로 제조사와 소매업체의 할인 폭이 확대되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 1월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소매 재고가 전월 대비 3.7%, 전년 대비 31.1% 증가한 220만 대로 예상된다.",
+          "quote": "Retail inventory is projected to be 2.2 million units, a 3.7% increase from December and a 31.1% increase from January 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "딜러 재고 증가 → 재고 판매 필요성 확대 → 제조사·소매업체 할인 심화",
+      "conditions_risks": [
+        {
+          "text": "일부 대량 판매 차종은 여전히 공급이 부족하다.",
+          "quote": "Rising inventory levels are leading to deeper discounts from both manufacturers and retailers, although some high-volume vehicles remain in short supply.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are leading to",
+      "quote": "Rising inventory levels are leading to deeper discounts from both manufacturers and retailers, although some high-volume vehicles remain in short supply.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1월 차량당 인센티브 지출은 2024년 12월보다 감소한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 1월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "연말 판촉 행사가 종료되는 정상적인 계절성이 작용한다.",
+          "quote": "The decrease from December reflects normal seasonal patterns as year-end promotional events conclude.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연말 판촉 행사 종료 → 계절적 할인 축소 → 전월 대비 인센티브 지출 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "reflects normal seasonal patterns",
+      "quote": "Spending decreased by $130 per unit from December 2024. The decrease from December reflects normal seasonal patterns as year-end promotional events conclude.",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스료 할인 확대가 전년 대비 인센티브 지출 증가를 이끌고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 1월",
+      "region": "미국",
+      "segment": "리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스료 할인 이용 가능성이 높아졌다.",
+          "quote": "One of the drivers of higher incentive spending from a year ago is the increased availability of the discounting of lease payments.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스료 할인 확대 → 리스 관련 지원 증가 → 차량당 인센티브 지출 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "One of the drivers",
+      "quote": "One of the drivers of higher incentive spending from a year ago is the increased availability of the discounting of lease payments.",
+      "quote_verified": true
+    },
+    {
+      "claim": "매력적인 리스 조건으로 소매 판매 중 리스 비중이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 1월",
+      "region": "미국",
+      "segment": "리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 비중이 2024년 1월 22.6%에서 24.3%로 상승할 것으로 예상된다.",
+          "quote": "This month, leasing is expected to account for 24.3% of retail sales, up from 22.6% in January 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "매력적인 리스 제안 → 리스 선택 증가 → 소매 판매 내 리스 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are driving an increase",
+      "quote": "While attractive lease offers are driving an increase in the lease mix, the industry continues to contend with the lingering effect of reduced leasing activity from three years ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 12월 미국 EV 소매 판매 비중은 연중 최고치로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 12월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 세제 혜택을 확보하려는 소비자들이 EV 구매를 앞당겼다.",
+          "quote": "The strength in December reflects the combined effect of shoppers accelerating their EV purchase to ensure they can take advantage of federal tax incentives, combined with enhanced EV incentives from manufacturers.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "제조사 EV 인센티브가 강화됐다.",
+          "quote": "The strength in December reflects the combined effect of shoppers accelerating their EV purchase to ensure they can take advantage of federal tax incentives, combined with enhanced EV incentives from manufacturers.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 세제 혜택 상실 우려 + 제조사 EV 인센티브 강화 → EV 구매 선행 → 12월 EV 소매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "reflects the combined effect",
+      "quote": "EV sales were strong in December, reaching a monthly high retail share for the year at 10.5%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "대중시장 EV 확대가 2024년 미국 EV 시장점유율 성장을 주도했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2024",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "대중시장 소비자가 선택할 수 있는 EV가 늘면서 시장 커버리지가 35%에서 59%로 상승했다.",
+          "quote": "In 2024, shoppers looking for mass market vehicles had more EV options to choose from, as EV market coverage increased to 59% from 35%.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대중시장 EV 선택지 확대 → EV 시장 커버리지 상승 → 대중시장 EV 성장 및 전체 EV 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was driven by",
+      "quote": "Consequently, the growth in the overall EV market share was driven by mass market EVs, which were up 58%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 중국 폐차 보조금 프로그램이 중국 차량 판매를 늘렸다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "중국",
+      "segment": "중국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 폐차 보조금 프로그램이 시행됐다.",
+          "quote": "The Chinese scrappage subsidy program that increased 2024 sales was extended until the end of 2025 and was expanded to provide additional support for demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "폐차 보조금 지급 → 차량 교체 수요 지원 → 2024년 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "프로그램은 2025년 말까지 연장되고 수요 지원이 확대됐다.",
+          "quote": "The Chinese scrappage subsidy program that increased 2024 sales was extended until the end of 2025 and was expanded to provide additional support for demand.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "increased 2024 sales",
+      "quote": "The Chinese scrappage subsidy program that increased 2024 sales was extended until the end of 2025 and was expanded to provide additional support for demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 말 일본 차량 판매는 약세를 보였다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 말",
+      "region": "일본",
+      "segment": "일본 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "지속적인 인플레이션, 엔화 약세, 실질임금 하락이 판매를 압박했다.",
+          "quote": "The Japanese market ended the year on a subdued note due to persistent inflation, a weak yen and falling real wages.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인플레이션 지속·엔화 약세·실질임금 하락 → 소비자 구매력 압박 → 차량 판매 약세",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "due to",
+      "quote": "The Japanese market ended the year on a subdued note due to persistent inflation, a weak yen and falling real wages.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국·인도와 동유럽의 성장으로 2024년 12월 글로벌 판매가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 12월",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국과 인도 판매가 9% 성장하고 동유럽이 8% 증가했다.",
+          "quote": "Global sales in December were boosted by a 9% growth in China and India. Additionally, Eastern Europe saw an 8% increase.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·인도 및 동유럽 판매 성장 → 글로벌 판매량 확대",
+      "conditions_risks": [
+        {
+          "text": "일본 판매는 9%, 한국 판매는 0.2% 감소했다.",
+          "quote": "However, Japan experienced a 9% decline in sales and Korea saw a decrease of 0.2%.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "were boosted by",
+      "quote": "Global sales in December were boosted by a 9% growth in China and India. Additionally, Eastern Europe saw an 8% increase.",
+      "quote_verified": true
+    },
+    {
+      "claim": "긍정적인 연초 흐름을 바탕으로 2025년 글로벌 판매가 약 4% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 시장이 연초를 긍정적으로 시작했다.",
+          "quote": "The global market has started the year positively, with expectations for total sales to reach 91.7 million units, up nearly 4% from 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "긍정적인 연초 판매 흐름 → 연간 판매 모멘텀 → 글로벌 판매 증가 전망",
+      "conditions_risks": [
+        {
+          "text": "미국 관세와 보복 조치가 글로벌 판매 모멘텀을 훼손할 수 있다.",
+          "quote": "Retaliation could escalate global volume risk and increase pricing on other goods, potentially disrupting the current momentum in the auto industry.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "with expectations",
+      "quote": "The global market has started the year positively, with expectations for total sales to reach 91.7 million units, up nearly 4% from 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "광범위한 관세가 부과되면 미국 판매 전망에 최대 100만 대의 하방 위험이 발생할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 부과 위협이 지속되고 있다.",
+          "quote": "However, there is a risk to the U.S. forecast due to the continued threat of tariffs.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "광범위한 관세 부과 → 미국 차량시장 부담 증가 → 판매 전망 최대 100만 대 하방 위험",
+      "conditions_risks": [
+        {
+          "text": "광범위한 관세가 실제로 부과되는 경우다.",
+          "quote": "If widespread tariffs are imposed, up to one million units of risk could affect the U.S. forecast.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "If widespread tariffs are imposed",
+      "quote": "If widespread tariffs are imposed, up to one million units of risk could affect the U.S. forecast.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 보복은 글로벌 판매량 하방 위험을 확대할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세에 대한 보복 조치가 발생할 수 있다.",
+          "quote": "Retaliation could escalate global volume risk and increase pricing on other goods, potentially disrupting the current momentum in the auto industry.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 보복 → 글로벌 판매량 위험 및 기타 상품 가격 상승 → 자동차시장 모멘텀 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could escalate",
+      "quote": "Retaliation could escalate global volume risk and increase pricing on other goods, potentially disrupting the current momentum in the auto industry.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2025년 1월",
+      "units": 904239,
+      "unit_label": "대",
+      "yoy_pct": 4.8,
+      "is_forecast": true,
+      "quote": "Retail Sales 904,239 units (4.8% higher than January 2024)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 전체 판매",
+      "period": "2025년 1월",
+      "units": 1105894,
+      "unit_label": "대",
+      "yoy_pct": 4.4,
+      "is_forecast": true,
+      "quote": "Total Sales 1,105,894 units (4.4% higher than January 2024)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2025년 1월",
+      "units": 13.3,
+      "unit_label": "백만 대 연율",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 13.3 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 전체 SAAR",
+      "period": "2025년 1월",
+      "units": 15.6,
+      "unit_label": "백만 대 연율",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR 15.6 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 플릿 판매",
+      "period": "2025년 1월",
+      "units": 201655,
+      "unit_label": "대",
+      "yoy_pct": 2.5,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 201,655 units in January, up 2.5% from January 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매",
+      "period": "2025년 1월",
+      "units": 7,
+      "unit_label": "백만 대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "The month is currently projected to have a selling rate range of 90-92 million units, with volume expected to reach 7.0 million units, a 6% increase from January 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매율",
+      "period": "2025년 1월",
+      "units": null,
+      "unit_label": "연율 9,000만~9,200만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The month is currently projected to have a selling rate range of 90-92 million units, with volume expected to reach 7.0 million units, a 6% increase from January 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 전체 판매",
+      "period": "2025년",
+      "units": 91.7,
+      "unit_label": "백만 대",
+      "yoy_pct": 4,
+      "is_forecast": true,
+      "quote": "The global market has started the year positively, with expectations for total sales to reach 91.7 million units, up nearly 4% from 2024.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,333 @@
+{
+  "report_idx": "619825",
+  "company": "Kia",
+  "date": "2023-03-17",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 양호한 판매실적과 EV9 출시",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=619825",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:06+00:00",
+  "input_chars": {
+    "raw": 10618,
+    "cleaned": 1092,
+    "sent": 1092
+  },
+  "usage": {
+    "completion_tokens": 3936,
+    "prompt_tokens": 2745,
+    "total_tokens": 6681,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1436,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 701,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 25,
+    "verified": 25
+  },
+  "volume_stance": "up",
+  "summary": "낮은 재고를 바탕으로 주요 지역 도매판매가 증가하고, EV9과 후속 전기차 출시를 통해 전기차 라인업·판매 목표와 미국 EV 플릿 비중을 확대할 전망이다.",
+  "chains": [
+    {
+      "claim": "글로벌 도매판매가 전년 대비 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 1~2월 YTD",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "낮은 재고가 양호한 도매판매를 뒷받침했다.",
+          "quote": "낮은 재고를 바탕으로 양호한 도매판매를 기록 중이기 때문이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고 → 양호한 도매판매 → 1~2월 YTD 도매판매 12.5% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록 중",
+      "quote": "낮은 재고를 바탕으로 양호한 도매판매를 기록 중이기 때문이다. 1~2월 YTD 도매판매는 48.9만대(+12.5% yoy)를 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "내수 도매판매가 전년 대비 16.2% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 1~2월 YTD",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "낮은 재고가 양호한 도매판매를 뒷받침했다.",
+          "quote": "낮은 재고를 바탕으로 양호한 도매판매를 기록 중이기 때문이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고 → 양호한 도매판매 → 내수 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기록 중",
+      "quote": "지역별로는 내수 +16.2%, 미국 +38.3%, 유럽 +8.0%, 인도+42.2% 등을 기록 중이다(다만 중국은 -39.7%, 러시아 등이 포함된 기타는 -6.5%를 기록).",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 도매판매가 전년 대비 38.3% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 1~2월 YTD",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "낮은 재고가 양호한 도매판매를 뒷받침했다.",
+          "quote": "낮은 재고를 바탕으로 양호한 도매판매를 기록 중이기 때문이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "1월 말 미국 재고는 1.3개월이었다.",
+          "quote": "1월말 기준 지역별 재고는 미국 1.3개월, 유럽 1.5개월, 인도 0.8개월.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 미국 재고 → 양호한 도매판매 → 미국 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록 중",
+      "quote": "지역별로는 내수 +16.2%, 미국 +38.3%, 유럽 +8.0%, 인도+42.2% 등을 기록 중이다(다만 중국은 -39.7%, 러시아 등이 포함된 기타는 -6.5%를 기록).",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 도매판매가 전년 대비 8.0% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 1~2월 YTD",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "낮은 재고가 양호한 도매판매를 뒷받침했다.",
+          "quote": "낮은 재고를 바탕으로 양호한 도매판매를 기록 중이기 때문이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "1월 말 유럽 재고는 1.5개월이었다.",
+          "quote": "1월말 기준 지역별 재고는 미국 1.3개월, 유럽 1.5개월, 인도 0.8개월.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 유럽 재고 → 양호한 도매판매 → 유럽 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록 중",
+      "quote": "지역별로는 내수 +16.2%, 미국 +38.3%, 유럽 +8.0%, 인도+42.2% 등을 기록 중이다(다만 중국은 -39.7%, 러시아 등이 포함된 기타는 -6.5%를 기록).",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 도매판매가 전년 대비 42.2% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 1~2월 YTD",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "낮은 재고가 양호한 도매판매를 뒷받침했다.",
+          "quote": "낮은 재고를 바탕으로 양호한 도매판매를 기록 중이기 때문이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "1월 말 인도 재고는 0.8개월이었다.",
+          "quote": "1월말 기준 지역별 재고는 미국 1.3개월, 유럽 1.5개월, 인도 0.8개월.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 인도 재고 → 양호한 도매판매 → 인도 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록 중",
+      "quote": "지역별로는 내수 +16.2%, 미국 +38.3%, 유럽 +8.0%, 인도+42.2% 등을 기록 중이다(다만 중국은 -39.7%, 러시아 등이 포함된 기타는 -6.5%를 기록).",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 EV9 출시로 전기차 라인업이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023년 4월",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV9이 4월 국내에 출시될 예정이다.",
+          "quote": "기아 전기차의 플래그쉽 모델 EV9이 4월 국내에서 출시될 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV9 국내 출시 → 전기차 라인업 확장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "출시될 예정이다",
+      "quote": "기아 전기차의 플래그쉽 모델 EV9이 4월 국내에서 출시될 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 EV9 출시로 전기차 라인업이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023년 하반기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV9이 하반기 미국에 출시될 예정이다.",
+          "quote": "이후 하반기미국 출시 예정인데, 24년 이후엔 미국에서도 생산될 것으로 전망된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV9 미국 출시 → 전기차 라인업 확장",
+      "conditions_risks": [
+        {
+          "text": "2024년 이후 미국 생산 시 IRA 세제혜택이 가능할 전망이다.",
+          "quote": "미국에서 생산되면 IRA 세제혜택(8만불 이하 SUV)도 가능할 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "출시 예정",
+      "quote": "이후 하반기미국 출시 예정인데, 24년 이후엔 미국에서도 생산될 것으로 전망된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "매년 2~3종의 전기차 출시를 통해 전기차 판매 목표를 2026년 81만대, 2030년 120만대로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년·2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2027년까지 매년 2~3차종의 전기차를 출시할 계획이다.",
+          "quote": "기아는 27년까지 매년 2~3차종의 전기차를 출시할 계획이고, 26년 81만대, 30년 120만대를 목표로 하고있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "매년 2~3차종 전기차 출시 → 전기차 라인업 확장 → 전기차 판매 목표 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표로 하고있다",
+      "quote": "기아는 27년까지 매년 2~3차종의 전기차를 출시할 계획이고, 26년 81만대, 30년 120만대를 목표로 하고있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 내 전기차 플릿 비중을 40% 수준으로 높일 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV 플릿",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 대응을 위해 미국 전기차 플릿 비중을 높인다.",
+          "quote": "IRA 대응을 위해 미국내 전기차 플릿 비중을 40% 수준으로 높일 계획인데, 전체적으로는 낮은 플릿 비중을 유지할 것으로 전망된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 대응 필요 → 미국 내 전기차 플릿 확대 → 전기차 플릿 비중 40%",
+      "conditions_risks": [
+        {
+          "text": "전체 플릿 비중은 낮은 수준을 유지할 전망이다.",
+          "quote": "IRA 대응을 위해 미국내 전기차 플릿 비중을 40% 수준으로 높일 계획인데, 전체적으로는 낮은 플릿 비중을 유지할 것으로 전망된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높일 계획",
+      "quote": "IRA 대응을 위해 미국내 전기차 플릿 비중을 40% 수준으로 높일 계획인데, 전체적으로는 낮은 플릿 비중을 유지할 것으로 전망된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전기차 판매 목표",
+      "period": "2026년",
+      "units": 81,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 27년까지 매년 2~3차종의 전기차를 출시할 계획이고, 26년 81만대, 30년 120만대를 목표로 하고있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매 목표",
+      "period": "2030년",
+      "units": 120,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 27년까지 매년 2~3차종의 전기차를 출시할 계획이고, 26년 81만대, 30년 120만대를 목표로 하고있다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

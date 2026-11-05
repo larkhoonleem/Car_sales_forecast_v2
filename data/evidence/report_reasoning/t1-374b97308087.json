@@ -1,0 +1,211 @@
+{
+  "report_idx": "t1-374b97308087",
+  "company": "미국 시장",
+  "date": "2023-09-26",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: September US auto sales reflect pressures of current market conditions; projection of 1.3 million units",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-september-us-auto-sales-reflect-pressures-of-current-market-conditions-projection-of-1-3-million-units-301939478.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:27+00:00",
+  "input_chars": {
+    "raw": 3874,
+    "cleaned": 3874,
+    "sent": 3874
+  },
+  "usage": {
+    "completion_tokens": 3391,
+    "prompt_tokens": 2917,
+    "total_tokens": 6308,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1842,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 881,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 9월 신차 판매는 금리·가격에 따른 구매여력 압박으로 정체될 전망이며, UAW 파업은 생산과 4분기 판매를 낮출 수 있지만 신차 투입은 BEV 판매를 촉진할 전망이다.",
+  "chains": [
+    {
+      "claim": "미국 9월 경량차 판매는 전월과 거의 같은 수준에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 9월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 상승과 더디게 둔화하는 신차 가격으로 구매여력 문제가 지속되고 있다.",
+          "quote": "For optimists, that auto sales levels remain steady in wake of still palpable \"affordability\" issues of rising interest rates and slow-to-decelerate new vehicle pricing levels are a good sign.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 상승·높은 신차 가격 지속 → 구매여력 문제 → 9월 판매 정체",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should remain relatively unchanged",
+      "quote": "US light vehicle sales in September should remain relatively unchanged from the month-prior result, according to S&P Global Mobility, which projects sales volume of 1.30 million units for the month.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 파업은 미국 자동차 조립 생산량을 즉시 감소시키며, 추가 파업 시 누적 생산 손실이 수십만 대에 이를 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "GM·포드·스텔란티스",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "UAW 파업의 추가 확대는 생산 중단 범위를 넓혀 누적 생산 손실을 키울 수 있다.",
+          "quote": "Further UAW strike actions could ultimately lead to cumulative losses reaching hundreds of thousands of units.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "현재 파업 공장과 연관 시설의 영향으로 일일 생산 손실이 4,000대를 조금 넘는 것으로 추정된다.",
+          "quote": "With the three plants on strike along with the related effects of the impact on other facilities, our current estimates of daily losses stand at just over 4,000 units (assuming straight time).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업·공장 가동 중단 확대 → 차량 조립 차질 → 일일 및 누적 생산량 감소",
+      "conditions_risks": [
+        {
+          "text": "생산 손실 규모는 추가 공장의 파업 참여 여부에 좌우된다.",
+          "quote": "This strategy aims to gradually intensify pressure on the manufacturers in the coming weeks with more plants expected to strike.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "could ultimately lead to",
+      "quote": "Impacts from the UAW strike will be immediate in regard to US vehicle assembly volumes, however sales impacts primarily by way of dwindling inventory on specific models and secondarily via potential for sustained high vehicle pricing, will be lagged, and dependent on the breadth and depth of the respective plant shutdowns.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 파업은 재고 감소와 높은 가격의 지속 가능성을 통해 4분기 미국 판매를 낮출 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 4분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업에 따른 생산 차질이 4분기 잠재 판매 수준에 영향을 미칠 전망이다.",
+          "quote": "While sales impacts for September are limited, the production disruptions caused by the strike will have ramifications for potential sales levels moving through the fourth quarter.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업 → 생산 차질 → 특정 모델 재고 감소·높은 차량 가격 지속 가능성 → 시차를 두고 판매 감소",
+      "conditions_risks": [
+        {
+          "text": "판매 영향은 파업 기간과 현재 공장 외 추가 가동 중단 범위에 따라 달라진다.",
+          "quote": "Impact will be determined by the length and expansion of shutdowns beyond the current plants.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will have ramifications",
+      "quote": "Impacts from the UAW strike will be immediate in regard to US vehicle assembly volumes, however sales impacts primarily by way of dwindling inventory on specific models and secondarily via potential for sustained high vehicle pricing, will be lagged, and dependent on the breadth and depth of the respective plant shutdowns.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규·부분변경 BEV의 지속적인 투입이 연말까지 BEV 판매를 늘릴 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 잔여 기간",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신규 및 부분변경 BEV가 지속적으로 출시될 예정이다.",
+          "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, a sustained churn of new and refreshed BEVs will continue to promote BEV sales as the year progresses.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규·부분변경 BEV의 지속적 투입 → BEV 선택지 확대 및 판매 촉진 → BEV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to promote",
+      "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, a sustained churn of new and refreshed BEVs will continue to promote BEV sales as the year progresses.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2023년 9월",
+      "units": 1297000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total Light Vehicle\tUnits, NSA\t1,297,000\t1,328,526\t1,124,297",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 판매 SAAR",
+      "period": "2023년 9월",
+      "units": 15.2,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In millions, SAAR\t15.2\t15.0\t13.6",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 판매 SAAR",
+      "period": "2023년 9월",
+      "units": 12.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.1\t12.0\t10.7",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 SAAR",
+      "period": "2023년 9월",
+      "units": 3.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.1\t3.0\t2.9",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

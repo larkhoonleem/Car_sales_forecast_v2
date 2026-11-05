@@ -1,0 +1,236 @@
+{
+  "report_idx": "599945",
+  "company": "Kia",
+  "date": "2021-10-28",
+  "brokerage": "카카오페이증권",
+  "title": "기아(000270)3Q21 리뷰: 잘하고 있다",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:06:46+00:00",
+  "input_chars": {
+    "raw": 10519,
+    "cleaned": 1306,
+    "sent": 1306
+  },
+  "usage": {
+    "completion_tokens": 2234,
+    "prompt_tokens": 2929,
+    "total_tokens": 5163,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 885,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "up",
+  "summary": "반도체 공급 차질 완화와 견조한 수요를 바탕으로 4Q21 및 2022년 판매 증가를 전망하지만, 반도체 영향이 1H22까지 지속돼 공급이 증가 폭의 관건이다.",
+  "chains": [
+    {
+      "claim": "4Q21 판매가 전 분기 대비 10% 이상 증가하는 것을 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급난이 최악의 국면을 통과",
+          "quote": "기아는 반도체 공급난이 최악을 지났으며 4분기 판매는 전 분기 대비 10% 이상증가를 목표로 했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급난 최악 통과 → 공급 차질 완화 → 4분기 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표로 했다",
+      "quote": "기아는 반도체 공급난이 최악을 지났으며 4분기 판매는 전 분기 대비 10% 이상증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 공급 차질 완화에 따라 생산이 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "단기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 차질 완화",
+          "quote": "반도체공급차질 완화에 따라 단기 모멘텀은 생산 정상화에 따른 실적개선에 있고, 뒤이어전동화 전략 확대가 주요 변수가 될 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 차질 완화 → 부품 공급 여건 개선 → 생산 정상화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상된다",
+      "quote": "반도체공급차질 완화에 따라 단기 모멘텀은 생산 정상화에 따른 실적개선에 있고, 뒤이어전동화 전략 확대가 주요 변수가 될 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년에도 판매 증가세가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "견조한 수요 지속",
+          "quote": "2022년에는 견조한 수요로판매 증가세가 지속되겠지만, 밸류에이션 확장을 위해서는 미래차 기술에 대한구체적인 방안이 필요한 상황이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "견조한 수요 → 차량 구매 지속 → 판매 증가세 지속",
+      "conditions_risks": [
+        {
+          "text": "반도체 이슈가 적어도 2022년 상반기까지 영향을 미치며 공급이 관건",
+          "quote": "반도체 이슈는 적어도 2022년 상반기까지 영향을 줄 것으로보는데, 내년은 견조한 수요는 유지되는 가운데 공급이 관건이라고 밝혔다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속되겠지만",
+      "quote": "2022년에는 견조한 수요로판매 증가세가 지속되겠지만, 밸류에이션 확장을 위해서는 미래차 기술에 대한구체적인 방안이 필요한 상황이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV6는 선주문을 통해 연간 판매 물량의 60%를 확보했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "연간",
+      "region": "유럽",
+      "segment": "EV6",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 EV6 선주문 2.4만대",
+          "quote": "현재 EV6는 유럽에서 선주문 물량이 2.4만대로 연간 물량의 60%를 확보한 상황이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 선주문 2.4만대 → 연간 물량에 대한 수요 확보 → 연간 판매 물량의 60% 확보",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확보한 상황이다",
+      "quote": "현재 EV6는 유럽에서 선주문 물량이 2.4만대로 연간 물량의 60%를 확보한 상황이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "강한 수요와 볼륨 신차, 트림 고급화로 ASP 상승세가 유지될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "pricing",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "강한 수요",
+          "quote": "단가 인상기조는 강한수요/볼륨신차/트림고급화 등의 여러 변수들로 유지될 것으로 판단했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "볼륨 신차",
+          "quote": "단가 인상기조는 강한수요/볼륨신차/트림고급화 등의 여러 변수들로 유지될 것으로 판단했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "트림 고급화와 주요 차종 고급 트림 비중 30%대",
+          "quote": "특히 텔루라이드/카니발/쏘렌토 등 주요차종의 고급트림이 30%대로 늘어났다고밝혔다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "강한 수요·볼륨 신차·트림 고급화 → 고가 트림 및 신차 판매 비중 확대 → ASP 상승세 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "유지될 것으로 판단했다",
+      "quote": "단가 인상기조는 강한수요/볼륨신차/트림고급화 등의 여러 변수들로 유지될 것으로 판단했다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매대수",
+      "period": "3Q21F",
+      "units": 745,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  631  527  735  769  705  824  745  826  2,815  2,869  2,662  3,100  3,180",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매대수",
+      "period": "4Q21F",
+      "units": 826,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  631  527  735  769  705  824  745  826  2,815  2,869  2,662  3,100  3,180",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매대수",
+      "period": "2021F",
+      "units": 3100,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  631  527  735  769  705  824  745  826  2,815  2,869  2,662  3,100  3,180",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매대수",
+      "period": "2022F",
+      "units": 3180,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  631  527  735  769  705  824  745  826  2,815  2,869  2,662  3,100  3,180",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

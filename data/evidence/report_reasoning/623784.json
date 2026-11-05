@@ -1,0 +1,190 @@
+{
+  "report_idx": "623784",
+  "company": "Hyundai",
+  "date": "2023-09-19",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 'Peak out' 그 다음은",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=623784",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:26+00:00",
+  "input_chars": {
+    "raw": 13896,
+    "cleaned": 1313,
+    "sent": 1313
+  },
+  "usage": {
+    "completion_tokens": 2555,
+    "prompt_tokens": 2891,
+    "total_tokens": 5446,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 847,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "3Q23 전체 판매는 전분기 대비 약 3% 감소할 전망이지만, 미국에서는 리스의 IRA 혜택과 이에 상응하는 인센티브 지급을 통해 EV 판매 비중과 점유율을 확대하고 있다.",
+  "chains": [
+    {
+      "claim": "미국 EV 시장 점유율이 2Q23 5.5%, 3Q23 7~8월 6.7%로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2Q23~3Q23(7~8월)",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "현지 판매 EV의 약 40~50%는 리스 등을 통해 IRA 혜택을 받고 있다.",
+          "quote": "최근 현지 판매되는\n\nEV 중 약 40~50%는 리스 등 IRA 혜택이 반영되는 물량으로 관측.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "나머지 약 50%에는 IRA 혜택에 상응하는 인센티브가 지급된 것으로 추정된다.",
+          "quote": "나머지 약 50%에\n\n대해서는 IRA 혜택에 상응하는 수준의 인센티브 지급이 이뤄지고 있는 것으로 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 물량의 IRA 혜택 반영 및 나머지 물량에 대한 상응 인센티브 지급 → 공격적 EV 판매 → 미국 EV 점유율 확대",
+      "conditions_risks": [
+        {
+          "text": "현대차의 미국 판매 EV는 IRA 조건을 충족하지 못한다.",
+          "quote": "현재 동사가 미국에서 판매하는 EV는 IRA 조건을 충족하지 못해 혜택을 누리지 못하고\n\n있는 실정.",
+          "quote_verified": true
+        },
+        {
+          "text": "IRA 이슈와 경쟁사의 가격 인하로 미국 EV 시장 경쟁이 치열하다.",
+          "quote": "미국 EV 시장은 연초 이후 IRA 이슈와 함께 타업체들의 가격 인하 등으로 경쟁이 치열.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "관측, 추정",
+      "quote": "3Q22~1Q23, 3%대 초반에 머물던 EV 점유율은 2Q23 5.5%, 3Q23(7~8월) 6.7%로 상승.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차의 미국 소매 판매에서 EV 비중이 1Q23 4.4%에서 3Q23 7~8월 9.5%로 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q23~3Q23(7~8월)",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "현지 EV 판매량의 약 40~50%에 리스 등 IRA 혜택이 반영됐다.",
+          "quote": "최근 현지 판매되는\n\nEV 중 약 40~50%는 리스 등 IRA 혜택이 반영되는 물량으로 관측.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "나머지 EV 물량에는 IRA 혜택에 상응하는 인센티브가 지급된 것으로 추정된다.",
+          "quote": "나머지 약 50%에\n\n대해서는 IRA 혜택에 상응하는 수준의 인센티브 지급이 이뤄지고 있는 것으로 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스의 IRA 혜택 및 IRA 상당 인센티브 지급 → 공격적인 EV 판매 → 미국 소매 판매 내 EV 비중 확대",
+      "conditions_risks": [
+        {
+          "text": "인센티브 비용 증가로 EV 수익성이 악화된 것으로 판단된다.",
+          "quote": "해당\n\n부분에 대해서는 비용 증가 등에 따라 수익성이 악화된 것으로 사료되나 현 시점에서는\n\n점유율 유지 및 확대가 더 중요할 수 있어.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "관측, 추정",
+      "quote": "동사의 미국 차량 판매(소매기준) 중 EV 비중은 1Q23 4.4%, 2Q23 7.0%, 3Q23(7~8월)\n\n9.5%로 확대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인센티브 중심의 공격적 정책으로 미국 EV 점유율을 유지·확대할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "'24년말~'25년초",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "견조한 ICE 수익이 EV 점유율 확보 정책의 지속을 뒷받침한다.",
+          "quote": "또한\n\n견조한 ICE 수익은 동사의 이러한 정책이 유지 가능하도록 도움을 줄 것으로 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "미국 전기차 전용 공장 완공 후에는 유지한 점유율을 기반으로 IRA 혜택을 받을 수 있다.",
+          "quote": "미국 전기차 전용 공장이 완공되는 시기인\n\n'24년말~'25년초 이후에는 지켜온 점유율을 기반으로 IRA 혜택을 누릴 수 있기 때문.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "견조한 ICE 수익 → IRA 상당 인센티브 정책 지속 → 미국 EV 점유율 유지·확대 → 전기차 전용 공장 완공 후 IRA 혜택 활용",
+      "conditions_risks": [
+        {
+          "text": "미국 전기차 전용 공장 완공 시기는 '24년말~'25년초로 제시됐다.",
+          "quote": "미국 전기차 전용 공장이 완공되는 시기인\n\n'24년말~'25년초 이후에는 지켜온 점유율을 기반으로 IRA 혜택을 누릴 수 있기 때문.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "더 중요할 수 있어, 판단",
+      "quote": "해당\n\n부분에 대해서는 비용 증가 등에 따라 수익성이 악화된 것으로 사료되나 현 시점에서는\n\n점유율 유지 및 확대가 더 중요할 수 있어.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "3Q23",
+      "units": 102,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "3Q23 예상 판매대수는\n\n102만대(중국 제외 97만대)로 전분기비 약 -3% 감소할 것으로 추정.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매",
+      "period": "3Q23",
+      "units": 97,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "3Q23 예상 판매대수는\n\n102만대(중국 제외 97만대)로 전분기비 약 -3% 감소할 것으로 추정.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

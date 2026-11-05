@@ -1,0 +1,45 @@
+{
+  "report_idx": "626078",
+  "company": "Hyundai",
+  "date": "2023-12-04",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 해외 산업시찰 후기: 아세안에서 찾는 미래",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=626078",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:58+00:00",
+  "input_chars": {
+    "raw": 7726,
+    "cleaned": 2671,
+    "sent": 2671
+  },
+  "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 3624,
+    "total_tokens": 3696,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1580,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "제공된 본문은 바이오 기업의 신약 개발 및 가치평가를 다루며 자동차 판매량·생산·믹스에 관한 전망이나 인과 논리를 제시하지 않는다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

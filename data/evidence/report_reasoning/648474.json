@@ -1,0 +1,110 @@
+{
+  "report_idx": "648474",
+  "company": "Hyundai",
+  "date": "2026-04-16",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 하반기제네시스HEV라는본업알파",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:11:11+00:00",
+  "input_chars": {
+    "raw": 7570,
+    "cleaned": 648,
+    "sent": 648
+  },
+  "usage": {
+    "completion_tokens": 2391,
+    "prompt_tokens": 2562,
+    "total_tokens": 4953,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1714,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 518,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "mixed",
+  "summary": "26.1Q 글로벌 도매판매는 전년 대비 감소하나 미국은 소폭 증가할 전망이며, 하반기 미국 제네시스 HEV 출시에 힘입어 제네시스 HEV 믹스가 Lexus와 유사한 약 30% 수준까지 확대될 가능성을 제시한다.",
+  "chains": [
+    {
+      "claim": "미국 제네시스 HEV 믹스가 Lexus와 유사한 약 30% 수준까지 확대될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년 내",
+      "region": "미국",
+      "segment": "제네시스 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2026년 내 GV80·G80 HEV를 미국에 출시할 예정이다.",
+          "quote": "현대차는26년내GV80, G80 HEV 미국출시예정.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "Lexus 미국 판매의 약 30%가 HEV로 구성돼 있다.",
+          "quote": "현재Lexus 미국판매물량중약30%가HEV 차량으로구성됨.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "현재 관찰되는 HEV 수요 흐름이 제네시스 HEV 믹스 확대를 뒷받침한다.",
+          "quote": "현재관찰되고있는 HEV 수요흐름을감안하면, 제네시스의경우또한이와준하는수준의HEV 믹스기대가능.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV80·G80 HEV 미국 출시 및 HEV 수요 흐름 → 제네시스 HEV 판매 구성 확대 → Lexus와 유사한 약 30% HEV 믹스 기대",
+      "conditions_risks": [
+        {
+          "text": "일본 OEM의 시장점유율을 가져오거나 신규 소비자에게 어필할 차별점이 필요하다.",
+          "quote": "결국일본OEM의시장점유율을가져오거나, 신규소비자들에게어필할수있는차이점을가져야함.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대가능",
+      "quote": "현재관찰되고있는 HEV 수요흐름을감안하면, 제네시스의경우또한이와준하는수준의HEV 믹스기대가능.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "26.1Q",
+      "units": 97.5,
+      "unit_label": "만대",
+      "yoy_pct": -2.6,
+      "is_forecast": true,
+      "quote": "26.1Q 글로벌도매판매 97.5만대(-2.6% YoY)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 도매",
+      "period": "26.1Q",
+      "units": 24.3,
+      "unit_label": "만대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "미국도매판매24.3만대(+0.2% YoY)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

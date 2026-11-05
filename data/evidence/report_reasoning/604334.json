@@ -1,0 +1,226 @@
+{
+  "report_idx": "604334",
+  "company": "Hyundai",
+  "date": "2022-01-26",
+  "brokerage": "카카오페이증권",
+  "title": "현대차(005380)4Q21 리뷰: 예상된 하회. 상반기 인베스터 데이에 초점",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:07:35+00:00",
+  "input_chars": {
+    "raw": 11862,
+    "cleaned": 1586,
+    "sent": 1586
+  },
+  "usage": {
+    "completion_tokens": 3318,
+    "prompt_tokens": 3159,
+    "total_tokens": 6477,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1490,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1115,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "2022년 판매량은 반도체 수급 개선에 따른 생산 정상화와 전기차 라인업 강화에 힘입어 증가하는 방향이며, 회사는 글로벌 판매 432만대와 친환경차 56.4만대를 목표로 제시했다.",
+  "chains": [
+    {
+      "claim": "2022년 생산은 반도체 수급 개선에 따라 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급이 2Q22부터 점진적으로 개선되고 3Q22에는 정상화될 전망이다.",
+          "quote": "반도체 수급은 2Q22에점진적인 개선세를 예상하고, 3Q22 시점에 수급 정상화를 전망하고 있다고 밝혔다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 개선 → 생산 제약 완화 → 생산 정상화",
+      "conditions_risks": [
+        {
+          "text": "생산 정상화 시점은 반도체 회복 속도에 연동된다.",
+          "quote": "2022년 생산 정상화는 반도체회복속도에 연동되겠지만 방향성은 변함없다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "방향성은 변함없다",
+      "quote": "2022년 생산 정상화는 반도체회복속도에 연동되겠지만 방향성은 변함없다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수요 대비 제한된 공급으로 인센티브가 절감되고 ASP가 상승하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "증가하는 수요에 비해 차량 공급이 제한돼 있다.",
+          "quote": "증가하는 수요 대비 제한된 공급은 ASP상승/ 인센티브 절감으로 이어져 원자재/물류비 증가를 상쇄하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 증가 대비 공급 제한 → 판매자 우위 강화 → ASP 상승·인센티브 절감",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어져",
+      "quote": "증가하는 수요 대비 제한된 공급은 ASP상승/ 인센티브 절감으로 이어져 원자재/물류비 증가를 상쇄하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 친환경차 판매를 56.4만대로 33.8% 늘릴 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "국내 아이오닉6와 해외 GV60·G80 EV·GV70 EV로 친환경차 라인업을 강화한다.",
+          "quote": "친환경차판매목표는 56.4만대(+33.8%)고, 이 중 전기차는 22만대(+56.3%)를 할 계획이며 국내에서는아이오닉6, 해외에서는 GV60/G80 EV/GV70 EV 등으로 라인업을 강화할 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내외 전기차 신차 투입 → 친환경차 라인업 강화 → 친환경차 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표",
+      "quote": "친환경차판매목표는 56.4만대(+33.8%)고, 이 중 전기차는 22만대(+56.3%)를 할 계획이며 국내에서는아이오닉6, 해외에서는 GV60/G80 EV/GV70 EV 등으로 라인업을 강화할 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 전기차 판매를 22만대로 56.3% 늘릴 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "국내 아이오닉6와 해외 GV60·G80 EV·GV70 EV를 투입해 전기차 라인업을 강화한다.",
+          "quote": "친환경차판매목표는 56.4만대(+33.8%)고, 이 중 전기차는 22만대(+56.3%)를 할 계획이며 국내에서는아이오닉6, 해외에서는 GV60/G80 EV/GV70 EV 등으로 라인업을 강화할 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉6·GV60·G80 EV·GV70 EV 투입 → EV 라인업 강화 → 전기차 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "할 계획",
+      "quote": "친환경차판매목표는 56.4만대(+33.8%)고, 이 중 전기차는 22만대(+56.3%)를 할 계획이며 국내에서는아이오닉6, 해외에서는 GV60/G80 EV/GV70 EV 등으로 라인업을 강화할 예정이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2022년",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": 11,
+      "is_forecast": true,
+      "quote": "판매목표는 11% 증가한 432만대로 내수/북미/ 유럽/인도에서 1%/20%/4%/9%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "내수 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대(절대치 미제시)",
+      "yoy_pct": 1,
+      "is_forecast": true,
+      "quote": "판매목표는 11% 증가한 432만대로 내수/북미/ 유럽/인도에서 1%/20%/4%/9%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대(절대치 미제시)",
+      "yoy_pct": 20,
+      "is_forecast": true,
+      "quote": "판매목표는 11% 증가한 432만대로 내수/북미/ 유럽/인도에서 1%/20%/4%/9%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대(절대치 미제시)",
+      "yoy_pct": 4,
+      "is_forecast": true,
+      "quote": "판매목표는 11% 증가한 432만대로 내수/북미/ 유럽/인도에서 1%/20%/4%/9%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대(절대치 미제시)",
+      "yoy_pct": 9,
+      "is_forecast": true,
+      "quote": "판매목표는 11% 증가한 432만대로 내수/북미/ 유럽/인도에서 1%/20%/4%/9%의 판매 증가를 목표로 했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차 판매",
+      "period": "2022년",
+      "units": 56.4,
+      "unit_label": "만대",
+      "yoy_pct": 33.8,
+      "is_forecast": true,
+      "quote": "친환경차판매목표는 56.4만대(+33.8%)고, 이 중 전기차는 22만대(+56.3%)를 할 계획이며 국내에서는아이오닉6, 해외에서는 GV60/G80 EV/GV70 EV 등으로 라인업을 강화할 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매",
+      "period": "2022년",
+      "units": 22,
+      "unit_label": "만대",
+      "yoy_pct": 56.3,
+      "is_forecast": true,
+      "quote": "친환경차판매목표는 56.4만대(+33.8%)고, 이 중 전기차는 22만대(+56.3%)를 할 계획이며 국내에서는아이오닉6, 해외에서는 GV60/G80 EV/GV70 EV 등으로 라인업을 강화할 예정이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

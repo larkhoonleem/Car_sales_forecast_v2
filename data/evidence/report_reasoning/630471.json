@@ -1,0 +1,98 @@
+{
+  "report_idx": "630471",
+  "company": "Kia",
+  "date": "2024-04-29",
+  "brokerage": "유안타증권",
+  "title": "기아(000270) 예상보다 높은 원가 효과",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=630471",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:43+00:00",
+  "input_chars": {
+    "raw": 11127,
+    "cleaned": 1151,
+    "sent": 1151
+  },
+  "usage": {
+    "completion_tokens": 716,
+    "prompt_tokens": 2816,
+    "total_tokens": 3532,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 287,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 772,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 4,
+    "verified": 4
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q24 판매는 북미·유럽에서 증가했지만, 국내 시장 수요 감소와 인도 경쟁사 신차 출시 영향으로 국내·인도 판매가 감소했다.",
+  "chains": [
+    {
+      "claim": "국내 판매가 전년 동기 대비 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "국내 시장 수요가 감소했다.",
+          "quote": "반면 시장 수요 감소가 나타난 국내와 경쟁사 신규 런칭 영향을 받은 인도 권역은 yoy 판매\n감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 시장 수요 감소 → 국내 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시장 수요 감소가 나타난",
+      "quote": "반면 시장 수요 감소가 나타난 국내와 경쟁사 신규 런칭 영향을 받은 인도 권역은 yoy 판매\n감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 판매가 전년 동기 대비 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "경쟁사가 신차를 출시했다.",
+          "quote": "반면 시장 수요 감소가 나타난 국내와 경쟁사 신규 런칭 영향을 받은 인도 권역은 yoy 판매\n감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경쟁사 신규 런칭 → 경쟁 심화 → 인도 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향을 받은",
+      "quote": "반면 시장 수요 감소가 나타난 국내와 경쟁사 신규 런칭 영향을 받은 인도 권역은 yoy 판매\n감소.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

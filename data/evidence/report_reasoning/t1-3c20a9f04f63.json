@@ -1,0 +1,229 @@
+{
+  "report_idx": "t1-3c20a9f04f63",
+  "company": "미국 시장",
+  "date": "2024-09-26",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: September U.S. auto sales - smaller volume, little change to underlying dynamics",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-september-us-auto-sales--smaller-volume-little-change-to-underlying-dynamics-302260065.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:44:12+00:00",
+  "input_chars": {
+    "raw": 3342,
+    "cleaned": 3342,
+    "sent": 3342
+  },
+  "usage": {
+    "completion_tokens": 3478,
+    "prompt_tokens": 2840,
+    "total_tokens": 6318,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1615,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 804,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "9월 미국 판매는 영업일 감소와 노동절 물량의 8월 반영으로 줄고 연간 전망도 하향됐지만, SAAR은 반등하며 신차 출시로 연말까지 EV 판매는 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "9월 미국 경량차 판매량은 전년 동월과 전월보다 크게 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 9월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "9월 영업일이 23일로 적고 노동절 판매 물량이 8월에 반영됐다.",
+          "quote": "Given a relatively small number of selling days (23), and with Labor Day volume counted in August, total U.S. auto sales in September are expected to be much lower than the year-ago and month-prior levels",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "적은 영업일과 노동절 물량의 8월 반영 → 9월 집계 판매 기회·물량 감소 → 전년 동월 및 전월 대비 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to be much lower",
+      "quote": "Given a relatively small number of selling days (23), and with Labor Day volume counted in August, total U.S. auto sales in September are expected to be much lower than the year-ago and month-prior levels",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 판매량은 뚜렷한 성장 없이 정체돼 있다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 금리와 더디게 하락하는 차량 가격이 높은 월 납입액으로 이어져 소비자를 압박하고 있다.",
+          "quote": "The overall tenor of the auto demand environment remains one of consistent, but unmotivated volume levels as consumers in the market continue to be pressured by high interest rates and slow-to-recede vehicle prices, which are translating to high monthly payments.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 금리와 더디게 하락하는 차량 가격 → 높은 월 납입액 → 소비자 부담 → 판매량 정체",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remain stuck in neutral",
+      "quote": "The overall tenor of the auto demand environment remains one of consistent, but unmotivated volume levels as consumers in the market continue to be pressured by high interest rates and slow-to-recede vehicle prices, which are translating to high monthly payments.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년형 차량의 잔여 재고를 소진해야 하는 압력이 커질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "2024년형 차량 재고",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2025년형 차량의 공급 속도가 7월 대비 65% 증가했다.",
+          "quote": "With 2025 model year vehicles now becoming available at an increased rate (up 65% vs. July), pressure to sell down remaining stock of 2024 model year vehicles will begin to mount,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년형 차량 공급 증가 → 2024년형 잔여 차량의 판매 필요성 확대 → 2024년형 재고 소진 압력 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will begin to mount",
+      "quote": "With 2025 model year vehicles now becoming available at an increased rate (up 65% vs. July), pressure to sell down remaining stock of 2024 model year vehicles will begin to mount,",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 북미 경량차 생산 전망이 1,550만 대로 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2024년",
+      "region": "북미",
+      "segment": "경량차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 출시·생산 시점과 재고 조정의 영향이 생산 전망 하향에 반영됐다.",
+          "quote": "Similarly, the S&P Global Mobility light vehicle production outlook for North America has also been downgraded to a 2024 calendar year projection of 15.5 million units, reflecting vehicle timing and inventory correction impacts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 시점 조정과 재고 조정 → 생산 계획 축소 → 2024년 북미 생산 전망 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has also been downgraded",
+      "quote": "Similarly, the S&P Global Mobility light vehicle production outlook for North America has also been downgraded to a 2024 calendar year projection of 15.5 million units, reflecting vehicle timing and inventory correction impacts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 EV 판매는 2024년 남은 기간 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 남은 기간",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "쉐보레 이쿼녹스 EV와 혼다 프롤로그가 출시 중이며, 4분기에는 폴스타 3·지프 왜고니어 S·폭스바겐 ID. Buzz가 출시될 예정이다.",
+          "quote": "Assisted by the current roll outs of vehicles such as the Chevrolet Equinox EV and Honda Prologue and to be followed by new BEVs such as the Polestar 3, Jeep Wagoneer S and Volkswagen ID. Buzz slated for release in the fourth quarter, electric vehicle sales are expected to advance over the remainder of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기존 EV 출시 확대와 4분기 신형 BEV 출시 → 선택 가능한 EV 모델 확대 → 연말까지 EV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to advance",
+      "quote": "Assisted by the current roll outs of vehicles such as the Chevrolet Equinox EV and Honda Prologue and to be followed by new BEVs such as the Polestar 3, Jeep Wagoneer S and Volkswagen ID. Buzz slated for release in the fourth quarter, electric vehicle sales are expected to advance over the remainder of the year.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 총판매",
+      "period": "2024년 9월",
+      "units": 1183000,
+      "unit_label": "대",
+      "yoy_pct": -12,
+      "is_forecast": true,
+      "quote": "On a volume estimate of 1.18 million units, S&P Global Mobility expects U.S. light vehicle sales in September to realize a calendar-induced decline of approximately 12% year-over-year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 총판매 SAAR",
+      "period": "2024년 9월",
+      "units": 16,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "On the bright side, this would translate to a seasonally adjusted rate (SAAR) of 16.0 million units, a notable bump from the 15.2 million unit reading in August and sustaining a volatile pattern for this monthly metric since May.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 SAAR",
+      "period": "2024년 9월",
+      "units": 12.8,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.8\t12.2\t12.5",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2024년 9월",
+      "units": 3.2,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.2\t2.9\t3.3",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 총판매",
+      "period": "2024년",
+      "units": 15.9,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In its September 2024 forecast update, S&P Global Mobility has lowered its calendar year 2024 U.S. sales outlook to 15.9 million units, down from a previous projection of 16.0 million units.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

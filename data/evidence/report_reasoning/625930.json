@@ -1,0 +1,301 @@
+{
+  "report_idx": "625930",
+  "company": "Hyundai",
+  "date": "2023-11-28",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 당신의 쉼표는 나에겐 느낌표",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=625930",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:14+00:00",
+  "input_chars": {
+    "raw": 13805,
+    "cleaned": 1339,
+    "sent": 1339
+  },
+  "usage": {
+    "completion_tokens": 3017,
+    "prompt_tokens": 2879,
+    "total_tokens": 5896,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 893,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 835,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 전체 판매는 북미·유럽의 견조한 경기와 인도 성장에 힘입어 440만대로 증가하지만, 전기차는 수요 증가세 둔화로 2023년 목표 달성이 어렵고 단기 목표가 수정될 수 있다고 본다.",
+  "chains": [
+    {
+      "claim": "2024년 글로벌 판매량은 전년 대비 3% 증가한 440만대로 늘어날 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "견조한 경기 흐름으로 북미·유럽 판매가 추가 증가하고 인도 성장도 지속될 전망",
+          "quote": "24년 역시 견조한\n\n경기 흐름으로 북미 및 유럽 권역에서 추가적인 판매 증가가 가능할 것으로 예상되고 인도\n\n역시 성장이 지속될 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미·유럽의 견조한 경기 흐름 및 인도 성장 지속 → 지역 판매 증가 → 글로벌 판매량 3% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정",
+      "quote": "24년 판매대수는 yoy +3% 증가한 440만대 추정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 북미 판매가 추가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "견조한 경기 흐름",
+          "quote": "24년 역시 견조한\n\n경기 흐름으로 북미 및 유럽 권역에서 추가적인 판매 증가가 가능할 것으로 예상되고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "견조한 경기 흐름 → 북미 자동차 수요 뒷받침 → 북미 판매 추가 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 것으로 예상",
+      "quote": "24년 역시 견조한\n\n경기 흐름으로 북미 및 유럽 권역에서 추가적인 판매 증가가 가능할 것으로 예상되고",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 유럽 판매가 추가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "견조한 경기 흐름",
+          "quote": "24년 역시 견조한\n\n경기 흐름으로 북미 및 유럽 권역에서 추가적인 판매 증가가 가능할 것으로 예상되고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "견조한 경기 흐름 → 유럽 자동차 수요 뒷받침 → 유럽 판매 추가 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 것으로 예상",
+      "quote": "24년 역시 견조한\n\n경기 흐름으로 북미 및 유럽 권역에서 추가적인 판매 증가가 가능할 것으로 예상되고",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 전기차 판매는 33만대 목표 달성이 어려울 전망이다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전기차 시장이 Early Adopters에서 Early Majority로 넘어가며 수요 증가세가 둔화",
+          "quote": "글로벌 전기차 시장이 Early Adopters에서 Early Majority\n\n로 넘어가는 과정에서 수요 증가세가 둔화되고 있는 것으로 파악.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "2023년 10월 누적 판매가 23만대로 연간 목표 33만대에 미달",
+          "quote": "23년 목표는 33만대로 제시했으나\n\n10월 기준 23만대에 그치며 목표치 달성이 쉽지 않을 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 구매층 전환 과정 → 글로벌 전기차 수요 증가세 둔화 → 10월까지 판매 23만대에 그침 → 2023년 33만대 목표 달성 난항",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성이 쉽지 않을 것으로 판단",
+      "quote": "23년 목표는 33만대로 제시했으나\n\n10월 기준 23만대에 그치며 목표치 달성이 쉽지 않을 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전기차 단기 판매 목표가 수정될 가능성이 있다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "단기",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 전기차 수요 증가세 둔화",
+          "quote": "글로벌 전기차 시장이 Early Adopters에서 Early Majority\n\n로 넘어가는 과정에서 수요 증가세가 둔화되고 있는 것으로 파악.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "2023년 10월 판매가 23만대에 그쳐 33만대 목표 달성이 어려움",
+          "quote": "23년 목표는 33만대로 제시했으나\n\n10월 기준 23만대에 그치며 목표치 달성이 쉽지 않을 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 전기차 수요 증가세 둔화 → 당해 목표 달성 가능성 약화 → 단기 전기차 판매 목표 하향 수정 가능성",
+      "conditions_risks": [
+        {
+          "text": "2030년 전기차 200만대의 중장기 목표는 유지 가능",
+          "quote": "중장기(30년 200만대)\n\n목표는 유지할 수 있으나 단기 목표는 수정될 가능성 있어.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "수정될 가능성 있어",
+      "quote": "중장기(30년 200만대)\n\n목표는 유지할 수 있으나 단기 목표는 수정될 가능성 있어.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 전기차 전용공장 가동으로 전기차 생산능력을 갖출 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2024~2025년",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미국에 전기차 전용공장이 들어설 예정",
+          "quote": "24~25년 미국 및 국내에 전기\n\n차 전용공장이 들어서며 생산능력은 갖출 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 전기차 전용공장 건설·가동 → 전기차 생산 기반 확충 → 생산능력 확보",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "갖출 것으로 예상",
+      "quote": "24~25년 미국 및 국내에 전기\n\n차 전용공장이 들어서며 생산능력은 갖출 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 전기차 전용공장 가동으로 전기차 생산능력을 갖출 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2024~2025년",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "국내에 전기차 전용공장이 들어설 예정",
+          "quote": "24~25년 미국 및 국내에 전기\n\n차 전용공장이 들어서며 생산능력은 갖출 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 전기차 전용공장 건설·가동 → 전기차 생산 기반 확충 → 생산능력 확보",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "갖출 것으로 예상",
+      "quote": "24~25년 미국 및 국내에 전기\n\n차 전용공장이 들어서며 생산능력은 갖출 것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2024년",
+      "units": 440,
+      "unit_label": "만대",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "24년 판매대수는 yoy +3% 증가한 440만대 추정.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매 목표",
+      "period": "2026년",
+      "units": 94,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사는 지난 6월 26년 전\n\n기차 판매 목표 94만대(기존 목표 대비 +10만대 상향) 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매 목표",
+      "period": "2023년",
+      "units": 33,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "23년 목표는 33만대로 제시했으나\n\n10월 기준 23만대에 그치며 목표치 달성이 쉽지 않을 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2023년 10월 기준",
+      "units": 23,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "23년 목표는 33만대로 제시했으나\n\n10월 기준 23만대에 그치며 목표치 달성이 쉽지 않을 것으로 판단.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매 목표",
+      "period": "2030년",
+      "units": 200,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중장기(30년 200만대)\n\n목표는 유지할 수 있으나 단기 목표는 수정될 가능성 있어.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

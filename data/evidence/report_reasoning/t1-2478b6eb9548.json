@@ -1,0 +1,660 @@
+{
+  "report_idx": "t1-2478b6eb9548",
+  "company": "미국 시장",
+  "date": "2024-12-20",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility forecasts 89.6M auto sales worldwide in 2025",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-forecasts-89-6m-auto-sales-worldwide-in-2025--302337415.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:05+00:00",
+  "input_chars": {
+    "raw": 10047,
+    "cleaned": 10047,
+    "sent": 10047
+  },
+  "usage": {
+    "completion_tokens": 7713,
+    "prompt_tokens": 4190,
+    "total_tokens": 11903,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1824,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2154,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 55,
+    "verified": 55
+  },
+  "volume_stance": "mixed",
+  "summary": "2025년 글로벌 신차 판매는 완만히 증가하지만 고금리·가격 부담과 미국 정책 변화가 수요를 제약하고, 관세·무역 둔화로 글로벌 생산은 감소할 전망이다.",
+  "chains": [
+    {
+      "claim": "미국의 선거 이후 정책 변화로 글로벌 자동차 판매 전망이 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국의 선거 이후 정책 변화가 예상돼 자동차 전망이 전반적으로 하향 조정됐다.",
+          "quote": "Automotive forecasts have been downgraded across the board, reflecting expected post-election US policy shifts.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "정책 변화가 금리·무역 흐름·조달·BEV 보급률을 통해 차량 수요에 큰 영향을 줄 것으로 예상된다.",
+          "quote": "Resulting impacts to vehicle demand will be significant, especially interest rates, trade flows, sourcing, and BEV adoption rates.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 정책 변화 → 금리·무역·조달·BEV 보급률 변화 → 차량 수요 전망 하향",
+      "conditions_risks": [
+        {
+          "text": "보편 관세, 규제 완화 및 불확실한 BEV 지원 정책이 주요 변수다.",
+          "quote": "In the U.S., president-elect Donald Trump is expected to hit the ground running in 2025 with a range of policy priorities, including universal tariffs, deregulation, and wavering BEV support.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have been downgraded",
+      "quote": "Automotive forecasts have been downgraded across the board, reflecting expected post-election US policy shifts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "지역별 수요 둔화와 느린 EV 보급에 맞춰 글로벌 생산·재고가 조정된다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "핵심 시장의 성장 둔화와 일부 지역의 느린 EV 보급이 생산·재고 관리에 반영된다.",
+          "quote": "The global auto sector remains focused on managing production and inventory levels in response to regional demand patterns, which include slower growth in key markets, in some cases related to slower electric vehicle adoption rates.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 보급 둔화 등 지역 수요 변화 → 생산·재고 관리 강화 → 지역별 생산·재고 조정",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remains focused on managing",
+      "quote": "The global auto sector remains focused on managing production and inventory levels in response to regional demand patterns, which include slower growth in key markets, in some cases related to slower electric vehicle adoption rates.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급망 안정에 따른 재고 재축적이 2024년 글로벌 판매 증가를 뒷받침한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급망 안정으로 연중 재고 재축적이 지속됐다.",
+          "quote": "This reflects a 1.7% increase from 2023, supported by ongoing inventory restocking throughout the year as supply chains become more stable.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 안정 → 재고 재축적 → 글로벌 신차 판매 증가 지원",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to reach",
+      "quote": "Global light vehicle sales for the full year 2024 are expected to reach 88.2 million units, according to S&P Global Mobility. This reflects a 1.7% increase from 2023, supported by ongoing inventory restocking throughout the year as supply chains become more stable.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신중한 소비자 태도로 2024년 서·중부 유럽 판매 증가가 제한된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "유럽",
+      "segment": "서·중부 유럽 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소비자들이 신중한 태도를 유지하고 완성차 업체들이 파워트레인 구성을 조정하고 있다.",
+          "quote": "Europe: Wrapping up 2024, the Western/Central European market should deliver just under 15.0 million units (+1.1% y/y), as customers remain cautious, and OEMs continue to fine-tune their propulsion mix.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신중한 소비자 태도 → 수요 제약 → 판매 증가율 1.1%에 그침",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should deliver",
+      "quote": "Europe: Wrapping up 2024, the Western/Central European market should deliver just under 15.0 million units (+1.1% y/y), as customers remain cautious, and OEMs continue to fine-tune their propulsion mix.",
+      "quote_verified": true
+    },
+    {
+      "claim": "서·중부 유럽 판매는 2025년 약 1,500만 대로 사실상 정체된다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2025",
+      "region": "유럽",
+      "segment": "서·중부 유럽 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경기침체 위험, 높은 차량 가격과 정치적 불확실성이 수요를 제한한다.",
+          "quote": "Into 2025, this storyline will intensify as strict 2025 emission rules further influence the market mix and topline, S&P Global Mobility forecasts the market flatlining around 15 million units, up by just 0.1% y/y – reflecting economic recession risks, still-high car prices, tapering EV subsidies, EV tariffs, and political uncertainty in Germany and France.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "EV 보조금 축소, EV 관세 및 강화된 배출 규제가 판매와 시장 구성을 제약한다.",
+          "quote": "Into 2025, this storyline will intensify as strict 2025 emission rules further influence the market mix and topline, S&P Global Mobility forecasts the market flatlining around 15 million units, up by just 0.1% y/y – reflecting economic recession risks, still-high car prices, tapering EV subsidies, EV tariffs, and political uncertainty in Germany and France.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기침체 위험·고가격·보조금 축소·관세·정치 불확실성 → 수요 및 시장 구성 제약 → 판매 정체",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasts the market flatlining",
+      "quote": "Into 2025, this storyline will intensify as strict 2025 emission rules further influence the market mix and topline, S&P Global Mobility forecasts the market flatlining around 15 million units, up by just 0.1% y/y – reflecting economic recession risks, still-high car prices, tapering EV subsidies, EV tariffs, and political uncertainty in Germany and France.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 판매는 2025년 완만하게 증가하지만 성장 폭은 제한된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "차량 가격과 금리는 하락하나 가격 수준은 여전히 높고 인플레이션도 지속될 전망이다.",
+          "quote": "Vehicle pricing levels are expected to decline but remain high; interest rates are expected to shift further downwards, but inflation levels are anticipated to remain sticky, and new vehicle inventory should also progress, but careful management is expected too.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "불안한 소비심리와 지속되는 구매 여력 문제가 판매 성장을 제한한다.",
+          "quote": "Combined with an uneasy consumer, we project this translates to mild growth prospects for auto sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격·금리 하락 및 재고 개선 ↔ 높은 가격·고착적 인플레이션·불안한 소비심리 → 판매 완만한 증가",
+      "conditions_risks": [
+        {
+          "text": "2024년 수요를 제약했던 신차 구매 여력 문제는 2025년에 빠르게 해소되지 않는다.",
+          "quote": "New vehicle affordability issues that coalesced to constrain auto demand levels for much of 2024 will not be resolved quickly in 2025.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we project",
+      "quote": "Combined with an uneasy consumer, we project this translates to mild growth prospects for auto sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "NEV 인센티브 연장과 보상판매 제도가 2024년 중국 판매 회복을 지원한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "중국",
+      "segment": "중국 본토 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "1,300억 위안 규모의 NEV 인센티브 연장과 750억 위안 규모의 보상판매 제도가 시행됐다.",
+          "quote": "Mainland China: For the year ending, the combination of the CNY130 billion extension of New Energy Vehicle (NEV) incentives, together with the new CNY75 billion trade-in scheme, 2024 is estimated to recover to at least 25.8 million units (+1.4% y/y), according to S&P Global Mobility.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "NEV 인센티브 연장·보상판매 지원 → 신차 수요 촉진 → 판매 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is estimated to recover",
+      "quote": "Mainland China: For the year ending, the combination of the CNY130 billion extension of New Energy Vehicle (NEV) incentives, together with the new CNY75 billion trade-in scheme, 2024 is estimated to recover to at least 25.8 million units (+1.4% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "claim": "정부 지원과 가격 경쟁으로 2025년 중국 판매가 3.0% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025",
+      "region": "중국",
+      "segment": "중국 본토 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "NEV·보상판매 제도, 지방정부 인센티브와 광범위한 경기부양책이 자동차 수요를 지원한다.",
+          "quote": "For 2025, despite below par economic activity, the automotive sector will continue to be supported by the NEV and trade-in schemes, along with local government auto incentives, wider government stimulus, and the continuation of the vehicle price wars.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "차량 가격 전쟁의 지속도 판매를 뒷받침한다.",
+          "quote": "2025 demand for Mainland China is forecasted at 26.6 million units, up a further 3.0% over 2024 levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "NEV·보상판매 지원·지방 인센티브·경기부양·가격 경쟁 → 수요 지원 → 판매 3.0% 증가",
+      "conditions_risks": [
+        {
+          "text": "경제활동이 평균 이하인 상황에서도 정책 지원이 지속된다는 전망이다.",
+          "quote": "For 2025, despite below par economic activity, the automotive sector will continue to be supported by the NEV and trade-in schemes, along with local government auto incentives, wider government stimulus, and the continuation of the vehicle price wars.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is forecasted",
+      "quote": "2025 demand for Mainland China is forecasted at 26.6 million units, up a further 3.0% over 2024 levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 승용차 시장의 NEV 비중은 2025년 58%로 상승한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025",
+      "region": "중국",
+      "segment": "NEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "배터리 비용 하락이 전동화 차량 가격에 유리하게 작용한다.",
+          "quote": "The NEV boom is likely to extend into 2025 with electrified vehicle prices benefitting from cheaper battery costs together with generous national and regional subsidy programs to help stimulate new vehicle demand.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "국가·지역 보조금과 2025년 말까지의 NEV 세금 전액 면제가 수요를 촉진한다.",
+          "quote": "Coupled with full NEV tax exemption through to the end of 2025, NEV penetration (as % of passenger vehicles) is projected to further increase to 58% in 2025, from 49% in 2024, according to S&P Global Mobility estimates.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "배터리 비용 하락·보조금·세금 면제 → 전동화 차량 가격 경쟁력 및 수요 개선 → NEV 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is projected to further increase",
+      "quote": "Coupled with full NEV tax exemption through to the end of 2025, NEV penetration (as % of passenger vehicles) is projected to further increase to 58% in 2025, from 49% in 2024, according to S&P Global Mobility estimates.",
+      "quote_verified": true
+    },
+    {
+      "claim": "다이하쓰의 출하 중단이 2024년 일본 판매 부진의 주된 원인이다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "일본",
+      "segment": "일본 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "배출가스 관련 부정행위로 다이하쓰가 예기치 않게 출하를 중단했다.",
+          "quote": "Japan: Looking to 2025, Japanese light vehicle demand should be back in growth mode following a disappointing 2024, largely reflecting Daihatsu's unexpected halt in shipments due to emissions irregularities.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "배출가스 부정행위 → 다이하쓰 출하 중단 → 2024년 일본 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "largely reflecting",
+      "quote": "Japan: Looking to 2025, Japanese light vehicle demand should be back in growth mode following a disappointing 2024, largely reflecting Daihatsu's unexpected halt in shipments due to emissions irregularities.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 출하 중단에 따른 부진 이후 일본 판매는 2025년 5.4% 반등한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025",
+      "region": "일본",
+      "segment": "일본 전체 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "다이하쓰 출하 중단으로 부진했던 2024년 이후 수요가 성장 국면으로 복귀한다.",
+          "quote": "Japan: Looking to 2025, Japanese light vehicle demand should be back in growth mode following a disappointing 2024, largely reflecting Daihatsu's unexpected halt in shipments due to emissions irregularities.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2024년 출하 중단과 판매 부진 → 낮은 비교 기준 및 정상화 → 2025년 판매 반등",
+      "conditions_risks": [
+        {
+          "text": "미국의 보편 관세와 약한 세계 경제는 자동차 순수출국인 일본에 부담이 될 수 있다.",
+          "quote": "The prospect of US universal tariffs, and weaker global economic fundamentals, could prove problematic for Japan—a key net exporter of automobiles, especially to North America, although expected slower US BEV growth could offer a silver lining.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "should be back in growth mode",
+      "quote": "S&P Global Mobility projects sales volumes to reach 4.6 million units in 2025, an estimated increase of 5.4% from the projected 2024 level below 4.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "보편 관세와 무역 둔화로 2025년 글로벌 경차 생산이 0.4% 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2025",
+      "region": "글로벌",
+      "segment": "글로벌 경차 생산",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국이 캐나다·멕시코를 제외한 수입품에 10%, 중국산에는 30%의 관세를 부과한다는 가정이다.",
+          "quote": "The production outlook for 2025 is dominated by the assumption that the incoming U.S. administration will levy a new wide-reaching tariff regime, effectively creating a universal tariff of 10% on all goods coming into the U.S. except for Canada and Mexico where the terms of the USMCA are assumed and mainland China where it is assumed a tariff of 30% will be applied.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "보편 관세로 세계 무역이 둔화하고 보복 조치가 나타날 가능성이 있다.",
+          "quote": "During 2025, the production landscape will change dramatically, as global trade slows, and as retaliatory measures are likely to emerge.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 보편 관세 → 세계 무역 둔화·보복 조치 → 글로벌 생산 감소",
+      "conditions_risks": [
+        {
+          "text": "관세 효과는 재고 관리와 완성차 업체의 제품계획 조정 때문에 지역별로 분리하기 어렵다.",
+          "quote": "The tariff effects are difficult to isolate in each region especially considering the ongoing challenges of inventory management, and with continued volatility at the vehicle program level as OEMs make strategic adjustments to their future product plans.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasts global light vehicle production levels to decline",
+      "quote": "For 2025, S&P Global Mobility forecasts global light vehicle production levels to decline by 0.4%, to 88.7 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 생산은 강한 NEV 내수와 수출에 힘입어 2025년 거의 보합을 유지한다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "production",
+      "horizon": "2025",
+      "region": "중국",
+      "segment": "중국 본토 경차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "강한 NEV 내수와 견조한 수출이 생산을 지지한다.",
+          "quote": "Output levels should be supported by a combination of heady NEV domestic demand, alongside robust exports, albeit tempered by EU import tariffs on Chinese-made BEVs.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "중국산 BEV에 대한 EU 수입관세가 생산 증가를 제한한다.",
+          "quote": "Output levels should be supported by a combination of heady NEV domestic demand, alongside robust exports, albeit tempered by EU import tariffs on Chinese-made BEVs.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "강한 NEV 내수·견조한 수출 ↔ EU의 중국산 BEV 관세 → 생산 0.1% 증가로 사실상 보합",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasts stable production levels",
+      "quote": "In mainland China, S&P Global Mobility forecasts stable production levels for 2025, up 0.1%, at 29.6 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신정부 정책이 수요와 차종 구성에 영향을 주면서 북미 생산은 2025년 2.4% 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2025",
+      "region": "북미",
+      "segment": "북미 경차 생산",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "트럼프 행정부 정책이 전체 수요와 차량 구성 가정에 영향을 줄 것으로 예상된다.",
+          "quote": "The incoming Trump administration will mark a return to the predictably unpredictable with policies that are expected to influence overall demand and challenge vehicle mix assumptions.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 신정부 정책 → 전체 수요 및 차량 구성 변화 → 북미 생산 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is set to fall back",
+      "quote": "For the North American region, overall 2025 production is set to fall back by 2.4%, to 15.1 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EU 배출 규제 대응과 미국의 새 관세·무역 가정으로 유럽 생산은 2025년 2.6% 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2025",
+      "region": "유럽",
+      "segment": "유럽 경차 생산",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "2025년 EU 배출 규제 강화에 대비한 파워트레인 구성 조정과 미국의 새 관세·무역 가정이 반영됐다.",
+          "quote": "The outlook reflects propulsion mix fine tuning ready for the 2025 step change in EU emissions rules, alongside new tariff/trade assumptions associated with the incoming Trump administration, with premium vehicles particularly at risk.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EU 배출 규제 강화·미국 관세 및 무역 변화 → 파워트레인 구성 조정과 프리미엄 차량 위험 → 유럽 생산 감소",
+      "conditions_risks": [
+        {
+          "text": "프리미엄 차량이 특히 위험하다.",
+          "quote": "The outlook reflects propulsion mix fine tuning ready for the 2025 step change in EU emissions rules, alongside new tariff/trade assumptions associated with the incoming Trump administration, with premium vehicles particularly at risk.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix",
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to build",
+      "quote": "Europe is expected to build 16.6 million units in 2025, down 2.6% from an estimated 17.0 million in 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 신차 판매",
+      "period": "2025",
+      "units": 89.6,
+      "unit_label": "백만 대",
+      "yoy_pct": 1.7,
+      "is_forecast": true,
+      "quote": "Global new light vehicle sales in 2025 are expected to rise 1.7% year-over-year, to 89.6 million units, according to a new forecast by S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 신차 판매",
+      "period": "2024",
+      "units": 88.2,
+      "unit_label": "백만 대",
+      "yoy_pct": 1.7,
+      "is_forecast": true,
+      "quote": "Global light vehicle sales for the full year 2024 are expected to reach 88.2 million units, according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서·중부 유럽 신차 판매",
+      "period": "2024",
+      "units": 15.0,
+      "unit_label": "백만 대 미만",
+      "yoy_pct": 1.1,
+      "is_forecast": true,
+      "quote": "Europe: Wrapping up 2024, the Western/Central European market should deliver just under 15.0 million units (+1.1% y/y), as customers remain cautious, and OEMs continue to fine-tune their propulsion mix.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서·중부 유럽 신차 판매",
+      "period": "2025",
+      "units": 15.0,
+      "unit_label": "백만 대",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility forecasts the market flatlining around 15 million units, up by just 0.1% y/y.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 판매",
+      "period": "2024",
+      "units": 16.0,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects US sales volumes to reach 16.2 million units in 2025, an estimated increase of 1.2% from the projected 2024 level of 16.0 million units and reflective of a still uncertain environment for auto sales levels.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 판매",
+      "period": "2025",
+      "units": 16.2,
+      "unit_label": "백만 대",
+      "yoy_pct": 1.2,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects US sales volumes to reach 16.2 million units in 2025, an estimated increase of 1.2% from the projected 2024 level of 16.0 million units and reflective of a still uncertain environment for auto sales levels.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 신차 판매",
+      "period": "2024",
+      "units": 25.8,
+      "unit_label": "백만 대 이상",
+      "yoy_pct": 1.4,
+      "is_forecast": true,
+      "quote": "2024 is estimated to recover to at least 25.8 million units (+1.4% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 신차 판매",
+      "period": "2025",
+      "units": 26.6,
+      "unit_label": "백만 대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "2025 demand for Mainland China is forecasted at 26.6 million units, up a further 3.0% over 2024 levels.",
+      "quote_verified": true
+    },
+    {
+      "scope": "일본 경차 판매",
+      "period": "2024",
+      "units": 4.4,
+      "unit_label": "백만 대 미만",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects sales volumes to reach 4.6 million units in 2025, an estimated increase of 5.4% from the projected 2024 level below 4.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "일본 경차 판매",
+      "period": "2025",
+      "units": 4.6,
+      "unit_label": "백만 대",
+      "yoy_pct": 5.4,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects sales volumes to reach 4.6 million units in 2025, an estimated increase of 5.4% from the projected 2024 level below 4.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 승용차 판매",
+      "period": "2024",
+      "units": 11.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "For reference, 2024 posted an estimated 11.6 million BEVs globally, for 13.2% market share.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 승용차 판매",
+      "period": "2025",
+      "units": 15.1,
+      "unit_label": "백만 대",
+      "yoy_pct": 30.0,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects global sales for battery electric passenger vehicles to post 15.1 million units for 2025, up by 30% compared to 2024 levels, accounting for an estimated 16.7% of global light vehicle sales.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

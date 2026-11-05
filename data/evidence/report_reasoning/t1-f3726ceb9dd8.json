@@ -1,0 +1,267 @@
+{
+  "report_idx": "t1-f3726ceb9dd8",
+  "company": "미국 시장",
+  "date": "2023-03-29",
+  "brokerage": "Edmunds",
+  "title": "On the Road to Normal: New Vehicle Sales Expected to Lift Slightly in Q1, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/on-the-road-to-normal-new-vehicle-sales-expected-to-lift-slightly-in-q1-according-to-edmunds-301784356.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:45+00:00",
+  "input_chars": {
+    "raw": 3707,
+    "cleaned": 3707,
+    "sent": 3707
+  },
+  "usage": {
+    "completion_tokens": 2904,
+    "prompt_tokens": 3231,
+    "total_tokens": 6135,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1105,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1195,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "mixed",
+  "summary": "재고 개선으로 2023년 1분기 판매가 전년 대비 소폭 늘고 인센티브도 재등장하지만, 빠른 금리 상승과 신용 불확실성은 소비자의 시장 이탈을 유발하는 하방 요인이다.",
+  "chains": [
+    {
+      "claim": "재고가 완만하게 개선되면서 2023년 3월 신차 판매 속도가 1,425만 대 SAAR로 전망된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 수준이 계속 완만하게 개선되고 있다.",
+          "quote": "Analysts forecast a SAAR of 14.25M in March as inventory levels continue to slowly improve",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 수준의 완만한 개선 → 판매 가능한 차량 증가 → 3월 신차 판매 속도 지지",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecast",
+      "quote": "Analysts forecast a SAAR of 14.25M in March as inventory levels continue to slowly improve",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 증가로 신차 인센티브가 다시 나타나고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 수준이 계속 상승하면서 1년 넘게 사라졌던 일부 인센티브가 재등장했다.",
+          "quote": "some incentives are cropping up after more than a yearlong drought as inventory levels continue to rise.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 증가 → 딜러의 판매 압력 확대 → 일부 인센티브 재등장",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are cropping up",
+      "quote": "some incentives are cropping up after more than a yearlong drought as inventory levels continue to rise.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 개선으로 신차의 평균 재고 회전일수가 늘었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 1분기",
+      "region": "미국",
+      "segment": "미국 신차 재고",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고가 개선되면서 평균 재고 회전일수가 전년 동기 24일에서 34일로 상승했다.",
+          "quote": "As inventory levels improved, Edmunds data reveals that new vehicles sat longer on dealer lots in Q1: the average days to turn (DTT)1 for new vehicles climbed to 34 days",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 수준 개선 → 차량의 딜러 재고 체류 장기화 → 평균 재고 회전일수 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "reveals",
+      "quote": "As inventory levels improved, Edmunds data reveals that new vehicles sat longer on dealer lots in Q1: the average days to turn (DTT)1 for new vehicles climbed to 34 days",
+      "quote_verified": true
+    },
+    {
+      "claim": "빠른 금리 상승과 신용 불확실성으로 더 많은 소비자가 시장에서 이탈해 신차 판매가 제약될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "빠르게 상승한 금리가 우량 구매자에게도 진입 장벽을 만들었다.",
+          "quote": "Consumers are facing credit uncertainty as rapidly rising interest rates have created barriers to entry for even the most qualified buyers",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "더 많은 소비자가 시장 참여를 미룰 것으로 예상된다.",
+          "quote": "As more consumers sit out of the market, we can expect to see pent-up demand grow even further.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "빠른 금리 상승 → 신용 불확실성과 구매 진입 장벽 확대 → 소비자 시장 이탈 → 신차 판매 제약",
+      "conditions_risks": [
+        {
+          "text": "불리한 금융 여건이 자동차 시장 정상화의 주요 장애물이 될 수 있다.",
+          "quote": "2023 appears to offer a gradual return to normalcy for the auto industry, but caution that unfavorable finance conditions could become a major roadblock.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "could become a major roadblock",
+      "quote": "Consumers are facing credit uncertainty as rapidly rising interest rates have created barriers to entry for even the most qualified buyers",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023년 1분기",
+      "units": 3502324,
+      "unit_label": "대",
+      "yoy_pct": 5.2,
+      "is_forecast": true,
+      "quote": "Edmunds forecast that 3,502,324 new cars and trucks will be sold in the U.S. in the first quarter of 2023, which will be a 5.2% increase from the first quarter of 2022",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2023년 3월",
+      "units": 14.25,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Analysts forecast a SAAR of 14.25M in March as inventory levels continue to slowly improve",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 미국 판매",
+      "period": "2023년 1분기",
+      "units": 602813,
+      "unit_label": "대",
+      "yoy_pct": 15.9,
+      "is_forecast": true,
+      "quote": "GM\t602,813\t519,924\t623,503\t15.9 %\t-3.3 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 판매",
+      "period": "2023년 1분기",
+      "units": 468962,
+      "unit_label": "대",
+      "yoy_pct": 8.5,
+      "is_forecast": true,
+      "quote": "Ford\t468,962\t432,133\t483,970\t8.5 %\t-3.1 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 판매",
+      "period": "2023년 1분기",
+      "units": 464075,
+      "unit_label": "대",
+      "yoy_pct": -10.1,
+      "is_forecast": true,
+      "quote": "Toyota\t464,075\t516,373\t536,782\t-10.1 %\t-13.5 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 판매",
+      "period": "2023년 1분기",
+      "units": 378000,
+      "unit_label": "대",
+      "yoy_pct": 16.9,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t378,000\t323,220\t390,302\t16.9 %\t-3.2 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 판매",
+      "period": "2023년 1분기",
+      "units": 368222,
+      "unit_label": "대",
+      "yoy_pct": -10.2,
+      "is_forecast": true,
+      "quote": "Stellantis\t368,222\t409,844\t349,284\t-10.2 %\t5.4 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 판매",
+      "period": "2023년 1분기",
+      "units": 277763,
+      "unit_label": "대",
+      "yoy_pct": 4.3,
+      "is_forecast": true,
+      "quote": "Honda\t277,763\t266,419\t255,251\t4.3 %\t8.8 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산 미국 판매",
+      "period": "2023년 1분기",
+      "units": 227395,
+      "unit_label": "대",
+      "yoy_pct": 13.1,
+      "is_forecast": true,
+      "quote": "Nissan\t227,395\t201,081\t191,012\t13.1 %\t19.0 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "폭스바겐·아우디 미국 판매",
+      "period": "2023년 1분기",
+      "units": 118221,
+      "unit_label": "대",
+      "yoy_pct": 16.4,
+      "is_forecast": true,
+      "quote": "VW/Audi\t118,221\t101,537\t120,101\t16.4 %\t-1.6 %",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

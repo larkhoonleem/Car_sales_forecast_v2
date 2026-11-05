@@ -1,0 +1,379 @@
+{
+  "report_idx": "602209",
+  "company": "Kia",
+  "date": "2021-12-06",
+  "brokerage": "키움증권",
+  "title": "기아(000270)11월 판매 실적 컨퍼런스콜 주요 내용",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:07:29+00:00",
+  "input_chars": {
+    "raw": 19911,
+    "cleaned": 2344,
+    "sent": 2344
+  },
+  "usage": {
+    "completion_tokens": 4553,
+    "prompt_tokens": 3555,
+    "total_tokens": 8108,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1567,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1511,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 28,
+    "verified": 28
+  },
+  "volume_stance": "mixed",
+  "summary": "4분기 도매판매는 전분기 대비 감소하지만, 반도체 수급 개선과 이연 수요·주문 적체 해소를 바탕으로 1분기 이후 생산 및 판매 확대가 본격화될 전망이다.",
+  "chains": [
+    {
+      "claim": "반도체 수급난에 따른 생산 차질로 글로벌 판매 확대가 제한됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "21년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급난으로 생산 차질 발생",
+          "quote": "글로벌 신차 수요는 연중 견조했음에도 불구하고, 반도체 수급난으로 인한 생산 차질로 판매 확대가 제한되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급난 → 생산 차질 → 글로벌 판매 확대 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "글로벌 신차 수요는 연중 견조했음에도 불구하고, 반도체 수급난으로 인한 생산 차질로 판매 확대가 제한되었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 인기 차종을 중심으로 생산 차질이 심화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "11월",
+      "region": "국내",
+      "segment": "인기 차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급난에 따른 글로벌 생산 차질",
+          "quote": "반도체수급난에도 생산량이 전월 대비 회복세를 보인 점이 긍정적이었으며, 판매도 중국 등 일부지역을 제외한 주요 시장에서 산업 수요 대비 호조세를 기록하며 견조한 수준을 이어갔습니다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "국내 생산 차질이 인기 차종에 집중",
+          "quote": "생산 차질 국내 1.6만대, 해외 1.3만대. 국내 인기 차종 위주 생산차질 심화 고민.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급난 → 국내 생산 차질 → 인기 차종 생산 차질 심화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "생산 차질 국내 1.6만대, 해외 1.3만대. 국내 인기 차종 위주 생산차질 심화 고민.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 재고 부족으로 11월 소매판매가 전년 대비 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "11월",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고가 0.8개월로 5개월 연속 1개월 미만",
+          "quote": "미국: 소매 판매 4.5만대, YoY -5.4%. 산업 수요 102만대, YoY -16%. 재고 부족 영향 등. 재고 0.8개월, 재고 5개월 연속 1개월 하회.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 → 판매 가능한 차량 제약 → 미국 소매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "미국: 소매 판매 4.5만대, YoY -5.4%. 산업 수요 102만대, YoY -16%. 재고 부족 영향 등.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일부 국가의 락다운이 서유럽 자동차 수요에 부정적으로 작용했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "11월",
+      "region": "서유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "오스트리아 등 일부 국가 락다운",
+          "quote": "서유럽: 소매 판매 4만대, YoY 18.7%. 산업 수요 105.8만대, YoY -13.3%. 오스트리아 등 일부 국가 락다운 영향.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "일부 국가 락다운 → 자동차 수요 위축 → 서유럽 산업 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "산업 수요 105.8만대, YoY -13.3%. 오스트리아 등 일부 국가 락다운 영향.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV6 판매 개시 후 월평균 약 3천대가 판매됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "10월 이후",
+      "region": "서유럽",
+      "segment": "EV6",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "10월 EV6 판매 개시",
+          "quote": "10월 EV6 판매 개시. 월 평균 약 3천대 판매.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 판매 개시 → 신규 판매 물량 발생 → 월평균 약 3천대 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "10월 EV6 판매 개시. 월 평균 약 3천대 판매.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국은 인센티브 집행 축소와 브랜드 정상화 과정으로 산업 수요보다 판매 부진이 심했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "11월",
+      "region": "중국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "인센티브 집행 축소 및 브랜드 정상화 과정",
+          "quote": "중국: 소매 판매 1.2만대, YoY -30.3%. 산업 수요 YoY -13.5% 대비 부진지속. 인센티브 집행 축소 등 브랜드 정상화 과정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인센티브 집행 축소·브랜드 정상화 → 판매 지원 약화 → 산업 수요 대비 소매판매 부진 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "중국: 소매 판매 1.2만대, YoY -30.3%. 산업 수요 YoY -13.5% 대비 부진지속. 인센티브 집행 축소 등 브랜드 정상화 과정",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 차질로 러시아 판매가 전년 대비 31% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "11월",
+      "region": "러시아",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "생산 차질",
+          "quote": "기타: 러시아 YoY -31%, 아중동 YoY 2.8%, 아태 YoY 6.3%, 중남미 YoY -8.7% 생산 차질 영향(러시아) 및 산업 수요 대비 판매 호조세 지속",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 차질 → 공급 물량 감소 → 러시아 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "러시아 YoY -31%, 아중동 YoY 2.8%, 아태 YoY 6.3%, 중남미 YoY -8.7% 생산 차질 영향(러시아) 및 산업 수요 대비 판매 호조세 지속",
+      "quote_verified": true
+    },
+    {
+      "claim": "부품 수급 개선과 특근으로 생산량 회복이 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "12월 및 1분기 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "12월 K8·EV6·스포티지 특근 1일 계획",
+          "quote": "전망: 12월 중 화성 K8, EV6, 광주 스포티지 특근 1일 계획.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "생산량 회복 및 부품 수급 개선 기조",
+          "quote": "생산량 회복세 (9월 18.8만, 10월 20.4만, 11월 22.7만 등) 및 부품 수급 상황 개선 기조.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부품 수급 개선·특근 → 공장 가동 및 생산 확대 → 생산량 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "개선 가시화",
+      "quote": "생산량 회복세 (9월 18.8만, 10월 20.4만, 11월 22.7만 등) 및 부품 수급 상황 개선 기조. 출고 적체 해소, 재고 재축적 필요성 등으로 (평년 재고 55만대, 현 재고 25만대) 내년 월 25-30만대 생산 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "출고 적체 해소와 재고 재축적을 위해 내년 월 25만~30만대 생산을 계획한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "내년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "평년 55만대 대비 현재 재고 25만대",
+          "quote": "출고 적체 해소, 재고 재축적 필요성 등으로 (평년 재고 55만대, 현 재고 25만대) 내년 월 25-30만대 생산 계획.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "출고 적체 해소 필요",
+          "quote": "1분기 이후 주문 적체 해소, 재고 재축적을 위한 증산이 본격화될 것으로 기대됩니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주문·출고 적체 및 낮은 재고 → 재고 재축적 필요 → 월 25만~30만대 생산",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "생산 계획",
+      "quote": "출고 적체 해소, 재고 재축적 필요성 등으로 (평년 재고 55만대, 현 재고 25만대) 내년 월 25-30만대 생산 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1분기 이후 주문 적체 해소와 재고 재축적을 위한 증산이 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "1분기 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주문 적체 해소 및 재고 재축적 필요",
+          "quote": "1분기 이후 주문 적체 해소, 재고 재축적을 위한 증산이 본격화될 것으로 기대됩니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주문 적체·재고 부족 → 출고 정상화와 재고 재축적 필요 → 증산 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대됩니다",
+      "quote": "1분기 이후 주문 적체 해소, 재고 재축적을 위한 증산이 본격화될 것으로 기대됩니다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "이연 수요와 주문 적체 해소로 내년 이후 차량 판매 확대가 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "내년 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "지난 2년간 누적된 이연 수요와 주문 적체",
+          "quote": "지난 2년간의 기저를 고려하면, 내년 이후 이연 수요와 주문 적체 해소 등을 위한 차량 판매 확대가 본격화 될 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "이연 수요·주문 적체 → 생산 및 출고 정상화 시 대기 수요 해소 → 차량 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "주요 지역의 코로나 이전 판매 수준 회복이 지연되고 있음",
+          "quote": "21년 11월 YTD 산업 판매는 2019년 대비 미국 -11.4%, 서유럽 -23.1%, 인도 -6.2%, 중국 -0.2% 등 주요 지역에서 코로나 이전 수준으로의 회복이 지연되고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망한다",
+      "quote": "지난 2년간의 기저를 고려하면, 내년 이후 이연 수요와 주문 적체 해소 등을 위한 차량 판매 확대가 본격화 될 것으로 전망한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q21",
+      "units": 67.8,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아의 4분기 글로벌 도매 판매를 67.8만대, 연결 기준 (중국 제외) 64.2만대로 전망하며, 이는 전분기 대비 각각 -0.9%, -2.1% 하락한 수준이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "연결 기준 도매(중국 제외)",
+      "period": "4Q21",
+      "units": 64.2,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아의 4분기 글로벌 도매 판매를 67.8만대, 연결 기준 (중국 제외) 64.2만대로 전망하며, 이는 전분기 대비 각각 -0.9%, -2.1% 하락한 수준이다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

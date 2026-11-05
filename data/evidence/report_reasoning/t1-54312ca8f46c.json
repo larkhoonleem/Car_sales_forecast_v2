@@ -1,0 +1,477 @@
+{
+  "report_idx": "t1-54312ca8f46c",
+  "company": "미국 시장",
+  "date": "2023-12-21",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast for December 2023",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2023-12-21-jd-power-globaldata-us-automotive-forecast-for-december-2023",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:42:31+00:00",
+  "input_chars": {
+    "raw": 12540,
+    "cleaned": 12540,
+    "sent": 12540
+  },
+  "usage": {
+    "completion_tokens": 5405,
+    "prompt_tokens": 4989,
+    "total_tokens": 10394,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1785,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2953,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 41,
+    "verified": 41
+  },
+  "volume_stance": "up",
+  "summary": "차량 공급·재고 개선과 가격 완화가 2023년 12월 및 2024년 미국 판매 증가를 뒷받침하지만, IRA 세액공제 요건 강화는 2024년 1분기 EV 판매 속도를 낮출 위험이 있다.",
+  "chains": [
+    {
+      "claim": "차량 가용성과 구매여건 개선으로 2023년 12월 미국 신차 판매가 전년 대비 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 12월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 가용성과 구매여건이 개선되고 있다.",
+          "quote": "“Sales growth for December is being enabled by improving vehicle availability and affordability.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "12월 소매 재고는 약 170만 대로 전월 대비 7.6%, 전년 대비 55.1% 증가할 전망이다.",
+          "quote": "Retail inventory levels in December are expected to finish around 1.7 million units, a 7.6% increase from last month and 55.1% increase compared with December 2022, but still nearly 40% below pre-pandemic levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 가용성·재고 개선 및 구매여건 개선 → 구매 가능한 차량 확대 → 신차 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "재고는 여전히 팬데믹 이전보다 약 40% 적다.",
+          "quote": "Retail inventory levels in December are expected to finish around 1.7 million units, a 7.6% increase from last month and 55.1% increase compared with December 2022, but still nearly 40% below pre-pandemic levels.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is being enabled",
+      "quote": "“Sales growth for December is being enabled by improving vehicle availability and affordability.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 가용성 개선으로 2023년 12월 미국 플릿 판매가 전년 대비 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 12월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 가용성이 개선되고 있다.",
+          "quote": "“Sales to fleet customers are also rising as vehicle availability improves.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 가용성 개선 → 플릿 고객에게 공급 가능한 차량 확대 → 플릿 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected",
+      "quote": "“Sales to fleet customers are also rising as vehicle availability improves. Fleet sales are projected to increase 13.6% from December 2022, or 9.4% on a non-selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 증가와 금리 인하에 따른 구매여건 개선으로 2024년 미국 신차 판매가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소매 재고 증가가 가격 완화로 이어질 전망이다.",
+          "quote": "“In 2024, retail inventory is expected to keep rising and that increase in supply will lead to moderation in pricing.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "예상되는 금리 인하가 구매여건을 개선할 전망이다.",
+          "quote": "Additionally, anticipated interest rate cuts will also help affordability.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소매 재고 증가 → 가격 완화, 금리 인하 → 구매여건 개선 → 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will drive",
+      "quote": "Additionally, anticipated interest rate cuts will also help affordability. This trend will drive an increase in sales, but at the expense of OEM and retailer per-unit profitability.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 확대와 구매여건 개선이 EV 채택 및 소매판매 비중 상승을 돕고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023년 12월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "주·연방 세제 혜택과 테슬라 가격 인하로 EV 구매여건이 내연기관차와 동등한 수준에 도달했다.",
+          "quote": "Meanwhile, overall EV affordability has reached parity with gas-powered vehicles, driven largely by state and federal tax incentives and significant price reductions in Tesla’s high-volume Model Y and Model 3.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV 모델은 전년 43개에서 51개로 늘었고 저가 트림 공급도 확대됐다.",
+          "quote": "Vehicle availability also has increased significantly—51 models now vs. 43 models a year ago—and many are being offered in lower-priced trim levels.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV 재고 비중이 1%에서 6%로 상승했다.",
+          "quote": "“EV share of inventory has grown in the past year from 1% to 6% but it’s important to keep this in context.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "세제 혜택·가격 인하 및 모델·재고 확대 → EV 구매여건과 가용성 개선 → EV 채택 및 소매판매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are helping",
+      "quote": "Higher inventory levels are helping EV adoption.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IRA 요건 강화로 세액공제를 잃는 EV 모델은 2024년 1분기 판매 속도가 둔화할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 1분기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "핵심 광물·부품 조달 요건 강화로 다수의 인기 EV가 구매 세액공제를 잃는다.",
+          "quote": "On the challenging side, more stringent IRA requirements about critical mineral components and sourcing mean that many top-selling models will lose IRA credit on purchase transactions.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "세액공제 상실 모델에는 테슬라 모델 Y·모델 3과 포드 머스탱 마하-E 등이 포함된다.",
+          "quote": "These models include top-selling Tesla Model Y and Model 3, plus Ford Mustang Mach-e and others.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 조달 요건 강화 → 인기 EV의 구매 세액공제 상실 → EV 구매여건 악화 → 판매 속도 둔화 가능성",
+      "conditions_risks": [
+        {
+          "text": "2023년 4분기로 EV 수요가 앞당겨졌을 가능성이 있다.",
+          "quote": "Combined with likely pull-ahead demand into Q4 2023, Q1 2024 will be worth watching.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "potentially slower sales pace",
+      "quote": "Automakers will be forced to react with profit-hurting incentives or face a potentially slower sales pace.",
+      "quote_verified": true
+    },
+    {
+      "claim": "세액공제를 잃는 EV의 판매 둔화를 피하려면 완성차 업체가 인센티브를 확대할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 1분기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 요건 강화로 다수의 인기 EV가 구매 세액공제를 잃는다.",
+          "quote": "On the challenging side, more stringent IRA requirements about critical mineral components and sourcing mean that many top-selling models will lose IRA credit on purchase transactions.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 세액공제 상실 → 구매여건 악화 및 판매 둔화 압력 → 완성차 업체의 인센티브 대응",
+      "conditions_risks": [
+        {
+          "text": "업체가 인센티브를 제공하지 않으면 판매 속도가 둔화할 수 있다.",
+          "quote": "Automakers will be forced to react with profit-hurting incentives or face a potentially slower sales pace.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will be forced to react",
+      "quote": "Automakers will be forced to react with profit-hurting incentives or face a potentially slower sales pace.",
+      "quote_verified": true
+    },
+    {
+      "claim": "팬데믹 기간의 판매 손실 회복이 이어지며 2023년 12월 글로벌 경차 판매율이 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 12월",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "회복 물량과 팬데믹 기간 손실 판매의 보충이 지속되고 있다.",
+          "quote": "“December should finish the year on a high note, with continuing recovery volume and the refilling of sales lost during the pandemic.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팬데믹 기간 판매 손실의 회복·보충 → 판매 물량 증가 → 글로벌 판매율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to climb",
+      "quote": "The selling rate is expected to climb to 95 million units and most markets are expected to grow year over year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "정부·업계 인센티브와 견조한 수출로 2023년 12월 중국 판매가 두드러질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 12월",
+      "region": "중국",
+      "segment": "중국 경차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "소비자가 정부와 업계의 인센티브를 활용하고 있다.",
+          "quote": "China may be a standout, as consumers continue to take advantage of government and industry incentives, plus exports remain robust.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "중국 자동차 수출이 견조하다.",
+          "quote": "China may be a standout, as consumers continue to take advantage of government and industry incentives, plus exports remain robust.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "정부·업계 인센티브 활용 및 견조한 수출 → 중국 판매 물량 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "may be a standout",
+      "quote": "China may be a standout, as consumers continue to take advantage of government and industry incentives, plus exports remain robust.",
+      "quote_verified": true
+    },
+    {
+      "claim": "충분한 공급이 2024년 글로벌 경차 판매 수요의 3% 성장을 뒷받침할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "글로벌 수요 증가를 충족할 만큼 공급이 충분할 전망이다.",
+          "quote": "In 2024, supply is expected to be sufficient for global demand growth of 3% to 92.3 million units.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "충분한 차량 공급 → 증가하는 글로벌 수요 충족 → 판매량 3% 증가",
+      "conditions_risks": [
+        {
+          "text": "주요 시장의 높은 차량 가격이 위험 요인이다.",
+          "quote": "Most major markets are still dealing with high vehicle prices and there remains risk of recession in North America and Europe.",
+          "quote_verified": true
+        },
+        {
+          "text": "북미와 유럽에 경기침체 위험이 남아 있다.",
+          "quote": "Most major markets are still dealing with high vehicle prices and there remains risk of recession in North America and Europe.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to be sufficient",
+      "quote": "In 2024, supply is expected to be sufficient for global demand growth of 3% to 92.3 million units.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2023년 12월",
+      "units": 1396700,
+      "unit_label": "대",
+      "yoy_pct": 13.2,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for December 2023, including retail and non-retail transactions, are projected to reach 1,396,700 units, a 13.2% increase from December 2022, according to a joint forecast from J.D. Power and GlobalData.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2023년 12월",
+      "units": 15.4,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.4 million units, up 1.9 million units from December 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2023년 4분기",
+      "units": 3826000,
+      "unit_label": "대",
+      "yoy_pct": 9.8,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales in Q4 2023 are projected to reach 3,826,000 units, a 9.8% increase from Q4 2022 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2023년",
+      "units": 15466000,
+      "unit_label": "대",
+      "yoy_pct": 13.2,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for 2023 are projected to reach 15,466,000 units, a 13.2% increase from 2022 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2023년 12월",
+      "units": 1169000,
+      "unit_label": "대",
+      "yoy_pct": 13.1,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles this month are expected to reach 1,169,000 units, a 13.1% increase from December 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2023년 12월",
+      "units": 13.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.1 million units\t12.3 million units\t11.5 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2023년 4분기",
+      "units": 3186700,
+      "unit_label": "대",
+      "yoy_pct": 9.8,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales in Q4 2023 are projected to reach 3,186,700 units, a 9.8% increase from Q4 2022 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2023년",
+      "units": 12645600,
+      "unit_label": "대",
+      "yoy_pct": 8.4,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for 2023 are projected to reach 12,645,600 units, an 8.4% increase from 2022 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2023년 12월",
+      "units": 227660,
+      "unit_label": "대",
+      "yoy_pct": 13.6,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 227,660 units in December, up 13.6% from December 2022 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2023년 12월",
+      "units": 95,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The selling rate is expected to climb to 95 million units and most markets are expected to grow year over year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2023년",
+      "units": 89.6,
+      "unit_label": "백만 대",
+      "yoy_pct": 11,
+      "is_forecast": true,
+      "quote": "This year is projected to finish at 89.6 million units, an 11% increase from 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2024년",
+      "units": 92.3,
+      "unit_label": "백만 대",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "In 2024, supply is expected to be sufficient for global demand growth of 3% to 92.3 million units.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

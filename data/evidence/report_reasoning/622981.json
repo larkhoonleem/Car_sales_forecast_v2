@@ -1,0 +1,125 @@
+{
+  "report_idx": "622981",
+  "company": "Kia",
+  "date": "2023-07-28",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 최고의 현재와 아쉬운 미래의 공존",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=622981",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:14+00:00",
+  "input_chars": {
+    "raw": 12006,
+    "cleaned": 1112,
+    "sent": 1112
+  },
+  "usage": {
+    "completion_tokens": 1356,
+    "prompt_tokens": 2760,
+    "total_tokens": 4116,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 716,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q23 글로벌 도매 판매량은 역대 최고였지만, BEV 판매는 내수 수요 부진·EV9 가격 저항·미국 IRA 영향으로 전년 동기 대비 1% 증가에 그치고 판매 비중도 하락했다.",
+  "chains": [
+    {
+      "claim": "2Q23 글로벌 BEV 판매량이 4.4만대로 전년 동기 대비 1% 증가에 그쳤다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q23",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "내수 시장의 BEV 수요가 부진했다.",
+          "quote": "내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV9이 가격 저항을 받았다.",
+          "quote": "내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "미국 IRA 도입이 BEV 판매에 영향을 미쳤다.",
+          "quote": "내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내수 BEV 수요 부진·EV9 가격 저항·미국 IRA 도입 → BEV 판매 제약 → 글로벌 BEV 판매 증가율이 1%에 그침",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "원인이다",
+      "quote": "글로벌 BEV 판매량 4.4만대로 전년 동기 대비 +1% 성장에 그쳤으며, 전 차종 판매량 대비 BEV 판매 비중은 5.6% (-0.2%p)로 줄어들었다. 내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q23 글로벌 BEV 판매 비중이 5.6%로 전년 동기 대비 0.2%p 하락했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2Q23",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "내수 시장의 BEV 수요가 부진했다.",
+          "quote": "내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV9이 가격 저항을 받았다.",
+          "quote": "내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "미국 IRA 도입이 BEV 판매 비중에 영향을 미쳤다.",
+          "quote": "내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내수 BEV 수요 부진·EV9 가격 저항·미국 IRA 도입 → BEV 판매 성장 정체 → 전체 판매 중 BEV 비중 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "원인이다",
+      "quote": "글로벌 BEV 판매량 4.4만대로 전년 동기 대비 +1% 성장에 그쳤으며, 전 차종 판매량 대비 BEV 판매 비중은 5.6% (-0.2%p)로 줄어들었다. 내수 시장 BEV 수요 부진 및 EV9의 가격 저항, 미국 IRA 도입 영향이 원인이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

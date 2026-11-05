@@ -1,0 +1,370 @@
+{
+  "report_idx": "t1-bfe2a2ae5a93",
+  "company": "미국 시장",
+  "date": "2022-08-26",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility US Monthly Light Vehicle Sales Preview, August 2022: US Light Vehicle Sales to mark first YOY gain in 12 months, according to S&P Global Mobility projection",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-monthly-light-vehicle-sales-preview-august-2022-us-light-vehicle-sales-to-mark-first-yoy-gain-in-12-months-according-to-sp-global-mobility-projection-301613106.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:45+00:00",
+  "input_chars": {
+    "raw": 3452,
+    "cleaned": 3452,
+    "sent": 3452
+  },
+  "usage": {
+    "completion_tokens": 4657,
+    "prompt_tokens": 2821,
+    "total_tokens": 7478,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1727,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 785,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 29,
+    "verified": 29
+  },
+  "volume_stance": "mixed",
+  "summary": "2022년 8월 미국 경량차 판매는 전년 대비 증가하겠지만 공급 차질과 재고 부족, 가격 상승 및 경제 불확실성으로 회복 폭과 연간 판매가 제한되는 반면 BEV·SUV·픽업 비중은 강세를 보일 전망이다.",
+  "chains": [
+    {
+      "claim": "공급 차질에 따른 재고 부족으로 2022년 8월 미국 경량차 판매의 회복 폭이 제한된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "지속적인 공급 차질로 재고가 제한돼 판매가 더 강하게 반등하지 못한다.",
+          "quote": "Constrained inventories, stemming from continued supply disruptions, preventing sales from rebounding more aggressively.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지속적인 공급 차질 → 재고 제약 → 판매 반등 폭 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "preventing sales from rebounding more aggressively",
+      "quote": "Constrained inventories, stemming from continued supply disruptions, preventing sales from rebounding more aggressively.",
+      "quote_verified": true
+    },
+    {
+      "claim": "경제 불확실성 확대로 2022년 4분기 미국 신차 소비자 수요가 위축될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 4분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경제 불확실성이 커지고 있다.",
+          "quote": "At the same time, S&P Global Mobility sees increasing economic uncertainty crimping fourth-quarter consumer demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경제 불확실성 확대 → 소비자 구매 심리 약화 → 4분기 차량 수요 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "sees increasing economic uncertainty crimping",
+      "quote": "At the same time, S&P Global Mobility sees increasing economic uncertainty crimping fourth-quarter consumer demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "두 자릿수 신차 가격 상승이 소비자의 시장 진입 의향을 낮춰 판매 수요를 압박한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신차 가격이 두 자릿수 비율로 상승했다.",
+          "quote": "Double-digit increases in new-vehicle prices are likely weighing on consumers' willingness to enter the market.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 가격의 두 자릿수 상승 → 구매 부담 확대 → 시장 진입 의향 및 판매 수요 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "are likely weighing",
+      "quote": "Double-digit increases in new-vehicle prices are likely weighing on consumers' willingness to enter the market.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급·재고 제약과 수요 압박으로 2022년 미국 자동차 판매 전망이 1,460만 대에서 1,410만 대로 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "지속적인 공급 차질로 재고가 제한된다.",
+          "quote": "Constrained inventories, stemming from continued supply disruptions, preventing sales from rebounding more aggressively.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "경제 불확실성이 4분기 소비자 수요를 위축시킨다.",
+          "quote": "At the same time, S&P Global Mobility sees increasing economic uncertainty crimping fourth-quarter consumer demand.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "두 자릿수 신차 가격 상승이 소비자의 시장 진입 의향을 압박한다.",
+          "quote": "Double-digit increases in new-vehicle prices are likely weighing on consumers' willingness to enter the market.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 차질·재고 부족과 경제 불확실성·가격 상승 → 판매 회복 및 소비자 수요 제한 → 연간 전망 50만 대 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we believe US auto sales will be limited",
+      "quote": "As a result, we believe US auto sales will be limited to a 14.1 million unit total for the year, a downgrade from the 2022 14.6 million unit calendar-year forecast that the S&P Global Mobility team published in July.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고가 충분한 완성차 업체는 2022년 8월 점유율이 소폭 상승할 수 있지만 재고가 부족한 업체는 점유율 후퇴가 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "market_share",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "재고 상황별 완성차 업체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "판매를 유지할 공급 물량이 있는 업체와 재고가 부족한 업체의 상황이 갈린다.",
+          "quote": "Potential for slight month-over-month share advancement for OEMs that have available supply to sustain sales levels, compared to continued retrenchment for OEMs struggling from an inventory standpoint.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 물량 확보 → 판매 수준 유지 → 점유율 소폭 상승; 재고 부족 → 판매 제약 → 점유율 후퇴",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "Potential for slight month-over-month share advancement",
+      "quote": "Potential for slight month-over-month share advancement for OEMs that have available supply to sustain sales levels, compared to continued retrenchment for OEMs struggling from an inventory standpoint.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신모델 출시와 높은 휘발유 가격으로 BEV 비중은 향후 약 6%를 하한선으로 유지할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "BEV 신모델이 출시되고 있다.",
+          "quote": "With new model launches and continued high gas prices despite recent easing, we expect a mix of approximately 6% to be the new floor for BEVs going forward.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "최근 완화에도 휘발유 가격이 높은 수준을 유지한다.",
+          "quote": "With new model launches and continued high gas prices despite recent easing, we expect a mix of approximately 6% to be the new floor for BEVs going forward.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 신모델 출시와 높은 휘발유 가격 → BEV 수요 및 모멘텀 지지 → BEV 비중 약 6%가 새로운 하한선",
+      "conditions_risks": [
+        {
+          "text": "휘발유 가격은 최근 다소 완화됐다.",
+          "quote": "With new model launches and continued high gas prices despite recent easing, we expect a mix of approximately 6% to be the new floor for BEVs going forward.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "we expect",
+      "quote": "With new model launches and continued high gas prices despite recent easing, we expect a mix of approximately 6% to be the new floor for BEVs going forward.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급망·노동·물류 문제와 생산능력 확대 과정으로 단기 및 중기 EV 월간 판매 비중은 변동성을 보일 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "단기 및 중기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "BEV도 공급망, 노동 및 물류 문제의 영향을 받는다.",
+          "quote": "However, BEVs are subject to the same supply chain, labor, and logistics issues as their non-electric counterparts, as well as the sector still in a position of ramping up capacity versus established non-EV capacity.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV 부문은 기존 비EV 생산능력과 달리 아직 생산능력을 확대하는 단계다.",
+          "quote": "However, BEVs are subject to the same supply chain, labor, and logistics issues as their non-electric counterparts, as well as the sector still in a position of ramping up capacity versus established non-EV capacity.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망·노동·물류 제약과 생산능력 확대 과정 → EV 공급의 월별 불안정 → EV 판매 비중 변동",
+      "conditions_risks": [
+        {
+          "text": "EV의 상승 모멘텀 자체는 지속될 것으로 예상된다.",
+          "quote": "Therefore, although momentum is expected to be sustained, monthly share of EVs could be subject to volatility in the near and medium term.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could be subject to volatility",
+      "quote": "Therefore, although momentum is expected to be sustained, monthly share of EVs could be subject to volatility in the near and medium term.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 차종 진입이 픽업 부문의 강한 점유율을 뒷받침해 2022년 8월 비중이 20%를 웃돌 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "픽업",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신규 진입 차종이 픽업 부문의 점유율을 지지한다.",
+          "quote": "Pickup mix is expected to remain above 20% for the third consecutive month as new entrants are supporting the segment's strong share.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "픽업 신규 차종 진입 → 세그먼트 판매 지지 → 픽업 비중 20% 이상 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is expected to remain",
+      "quote": "Pickup mix is expected to remain above 20% for the third consecutive month as new entrants are supporting the segment's strong share.",
+      "quote_verified": true
+    },
+    {
+      "claim": "희소한 공급을 SUV와 트럭에 우선 배분하면서 승용차 모델과 생산이 줄어 승용차 판매 감소가 이어진다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "승용차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "승용차 모델 제공 축소와 생산 감축이 승용차 감소에 기여했다.",
+          "quote": "Contributing to the ongoing car decline has been reduced model offerings and throttling back of production",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "완성차 업체들이 희소한 공급 물량을 수익성이 더 높은 SUV와 트럭에 배분했다.",
+          "quote": "a result of automakers funneling scarce supplies to more lucrative sport-utilities and trucks.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "희소한 공급 물량을 SUV·트럭에 우선 배분 → 승용차 모델 제공 및 생산 축소 → 승용차 판매·비중 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Contributing to the ongoing car decline",
+      "quote": "Contributing to the ongoing car decline has been reduced model offerings and throttling back of production, a result of automakers funneling scarce supplies to more lucrative sport-utilities and trucks.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2022년 8월",
+      "units": 1123000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility's analyst team is predicting the first year-over-year gain for new light-vehicle sales for the trailing year — with an estimate of 1.123 million units, equivalent to a 13.1 million seasonally adjusted annual rate.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 SAAR",
+      "period": "2022년 8월",
+      "units": 13.1,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility's analyst team is predicting the first year-over-year gain for new light-vehicle sales for the trailing year — with an estimate of 1.123 million units, equivalent to a 13.1 million seasonally adjusted annual rate.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 자동차 판매",
+      "period": "2022년",
+      "units": 14.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "As a result, we believe US auto sales will be limited to a 14.1 million unit total for the year, a downgrade from the 2022 14.6 million unit calendar-year forecast that the S&P Global Mobility team published in July.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 자동차 판매 기존 전망(2022년 7월 발표)",
+      "period": "2022년",
+      "units": 14.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "As a result, we believe US auto sales will be limited to a 14.1 million unit total for the year, a downgrade from the 2022 14.6 million unit calendar-year forecast that the S&P Global Mobility team published in July.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

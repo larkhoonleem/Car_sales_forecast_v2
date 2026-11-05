@@ -1,0 +1,98 @@
+{
+  "report_idx": "638456",
+  "company": "Hyundai",
+  "date": "2025-01-24",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 4Q24 Review: 새로운 시작",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638456",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:42+00:00",
+  "input_chars": {
+    "raw": 15195,
+    "cleaned": 1591,
+    "sent": 1591
+  },
+  "usage": {
+    "completion_tokens": 824,
+    "prompt_tokens": 3137,
+    "total_tokens": 3961,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 193,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1093,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 4,
+    "verified": 4
+  },
+  "volume_stance": "not_discussed",
+  "summary": "판매량 전망은 제시하지 않았으며, 시장 경쟁 심화로 4분기 인센티브가 상승했고 상승률도 예상보다 높았다고 설명했다.",
+  "chains": [
+    {
+      "claim": "시장 경쟁 심화로 4분기 인센티브가 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 경쟁 심화",
+          "quote": "실적 부진의 주요 원인은 1)기말 환율 급등에 따른 판매보증충당금 증가(+1 조원yoy), 2)R&D, 인건비 등 통상적으로 기말에 부담이 들어나는 판관비 항목의급등, 3)시장 경쟁 심화로 인한 인센티브 상승임",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시장 경쟁 심화 → 판촉 부담 확대 → 인센티브 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주요 원인은",
+      "quote": "실적 부진의 주요 원인은 1)기말 환율 급등에 따른 판매보증충당금 증가(+1 조원yoy), 2)R&D, 인건비 등 통상적으로 기말에 부담이 들어나는 판관비 항목의급등, 3)시장 경쟁 심화로 인한 인센티브 상승임",
+      "quote_verified": true
+    },
+    {
+      "claim": "시장 경쟁 심화로 인센티브 상승률이 예상보다 높았다.",
+      "causal_type": "miss_attribution",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 경쟁 심화",
+          "quote": "부정적 요인은 1)시장 경쟁 심화로 인센티브 상승률이 예상보다 높은 점, 2)미국의 보편적 관세가 부과될 수 있는 점(이르면 4 월 예상), 3)IRA 보조금 폐지될 가능성이 높은 점(이르면 9 월 예상) 등이 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시장 경쟁 심화 → 인센티브 확대 압력 → 인센티브 상승률이 예상 상회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상보다 높은 점",
+      "quote": "부정적 요인은 1)시장 경쟁 심화로 인센티브 상승률이 예상보다 높은 점, 2)미국의 보편적 관세가 부과될 수 있는 점(이르면 4 월 예상), 3)IRA 보조금 폐지될 가능성이 높은 점(이르면 9 월 예상) 등이 있음",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

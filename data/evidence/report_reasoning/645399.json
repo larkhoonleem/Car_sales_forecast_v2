@@ -1,0 +1,45 @@
+{
+  "report_idx": "645399",
+  "company": "Hyundai",
+  "date": "2026-01-08",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 자동차에 부는 로봇 바람",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=645399",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:46+00:00",
+  "input_chars": {
+    "raw": 13214,
+    "cleaned": 898,
+    "sent": 898
+  },
+  "usage": {
+    "completion_tokens": 350,
+    "prompt_tokens": 2630,
+    "total_tokens": 2980,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 281,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 586,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "down",
+  "summary": "글로벌 도매 판매와 중국 제외 판매가 전년 대비 감소했으나, 보고서는 판매 감소의 원인이나 향후 판매량 전망을 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

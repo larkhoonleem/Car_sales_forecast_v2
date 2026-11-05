@@ -1,0 +1,112 @@
+{
+  "report_idx": "633205",
+  "company": "Hyundai",
+  "date": "2024-07-26",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 2Q24 Review: 주가 조정을 매수 기회로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=633205",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:14+00:00",
+  "input_chars": {
+    "raw": 15577,
+    "cleaned": 2081,
+    "sent": 2081
+  },
+  "usage": {
+    "completion_tokens": 1786,
+    "prompt_tokens": 3438,
+    "total_tokens": 5224,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1394,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "down",
+  "summary": "트럼프 전 대통령 재선 시 조지아 EV 신공장 가동 차질과 자동차 관세에 따른 대미 수출 위축 가능성을 조건부 판매·생산 하방 요인으로 본다.",
+  "chains": [
+    {
+      "claim": "트럼프 전 대통령 재선 시 조지아 전기차 신공장 가동이 차질을 빚을 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "트럼프 전 대통령 재선 가능성이 조지아 전기차 신공장 가동 계획의 차질 요인이다.",
+          "quote": "트럼프 전 대통령 재선 시, 조지아 전기차 신공장 가동 계획이 차질을 빚을 수 있고 자동차 관세 부과로 인해 대미 수출이 위축될 가능성이 있기 때문.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "트럼프 전 대통령 재선 → IRA 관련 정책 불확실성 확대 → 조지아 전기차 신공장 가동 계획 차질",
+      "conditions_risks": [
+        {
+          "text": "바이든 대통령의 후보 사퇴 이후 미국 대선 구도가 불확실하다.",
+          "quote": "바이든 대통령의 후보 사퇴 이후 대선 구도 역시 불확실",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "차질을 빚을 수 있고",
+      "quote": "트럼프 전 대통령 재선 시, 조지아 전기차 신공장 가동 계획이 차질을 빚을 수 있고 자동차 관세 부과로 인해 대미 수출이 위축될 가능성이 있기 때문.",
+      "quote_verified": true
+    },
+    {
+      "claim": "자동차 관세가 부과되면 대미 수출 판매가 위축될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "자동차 관세 부과가 대미 수출 위축 요인이다.",
+          "quote": "트럼프 전 대통령 재선 시, 조지아 전기차 신공장 가동 계획이 차질을 빚을 수 있고 자동차 관세 부과로 인해 대미 수출이 위축될 가능성이 있기 때문.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "트럼프 전 대통령 재선 → 자동차 관세 부과 → 대미 수출 위축",
+      "conditions_risks": [
+        {
+          "text": "과거 관세 부과 시도가 현실화되지 않았고 한미 FTA로 일방적인 관세 부과가 어렵다.",
+          "quote": "다만, 지난 2018 년 무역확장법 232 조 관세 부과 시도가 결국 현실화되지 않은 점, 한미 FTA 체결로 인해 일방적인 관세 부과가 어려운 점(무역확장법 232조는 국가 안보를 명분으로 관세 부과를 시도했던 것이나 실패)을 감안할 필요 있음.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "cost_macro"
+      ],
+      "confidence": "low",
+      "hedge_wording": "위축될 가능성이",
+      "quote": "트럼프 전 대통령 재선 시, 조지아 전기차 신공장 가동 계획이 차질을 빚을 수 있고 자동차 관세 부과로 인해 대미 수출이 위축될 가능성이 있기 때문.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

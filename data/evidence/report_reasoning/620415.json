@@ -1,0 +1,698 @@
+{
+  "report_idx": "620415",
+  "company": "Kia",
+  "date": "2023-04-06",
+  "brokerage": "하이투자증권",
+  "title": "기아(000270) 2023 CEO Investor Day: 나는 성장주다",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:08:58+00:00",
+  "input_chars": {
+    "raw": 13706,
+    "cleaned": 8997,
+    "sent": 8997
+  },
+  "usage": {
+    "completion_tokens": 6987,
+    "prompt_tokens": 7348,
+    "total_tokens": 14335,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 959,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 5304,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 62,
+    "verified": 61
+  },
+  "volume_stance": "up",
+  "summary": "전기차 라인업 확대와 북미·유럽의 전동화 가속, 중국 재공략 및 유휴 생산능력 활용을 통해 글로벌 판매를 2023년 320만대에서 2030년 430만대로 확대할 전망이다.",
+  "chains": [
+    {
+      "claim": "글로벌 판매를 2026년 401만대, 2030년 430만대로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년·2030년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "중국·멕시코 유휴 생산능력과 화성 신공장, CKD 확대를 활용한다.",
+          "quote": "현재 가지고 있는 생산능력은 380 만대. 그 중 중국 공장을 제대로 활용 못하고있음. 또한 멕시코에서도 생산능력 대비 활용을 못하고 있는 부분이 있으며",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "미국 대응 전기차 투입과 화성 추가 공장 건설, CKD 확대로 430만대 생산·판매가 가능하다.",
+          "quote": "미국 IRA 대응이 가능한 지역이기 때문에 신규 전기차종 투입 예정. 국내 화성에도 앞서언급하였듯이 추가 공장 건설 예정이며, CKD 물량을 늘리면 430 만 대 가능한 수치",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유휴 생산능력 활용·신규 전기차 투입·화성 공장 건설·CKD 확대 → 공급능력 확보 → 글로벌 판매 430만대 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능한 수치",
+      "quote": "글로벌 판매 목표는 ‘23 년 320 만대 → ‘26 년 401 만대(기존 대비 15 만대 상향) → ‘30 년 430 만 대(기존 대비 30 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 판매가 2030년까지 402% 성장할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "중국",
+      "segment": "전체·EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV5를 시작으로 전기차 라인업을 투입하고 중국을 수출 기지로 활용한다.",
+          "quote": "우선 중국에서는 EV5 를 시작으로 전기차라인업 투입, 수출 기지로서의 역할을 통해 사업 정상화에 대한 기대가 크다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "SUV-B~D급 전략 전기차를 중심으로 중국 시장을 재공략한다.",
+          "quote": "또한 중국에서는 전기차 시장에서는 내연기관에서의 역경을 반복하지 않기 위해 EV5 등 SUV-B~D 급 전략 차종을 중심으로 재공략하겠다는 의지를 밝혔다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV5 등 전기차 라인업 투입·수출기지 활용 → 중국 사업 정상화 및 재공략 → 중국 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대가 크다",
+      "quote": "권역 별로 보면 중국 +402%, 인도 +48%, 유럽 +28%, 북미 +18%의 성장을, 국내는 -2.4% 둔화를 전망하였다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "급변하는 중국 시장에서 구형 모델 판매를 지속해 판매 부진과 딜러 이탈이 발생했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "과거 5년",
+      "region": "중국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국 시장 변화에 대한 대응과 전기차 출시가 늦었다.",
+          "quote": "과거 5 년을돌이켜보면 급변하는 중국 시장에 대응이 부족했음. 작년 중국 전기차 시장이 400 만대 이상이었는데, 이제서야 전기차를 런칭함.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "구형 모델 판매로 판매가 어려워지고 딜러 수익성이 악화돼 이탈이 이어졌다.",
+          "quote": "중국에서 고전했던 부분은 결국 시장은급변하는데 우리는 구형 모델을 계속 판매했던 것. 판매가 어려우니 딜러가 이익을내기 어려워지고 탈주하는 악순환 지속.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시장 급변·전기차 출시 지연 → 구형 모델 지속 판매 → 판매 부진 → 딜러 수익 악화와 이탈",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "고전했던 부분은 결국",
+      "quote": "중국에서 고전했던 부분은 결국 시장은급변하는데 우리는 구형 모델을 계속 판매했던 것. 판매가 어려우니 딜러가 이익을내기 어려워지고 탈주하는 악순환 지속.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV5와 대도시 딜러 협력을 통해 중국 전기차 판매를 재확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "중국",
+      "segment": "EV·EV5",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV5로 중국 시장을 재공략한다.",
+          "quote": "EV5 를 통해 중국을 재공략하고자 함",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "전기차 고객층에 가까운 1·2선 도시 대형 딜러와 협력을 시작했다.",
+          "quote": "지금까지 주요 딜러들이 3 선,4 선 도시에 위치했지만, 전기차 고객층들과는 거리가 멀기에 1 선,2 선 도시를대상으로 하는 대형 딜러들과의 협력이 진행되기 시작",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV5 출시·1~2선 도시 판매망 강화 → 전기차 고객 접근성 개선 → 중국 전기차 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "재공략하고자 함",
+      "quote": "EV5 를 통해 중국을 재공략하고자 함",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 판매는 2030년까지 48% 성장하지만 생산능력 제약을 반영해 보수적으로 계획했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "인도 판매에는 현지 생산이 필수적이다.",
+          "quote": "그러나 인도에서는 반드시 현지 생산된 물량을판매해야 하기 때문에 현재 보유하고 있는 35 만대의 생산 능력과 내부적으로검토하고 있는 6 만대의 추가적인 생산 능력을 기준으로 성장 계획을 세운 것임.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "산업수요 성장이 확실해지면 증산을 검토할 수 있다.",
+          "quote": "산업수요의 성장이 지금보다 더 확실해진다면 충분히 증산 고려 가능",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "현지 생산 의무 → 현재 35만대 및 검토 중인 6만대 생산능력 제약 → 보수적인 인도 판매 성장 목표",
+      "conditions_risks": [
+        {
+          "text": "산업수요 성장이 더 확실해지면 추가 증산이 가능하다.",
+          "quote": "산업수요의 성장이 지금보다 더 확실해진다면 충분히 증산 고려 가능",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장 계획을 세운 것임",
+      "quote": "인도는 ‘19 년 진출 이후 29%, 40% 성장을 기록했던 것에 비해 2030 년까지 CAGR 4.2% 성장을 예상하였다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 판매는 2030년까지 2.4% 둔화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "이미 시장점유율이 33%로 높고 산업수요의 성장 가능성이 낮다.",
+          "quote": "국내는 이미 33% 수준의 높은 점유율을 유지하고 있으며, 산업수요의 성장 가능성이 낮다는 점을 감안할 필요가 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "산업수요가 성장하지 않으면 추가 점유율 확대가 어렵다.",
+          "quote": "이미점유율이 높아 산업 수요가 성장하지 않는 이산 지금보다 더 확대하는 것이 어려움.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 기존 점유율·낮은 산업수요 성장성 → 추가 판매 확대 제한 → 국내 판매 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "둔화를 전망하였다",
+      "quote": "권역 별로 보면 중국 +402%, 인도 +48%, 유럽 +28%, 북미 +18%의 성장을, 국내는 -2.4% 둔화를 전망하였다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 전기차 판매 목표를 2026년 100.5만대, 2030년 160만대로 상향했다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년·2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미와 유럽의 전동화 흐름이 전년보다 가속화됐다.",
+          "quote": "작년 대비 더 가속화된 북미와 유럽에서의 전동화 흐름을 반영한결과이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2027년까지 전기차 15개 차종을 구축하고 신흥시장 파생 EV를 추가한다.",
+          "quote": "2027 년까지 라인업 15 개 차종을 구축할 계획이며, 기존 대비 신흥 시장 파생 EV 차종 1 개가추가되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미·유럽 전동화 가속·EV 라인업 확대 → 전기차 수요 대응 범위 확대 → EV 판매 목표 상향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "반영한결과이다",
+      "quote": "전기차 판매 목표는 ‘23 년 25.8 만대 → ’26 년 100.5 만대(기존 대비 19.8 만대상향) → ‘30 년 160 만대(기존 대비 40 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 전동화 비중을 47%까지 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2030년",
+      "region": "북미",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미의 전동화 흐름이 전년보다 가속화됐다.",
+          "quote": "작년 대비 더 가속화된 북미와 유럽에서의 전동화 흐름을 반영한결과이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "IRA 대응을 위해 미국에서 최대 5개 전기차종의 현지 생산을 검토한다.",
+          "quote": "이에 동사는 미국 IRA 관련해서 최대 5 개 차종을 현지 생산하는 방안을검토 중이며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 전동화 가속·IRA 대응 현지 생산 → 전기차 공급 및 정책 대응 강화 → 북미 EV 믹스 47%",
+      "conditions_risks": [
+        {
+          "text": "자국 우선 정책 고도화로 현지 생산 확대가 필요하다.",
+          "quote": "다만 점차 자국 이기주의가 고도화되고 있기에 권역 별 현지 생산 확대가중요해졌다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망하였다",
+      "quote": "권역 별로 보면 글로벌 52%, 국내 44%, 북미 47%, 유럽 74%, 중국 40% 전동화전환을 전망하였다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 전동화 비중을 74%까지 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2030년",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽의 전동화 흐름이 전년보다 가속화됐다.",
+          "quote": "작년 대비 더 가속화된 북미와 유럽에서의 전동화 흐름을 반영한결과이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "CRMA 대응을 위해 중소형 볼륨 전기차종의 현지화를 확대한다.",
+          "quote": "유럽의 CRMA 관련해서 중소형 볼륨 차종 현지화 확대를 고려하고있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 전동화 가속·중소형 전기차 현지화 → 현지 수요 및 정책 대응 강화 → 유럽 EV 믹스 74%",
+      "conditions_risks": [
+        {
+          "text": "자국 우선 정책 고도화로 현지 생산 확대가 필요하다.",
+          "quote": "다만 점차 자국 이기주의가 고도화되고 있기에 권역 별 현지 생산 확대가중요해졌다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망하였다",
+      "quote": "권역 별로 보면 글로벌 52%, 국내 44%, 북미 47%, 유럽 74%, 중국 40% 전동화전환을 전망하였다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 도매 판매 320만대 목표의 달성 가능성에 대한 우려가 완화됐다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인센티브가 낮고 잔존가치가 높아졌으며 수요 회복 가시성이 개선됐다.",
+          "quote": "목표는 그대로지만 달라진 점은 여전히낮은 인센티브와 높아진 잔존가치, 수요 회복에 대한 가시성을 감안하였을 때 달성가능성에 대한 우려가 완화되었다는 점이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "매크로 불확실성이 완화되면서 수요 회복 기대가 높아졌다.",
+          "quote": "최근불확실한 매크로 리스크에서 벗어나면서 수요 회복의 기대감이 높아졌다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 인센티브·높은 잔존가치·매크로 불확실성 완화 → 수요 회복 가시성 상승 → 도매 320만대 목표 달성 가능성 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "우려가 완화되었다",
+      "quote": "2023 년 재무 목표는 연초 제시한 대로 도매 판매 320 만대(YoY +10.3%), 매출액 97.6 조원(YoY +12.7%), 영업이익 9.3 조원(YoY +28.6%, OPM9.5%)이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 전기차 판매의 최대 30%를 플릿으로 소화할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023년 2분기부터",
+      "region": "미국",
+      "segment": "EV·플릿",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "플릿과 리스는 생산지 요건과 관계없이 7,500달러 보조금이 보장된다.",
+          "quote": "플릿과 리스를 활용할 경우에는 요건에 관계없이 $7,500 보조금이 보장되기때문에 2 분기부터 플릿 판매에 주력할 계획.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "전기차 판매의 30%까지 플릿으로 커버한다.",
+          "quote": "전기차 판매의 30%까지는 플릿으로커버하는 것을 목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "플릿·리스의 7,500달러 보조금 적용 → 가격 경쟁력 보완 → 플릿 중심으로 EV 물량 소화",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "플릿과 리스를 활용할 경우에는 요건에 관계없이 $7,500 보조금이 보장되기때문에 2 분기부터 플릿 판매에 주력할 계획. 전기차 판매의 30%까지는 플릿으로커버하는 것을 목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스 정책을 통해 테슬라의 가격 경쟁에도 기존 전기차 판매 계획 물량을 소화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 2분기부터",
+      "region": "미명시",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "테슬라가 공격적인 가격 경쟁을 벌이고 있다.",
+          "quote": "테슬라의 가격 경쟁을감안하더라도 리스 정책을 통해 기존에 계획한 물량을 소화하는 것은 충분히 가능",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2분기부터 리스 대응을 본격화한다.",
+          "quote": "전기차 업황에는 외부 변수가 많기에 1 분기에는 리스에 대한 대응을자제하였지만, 2 분기부터는 본격적으로 대응할 예정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "테슬라 가격 경쟁 → 리스 정책 본격 대응 → 기존 계획한 전기차 판매 물량 유지",
+      "conditions_risks": [
+        {
+          "text": "전기차 업황에는 외부 변수가 많다.",
+          "quote": "전기차 업황에는 외부 변수가 많기에 1 분기에는 리스에 대한 대응을자제하였지만, 2 분기부터는 본격적으로 대응할 예정.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "충분히 가능",
+      "quote": "테슬라의 가격 경쟁을감안하더라도 리스 정책을 통해 기존에 계획한 물량을 소화하는 것은 충분히 가능",
+      "quote_verified": true
+    },
+    {
+      "claim": "저가 전기차 출시와 세그먼트 다변화로 EV 판매를 2026년 100만대, 2030년 160만대로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년·2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2024년 3만달러대 저가 전기차를 출시한다.",
+          "quote": "2024 년 3 만불 대저가 차종 출시 등 세그먼트 다변화를 통해 풀 라인업을 구축하고",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "풀 라인업 구축을 통해 전기차 판매를 확대한다.",
+          "quote": "이를 통하여 전기차판매 대수도 2026 년 100 만대(수익성 기여 비중 30%) → 2030 년 160 만대(수익성기여 비중 50%)까지 확대할 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3만달러대 저가 차종 출시·세그먼트 다변화 → EV 풀 라인업 구축 → 전기차 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대할 계획이다",
+      "quote": "2024 년 3 만불 대저가 차종 출시 등 세그먼트 다변화를 통해 풀 라인업을 구축하고 이를 통하여 전기차판매 대수도 2026 년 100 만대 → 2030 년 160 만대까지 확대할 계획이다.",
+      "quote_verified": false
+    },
+    {
+      "claim": "PBV 판매 계획에서 규제가 불확실한 무인배송 수요를 제외했다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "무인배송 수요가 기존 PBV 계획에 포함돼 있었으나 관련 규제가 불확실하다.",
+          "quote": "당시 수립하였던 계획에는 무인배송과 관련된 수요가 포함되어있었음. 딜리버리에대한 수요가 크지만, 아직 불확실한 규제가 많음.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "규제 불확실성 때문에 PBV 계획에서 무인배송 부분을 제외했다.",
+          "quote": "그렇기 때문에 내부적으로 PBV 무인배송에 대한 부분을 제외하고 계획을 수립하였음. 이후 규제 문제가 해결되면 다시구체화할 예정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "무인배송 규제 불확실성 → 관련 수요의 실현 가능성 저하 → PBV 판매 계획에서 무인배송 제외",
+      "conditions_risks": [
+        {
+          "text": "규제 문제가 해결되면 무인배송 계획을 다시 구체화할 예정이다.",
+          "quote": "이후 규제 문제가 해결되면 다시구체화할 예정.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "제외하고 계획을 수립하였음",
+      "quote": "그렇기 때문에 내부적으로 PBV 무인배송에 대한 부분을 제외하고 계획을 수립하였음. 이후 규제 문제가 해결되면 다시구체화할 예정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV9은 연간 10만대 판매를 목표로 하며 수요가 높으면 15만대까지 증산할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "연간",
+      "region": "글로벌",
+      "segment": "EV9",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "EV9 연간 판매 목표는 10만대다.",
+          "quote": "연간 10 만대 목표.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "높은 수요가 발생하면 15만대까지 증산 가능성을 열어뒀다.",
+          "quote": "10~20 만 대 규모가적절하다고 생각하며, 수요가 높을 경우 15 만대까지의 증산 가능성은 충분히열어두고 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV9 수요 증가 → 생산 확대 → 연간 판매량 최대 15만대 가능",
+      "conditions_risks": [
+        {
+          "text": "15만대 증산은 수요가 높을 경우에 가능하다.",
+          "quote": "수요가 높을 경우 15 만대까지의 증산 가능성은 충분히열어두고 있음",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능성은 충분히열어두고 있음",
+      "quote": "연간 10 만대 목표. 테슬라는 모델 수가 적은 대신 모델 별 규모를 크게 하는구조이지만, 우리는 여러 세그먼트의 고객을 대응해야 함.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 중심으로 차종 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "차급별·차종별 목표 수익률 상향과 SUV 중심 전략을 추진한다.",
+          "quote": "차급별/차종별 목표 수익율 상향 조정, SUV 중심의 믹스 개선을 통한 P 의 구조적인성장을 감안하였을 때",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 중심 판매 전략 → 고부가 차종 판매 비중 상승 → SUV 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "감안하였을 때",
+      "quote": "차급별/차종별 목표 수익율 상향 조정, SUV 중심의 믹스 개선을 통한 P 의 구조적인성장을 감안하였을 때",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2023년",
+      "units": 320,
+      "unit_label": "만대",
+      "yoy_pct": 10.3,
+      "is_forecast": true,
+      "quote": "글로벌 판매 목표는 ‘23 년 320 만대 → ‘26 년 401 만대(기존 대비 15 만대 상향) → ‘30 년 430 만 대(기존 대비 30 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2026년",
+      "units": 401,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매 목표는 ‘23 년 320 만대 → ‘26 년 401 만대(기존 대비 15 만대 상향) → ‘30 년 430 만 대(기존 대비 30 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2030년",
+      "units": 430,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매 목표는 ‘23 년 320 만대 → ‘26 년 401 만대(기존 대비 15 만대 상향) → ‘30 년 430 만 대(기존 대비 30 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "주요시장 판매",
+      "period": "2030년",
+      "units": 268,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030 년 기준으로 주요시장 268 만대, 신흥 시장 161 만대로의 확장을 계획하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "신흥시장 판매",
+      "period": "2030년",
+      "units": 161,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030 년 기준으로 주요시장 268 만대, 신흥 시장 161 만대로의 확장을 계획하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2023년",
+      "units": 25.8,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "전기차 판매 목표는 ‘23 년 25.8 만대 → ’26 년 100.5 만대(기존 대비 19.8 만대상향) → ‘30 년 160 만대(기존 대비 40 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2026년",
+      "units": 100.5,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "전기차 판매 목표는 ‘23 년 25.8 만대 → ’26 년 100.5 만대(기존 대비 19.8 만대상향) → ‘30 년 160 만대(기존 대비 40 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 160,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "전기차 판매 목표는 ‘23 년 25.8 만대 → ’26 년 100.5 만대(기존 대비 19.8 만대상향) → ‘30 년 160 만대(기존 대비 40 만대 상향)이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV9 글로벌 판매",
+      "period": "연간",
+      "units": 10,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "연간 10 만대 목표.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

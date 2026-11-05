@@ -1,0 +1,135 @@
+{
+  "report_idx": "646250",
+  "company": "Hyundai",
+  "date": "2026-01-30",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 아쉬운 실적, 그럼에도 시장 기대 이상 무",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646250",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:40+00:00",
+  "input_chars": {
+    "raw": 12790,
+    "cleaned": 2019,
+    "sent": 2019
+  },
+  "usage": {
+    "completion_tokens": 2231,
+    "prompt_tokens": 3329,
+    "total_tokens": 5560,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1441,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1285,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "mixed",
+  "summary": "2026년 북미 도매 판매는 EV 수요 둔화로 0.5% 성장에 그칠 전망이며, 25.4Q에는 북미 HEV·제네시스 판매 증가가 각각 HEV·프리미엄 믹스를 개선했다.",
+  "chains": [
+    {
+      "claim": "2026년 북미 도매 판매 성장률은 0.5%로 제한될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 수요 둔화",
+          "quote": "② EV 수요 둔화에 따른 북미 도매 판매 0.5%로 제한된성장",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 수요 둔화 → 북미 자동차 수요 제약 → 도매 판매 성장률 0.5%로 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "제한된성장",
+      "quote": "② EV 수요 둔화에 따른 북미 도매 판매 0.5%로 제한된성장",
+      "quote_verified": true
+    },
+    {
+      "claim": "25.4Q 북미 HEV 판매 증가로 HEV 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "25.4Q",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "북미 HEV 판매량이 전년 동기 대비 46.2% 증가",
+          "quote": "현대차 25.4Q 북미 지역 EV 판매량의 전년 동기 대비 약 56.4% 감소했으나, HEV 판매량의 경우 전년 동기 대비 46.2% 증가했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 HEV 판매량 46.2% 증가 → HEV 판매 비중 확대 → HEV 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "이를 통해 매출단에서의 프리미엄, HEV 등의 믹스 개선 효과가 약 1.1조원 발생했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "25.4Q 북미 제네시스 판매 증가로 프리미엄 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "25.4Q",
+      "region": "북미",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "북미 제네시스 판매량이 전년 동기 대비 1.8% 증가",
+          "quote": "제네시스북미 판매량 또한 전년 동기 대비 1.8% 증가했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 제네시스 판매량 1.8% 증가 → 프리미엄 차종 비중 확대 → 프리미엄 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "이를 통해 매출단에서의 프리미엄, HEV 등의 믹스 개선 효과가 약 1.1조원 발생했다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "북미 도매",
+      "period": "2026년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 0.5,
+      "is_forecast": true,
+      "quote": "② EV 수요 둔화에 따른 북미 도매 판매 0.5%로 제한된성장",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

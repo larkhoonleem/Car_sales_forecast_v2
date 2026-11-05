@@ -1,0 +1,261 @@
+{
+  "report_idx": "640662",
+  "company": "Hyundai",
+  "date": "2025-04-25",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) [1Q25 Review] 현재 시총 48조원, 향후 3년간 자사주 매입 4조원",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=640662",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:13+00:00",
+  "input_chars": {
+    "raw": 13738,
+    "cleaned": 1472,
+    "sent": 1472
+  },
+  "usage": {
+    "completion_tokens": 4049,
+    "prompt_tokens": 3054,
+    "total_tokens": 7103,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1706,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1010,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 19,
+    "verified": 19
+  },
+  "volume_stance": "up",
+  "summary": "1Q25 글로벌 도매판매가 소폭 증가한 가운데 EV·HEV 물량 확대가 믹스 개선을 이끌었으며, 미국 관세에는 재고 소진과 북미 생산지 조정으로 대응할 방침이다.",
+  "chains": [
+    {
+      "claim": "북미 판매 경쟁 심화에 대응해 인센티브 지출이 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q25",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 판매 경쟁 심화",
+          "quote": "북미/유럽 판매 경쟁 심화 대응을 위한 인센티브지출 증가로 제품 Mix 및 인센티브 합산 효과(-4,158억원)가 부정적으로발생했으며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 판매 경쟁 심화 → 경쟁 대응 인센티브 확대 → 인센티브 지출 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "북미/유럽 판매 경쟁 심화 대응을 위한 인센티브지출 증가로 제품 Mix 및 인센티브 합산 효과(-4,158억원)가 부정적으로발생했으며",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매 경쟁 심화에 대응해 인센티브 지출이 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q25",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 판매 경쟁 심화",
+          "quote": "북미/유럽 판매 경쟁 심화 대응을 위한 인센티브지출 증가로 제품 Mix 및 인센티브 합산 효과(-4,158억원)가 부정적으로발생했으며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 판매 경쟁 심화 → 경쟁 대응 인센티브 확대 → 인센티브 지출 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "북미/유럽 판매 경쟁 심화 대응을 위한 인센티브지출 증가로 제품 Mix 및 인센티브 합산 효과(-4,158억원)가 부정적으로발생했으며",
+      "quote_verified": true
+    },
+    {
+      "claim": "상반기 미국 내 약 3개월치 보유 재고를 소진할 방침이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "상반기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국의 25% 관세 부과 시작",
+          "quote": "미국 25% 관세 부과 시작된 상황에서 상반기까지는 미국 내 약 3개월치보유 재고 소진을 통해 시장 대응 방침.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 25% 관세 부과 → 기존 재고를 활용한 시장 대응 → 약 3개월치 미국 재고 소진",
+      "conditions_risks": [
+        {
+          "text": "관세 협상에 별도 진전이 없으면 하반기부터 관세 영향이 본격화될 수 있다.",
+          "quote": "그러나, 관세 협상 관련 별도의진전이 없을 경우 하반기 관세 영향은 본격화될 수밖에 없는 상황.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시장 대응 방침",
+      "quote": "미국 25% 관세 부과 시작된 상황에서 상반기까지는 미국 내 약 3개월치보유 재고 소진을 통해 시장 대응 방침.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국향 투싼의 생산지를 멕시코에서 미국으로 전환하는 방안을 모색한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "투싼",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "수입차에 부과되는 미국 관세의 직접 영향을 줄이기 위해 미국 현지 생산 비중 확대를 모색",
+          "quote": "우선 직접 영향의 경우 ①미국 현지 생산 비중을높이거나, ②생산원가가 낮은 지역(신흥국 등)으로 생산지를 조정하는방안을 모색.(ex. 미국향 투싼의 멕시코 생산분은 미국, 캐나다향 미국생산분은 멕시코로 전환).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 수입차 관세 → 미국 현지 생산 비중 확대 모색 → 미국향 투싼 생산을 멕시코에서 미국으로 전환",
+      "conditions_risks": [
+        {
+          "text": "생산지 조정에는 라인 변경 설비 투자가 필요해 단기 관세 영향 최소화가 어렵다.",
+          "quote": "그러나, 생산지 조정은 라인변경을 위한 설비 투자를 수반하며, 대체 부품 또는 신규 소싱처 발굴의경우도 성능/품질 육성 및 검증에 상당 기간 소요됨에 따라 관세 영향을단기에 최소화하기는 현실적으로 어려운 것이 사실.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "방안을 모색",
+      "quote": "우선 직접 영향의 경우 ①미국 현지 생산 비중을높이거나, ②생산원가가 낮은 지역(신흥국 등)으로 생산지를 조정하는방안을 모색.(ex. 미국향 투싼의 멕시코 생산분은 미국, 캐나다향 미국생산분은 멕시코로 전환).",
+      "quote_verified": true
+    },
+    {
+      "claim": "캐나다향 물량의 생산지를 미국에서 멕시코로 전환하는 방안을 모색한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "멕시코",
+      "segment": "캐나다향 물량",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 직접 영향에 대응해 생산원가가 낮은 지역으로 생산지를 조정",
+          "quote": "우선 직접 영향의 경우 ①미국 현지 생산 비중을높이거나, ②생산원가가 낮은 지역(신흥국 등)으로 생산지를 조정하는방안을 모색.(ex. 미국향 투싼의 멕시코 생산분은 미국, 캐나다향 미국생산분은 멕시코로 전환).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 직접 영향 → 생산원가가 낮은 지역으로 생산지 조정 모색 → 캐나다향 미국 생산분을 멕시코로 전환",
+      "conditions_risks": [
+        {
+          "text": "생산지 조정에는 라인 변경 설비 투자가 필요해 단기 관세 영향 최소화가 어렵다.",
+          "quote": "그러나, 생산지 조정은 라인변경을 위한 설비 투자를 수반하며, 대체 부품 또는 신규 소싱처 발굴의경우도 성능/품질 육성 및 검증에 상당 기간 소요됨에 따라 관세 영향을단기에 최소화하기는 현실적으로 어려운 것이 사실.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "방안을 모색",
+      "quote": "우선 직접 영향의 경우 ①미국 현지 생산 비중을높이거나, ②생산원가가 낮은 지역(신흥국 등)으로 생산지를 조정하는방안을 모색.(ex. 미국향 투싼의 멕시코 생산분은 미국, 캐나다향 미국생산분은 멕시코로 전환).",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 물량 확대가 고부가가치 차종 중심의 판매 믹스 개선을 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "1Q25 EV 물량이 39% 확대",
+          "quote": "상대적 ASP 높은 xEV 물량 확대(1Q EV +39%, HEV 40%) 중심의 Mix 개선 흐름은 불확실한 경영환경 속 동사의 견조한 ’25년 실적 밑거름이되어줄 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적 ASP가 높은 EV 물량 확대 → 고부가가치 차종 비중 상승 → 판매 믹스 개선",
+      "conditions_risks": [
+        {
+          "text": "경영환경의 불확실성이 존재한다.",
+          "quote": "상대적 ASP 높은 xEV 물량 확대(1Q EV +39%, HEV 40%) 중심의 Mix 개선 흐름은 불확실한 경영환경 속 동사의 견조한 ’25년 실적 밑거름이되어줄 전망.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "상대적 ASP 높은 xEV 물량 확대(1Q EV +39%, HEV 40%) 중심의 Mix 개선 흐름은 불확실한 경영환경 속 동사의 견조한 ’25년 실적 밑거름이되어줄 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 물량 확대가 고부가가치 차종 중심의 판매 믹스 개선을 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q25",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "1Q25 HEV 물량이 40% 확대",
+          "quote": "상대적 ASP 높은 xEV 물량 확대(1Q EV +39%, HEV 40%) 중심의 Mix 개선 흐름은 불확실한 경영환경 속 동사의 견조한 ’25년 실적 밑거름이되어줄 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적 ASP가 높은 HEV 물량 확대 → 고부가가치 차종 비중 상승 → 판매 믹스 개선",
+      "conditions_risks": [
+        {
+          "text": "경영환경의 불확실성이 존재한다.",
+          "quote": "상대적 ASP 높은 xEV 물량 확대(1Q EV +39%, HEV 40%) 중심의 Mix 개선 흐름은 불확실한 경영환경 속 동사의 견조한 ’25년 실적 밑거름이되어줄 전망.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "상대적 ASP 높은 xEV 물량 확대(1Q EV +39%, HEV 40%) 중심의 Mix 개선 흐름은 불확실한 경영환경 속 동사의 견조한 ’25년 실적 밑거름이되어줄 전망.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

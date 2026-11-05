@@ -1,0 +1,185 @@
+{
+  "report_idx": "648775",
+  "company": "Kia",
+  "date": "2026-04-27",
+  "brokerage": "LS증권",
+  "title": "기아(000270) 질적 성장 가속화",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648775",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:13+00:00",
+  "input_chars": {
+    "raw": 12113,
+    "cleaned": 1206,
+    "sent": 1206
+  },
+  "usage": {
+    "completion_tokens": 2880,
+    "prompt_tokens": 2865,
+    "total_tokens": 5745,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1190,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 821,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "up",
+  "summary": "2026~2027년 판매량의 완만한 증가를 전망하며, 미국에서는 텔룰라이드 HEV와 신형 셀토스의 본격 판매가 믹스 개선을 이끌 것으로 본다.",
+  "chains": [
+    {
+      "claim": "미국 텔룰라이드 HEV의 본격 판매로 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기부터",
+      "region": "미국",
+      "segment": "텔룰라이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2분기부터 텔룰라이드 HEV의 본격 판매 시작",
+          "quote": "2분기부터는 미국 내 텔룰라이드 HEV 와 신형 셀토스의 본격적인 판매가 시작되며 믹스 개선이 지속될 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔룰라이드 HEV 본격 판매 시작 → 미국 판매 차종 구성 변화 → 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망이다",
+      "quote": "2분기부터는 미국 내 텔룰라이드 HEV 와 신형 셀토스의 본격적인 판매가 시작되며 믹스 개선이 지속될 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신형 셀토스의 본격 판매로 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기부터",
+      "region": "미국",
+      "segment": "신형 셀토스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2분기부터 신형 셀토스의 본격 판매 시작",
+          "quote": "2분기부터는 미국 내 텔룰라이드 HEV 와 신형 셀토스의 본격적인 판매가 시작되며 믹스 개선이 지속될 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 셀토스 본격 판매 시작 → 미국 판매 차종 구성 변화 → 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망이다",
+      "quote": "2분기부터는 미국 내 텔룰라이드 HEV 와 신형 셀토스의 본격적인 판매가 시작되며 믹스 개선이 지속될 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 인센티브가 미국 대비 증가하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽에서 중국 업체와의 경쟁 심화",
+          "quote": "인센티브의 경우, 유럽 내 중국 업체와의 경쟁 심화로 인해 미국 인센티브 대비 증가하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 내 중국 업체와의 경쟁 심화 → 판매 경쟁 대응을 위한 인센티브 확대 → 미국 대비 유럽 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가하고 있다",
+      "quote": "인센티브의 경우, 유럽 내 중국 업체와의 경쟁 심화로 인해 미국 인센티브 대비 증가하고 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "기아 판매량",
+      "period": "2026E",
+      "units": 3093,
+      "unit_label": "천대",
+      "yoy_pct": 1.6,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,093  3,124  745  794  764  741  761  803  777  752\n%yoy  1.1%  1.6%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  1.1%  1.7%  1.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 판매량",
+      "period": "2027E",
+      "units": 3124,
+      "unit_label": "천대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,093  3,124  745  794  764  741  761  803  777  752\n%yoy  1.1%  1.6%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  1.1%  1.7%  1.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 판매량",
+      "period": "1Q26E",
+      "units": 761,
+      "unit_label": "천대",
+      "yoy_pct": 2.2,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,093  3,124  745  794  764  741  761  803  777  752\n%yoy  1.1%  1.6%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  1.1%  1.7%  1.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 판매량",
+      "period": "2Q26E",
+      "units": 803,
+      "unit_label": "천대",
+      "yoy_pct": 1.1,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,093  3,124  745  794  764  741  761  803  777  752\n%yoy  1.1%  1.6%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  1.1%  1.7%  1.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 판매량",
+      "period": "3Q26E",
+      "units": 777,
+      "unit_label": "천대",
+      "yoy_pct": 1.7,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,093  3,124  745  794  764  741  761  803  777  752\n%yoy  1.1%  1.6%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  1.1%  1.7%  1.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 판매량",
+      "period": "4Q26E",
+      "units": 752,
+      "unit_label": "천대",
+      "yoy_pct": 1.5,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,093  3,124  745  794  764  741  761  803  777  752\n%yoy  1.1%  1.6%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  1.1%  1.7%  1.5%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

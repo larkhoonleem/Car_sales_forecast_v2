@@ -1,0 +1,225 @@
+{
+  "report_idx": "606092",
+  "company": "Kia",
+  "date": "2022-03-04",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) EV 목표 상향 및 근거 있는 실적 자신감",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=606092",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:18+00:00",
+  "input_chars": {
+    "raw": 12679,
+    "cleaned": 2734,
+    "sent": 2734
+  },
+  "usage": {
+    "completion_tokens": 2001,
+    "prompt_tokens": 3772,
+    "total_tokens": 5773,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 448,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1728,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "기아는 안정적인 내연기관 수익성을 기반으로 EV 판매를 확대하고, 신규 EV 라인업 확충을 통해 2030년 글로벌 400만대·EV 120만대 판매를 목표로 제시했다.",
+  "chains": [
+    {
+      "claim": "EV 판매가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "안정적인 내연기관 수익성이 EV 판매 확대의 기반으로 제시됐다.",
+          "quote": "안정적인 내연기관수익성 기반 EV 판매 확대와 EV 수익성 기여 확대 등으로 가능할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안정적인 내연기관 수익성 → EV 판매 확대 기반 확보 → EV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 전망",
+      "quote": "안정적인 내연기관수익성 기반 EV 판매 확대와 EV 수익성 기여 확대 등으로 가능할 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 차종을 매년 2개 이상 출시해 2027년까지 14개 차종의 EV 풀라인업을 구축한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2027년까지",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2023년 이후 매년 2개 이상의 EV를 신규 출시하고 기존 계획보다 3개 차종을 추가한다.",
+          "quote": "2023년 이후 매년 2개 이상 EV 차종을 신규 런칭하여 2027년까지 14개 차종 EV 풀라인업 구축. 기존 계획대비 3차종(전용 EV 픽업, 신흥시장용 픽업 EV, 경제형 EV) 추가",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "매년 2개 이상 EV 신규 출시 및 3개 차종 추가 → EV 라인업 확대 → 14개 차종 EV 풀라인업 구축",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "구축",
+      "quote": "2023년 이후 매년 2개 이상 EV 차종을 신규 런칭하여 2027년까지 14개 차종 EV 풀라인업 구축. 기존 계획대비 3차종(전용 EV 픽업, 신흥시장용 픽업 EV, 경제형 EV) 추가",
+      "quote_verified": true
+    },
+    {
+      "claim": "단계별 PBV 라인업 확대와 자율주행 모빌리티 구현을 통해 PBV 글로벌 1위를 달성한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "PBV 라인업을 단계적으로 확대하고 자율주행 모빌리티를 구현한다.",
+          "quote": "단계별 PBV 라인업 확대 및 자율주행 모빌리티 구현을 통해 2030년 PBV 글로벌 No. 1 달성",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PBV 라인업 확대 및 자율주행 모빌리티 구현 → PBV 경쟁력 강화 → 글로벌 No. 1 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성",
+      "quote": "단계별 PBV 라인업 확대 및 자율주행 모빌리티 구현을 통해 2030년 PBV 글로벌 No. 1 달성",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2022년",
+      "units": 315,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2022년 글로벌 판매 315만대 중 EV 16만대, 판매비중 5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2022년",
+      "units": 16,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2022년 글로벌 판매 315만대 중 EV 16만대, 판매비중 5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2026년",
+      "units": 386,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2026년 글로벌 판매 386만대 중 EV 81만대, 판매비중 21%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2026년",
+      "units": 81,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2026년 글로벌 판매 386만대 중 EV 81만대, 판매비중 21%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2030년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 글로벌 판매 400만대 중 EV 120만대, 판매비중 30%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 120,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 글로벌 판매 400만대 중 EV 120만대, 판매비중 30%",
+      "quote_verified": true
+    },
+    {
+      "scope": "한국 EV 판매",
+      "period": "2030년",
+      "units": 23,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전기차 120만대 중 한국 23만대(판매비중 44%), 북미 31만대(판매비중 36%), 유럽 40만대(판매비중 63%), 중국 16만대(판매비중 37%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 EV 판매",
+      "period": "2030년",
+      "units": 31,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전기차 120만대 중 한국 23만대(판매비중 44%), 북미 31만대(판매비중 36%), 유럽 40만대(판매비중 63%), 중국 16만대(판매비중 37%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV 판매",
+      "period": "2030년",
+      "units": 40,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전기차 120만대 중 한국 23만대(판매비중 44%), 북미 31만대(판매비중 36%), 유럽 40만대(판매비중 63%), 중국 16만대(판매비중 37%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 EV 판매",
+      "period": "2030년",
+      "units": 16,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전기차 120만대 중 한국 23만대(판매비중 44%), 북미 31만대(판매비중 36%), 유럽 40만대(판매비중 63%), 중국 16만대(판매비중 37%) 목표.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

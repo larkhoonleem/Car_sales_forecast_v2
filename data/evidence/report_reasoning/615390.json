@@ -1,0 +1,295 @@
+{
+  "report_idx": "615390",
+  "company": "Hyundai",
+  "date": "2022-11-02",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 변화를 준비하는 시기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=615390",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:16+00:00",
+  "input_chars": {
+    "raw": 18398,
+    "cleaned": 1733,
+    "sent": 1733
+  },
+  "usage": {
+    "completion_tokens": 3567,
+    "prompt_tokens": 3550,
+    "total_tokens": 7117,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1194,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1506,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 19,
+    "verified": 19
+  },
+  "volume_stance": "down",
+  "summary": "금리 상승과 소비 위축, 반도체 공급 정상화로 2023년 신규 차량 수요는 감소하고 재고·인센티브는 상승하며, 중국의 브랜드 경쟁력 부족과 미국 IRA로 단기 BEV 점유율 확대도 어려울 전망이다.",
+  "chains": [
+    {
+      "claim": "C19 국면에서 경기소비재 수요가 폭발적으로 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "C19 국면",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "각국 정부가 저금리 기조를 유지하고 재정지출을 확대해 전 세계적인 부의 효과가 커졌다.",
+          "quote": "C19 국면내각국정부의저금리기조유지와재정지출확대전세계적부의효과확대경기소비재수요폭발",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "저금리 유지·재정지출 확대 → 전 세계적 부의 효과 확대 → 경기소비재 수요 폭발",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "C19 국면내각국정부의저금리기조유지와재정지출확대전세계적부의효과확대경기소비재수요폭발",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량용 반도체 공급 축소로 자동차 생산이 급감했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "지난 2년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "칩메이커가 호황 속에서 수익성이 낮은 차량용 반도체 공급을 축소했다.",
+          "quote": "칩메이커호황수익성낮은차량용반도체공급축소자동차수요증가국면내차량생산급감재고급감",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 공급 축소 → 자동차 수요 증가 국면에서 차량 생산 급감",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "칩메이커호황수익성낮은차량용반도체공급축소자동차수요증가국면내차량생산급감재고급감",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 생산 급감으로 자동차 재고가 급감했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "지난 2년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족으로 수요 증가 국면에서도 차량 생산이 급감했다.",
+          "quote": "칩메이커호황수익성낮은차량용반도체공급축소자동차수요증가국면내차량생산급감재고급감",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 공급 축소 → 차량 생산 급감 → 재고 급감",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "칩메이커호황수익성낮은차량용반도체공급축소자동차수요증가국면내차량생산급감재고급감",
+      "quote_verified": true
+    },
+    {
+      "claim": "산업 평균 재고가 2022년 9월 상승 전환했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 9월",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "반도체 공급이 정상화되고 경기 수요 둔화가 시작됐다.",
+          "quote": "반도체공급정상화와경기수요둔화가시작되며, 2022년9월산업평균재고1년6개월만에유의미한상승전환기록",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 정상화·경기 수요 둔화 → 공급과 수요의 불균형 완화 → 산업 평균 재고 상승 전환",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "반도체공급정상화와경기수요둔화가시작되며, 2022년9월산업평균재고1년6개월만에유의미한상승전환기록",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 인상과 소비 위축으로 2023년 신규 차량 수요가 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 인상과 소비 위축이 시작된다.",
+          "quote": "금리인상소비위축시작차량생산증가신규수요감소2023년재고인센티브정상화전망실적감소",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상 → 소비 위축 → 신규 차량 수요 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "금리인상소비위축시작차량생산증가신규수요감소2023년재고인센티브정상화전망실적감소",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 자동차 업종의 재고와 인센티브가 상승·정상화된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 인상과 소비 위축으로 신규 수요가 감소하는 반면 차량 생산은 증가한다.",
+          "quote": "금리인상소비위축시작차량생산증가신규수요감소2023년재고인센티브정상화전망실적감소",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "수요와 공급이 균형을 찾아가는 과정에서 재고와 인센티브가 상승한다.",
+          "quote": "2023년자동차업종재고인센티브는수요와공급의균형찾기과정속상승기조를이어갈것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상·소비 위축 → 신규 수요 감소 및 차량 생산 증가 → 수요·공급 균형 조정 → 재고·인센티브 상승 및 정상화",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승기조를이어갈것",
+      "quote": "2023년자동차업종재고인센티브는수요와공급의균형찾기과정속상승기조를이어갈것",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차·기아도 산업의 재고·인센티브 상승 방향에서 두드러지게 차별화하기 어렵다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "현대차·기아 전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "자동차 산업 전반의 재고와 인센티브가 상승하는 방향이다.",
+          "quote": "아직양호한영업환경을영위하고있는현대기아, 산업재고인센티브의상승방향성에서두드러진차별화어려울것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산업 재고·인센티브 상승 → 현대차·기아도 업종 방향에서 차별화하기 어려움 → 재고·인센티브 상승 압력",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "어려울것",
+      "quote": "아직양호한영업환경을영위하고있는현대기아, 산업재고인센티브의상승방향성에서두드러진차별화어려울것",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국에서 단기 BEV 판매점유율 상승이 어렵다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "단기",
+      "region": "중국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 시장에서 현대차의 BEV 브랜드 가치가 부재하다.",
+          "quote": "중국에서의BEV 브랜드가치부재, 미국에서의IRA 법안도입영향으로단기판매점유율상승어려움이있을전망이며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 내 BEV 브랜드 가치 부재 → BEV 경쟁력 제약 → 단기 판매점유율 상승 어려움",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "어려움이있을전망",
+      "quote": "중국에서의BEV 브랜드가치부재, 미국에서의IRA 법안도입영향으로단기판매점유율상승어려움이있을전망이며",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 단기 BEV 판매점유율 상승이 어렵다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "단기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 IRA 법안 도입이 BEV 판매에 영향을 준다.",
+          "quote": "중국에서의BEV 브랜드가치부재, 미국에서의IRA 법안도입영향으로단기판매점유율상승어려움이있을전망이며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 IRA 법안 도입 → 현대차 BEV 판매 제약 → 단기 판매점유율 상승 어려움",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "어려움이있을전망",
+      "quote": "중국에서의BEV 브랜드가치부재, 미국에서의IRA 법안도입영향으로단기판매점유율상승어려움이있을전망이며",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

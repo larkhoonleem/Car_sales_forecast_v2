@@ -1,0 +1,76 @@
+{
+  "report_idx": "624615",
+  "company": "Hyundai",
+  "date": "2023-10-27",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 호실적, 그리고 변화가 감지되는 EV 시장",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=624615",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:24+00:00",
+  "input_chars": {
+    "raw": 12954,
+    "cleaned": 1218,
+    "sent": 1218
+  },
+  "usage": {
+    "completion_tokens": 603,
+    "prompt_tokens": 2841,
+    "total_tokens": 3444,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 333,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 797,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 3,
+    "verified": 3
+  },
+  "volume_stance": "mixed",
+  "summary": "4Q23 판매는 113만대로 분기 최초 110만대 상회를 전망하지만, 2023년 연간 판매는 425만대로 가이던스 432만대에 소폭 못 미칠 것으로 추정했다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "4Q23",
+      "units": 113,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "당사는 현대차\n4Q23 판매대수 113만대, 2023년 425만대로 추정.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2023",
+      "units": 425,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "당사는 현대차\n4Q23 판매대수 113만대, 2023년 425만대로 추정.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 가이던스",
+      "period": "2023",
+      "units": 432,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매대수 가이던스는 432만대로 기존과 동일하게 유지.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

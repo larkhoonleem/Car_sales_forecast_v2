@@ -1,0 +1,109 @@
+{
+  "report_idx": "620969",
+  "company": "Kia",
+  "date": "2023-04-27",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 최대 매출 · 최대 이익 경신 지속",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:08:33+00:00",
+  "input_chars": {
+    "raw": 14700,
+    "cleaned": 1241,
+    "sent": 1241
+  },
+  "usage": {
+    "completion_tokens": 1715,
+    "prompt_tokens": 2847,
+    "total_tokens": 4562,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 957,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 803,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "up",
+  "summary": "2Q23에는 판매 성수기의 영업일수 증가와 글로벌 Fleet 대응 강화로 판매 방향성이 긍정적일 것으로 보지만, Retail 소비 둔화와 반도체 공급 정상화에 따른 재고·인센티브 상승 우려도 언급한다.",
+  "chains": [
+    {
+      "claim": "2Q23 판매 방향성이 긍정적일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q23",
+      "region": "글로벌",
+      "segment": "전체·Fleet",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "더 많은 영업일수를 누리는 판매 성수기",
+          "quote": "2Q23의 방향성도 긍정적이다. 더 많은 영업일수를 누릴 판매 성수기이며, 글로벌자동차 수요를 견인 중인 Fleet에 대한 대응 강도 또한 높여갈 계획이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "글로벌 자동차 수요를 견인하는 Fleet에 대한 대응 강도 확대 계획",
+          "quote": "2Q23의 방향성도 긍정적이다. 더 많은 영업일수를 누릴 판매 성수기이며, 글로벌자동차 수요를 견인 중인 Fleet에 대한 대응 강도 또한 높여갈 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매 성수기 및 영업일수 증가·Fleet 대응 강화 → 판매 기회 및 Fleet 수요 대응 확대 → 2Q23 판매 방향성 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "긍정적이다",
+      "quote": "2Q23의 방향성도 긍정적이다. 더 많은 영업일수를 누릴 판매 성수기이며, 글로벌자동차 수요를 견인 중인 Fleet에 대한 대응 강도 또한 높여갈 계획이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Retail 소비 둔화와 반도체 공급 정상화로 재고 및 인센티브가 상승할 수 있다는 우려가 제기됐다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Retail 소비 둔화",
+          "quote": "이 같은 현상은 Retail 소비 둔화와 반도체 공급 정상화에 따른 재고 및 인센티브 상승 우려로 2023년실적의 눈높이가 큰 폭으로 조정될 것이라는 우려에 근거했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "반도체 공급 정상화",
+          "quote": "이 같은 현상은 Retail 소비 둔화와 반도체 공급 정상화에 따른 재고 및 인센티브 상승 우려로 2023년실적의 눈높이가 큰 폭으로 조정될 것이라는 우려에 근거했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Retail 소비 둔화·반도체 공급 정상화 → 수요 대비 차량 공급 및 재고 증가 우려 → 인센티브 상승 우려",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "상승 우려",
+      "quote": "이 같은 현상은 Retail 소비 둔화와 반도체 공급 정상화에 따른 재고 및 인센티브 상승 우려로 2023년실적의 눈높이가 큰 폭으로 조정될 것이라는 우려에 근거했다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,205 @@
+{
+  "report_idx": "626885",
+  "company": "Kia",
+  "date": "2024-01-08",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 4Q23Preview: 어떤 리스크 요인이 있을까?",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=626885",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:40+00:00",
+  "input_chars": {
+    "raw": 13762,
+    "cleaned": 792,
+    "sent": 792
+  },
+  "usage": {
+    "completion_tokens": 2751,
+    "prompt_tokens": 2571,
+    "total_tokens": 5322,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1294,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 527,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "down",
+  "summary": "조업일수·운송 차질로 연말 판매가 부진한 가운데 국내 경쟁 신차와 약한 내수 수요, EV 선호도 및 가격 불확실성이 2024년 판매의 하방 및 변동성 요인으로 제시됐다.",
+  "chains": [
+    {
+      "claim": "조업일수 부족과 운송 차질로 연말 판매가 매우 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "조업일수와 운송 차질이 연말 판매를 제약했다.",
+          "quote": "1)조업 일수, 운송 차질 영향 등으로 인해 연말 판매가 매우 부진했고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "조업일수 부족·운송 차질 → 차량 공급 및 인도 제약 → 연말 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "매우 부진했고",
+      "quote": "1)조업 일수, 운송 차질 영향 등으로 인해 연말 판매가 매우 부진했고",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 그랜져 출시 이후 K8 판매가 약세를 보였다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "신형 그랜져 출시 이후",
+      "region": "국내",
+      "segment": "K8",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "경쟁 차종인 신형 그랜져가 출시됐다.",
+          "quote": "신형 그랜져 출시 이후 K8 판매 약세 나타나고 있으며,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 그랜져 출시 → 경쟁 심화 및 수요 이동 → K8 판매 약세",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 약세 나타나고 있으며",
+      "quote": "신형 그랜져 출시 이후 K8 판매 약세 나타나고 있으며,",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 싼타페 출시로 쏘렌토 판매가 위축될 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "국내",
+      "segment": "쏘렌토",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 싼타페가 2023년 하반기에 내연기관과 하이브리드 모델로 출시됐다.",
+          "quote": "신형 싼타페가 지난 해 하반기(내연기관 8월, 하이브리드 10월) 출시됨에 따라 쏘렌토의 판매가 위축될 가능성도 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 싼타페 출시 → 동급 차종 경쟁 심화 및 수요 이동 → 쏘렌토 판매 위축 가능성",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "위축될 가능성도 있음",
+      "quote": "신형 싼타페가 지난 해 하반기(내연기관 8월, 하이브리드 10월) 출시됨에 따라 쏘렌토의 판매가 위축될 가능성도 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "약한 시장 수요와 EV에 집중된 신차 구성이 2024년 내수 판매의 우려 요인이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2024년 내수 시장 수요가 강하지 않다.",
+          "quote": "올해 내수 시장의 수요 자체가 강하지 않으며 EV 신차만 존재하는 점도 우려 요인",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2024년 출시 신차가 EV에 한정돼 있다.",
+          "quote": "올해 내수 시장의 수요 자체가 강하지 않으며 EV 신차만 존재하는 점도 우려 요인",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "약한 내수 수요·EV에 한정된 신차 → 내연기관 및 전체 신차 효과 제약 → 내수 판매 하방 우려",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "우려 요인",
+      "quote": "올해 내수 시장의 수요 자체가 강하지 않으며 EV 신차만 존재하는 점도 우려 요인",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 신차가 EV에 집중돼 EV 신차 효과에 따라 판매 변동성이 커질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "미명시",
+      "segment": "EV3·EV4·EV6",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2024년 신차가 EV3, EV4, EV6 상품성 개선 모델 등 EV에 집중돼 있다.",
+          "quote": "기아의 올해 신차는 EV3, EV4, EV6 상품성 개선 모델 등 모두 EV에 집중돼 있기 때문에 EV 신차 효과에 따라 판매 변동성 커질 가능성 높음",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "최근 소비자의 EV 선호도가 낮아지고 있다.",
+          "quote": "하지만, 최근 EV에 대한 소비자들의 선호도가 다소 낮아지고있고 두 모델이 충분히 낮은 가격으로 출시될 수 있을지도 아직은 미지수.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV3와 EV4가 충분히 낮은 가격으로 출시될지 불확실하다.",
+          "quote": "하지만, 최근 EV에 대한 소비자들의 선호도가 다소 낮아지고있고 두 모델이 충분히 낮은 가격으로 출시될 수 있을지도 아직은 미지수.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차의 EV 집중 → 전체 신차 효과가 EV3·EV4 등의 흥행에 의존 → EV 선호도 저하와 가격 불확실성에 따른 판매 변동성 확대",
+      "conditions_risks": [
+        {
+          "text": "EV3와 EV4가 충분히 낮은 가격으로 출시될 수 있을지는 불확실하다.",
+          "quote": "두 모델이 충분히 낮은 가격으로 출시될 수 있을지도 아직은 미지수.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 변동성 커질 가능성 높음",
+      "quote": "기아의 올해 신차는 EV3, EV4, EV6 상품성 개선 모델 등 모두 EV에 집중돼 있기 때문에 EV 신차 효과에 따라 판매 변동성 커질 가능성 높음",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

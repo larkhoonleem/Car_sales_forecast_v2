@@ -1,0 +1,223 @@
+{
+  "report_idx": "t1-37a7dd08a15d",
+  "company": "미국 시장",
+  "date": "2021-03-30",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to See a Lift in the First Quarter, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-see-a-lift-in-the-first-quarter-according-to-edmunds-301258471.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:12+00:00",
+  "input_chars": {
+    "raw": 4092,
+    "cleaned": 4092,
+    "sent": 4092
+  },
+  "usage": {
+    "completion_tokens": 3337,
+    "prompt_tokens": 3282,
+    "total_tokens": 6619,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1942,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1246,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "mixed",
+  "summary": "2021년 1분기 미국 신차 판매는 전년 동기 대비 증가하지만 전분기 대비 감소할 전망이며, 생산 차질과 반도체 부족은 재고를 제한하는 한편 일부 소비자의 구매 결정을 앞당기고 있다.",
+  "chains": [
+    {
+      "claim": "팬데믹 관련 생산 차질과 반도체 부족으로 신차 재고가 제한되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "팬데믹 관련 생산 문제와 반도체 부족이 제한된 재고를 초래했다.",
+          "quote": "Edmunds experts note that limited inventory created by pandemic-related production issues and chipset shortages continue to present challenges for the industry.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팬데믹 관련 생산 차질·반도체 부족 → 차량 공급 제약 → 신차 재고 감소",
+      "conditions_risks": [
+        {
+          "text": "공급 제약이 단기간에 해소될 가능성이 낮다.",
+          "quote": "Although we've seen calls for legislative action, and automakers taking creative approaches to address the shortages, there doesn't seem to be a resolution for these supply constraints in the immediate future.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "note that",
+      "quote": "Edmunds experts note that limited inventory created by pandemic-related production issues and chipset shortages continue to present challenges for the industry.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족을 인식한 일부 소비자가 더 적극적으로 차량을 구매하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "일부 소비자는 반도체 부족을 인식하고 구매 결정을 더 적극적으로 내리고 있다.",
+          "quote": "Some consumers seem to be catching on to the microchip shortage and are responding by making more aggressive purchasing decisions,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 인식 → 향후 차량 확보 어려움에 대한 대응 → 더 적극적인 구매 결정",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "seem to be",
+      "quote": "Some consumers seem to be catching on to the microchip shortage and are responding by making more aggressive purchasing decisions,",
+      "quote_verified": true
+    },
+    {
+      "claim": "고소득 소비자의 구매가 더 크고 비싼 차량 쪽으로 판매 믹스를 이동시키고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2021 Q1",
+      "region": "미국",
+      "segment": "대형·고가 차량",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "고소득 소비자가 더 크고 비싼 차량 구매를 자제하지 않고 있다.",
+          "quote": "Higher-earning consumers aren't holding back on purchasing bigger, more expensive vehicles, and dealers and automakers are holding firm on pricing because they can,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고소득 소비자의 강한 구매 의향 → 더 크고 비싼 차량 구매 → 대형·고가 차량 중심의 판매 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "aren't holding back",
+      "quote": "Higher-earning consumers aren't holding back on purchasing bigger, more expensive vehicles, and dealers and automakers are holding firm on pricing because they can,",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 시장",
+      "period": "2021 Q1",
+      "units": 3818503,
+      "unit_label": "대",
+      "yoy_pct": 8.9,
+      "is_forecast": true,
+      "quote": "Industry\t3,818,503\t3,506,353\t4,175,653\t8.9%\t-8.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM",
+      "period": "2021 Q1",
+      "units": 645516,
+      "unit_label": "대",
+      "yoy_pct": 4.4,
+      "is_forecast": true,
+      "quote": "GM\t645,516\t618,335\t771,703\t4.4%\t-16.4%",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타",
+      "period": "2021 Q1",
+      "units": 594283,
+      "unit_label": "대",
+      "yoy_pct": 19.9,
+      "is_forecast": true,
+      "quote": "Toyota\t594,283\t495,747\t660,715\t19.9%\t-10.1%",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드",
+      "period": "2021 Q1",
+      "units": 511510,
+      "unit_label": "대",
+      "yoy_pct": -0.9,
+      "is_forecast": true,
+      "quote": "Ford\t511,510\t516,330\t542,749\t-0.9%\t-5.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스",
+      "period": "2021 Q1",
+      "units": 480915,
+      "unit_label": "대",
+      "yoy_pct": 7.6,
+      "is_forecast": true,
+      "quote": "Stellantis\t480,915\t446,768\t499,431\t7.6%\t-3.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다",
+      "period": "2021 Q1",
+      "units": 337802,
+      "unit_label": "대",
+      "yoy_pct": 13.1,
+      "is_forecast": true,
+      "quote": "Honda\t337,802\t298,784\t366,068\t13.1%\t-7.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아",
+      "period": "2021 Q1",
+      "units": 320979,
+      "unit_label": "대",
+      "yoy_pct": 17.7,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t320,979\t272,775\t341,698\t17.7%\t-6.1%",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산",
+      "period": "2021 Q1",
+      "units": 264520,
+      "unit_label": "대",
+      "yoy_pct": 2.7,
+      "is_forecast": true,
+      "quote": "Nissan\t264,520\t257,606\t243,133\t2.7%\t8.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "폭스바겐·아우디",
+      "period": "2021 Q1",
+      "units": 137046,
+      "unit_label": "대",
+      "yoy_pct": 13.6,
+      "is_forecast": true,
+      "quote": "VW/Audi\t137,046\t120,589\t152,975\t13.6%\t-10.4%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

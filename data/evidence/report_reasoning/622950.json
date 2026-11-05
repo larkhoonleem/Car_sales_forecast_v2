@@ -1,0 +1,184 @@
+{
+  "report_idx": "622950",
+  "company": "Hyundai",
+  "date": "2023-07-27",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) PER 3.7",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=622950",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:02+00:00",
+  "input_chars": {
+    "raw": 14608,
+    "cleaned": 1234,
+    "sent": 1234
+  },
+  "usage": {
+    "completion_tokens": 1885,
+    "prompt_tokens": 2789,
+    "total_tokens": 4674,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 745,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "up",
+  "summary": "이동성 정상화에 따른 Fleet 수요의 가파른 회복과 Retail 대기 수요의 구매 전환으로 2H23에도 판매 증가가 이어지고, Fleet 판매는 2024년까지 높은 성장세를 지속할 전망이다.",
+  "chains": [
+    {
+      "claim": "중국 제외 글로벌 도매 판매가 2Q23까지 6개 분기 연속 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q23",
+      "region": "글로벌(중국 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Fleet 수요가 가파르게 회복되고 Retail 대기 수요가 존재했다.",
+          "quote": "6개 분기 연속 YoY 판매 성장세 지속. Fleet 수요의 가파른 회복과 Retail 대기 수요",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Fleet 수요의 가파른 회복·Retail 대기 수요 → 중국 제외 글로벌 도매 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승세를 이어갔으며",
+      "quote": "중국 제외 글로벌 도매 판매가 6개 분기 연속 상승세 (+6%)를 이어갔으며, 글로벌평균 판매 가격은 $22,116 (+6%)으로 역대 최고치를 경신했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1H23 Fleet 판매가 가파르게 회복됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1H23",
+      "region": "글로벌",
+      "segment": "Fleet",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "이전 3년간 억눌렸던 이동성이 정상화됐다.",
+          "quote": "1H23 영업 실적 호조를 이끈 것은 이전 3년간 눌려왔던 이동성의 정상화에 따른 Fleet 판매의 가파른 회복이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "이전 3년간 억눌린 이동성의 정상화 → Fleet 차량 운용 수요 회복 → Fleet 판매의 가파른 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가파른 회복이다",
+      "quote": "1H23 영업 실적 호조를 이끈 것은 이전 3년간 눌려왔던 이동성의 정상화에 따른 Fleet 판매의 가파른 회복이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Fleet 판매는 2024년까지 높은 성장세를 지속할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년까지",
+      "region": "글로벌",
+      "segment": "Fleet",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Fleet 운용대수가 아직 2019년 이전 수준으로 회복될 필요가 있다.",
+          "quote": "2019년 이전의 운용대수 회복을 위해 2024년까지높은 성장이 지속될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2019년 이전 Fleet 운용대수 회복 필요 → 차량 확보 수요 지속 → 2024년까지 Fleet 판매 고성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것이다",
+      "quote": "2019년 이전의 운용대수 회복을 위해 2024년까지높은 성장이 지속될 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 Retail 대기 수요의 구매 전환으로 2H23에도 판매 증가가 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2H23",
+      "region": "미국",
+      "segment": "Retail",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "OECD 경기 선행지표와 소비 신뢰지수가 개선되고 미국 SAAR가 1,220만대에서 1,570만대로 회복됐다.",
+          "quote": "OECD 경기 선행지표와 소비 신뢰지수의 개선이 확인되고 있으며, 지난 2022년 1,220만대까지 내려갔던 미국 SAAR 또한 지난 달 1,570 만대까지 올라왔다.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "실업률 3.4%, 금리 안정화 및 경기 침체 우려 축소가 Retail 대기 수요의 구매 전환을 이끌 것으로 예상된다.",
+          "quote": "3.4%에 불과한 실업률은 금리 안정화와 경기 침체 우려 축소와 함께 Retail 대기 수요의 구매 전환을 이끌 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기 선행지표·소비 신뢰 개선과 SAAR 회복·낮은 실업률·금리 안정화·침체 우려 축소 → Retail 대기 수요의 구매 전환 → 2H23 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌 것이다",
+      "quote": "3.4%에 불과한 실업률은 금리 안정화와 경기 침체 우려 축소와 함께 Retail 대기 수요의 구매 전환을 이끌 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매가 지속 성장하는 가운데서도 글로벌 재고는 1.3개월의 낮은 수준을 유지했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "현재",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "늘어나는 공급보다 더 많은 수요가 발생했다.",
+          "quote": "지속적 판매 성장에도 낮은 재고가 지켜지는 것은 늘어나는 공급 이상의 수요가발생되고 있음을 반증한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 증가를 웃도는 수요 발생 → 판매 성장에도 재고 축적 제한 → 글로벌 재고 1.3개월 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "반증한다",
+      "quote": "현재 글로벌 재고는 1.3개월로 2021년 하반기 이후 극단적으로 낮은 수준이 이어지고 있다. 지속적 판매 성장에도 낮은 재고가 지켜지는 것은 늘어나는 공급 이상의 수요가발생되고 있음을 반증한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

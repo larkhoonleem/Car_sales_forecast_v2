@@ -1,0 +1,344 @@
+{
+  "report_idx": "622073",
+  "company": "Hyundai",
+  "date": "2023-06-21",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380) CEO Investor Day",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=622073",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:14+00:00",
+  "input_chars": {
+    "raw": 12404,
+    "cleaned": 4354,
+    "sent": 4354
+  },
+  "usage": {
+    "completion_tokens": 4726,
+    "prompt_tokens": 4707,
+    "total_tokens": 9433,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1788,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2663,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "up",
+  "summary": "전동화 투자 확대와 전용공장·혼류라인 활용을 바탕으로 글로벌 EV 판매 목표를 2030년 200만대로 상향하고 지역별 EV 생산 비중도 확대할 계획이다.",
+  "chains": [
+    {
+      "claim": "글로벌 EV 생산 비중을 2023년 8%에서 2030년 34%로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023~2030",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "전용공장 건설과 기존 공장의 혼류라인 활용으로 전기차 생산라인을 전환한다.",
+          "quote": "전기차 생산라인 전환은 전용공장 건설과 혼류라인 활용",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전용공장 건설·혼류라인 활용 → EV 생산라인 확대 → 글로벌 EV 생산 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "방침이다",
+      "quote": "글로벌 EV 생산비중은 2023년 8%에서 2026년 18%, 2030년 34%까지 확대한다는 방침이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "한국 EV 생산 비중을 2023년 14%에서 2030년 36%로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023~2030",
+      "region": "한국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "울산·아산공장을 셧다운 후 혼류라인으로 전환해 아이오닉5·6 생산능력을 확보한다.",
+          "quote": "약 500~1,000억원을 들여 20~30일 셧다운 기간을 거쳐 연산 Max 15만대(울산공장과 아산공장에서 각각 아이오닉5, 아이오닉6) 생산이 가능하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기존 공장 셧다운·혼류라인 전환 → 아이오닉5·6 생산능력 확보 → 한국 EV 생산 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표로 하고 있다",
+      "quote": "지역별로 보면 한국은 23년/26년/30년 각각 14%/24%/36%, 미국은 0.7%/37%/75%, 유럽은 7%/30%/54%, 기타는 2%/6%/16%를 목표로 하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 EV 생산 비중을 2023년 0.7%에서 2030년 75%로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023~2030",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "미국 HMGMA에 연산 30만대 규모의 EV 전용공장을 건설한다.",
+          "quote": "전기차 전용공장은 미국 HMGMA 투자비용 약 2조원을 들여 2년정도 건설기간을 거쳐 연산 30만대 공장을 건설하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HMGMA EV 전용공장 건설 → 연산 30만대 생산능력 확보 → 미국 EV 생산 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표로 하고 있다",
+      "quote": "지역별로 보면 한국은 23년/26년/30년 각각 14%/24%/36%, 미국은 0.7%/37%/75%, 유럽은 7%/30%/54%, 기타는 2%/6%/16%를 목표로 하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV 생산 비중을 2023년 7%에서 2030년 54%로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023~2030",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "전용공장과 혼류라인을 활용해 전기차 생산라인을 전환한다.",
+          "quote": "전기차 생산라인 전환은 전용공장 건설과 혼류라인 활용",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전용공장·혼류라인 활용 → EV 생산라인 전환 → 유럽 EV 생산 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표로 하고 있다",
+      "quote": "지역별로 보면 한국은 23년/26년/30년 각각 14%/24%/36%, 미국은 0.7%/37%/75%, 유럽은 7%/30%/54%, 기타는 2%/6%/16%를 목표로 하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "기타 지역 EV 생산 비중을 2023년 2%에서 2030년 16%로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023~2030",
+      "region": "기타",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "전용공장과 혼류라인을 활용해 전기차 생산라인을 전환한다.",
+          "quote": "전기차 생산라인 전환은 전용공장 건설과 혼류라인 활용",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전용공장·혼류라인 활용 → EV 생산라인 전환 → 기타 지역 EV 생산 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표로 하고 있다",
+      "quote": "지역별로 보면 한국은 23년/26년/30년 각각 14%/24%/36%, 미국은 0.7%/37%/75%, 유럽은 7%/30%/54%, 기타는 2%/6%/16%를 목표로 하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 HMGMA에 연산 30만대의 전기차 생산능력을 구축한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2년정도 건설기간 이후",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HMGMA에 약 2조원을 투자해 전기차 전용공장을 건설한다.",
+          "quote": "전기차 전용공장은 미국 HMGMA 투자비용 약 2조원을 들여 2년정도 건설기간을 거쳐 연산 30만대 공장을 건설하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "약 2조원 투자·EV 전용공장 건설 → 연산 30만대 생산능력 구축",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "건설하고 있다",
+      "quote": "전기차 전용공장은 미국 HMGMA 투자비용 약 2조원을 들여 2년정도 건설기간을 거쳐 연산 30만대 공장을 건설하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "울산·아산공장에서 아이오닉5·6를 연산 최대 15만대 생산할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "20~30일 셧다운 이후",
+      "region": "한국",
+      "segment": "아이오닉5·아이오닉6",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "기존 공장에 500~1,000억원을 투입하고 20~30일 셧다운을 거쳐 혼류라인을 구축한다.",
+          "quote": "약 500~1,000억원을 들여 20~30일 셧다운 기간을 거쳐 연산 Max 15만대(울산공장과 아산공장에서 각각 아이오닉5, 아이오닉6) 생산이 가능하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "500~1,000억원 투자·20~30일 셧다운 → 기존 공장 혼류라인 전환 → 연산 최대 15만대 생산",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "생산이 가능하다",
+      "quote": "약 500~1,000억원을 들여 20~30일 셧다운 기간을 거쳐 연산 Max 15만대(울산공장과 아산공장에서 각각 아이오닉5, 아이오닉6) 생산이 가능하다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "ICE와 EV의 생산 믹스를 시장 수요에 맞춰 탄력적으로 조정할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "한국",
+      "segment": "ICE·EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "동일 혼류라인에서 ICE와 EV를 병행 생산한다.",
+          "quote": "동일 라인에서 ICE 병행 생산이 가능해 수익성확보 및 시장 수요에 효율적 대응이 가능하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "동일 라인에서 ICE·EV 병행 생산 → 차종별 생산 조정 → 시장 수요에 효율적으로 대응",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능하다",
+      "quote": "동일 라인에서 ICE 병행 생산이 가능해 수익성확보 및 시장 수요에 효율적 대응이 가능하다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025~2030년 차세대 전용 전기차 플랫폼을 현대 4종과 제네시스 5종 등 13개 차종에 적용한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025~2030",
+      "region": "글로벌",
+      "segment": "EV·제네시스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "통합 모듈러 아키텍처와 차세대 전용 전기차 플랫폼을 도입한다.",
+          "quote": "E-GMP를 발전시킨 차세대 전용 전기차 플랫폼(2세대)을 통해서는 현대 4종 제네시스 5종, 기아 4종 등 13차종 (2025~2030년, 전용 승용 EV)을 적용할 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차세대 전용 전기차 플랫폼 도입 → 현대·제네시스·기아 EV 파생모델 확대 → 전용 승용 EV 차종 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "적용할 예정이다",
+      "quote": "E-GMP를 발전시킨 차세대 전용 전기차 플랫폼(2세대)을 통해서는 현대 4종 제네시스 5종, 기아 4종 등 13차종 (2025~2030년, 전용 승용 EV)을 적용할 예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 신흥시장 엔트리 모델에 LFP 배터리를 탑재한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년",
+      "region": "신흥시장",
+      "segment": "EV 엔트리 모델",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "셀·시스템 배터리 업체와 LFP 배터리를 공동 개발한다.",
+          "quote": "또한 셀/시스템 배터리 업체와 LFP 배터리 공동개발을 통해 2025년 신흥시장 엔트리모델 중심으로 탑재한다는 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "LFP 배터리 공동개발 → 신흥시장 엔트리 모델 적용 → LFP 기반 EV 차종 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획이다",
+      "quote": "또한 셀/시스템 배터리 업체와 LFP 배터리 공동개발을 통해 2025년 신흥시장 엔트리모델 중심으로 탑재한다는 계획이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2023년",
+      "units": 330000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 EV 판매는 2023년 33만대에서 2026년 94만대, 2030년 200만대를 목표로 제시했는데 기존 187만대 수준에서 상향되었다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2026년",
+      "units": 940000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 EV 판매는 2023년 33만대에서 2026년 94만대, 2030년 200만대를 목표로 제시했는데 기존 187만대 수준에서 상향되었다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 2000000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 EV 판매는 2023년 33만대에서 2026년 94만대, 2030년 200만대를 목표로 제시했는데 기존 187만대 수준에서 상향되었다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

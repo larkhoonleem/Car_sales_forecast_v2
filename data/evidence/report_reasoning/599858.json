@@ -1,0 +1,293 @@
+{
+  "report_idx": "599858",
+  "company": "Kia",
+  "date": "2021-10-28",
+  "brokerage": "유안타증권",
+  "title": "기아(000270)3Q21 Review: 유종의 미 거둘 2021 년",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599858",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:52+00:00",
+  "input_chars": {
+    "raw": 11120,
+    "cleaned": 1184,
+    "sent": 1184
+  },
+  "usage": {
+    "completion_tokens": 4241,
+    "prompt_tokens": 2795,
+    "total_tokens": 7036,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2107,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 751,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "mixed",
+  "summary": "반도체 공급 부족으로 3Q21 판매가 예상보다 부진했지만, 4Q21 생산·공급 회복에 따른 판매 반등과 신차 효과에 따른 RV 믹스 확대가 예상되며 중국 부진으로 연간 전체 판매는 가이던스를 밑돌 전망이다.",
+  "chains": [
+    {
+      "claim": "3Q21 중국 제외 판매대수는 전분기 대비 9.2% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q21",
+      "region": "중국 제외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 부족이 생산과 판매에 영향을 미쳤다.",
+          "quote": "판매대수(중국 제외)가 65.6만대를 기록하며 전년동기대비 +3.1% 증가했으나 반도체 공급\n\n부족 이슈가 생산 및 판매에 영향을 미치며 전분기비로는 -9.2% 감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족 → 생산 차질 → 판매대수 전분기 대비 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향을 미치며",
+      "quote": "판매대수(중국 제외)가 65.6만대를 기록하며 전년동기대비 +3.1% 증가했으나 반도체 공급\n\n부족 이슈가 생산 및 판매에 영향을 미치며 전분기비로는 -9.2% 감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3Q21 중국 제외 판매대수는 당사 추정치보다 4% 부족했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q21",
+      "region": "중국 제외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급 부족이 생산과 판매를 제약했다.",
+          "quote": "반도체 공급\n\n부족 이슈가 생산 및 판매에 영향을 미치며 전분기비로는 -9.2% 감소.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "실제 판매 65.6만대는 당사 추정 68.1만대보다 4% 부족했다.",
+          "quote": "판매대수(중국 제외)가 당사 추정(68.1\n\n만대) 대비 -4% 부족했음에도",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급 부족 → 생산·판매 제약 → 판매대수가 당사 추정치 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "부족했음에도",
+      "quote": "판매대수(중국 제외)가 당사 추정(68.1\n\n만대) 대비 -4% 부족했음에도",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q21 판매대수는 전분기 대비 약 8% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "회사는 4Q21 생산대수가 전분기 대비 약 10% 증가할 수 있다고 언급했다.",
+          "quote": "동사는 4Q21 생산대수가 전분기비 +10% 가량 증가할 수 있을 것이라 언급.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4Q21 생산대수 약 10% 증가 → 판매 가능한 물량 확대 → 판매대수 전분기 대비 약 8% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상",
+      "quote": "생산대수 증가\n\n는 판매에도 영향을 미칠 것으로 보여 판매대수 역시 전분기비 증가(당사 추정 +8%)할 것으\n\n로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급이 회복되면 판매가 즉각 회복될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인센티브 하락, ASP 상승, 재고 감소가 공급을 초과하는 수요를 나타낸다.",
+          "quote": "인센티브 하락, ASP 상승, 재고 감소 등의 지표가 설명하는 것은 공급을 상회하는 수요 상황.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급을 상회하는 수요 → 공급 회복 시 대기 수요에 대응할 물량 확대 → 판매 즉각 회복",
+      "conditions_risks": [
+        {
+          "text": "공급 측면의 불확실성은 여전히 존재한다.",
+          "quote": "공급측면에서 여전히\n\n불확실성이 존재하고 있지만 우려의 크기는 점차 축소될 수 있을 것으로 판단.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복될 수 있는",
+      "quote": "즉, 공급이 회복될 시 즉각적으로 판매가 회복될 수 있는 환경을 의미.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 전체 판매대수는 회사 가이던스에 다소 미치지 못할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 시장 판매가 부진하다.",
+          "quote": "중국 판매 부진에 따라 전체 판매대수는 가이던스에 다소 미치지\n\n못할 것으로 전망되나",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 부진 → 글로벌 전체 판매대수 감소 → 연간 판매 가이던스 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "중국 판매 부진에 따라 전체 판매대수는 가이던스에 다소 미치지\n\n못할 것으로 전망되나",
+      "quote_verified": true
+    },
+    {
+      "claim": "수익성이 높은 RV 판매 비중은 추가로 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "RV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 효과가 RV 판매 비중 확대를 뒷받침한다.",
+          "quote": "수익성이 좋은\n\nRV 비중은 신차 효과 등에 힘입어 추가적인 확대를 이어나갈 것으로 사료.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 효과 → RV 판매 확대 → 전체 판매에서 RV 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "사료",
+      "quote": "수익성이 좋은\n\nRV 비중은 신차 효과 등에 힘입어 추가적인 확대를 이어나갈 것으로 사료.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급을 웃도는 수요로 인센티브와 재고가 하락했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 수요가 공급을 상회하는 상황이다.",
+          "quote": "인센티브 하락, ASP 상승, 재고 감소 등의 지표가 설명하는 것은 공급을 상회하는 수요 상황.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요가 공급을 상회 → 재고 소진 및 할인 필요성 축소 → 재고와 인센티브 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "설명하는 것은",
+      "quote": "인센티브 하락, ASP 상승, 재고 감소 등의 지표가 설명하는 것은 공급을 상회하는 수요 상황.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매 회사 가이던스",
+      "period": "2021년",
+      "units": 292,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사의 연간 판매 가이던스 변경은 없었으며 연초 제시한 2021년 판매대수는 292\n\n만대(중국 제외 267만대).",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매 회사 가이던스",
+      "period": "2021년",
+      "units": 267,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사의 연간 판매 가이던스 변경은 없었으며 연초 제시한 2021년 판매대수는 292\n\n만대(중국 제외 267만대).",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매 당사 추정",
+      "period": "2021년",
+      "units": 275,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국을 제외한 판매대수는 275만대로 가이던스를 충족할 수 있을 것으\n\n로 판단.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 당사 추정",
+      "period": "4Q21",
+      "units": 74.1,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4Q21 판매대수는 74.1만대(중국 제외 71.1만대)로 추정되어 다시 70만대를 회복할\n\n것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매 당사 추정",
+      "period": "4Q21",
+      "units": 71.1,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4Q21 판매대수는 74.1만대(중국 제외 71.1만대)로 추정되어 다시 70만대를 회복할\n\n것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

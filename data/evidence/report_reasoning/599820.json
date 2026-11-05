@@ -1,0 +1,155 @@
+{
+  "report_idx": "599820",
+  "company": "Hyundai",
+  "date": "2021-10-27",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380)[ 3 Q2 1 Review] 예 상 대로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599820",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:33+00:00",
+  "input_chars": {
+    "raw": 6150,
+    "cleaned": 2205,
+    "sent": 2205
+  },
+  "usage": {
+    "completion_tokens": 1925,
+    "prompt_tokens": 3396,
+    "total_tokens": 5321,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1352,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "up",
+  "summary": "말레이시아 락다운 완화와 반도체 공급 차질 완화에 따른 증산, 위드 코로나 이후 이연수요로 4Q21과 2022년 판매·생산의 양적 성장을 전망한다.",
+  "chains": [
+    {
+      "claim": "4Q21 생산이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "말레이시아 락다운 완화로 반도체 공급 차질 완화가 기대된다.",
+          "quote": "4Q21에는 ①말레이시아 락다운 완화에 따른 반도체 공급 차질 완화 기대→생산 증가(특근, 조업 일수↑)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "말레이시아 락다운 완화 → 반도체 공급 차질 완화 → 특근 및 조업 일수 확대 → 생산 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급에 따른 불확실성이 남아 있다.",
+          "quote": "다만 반도체 수급에 따른 불확실성은 상존",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "완화 기대",
+      "quote": "4Q21에는 ①말레이시아 락다운 완화에 따른 반도체 공급 차질 완화 기대→생산 증가(특근, 조업 일수↑)",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 증산과 이연수요로 판매·생산의 양적 성장이 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "위드 코로나 전환으로 이연수요가 발생할 것으로 예상된다.",
+          "quote": "내년에도 제품 Mix 개선에 양적 성장(증산, 위드 코로나→Pent up Demand) 더해지며 실적 개선 지속 예상.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "증산이 양적 성장에 더해질 것으로 예상된다.",
+          "quote": "내년에도 제품 Mix 개선에 양적 성장(증산, 위드 코로나→Pent up Demand) 더해지며 실적 개선 지속 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "증산 및 위드 코로나 전환 → Pent up Demand 현실화 → 판매·생산의 양적 성장",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급 불확실성이 지속될 수 있다.",
+          "quote": "다만 반도체 수급에 따른 불확실성은 상존",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "지속 예상",
+      "quote": "내년에도 제품 Mix 개선에 양적 성장(증산, 위드 코로나→Pent up Demand) 더해지며 실적 개선 지속 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도네시아 공장 가동과 반도체 부족 완화로 증산 여지가 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "인도네시아 공장이 가동된다.",
+          "quote": "인도네시아 공장 가동, 반도체 부족 완화에 따른 증산",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "반도체 부족 완화가 예상된다.",
+          "quote": "인도네시아 공장 가동, 반도체 부족 완화에 따른 증산",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도네시아 공장 가동 및 반도체 부족 완화 → 생산능력·부품 공급 제약 완화 → 증산 여지 확대",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급 불확실성이 남아 있다.",
+          "quote": "다만 반도체 수급에 따른 불확실성은 상존",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "증산 여지",
+      "quote": "인도네시아 공장 가동, 반도체 부족 완화에 따른 증산",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

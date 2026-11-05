@@ -1,0 +1,186 @@
+{
+  "report_idx": "637986",
+  "company": "Kia",
+  "date": "2025-01-13",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 4Q24Preview: 올해 실적 전망치는 상향",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:59+00:00",
+  "input_chars": {
+    "raw": 13842,
+    "cleaned": 628,
+    "sent": 628
+  },
+  "usage": {
+    "completion_tokens": 2135,
+    "prompt_tokens": 2493,
+    "total_tokens": 4628,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 689,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 449,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "mixed",
+  "summary": "4Q24 도매 판매는 전년 기저 효과로 증가했지만 재고 조절에 따른 북미·인도·유럽 출고 감축으로 전분기 대비 증가는 제한됐고, 관세 리스크가 부각된 멕시코의 대미 수출은 국내 수출을 대체하며 증가했다.",
+  "chains": [
+    {
+      "claim": "4Q24 도매 판매가 전년 대비 4.8% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "지난해의 낮은 판매 기저 효과",
+          "quote": "4분기 도매 판매 실적은 76.6만대(+4.8%yoy)를 기록해 전년비 증가. 하지만, 이는 지난 해 기저 효과에 의한 것으로 전분기 대비 판매증가율은 0.7%에 그침.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지난해 기저 효과 → 전년 대비 도매 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "의한 것으로",
+      "quote": "4분기 도매 판매 실적은 76.6만대(+4.8%yoy)를 기록해 전년비 증가. 하지만, 이는 지난 해 기저 효과에 의한 것으로 전분기 대비 판매증가율은 0.7%에 그침.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 조절로 북미 출고량을 일부 감축했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고 조절",
+          "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 조절 → 북미 출고량 일부 감축",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "감축한것으로 보이며",
+      "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 조절로 인도 출고량을 일부 감축했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고 조절",
+          "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 조절 → 인도 출고량 일부 감축",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "감축한것으로 보이며",
+      "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 조절로 유럽 출고량을 일부 감축했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고 조절",
+          "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 조절 → 유럽 출고량 일부 감축",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "감축한것으로 보이며",
+      "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+      "quote_verified": true
+    },
+    {
+      "claim": "멕시코의 대미 수출 물량이 큰 폭으로 증가하며 국내 수출을 대체했다.",
+      "causal_type": "result_explanation",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "4Q24",
+      "region": "미국",
+      "segment": "멕시코산·국내산 수출 믹스",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "멕시코산 제품에 대한 관세 리스크 부각",
+          "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "멕시코 관세 리스크 대두 → 멕시코의 대미 수출 물량 증가 → 국내 수출 대체",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "재고 조절을 위해 북미, 인도, 유럽 지역 내 출고량을 일부 감축한것으로 보이며 관세 리스크가 대두된 멕시코의 대미 수출 물량이 4분기 큰 폭으로 증가하며 국내 수출을 대체",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q24",
+      "units": 766,
+      "unit_label": "천대",
+      "yoy_pct": 4.8,
+      "is_forecast": false,
+      "quote": "4분기 도매 판매 실적은 76.6만대(+4.8%yoy)를 기록해 전년비 증가.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

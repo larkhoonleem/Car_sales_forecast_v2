@@ -1,0 +1,136 @@
+{
+  "report_idx": "620962",
+  "company": "Hyundai",
+  "date": "2023-04-26",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 1Q23Review: 경이로운 실적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=620962",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:42+00:00",
+  "input_chars": {
+    "raw": 15824,
+    "cleaned": 1807,
+    "sent": 1807
+  },
+  "usage": {
+    "completion_tokens": 1673,
+    "prompt_tokens": 3278,
+    "total_tokens": 4951,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 806,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1234,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "up",
+  "summary": "반도체 수급 차질 해소로 1분기 판매 물량이 증가했고, 2분기에도 생산 사업계획 100% 달성이 가능할 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "반도체 수급 차질 해소로 1분기 판매 물량이 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 차질이 완전히 해소됐다.",
+          "quote": "반도체 수급 차질 완전 해소에 따른 물량 증가, 그랜저/아이오닉6 등 고부가가치 차종 믹스 증가가 실적 견인",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 차질 완전 해소 → 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "반도체 수급 차질 완전 해소에 따른 물량 증가, 그랜저/아이오닉6 등 고부가가치 차종 믹스 증가가 실적 견인",
+      "quote_verified": true
+    },
+    {
+      "claim": "그랜저와 아이오닉6 등 고부가가치 차량 중심으로 차종 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q23",
+      "region": "글로벌",
+      "segment": "그랜저, 아이오닉6 등 고부가가치 차종",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "그랜저와 아이오닉6의 판매 구성이 확대됐다.",
+          "quote": "판매 물량 증가와 고부가가치 차량 중심의 믹스 개선(그랜저, 아이오닉 6), 지역 믹스 개선, 품질 비용 하락으로 수익성 대폭 개선",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "그랜저·아이오닉6 판매 구성 증가 → 고부가가치 차량 중심의 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "판매 물량 증가와 고부가가치 차량 중심의 믹스 개선(그랜저, 아이오닉 6), 지역 믹스 개선, 품질 비용 하락으로 수익성 대폭 개선",
+      "quote_verified": true
+    },
+    {
+      "claim": "2분기 생산 물량은 사업계획 100% 달성이 가능하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "4월 생산이 이미 사업계획의 100% 이상을 달성했다.",
+          "quote": "4 월 이미 100% 이상 달성해 2 분기에도 사업 계획 100% 달성 가능.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "국지적인 반도체 수급 차질이 남아 있지만 생산에 큰 영향을 주는 단계는 지났다.",
+          "quote": "반도체 수급 차질 국지적으로 남아있지만 생산에 큰 영향을 주는 단계는 이미 지나감",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4월 사업계획 100% 이상 달성·반도체 차질 영향 축소 → 2분기 생산 사업계획 100% 달성 가능",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급 차질이 국지적으로 남아 있다.",
+          "quote": "반도체 수급 차질 국지적으로 남아있지만 생산에 큰 영향을 주는 단계는 이미 지나감",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "달성 가능",
+      "quote": "4 월 이미 100% 이상 달성해 2 분기에도 사업 계획 100% 달성 가능. 반도체 수급 차질 국지적으로 남아있지만 생산에 큰 영향을 주는 단계는 이미 지나감",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

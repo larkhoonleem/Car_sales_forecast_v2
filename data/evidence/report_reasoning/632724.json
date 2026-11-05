@@ -1,0 +1,108 @@
+{
+  "report_idx": "632724",
+  "company": "Hyundai",
+  "date": "2024-07-10",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) HMA 판매량 조작 관련 소송 업데이트",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:14+00:00",
+  "input_chars": {
+    "raw": 15771,
+    "cleaned": 1309,
+    "sent": 1309
+  },
+  "usage": {
+    "completion_tokens": 1438,
+    "prompt_tokens": 2950,
+    "total_tokens": 4388,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 631,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 906,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "not_discussed",
+  "summary": "실제 판매 전망은 제시하지 않았으며, HMA가 일부 북미 딜러를 통해 BEV 소매 판매물량을 과대계상하고 가담 딜러에 재고와 인센티브를 제공했다는 원고 측 주장을 다룬다.",
+  "chains": [
+    {
+      "claim": "HMA의 관여로 북미 BEV 소매 판매물량이 과대계상됐다는 혐의가 제기됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "원고는 HMA가 북미 딜러사를 통해 BEV 소매 판매물량을 과대계상하게 했다고 주장했다.",
+          "quote": "원고는 HMA가 북미 딜러사 통해 BEV 소매 판매물량을 과대계상 하게하고, 이에 가담한 딜러사에게 인기 모델 재고와 추가 인센티브를 받았다고 주장.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMA의 딜러사 관여 의혹 → BEV 소매 판매물량 과대계상 → 집계 판매량 부풀림",
+      "conditions_risks": [
+        {
+          "text": "HMA는 판매량 조작을 용인한 적이 없다고 부인하고 자체 조사에 착수했다.",
+          "quote": "HMA는 성명을 통해 원고가 제기한 판매량 조작을 용인한적 없으며, 피소에따른 자체 조사에 돌입했다고 발표.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "혐의로 피소",
+      "quote": "7/8일(미국 현지시간) 로이터통신은 HMA가 일부 딜러사 통해 BEV 판매량을부풀리기한 혐의로 피소됐다고 보도.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매량 과대계상에 가담한 북미 딜러사가 인기 모델 재고와 추가 인센티브를 받았다는 주장이 제기됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "인기 모델",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "BEV 소매 판매물량 과대계상에 가담한 딜러사에 인기 모델 재고와 추가 인센티브가 제공됐다는 주장이다.",
+          "quote": "원고는 HMA가 북미 딜러사 통해 BEV 소매 판매물량을 과대계상 하게하고, 이에 가담한 딜러사에게 인기 모델 재고와 추가 인센티브를 받았다고 주장.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 소매 판매물량 과대계상 가담 → 인기 모델 재고 배정 및 추가 인센티브 수령",
+      "conditions_risks": [
+        {
+          "text": "HMA는 해당 조작을 용인하지 않았다고 부인했으며 자체 조사에 돌입했다.",
+          "quote": "HMA는 성명을 통해 원고가 제기한 판매량 조작을 용인한적 없으며, 피소에따른 자체 조사에 돌입했다고 발표.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "주장",
+      "quote": "원고는 HMA가 북미 딜러사 통해 BEV 소매 판매물량을 과대계상 하게하고, 이에 가담한 딜러사에게 인기 모델 재고와 추가 인센티브를 받았다고 주장.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

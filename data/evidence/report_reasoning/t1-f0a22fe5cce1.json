@@ -1,0 +1,297 @@
+{
+  "report_idx": "t1-f0a22fe5cce1",
+  "company": "미국 시장",
+  "date": "2022-09-26",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: Supply Constraints, Lack of Inventory Cap US Light Vehicle Sales in September",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-supply-constraints-lack-of-inventory-cap-us-light-vehicle-sales-in-september-301633137.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:39+00:00",
+  "input_chars": {
+    "raw": 2981,
+    "cleaned": 2981,
+    "sent": 2981
+  },
+  "usage": {
+    "completion_tokens": 3359,
+    "prompt_tokens": 2754,
+    "total_tokens": 6113,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1311,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 718,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "down",
+  "summary": "공급 충격과 반도체·물류·노동 문제로 신차 재고가 부족해 2022년 9월 미국 경량차 판매가 제한되는 반면, 모델 확대와 전시장 노출로 BEV 점유율은 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "공급 충격에 따른 신차 재고 부족으로 2022년 9월 미국 경량차 판매가 110만5천 대로 제한될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 9월",
+      "region": "미국",
+      "segment": "미국 전체 경량차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "누적된 공급 충격이 신차 재고의 소비자 공급을 제한하고 있다.",
+          "quote": "The cumulative impacts of supply shocks on auto manufacturing in North America and globally continue to severely constrain sales by limiting the availability of new inventory to consumers.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미·글로벌 자동차 생산의 공급 충격 → 소비자가 이용할 수 있는 신차 재고 감소 → 미국 경량차 판매 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expect US light vehicle sales to be limited",
+      "quote": "S&P Global Mobility analysts expect US light vehicle sales to be limited to 1.105 million units in September, marking an annual rate of 13.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족과 공급망·노동·물류 문제로 미국 신차 재고가 2023년 상당 기간 200만 대 미만 또는 40일분에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 상당 기간",
+      "region": "미국",
+      "segment": "미국 전체 경량차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족을 비롯한 생산 차질과 공급망·노동·물류 문제가 지속되고 있다.",
+          "quote": "Production issues relating to ongoing shortages, especially for semiconductors, and other supply chain, labor, and logistics issues will continue to translate into US inventory remaining at below-average levels, under 2.0 million units or a 40 days' supply, well into 2023",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족·공급망·노동·물류 문제 → 생산 차질 지속 → 미국 재고가 평균 이하로 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to translate into",
+      "quote": "Production issues relating to ongoing shortages, especially for semiconductors, and other supply chain, labor, and logistics issues will continue to translate into US inventory remaining at below-average levels, under 2.0 million units or a 40 days' supply, well into 2023",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 차체 유형의 BEV 모델 확대와 전시장 노출로 BEV 판매 점유율이 상승하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "여러 완성차 업체가 새로운 차체 유형에 BEV 모델을 출시해 잠재 구매자층을 넓히고 있다.",
+          "quote": "Numerous automakers are introducing BEV models in new body style segments, spreading the technological impact of electric vehicles to an increasing population of buyers.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "전시장에 내연기관차와 나란히 배치된 BEV가 더 많은 소비자를 유인하고 있다.",
+          "quote": "BEVs sitting beside legacy internal combustion engine vehicles in dealer showrooms are enticing more consumers to the new segment.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 차체 유형의 BEV 출시·전시장 노출 확대 → 더 많은 소비자가 BEV를 고려·선택 → BEV 판매 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continues to see share gains",
+      "quote": "Despite the tight inventory picture industrywide, the battery-electric vehicle (BEV) segment continues to see share gains.",
+      "quote_verified": true
+    },
+    {
+      "claim": "8월보다 영업일이 하루 적어 2022년 9월 완성차 업체 판매량의 전월 대비 비교가 부진할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 9월",
+      "region": "미국",
+      "segment": "완성차 제조사",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "9월의 영업일이 8월보다 하루 적다.",
+          "quote": "One less selling day in September compared to August will result in slow m/m volume comparisons but expected manufacturer performances for the month reflect the ongoing market conditions.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전월 대비 영업일 하루 감소 → 판매 기회 감소 → 제조사별 전월 대비 판매량 비교 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will result in",
+      "quote": "One less selling day in September compared to August will result in slow m/m volume comparisons but expected manufacturer performances for the month reflect the ongoing market conditions.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2022년 9월",
+      "units": 1.105,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility analysts expect US light vehicle sales to be limited to 1.105 million units in September, marking an annual rate of 13.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 SAAR",
+      "period": "2022년 9월",
+      "units": 13.4,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility analysts expect US light vehicle sales to be limited to 1.105 million units in September, marking an annual rate of 13.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 누적 판매의 전년 대비 감소분",
+      "period": "2022년 1~9월",
+      "units": 1.6,
+      "unit_label": "백만 대 감소",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Through September year-to-date 2022, volumes will likely be down an estimated 1.6 million units compared to the 11.7 million units year-to-date in 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2022년",
+      "units": 14,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Through the end of the year, the S&P Global Mobility forecast for 2022 sits at 14.0 million units, although risks to the downside remain.",
+      "quote_verified": true
+    },
+    {
+      "scope": "제너럴 모터스 미국 판매",
+      "period": "2022년 9월",
+      "units": 181,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "General Motors\t181K\t-3.0 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 판매",
+      "period": "2022년 9월",
+      "units": 169,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Toyota\t169K\t-0.4 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 판매",
+      "period": "2022년 9월",
+      "units": 152,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Ford\t152K\t-3.3 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 판매",
+      "period": "2022년 9월",
+      "units": 131,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Hyundai-Kia\t131K\t-3.2 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 판매",
+      "period": "2022년 9월",
+      "units": 121,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Stellantis\t121K\t-5.0 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 판매",
+      "period": "2022년 9월",
+      "units": 74,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Honda\t74K\t+2.9 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "폭스바겐 미국 판매",
+      "period": "2022년 9월",
+      "units": 52,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Volkswagen\t52K\t-2.3 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "르노·닛산·미쓰비시 미국 판매",
+      "period": "2022년 9월",
+      "units": 49,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Renault-Nissan-Mitsubishi\t49K\t-1.9 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "기타 업체 미국 판매",
+      "period": "2022년 9월",
+      "units": 176,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Others\t176K\t-0.1 %",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2022년 9월",
+      "units": 1105,
+      "unit_label": "천 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total Estimated Volume\t1,105K\t-2.0 %",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

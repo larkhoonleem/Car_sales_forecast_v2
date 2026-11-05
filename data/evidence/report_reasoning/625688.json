@@ -1,0 +1,176 @@
+{
+  "report_idx": "625688",
+  "company": "Hyundai",
+  "date": "2023-11-21",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 코스피 시장의 육각형 남자",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=625688",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:56+00:00",
+  "input_chars": {
+    "raw": 5482,
+    "cleaned": 595,
+    "sent": 595
+  },
+  "usage": {
+    "completion_tokens": 1826,
+    "prompt_tokens": 2564,
+    "total_tokens": 4390,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 566,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 520,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 도매판매는 신흥국 회복에도 선진시장 이연수요 해소와 비우호적 매크로로 435만대(+1.6%)에 그치며, 미국 인센티브와 신흥국 판매 회복은 지역 믹스를 악화시키지만 하이브리드 수요는 트림 믹스를 개선할 전망이다.",
+  "chains": [
+    {
+      "claim": "2024년 도매판매는 435만대로 전년 대비 1.6% 증가하는 데 그칠 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주요 선진시장의 이연수요가 해소된다.",
+          "quote": "그러나주요선진시장에서의이연수요해소와비우호적인매크로상황을감안했을때, 도매판매대수는435만대(YoY +1.6%) 수준에그칠것으로예상",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "비우호적인 매크로 상황이 지속된다.",
+          "quote": "그러나주요선진시장에서의이연수요해소와비우호적인매크로상황을감안했을때, 도매판매대수는435만대(YoY +1.6%) 수준에그칠것으로예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 선진시장의 이연수요 해소·비우호적 매크로 → 판매 증가 제약 → 2024년 도매판매 435만대(+1.6%)에 그침",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "그칠것으로예상",
+      "quote": "그러나주요선진시장에서의이연수요해소와비우호적인매크로상황을감안했을때, 도매판매대수는435만대(YoY +1.6%) 수준에그칠것으로예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 인센티브 상승과 신흥국 판매 회복으로 지역 믹스가 악화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국시장의 인센티브가 상승한다.",
+          "quote": "미국시장에서의인센티브상승과신흥국시장판매회복으로인한지역믹스악화는부정적.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "신흥국시장 판매가 회복된다.",
+          "quote": "미국시장에서의인센티브상승과신흥국시장판매회복으로인한지역믹스악화는부정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 인센티브 상승·신흥국 판매 회복 → 판매의 지역 구성 변화 → 지역 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부정적",
+      "quote": "미국시장에서의인센티브상승과신흥국시장판매회복으로인한지역믹스악화는부정적.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 인센티브가 차량 가격의 9%까지 높아질 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국시장에서 인센티브 상승이 예상된다.",
+          "quote": "특히인센티브는차량가격대비9% 까지도높아질가능성충분.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국시장 인센티브 상승 → 차량 가격 대비 인센티브가 최대 9% 수준으로 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "높아질가능성충분",
+      "quote": "특히인센티브는차량가격대비9% 까지도높아질가능성충분.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 수요를 기반으로 트림 믹스 개선이 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "하이브리드 수요와 높아진 펀더멘탈이 트림 믹스를 지지한다.",
+          "quote": "그러나높아진펀더멘탈과하이브리드수요를기반으로한트림믹스개선세는여전히이어질것으로예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높아진 펀더멘탈·하이브리드 수요 → 상위 트림 판매 비중 확대 → 트림 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어질것으로예상",
+      "quote": "그러나높아진펀더멘탈과하이브리드수요를기반으로한트림믹스개선세는여전히이어질것으로예상.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2024년",
+      "units": 435,
+      "unit_label": "만대",
+      "yoy_pct": 1.6,
+      "is_forecast": true,
+      "quote": "도매판매대수는435만대(YoY +1.6%) 수준에그칠것으로예상",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

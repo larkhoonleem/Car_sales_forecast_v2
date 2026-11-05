@@ -1,0 +1,94 @@
+{
+  "report_idx": "631673",
+  "company": "Kia",
+  "date": "2024-05-30",
+  "brokerage": "하이투자증권",
+  "title": "기아(000270) 2H24: 하이브리드의 강자, 전기차의 강자",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=631673",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:57+00:00",
+  "input_chars": {
+    "raw": 8516,
+    "cleaned": 1002,
+    "sent": 1002
+  },
+  "usage": {
+    "completion_tokens": 1425,
+    "prompt_tokens": 2688,
+    "total_tokens": 4113,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 965,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 644,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 4,
+    "verified": 4
+  },
+  "volume_stance": "up",
+  "summary": "2024년 판매량은 중국 포함·제외 기준 모두 전년 대비 증가할 전망이며, 하반기에는 EV3 출시와 함께 오토랜드 광명에서 전기차 생산을 시작한다.",
+  "chains": [
+    {
+      "claim": "하반기 EV3 출시와 함께 오토랜드 광명에서 전기차 생산을 시작한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "하반기",
+      "region": "국내",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하반기 EV3 출시",
+          "quote": "하반기 출시될 EV3부터는 오토랜드 광명에서 생산하기 시작.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3 출시 → 오토랜드 광명에서 전기차 생산 시작",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "하반기 출시될 EV3부터는 오토랜드 광명에서 생산하기 시작.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2024E",
+      "units": 3422925,
+      "unit_label": "대",
+      "yoy_pct": 9.3,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  807,889  793,820  711,938  742,026  749,726  814,293  765,235  802,642  3,055,673  3,131,895  3,422,925",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2024E",
+      "units": 3122925,
+      "unit_label": "대",
+      "yoy_pct": 4.7,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  779,604  759,265  664,668  687,897  714,250  775,861  729,759  764,210  2,891,434  2,984,080  3,122,925",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

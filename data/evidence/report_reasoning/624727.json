@@ -1,0 +1,114 @@
+{
+  "report_idx": "624727",
+  "company": "Kia",
+  "date": "2023-10-30",
+  "brokerage": "유안타증권",
+  "title": "기아(000270) 2024년, EV 경쟁력을 확인할 수 있는 시기",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:08:59+00:00",
+  "input_chars": {
+    "raw": 11934,
+    "cleaned": 1288,
+    "sent": 1288
+  },
+  "usage": {
+    "completion_tokens": 2231,
+    "prompt_tokens": 2908,
+    "total_tokens": 5139,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1491,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 864,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "flat",
+  "summary": "2023년 판매량은 기존 320만대 가이던스에 대체로 부합하는 315만대로 전망했으나, EV 신차의 실제 판매 효과는 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "3Q23",
+      "units": 78,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "3Q23 판매대수는 약 78만대(중국 제외 76만대)를 기록하며 당사 추정인 80만대(중국 제외\n\n80만대)를 3% 하회(중국 제외 5% 하회).",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매",
+      "period": "3Q23",
+      "units": 76,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "3Q23 판매대수는 약 78만대(중국 제외 76만대)를 기록하며 당사 추정인 80만대(중국 제외\n\n80만대)를 3% 하회(중국 제외 5% 하회).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 당사 기존 추정",
+      "period": "3Q23",
+      "units": 80,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "3Q23 판매대수는 약 78만대(중국 제외 76만대)를 기록하며 당사 추정인 80만대(중국 제외\n\n80만대)를 3% 하회(중국 제외 5% 하회).",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매 당사 기존 추정",
+      "period": "3Q23",
+      "units": 80,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "3Q23 판매대수는 약 78만대(중국 제외 76만대)를 기록하며 당사 추정인 80만대(중국 제외\n\n80만대)를 3% 하회(중국 제외 5% 하회).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 가이던스",
+      "period": "2023년",
+      "units": 320,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사는 지난 7월 2023년 연간 가이던스 업데이트를 통해 매출액 및 영업이익률을 상향 조\n\n정했으나 판매대수 가이던스는 320만대로 유지.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "4Q23",
+      "units": 80,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "당사는 기아 4Q23 및 2023년 판매대수를\n\n각각 80만대, 315만대로 추정하여 연간 판매대수가 가이던스에 부합할 것으로 전망.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2023년",
+      "units": 315,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "당사는 기아 4Q23 및 2023년 판매대수를\n\n각각 80만대, 315만대로 추정하여 연간 판매대수가 가이던스에 부합할 것으로 전망.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

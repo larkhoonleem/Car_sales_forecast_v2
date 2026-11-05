@@ -1,0 +1,45 @@
+{
+  "report_idx": "650079",
+  "company": "Hyundai",
+  "date": "2026-06-16",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 속성이 다른 이익에 기반한 밸류에이션 할증",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650079",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:15+00:00",
+  "input_chars": {
+    "raw": 12795,
+    "cleaned": 2215,
+    "sent": 2215
+  },
+  "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 3352,
+    "total_tokens": 3460,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 31,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1308,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "이 보고서는 로보틱스 기대와 현대차 밸류에이션을 다루며 차량 판매량·생산·믹스에 대한 전망이나 인과 논리는 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

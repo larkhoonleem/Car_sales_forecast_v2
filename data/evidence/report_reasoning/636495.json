@@ -1,0 +1,206 @@
+{
+  "report_idx": "636495",
+  "company": "Hyundai",
+  "date": "2024-11-11",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 그래도 내가 걔보단 낫지",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=636495",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:14+00:00",
+  "input_chars": {
+    "raw": 9717,
+    "cleaned": 854,
+    "sent": 854
+  },
+  "usage": {
+    "completion_tokens": 2301,
+    "prompt_tokens": 2613,
+    "total_tokens": 4914,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 882,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 569,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "mixed",
+  "summary": "내수·유럽은 수요 부진과 연비 규제 불확실성으로 판매 성장이 제한되지만, 미국에서는 HMGMA 가동과 하이브리드 혼류 생산을 통해 현지 생산 비중을 높일 전망이다.",
+  "chains": [
+    {
+      "claim": "내수 판매 성장이 제한된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "내수 수요가 여전히 부진하다.",
+          "quote": "내수와 유럽 지역의 수요는 여전히 부진하며, 특히 연비 규제의불확실성이 성장을 제한.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "연비 규제 불확실성이 성장을 제한한다.",
+          "quote": "내수와 유럽 지역의 수요는 여전히 부진하며, 특히 연비 규제의불확실성이 성장을 제한.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내수 수요 부진·연비 규제 불확실성 → 시장 성장 제약 → 내수 판매 성장 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "여전히 부진",
+      "quote": "내수와 유럽 지역의 수요는 여전히 부진하며, 특히 연비 규제의불확실성이 성장을 제한.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매 성장이 제한된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 수요가 여전히 부진하다.",
+          "quote": "내수와 유럽 지역의 수요는 여전히 부진하며, 특히 연비 규제의불확실성이 성장을 제한.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "연비 규제 불확실성이 성장을 제한한다.",
+          "quote": "내수와 유럽 지역의 수요는 여전히 부진하며, 특히 연비 규제의불확실성이 성장을 제한.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 수요 부진·연비 규제 불확실성 → 시장 성장 제약 → 유럽 판매 성장 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "여전히 부진",
+      "quote": "내수와 유럽 지역의 수요는 여전히 부진하며, 특히 연비 규제의불확실성이 성장을 제한.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA는 가동 초기에 아이오닉5와 아이오닉9 생산을 시작한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "가동 초기",
+      "region": "미국",
+      "segment": "EV(아이오닉5·아이오닉9)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HMGMA 공장 가동 초기에 아이오닉5와 아이오닉9 전기차를 투입한다.",
+          "quote": "가동 초기에는 아이오닉5, 아이오닉9의 전기차로 생산 시작하지만, 하반기에는 하이브리드 혼류 생산의 가능성이 매우 높아짐.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA 공장 가동 → 아이오닉5·아이오닉9 투입 → 미국 EV 생산 시작",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "생산 시작",
+      "quote": "가동 초기에는 아이오닉5, 아이오닉9의 전기차로 생산 시작하지만, 하반기에는 하이브리드 혼류 생산의 가능성이 매우 높아짐.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA의 하이브리드 혼류 생산 가능성이 높다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "친환경차 전환 과도기에 하이브리드 수요가 높다.",
+          "quote": "친환경차 전환 과도기 속 하이브리드에 대한 높은 수요와 감마 엔진 기반의 높은 마진은여전히 긍정적.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "HMGMA는 하이브리드 혼류 생산이 가능한 공장이다.",
+          "quote": "게다가 HMGMA 공장은 하이브리드 혼류 생산이 가능한 공장.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 하이브리드 수요·HMGMA의 혼류 생산 능력 → 하이브리드 투입 → 하반기 HEV 생산 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능성이 매우 높아짐",
+      "quote": "가동 초기에는 아이오닉5, 아이오닉9의 전기차로 생산 시작하지만, 하반기에는 하이브리드 혼류 생산의 가능성이 매우 높아짐.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 현지 생산 비중을 35%에서 50% 이상으로 높일 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "HMGMA가 전기차 생산에 이어 하이브리드 혼류 생산을 할 수 있다.",
+          "quote": "가동 초기에는 아이오닉5, 아이오닉9의 전기차로 생산 시작하지만, 하반기에는 하이브리드 혼류 생산의 가능성이 매우 높아짐.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "미국 생산 비중을 35%에서 50% 이상으로 높일 기회가 생긴다.",
+          "quote": "미국 생산비중은 35%에서 50% 이상으로 높일 수 있는 기회로, 타 업체 대비 대응 방안이 확실",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA 가동·하이브리드 혼류 생산 → 미국 현지 생산 확대 → 미국 생산 비중 35%에서 50% 이상으로 상승 가능",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "높일 수 있는 기회",
+      "quote": "미국 생산비중은 35%에서 50% 이상으로 높일 수 있는 기회로, 타 업체 대비 대응 방안이 확실",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

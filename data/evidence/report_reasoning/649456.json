@@ -1,0 +1,45 @@
+{
+  "report_idx": "649456",
+  "company": "Hyundai",
+  "date": "2026-05-18",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 월드모델 전쟁, 자동차가 유튜버다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=649456",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:15+00:00",
+  "input_chars": {
+    "raw": 21096,
+    "cleaned": 3401,
+    "sent": 3401
+  },
+  "usage": {
+    "completion_tokens": 215,
+    "prompt_tokens": 4058,
+    "total_tokens": 4273,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 126,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2014,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "차량 판매량·생산·재고·차종 믹스에 대한 인과 전망은 제시되지 않았으며, 2028년부터 약 700만대의 데이터 수집 가능 자동차를 배포한다는 계획만 언급됐다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

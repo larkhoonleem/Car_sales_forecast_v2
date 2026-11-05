@@ -1,0 +1,253 @@
+{
+  "report_idx": "633320",
+  "company": "Kia",
+  "date": "2024-07-29",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [2Q24 Review] 주변 상황에 휘둘리지 않아",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=633320",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:57+00:00",
+  "input_chars": {
+    "raw": 12748,
+    "cleaned": 1200,
+    "sent": 1200
+  },
+  "usage": {
+    "completion_tokens": 4148,
+    "prompt_tokens": 2838,
+    "total_tokens": 6986,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1599,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 794,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q 글로벌 도매는 전동화 라인 전환과 일부 차종 단산으로 감소했지만, 하반기에는 북미·유럽 신차 투입과 공급 확대를 통해 판매 차질을 완화하고 HEV·BEV 및 고ASP 차종 믹스를 개선할 전망이다.",
+  "chains": [
+    {
+      "claim": "전동화 라인 전환과 리오·K5 단산으로 판매 물량에 차질이 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "그동안",
+      "region": "글로벌",
+      "segment": "전체·리오·K5",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "광명·미국 전동화 라인 전환과 리오·K5 단산",
+          "quote": "그동안 광명/미국 전동화 라인 전환에 따른 리오/K5 단산 등으로 인해발생되었던 판매 물량 차질 영향은 하반기 신차 투입을 통해 완화될 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "광명·미국 전동화 라인 전환 → 리오·K5 단산 → 판매 물량 차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "발생되었던",
+      "quote": "그동안 광명/미국 전동화 라인 전환에 따른 리오/K5 단산 등으로 인해발생되었던 판매 물량 차질 영향은 하반기 신차 투입을 통해 완화될 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 비중 확대에 따라 SUV와 전자·ADAS 등 고부가가치 차급·사양 판매가 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q24",
+      "region": "북미",
+      "segment": "SUV·전자/ADAS 사양",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 비중이 27.8만대로 전년 대비 6.4% 확대",
+          "quote": "북미 비중 확대(27.8만대, +6.4%) 통한 SUV, 전자 /ADAS 등 고부가가치 차급/사양 판매 확대가 ASP 상승을 견인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 판매 비중 확대 → SUV 및 전자·ADAS 고부가가치 차급·사양 판매 확대 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "견인",
+      "quote": "북미 비중 확대(27.8만대, +6.4%) 통한 SUV, 전자 /ADAS 등 고부가가치 차급/사양 판매 확대가 ASP 상승을 견인.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 신차 투입으로 기존 판매 물량 차질이 완화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하반기 신차 투입",
+          "quote": "그동안 광명/미국 전동화 라인 전환에 따른 리오/K5 단산 등으로 인해발생되었던 판매 물량 차질 영향은 하반기 신차 투입을 통해 완화될 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하반기 신차 투입 → 단산 및 라인 전환에 따른 공급 공백 축소 → 판매 물량 차질 완화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "완화될 전망",
+      "quote": "그동안 광명/미국 전동화 라인 전환에 따른 리오/K5 단산 등으로 인해발생되었던 판매 물량 차질 영향은 하반기 신차 투입을 통해 완화될 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "카니발·쏘렌토 PE HEV 판매 본격화와 EV6 PE 출시로 북미 전동화차 판매 증가세가 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "북미",
+      "segment": "HEV·EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "카니발·쏘렌토 PE HEV 판매 본격화 및 EV6 PE 출시",
+          "quote": "북미는 카니발/쏘렌토PE HEV 판매 본격화와 EV6 PE 출시로 상반기 EV 증가 추세를 이어갈 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "카니발·쏘렌토 PE HEV 판매 본격화 및 EV6 PE 출시 → 전동화차 제품 공급 확대 → 북미 EV 증가 추세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이어갈 것으로 기대",
+      "quote": "북미는 카니발/쏘렌토PE HEV 판매 본격화와 EV6 PE 출시로 상반기 EV 증가 추세를 이어갈 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV3 출시로 유럽의 리오 단산에 따른 판매 감소분을 만회할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "9월",
+      "region": "유럽",
+      "segment": "EV3·리오",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "9월 EV3 출시",
+          "quote": "유럽은 상반기 리오 단산에 따른 판매 감소분은 EV3(9월) 통해 만회할 계획이며, 모닝/스토닉 상반기판매 감소 영향 또한 하반기 공급 증대를 통해 최소화 추진.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3 9월 출시 → 신규 EV 판매 추가 → 리오 단산에 따른 유럽 판매 감소분 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회할 계획",
+      "quote": "유럽은 상반기 리오 단산에 따른 판매 감소분은 EV3(9월) 통해 만회할 계획이며, 모닝/스토닉 상반기판매 감소 영향 또한 하반기 공급 증대를 통해 최소화 추진.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 공급 증대로 유럽 모닝·스토닉의 상반기 판매 감소 영향을 최소화할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "모닝·스토닉",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "모닝·스토닉 공급 증대",
+          "quote": "유럽은 상반기 리오 단산에 따른 판매 감소분은 EV3(9월) 통해 만회할 계획이며, 모닝/스토닉 상반기판매 감소 영향 또한 하반기 공급 증대를 통해 최소화 추진.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하반기 공급 증대 → 모닝·스토닉 판매 가능 물량 확대 → 상반기 판매 감소 영향 최소화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "최소화 추진",
+      "quote": "유럽은 상반기 리오 단산에 따른 판매 감소분은 EV3(9월) 통해 만회할 계획이며, 모닝/스토닉 상반기판매 감소 영향 또한 하반기 공급 증대를 통해 최소화 추진.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미·유럽의 고ASP 주력 모델 판매가 물량 효과와 제품 믹스 개선에 기여할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "북미·유럽",
+      "segment": "고ASP 주력 모델",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "하반기 주력 모델 대다수가 상대적으로 높은 ASP 차종",
+          "quote": "북미/유럽에서 판매되는 하반기 주력 모델 대다수는 상대적으로 높은 ASP 차종으로물량 효과 뿐아니라 제품 Mix 개선 효과에도 기여 가능.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 높은 ASP의 주력 모델 판매 → 판매 물량 효과 확대 및 고가 차종 비중 상승 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기여 가능",
+      "quote": "북미/유럽에서 판매되는 하반기 주력 모델 대다수는 상대적으로 높은 ASP 차종으로물량 효과 뿐아니라 제품 Mix 개선 효과에도 기여 가능.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2Q24",
+      "units": 76.0,
+      "unit_label": "만대",
+      "yoy_pct": -4.1,
+      "is_forecast": false,
+      "quote": "2Q 글로벌 도매 판매 물량 감소(76.0만대, -4.1% 이하 YoY)에도 긍정적 환율 효과와 ASP 상승(36.3천만원, +6.6%) 지속으로 매출액 27.6조원(+5.0% YoY) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매",
+      "period": "2Q24",
+      "units": 27.8,
+      "unit_label": "만대",
+      "yoy_pct": 6.4,
+      "is_forecast": false,
+      "quote": "북미 비중 확대(27.8만대, +6.4%) 통한 SUV, 전자 /ADAS 등 고부가가치 차급/사양 판매 확대가 ASP 상승을 견인.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

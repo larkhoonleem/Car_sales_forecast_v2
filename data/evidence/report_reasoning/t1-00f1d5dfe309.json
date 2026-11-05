@@ -1,0 +1,449 @@
+{
+  "report_idx": "t1-00f1d5dfe309",
+  "company": "미국 시장",
+  "date": "2023-09-28",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast for September 2023",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2023-9-28-jd-power-globaldata-us-automotive-forecast-for-september-2023",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:58+00:00",
+  "input_chars": {
+    "raw": 10723,
+    "cleaned": 10723,
+    "sent": 10723
+  },
+  "usage": {
+    "completion_tokens": 6323,
+    "prompt_tokens": 4569,
+    "total_tokens": 10892,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1931,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2533,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 36,
+    "verified": 36
+  },
+  "volume_stance": "up",
+  "summary": "미국 신차 판매는 공급 확대와 견조한 수요로 증가하고 글로벌 전망도 상향됐지만, UAW 파업의 장기화는 10월 이후 미국 판매를 저해할 수 있고 EV 소매 점유율은 정체될 전망이다.",
+  "chains": [
+    {
+      "claim": "9월 미국 전체 신차 판매의 비조정 전년 대비 증가율은 추가 영업일로 더 높아진다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 9월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전년보다 영업일이 하루 많아 비조정 판매 증가율이 18.3%로 확대된다.",
+          "quote": "September 2023 has 26 selling days, one more than September 2022. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 18.3% from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "영업일 1일 증가 → 판매 기회 확대 → 비조정 판매량 증가율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to an increase",
+      "quote": "September 2023 has 26 selling days, one more than September 2022. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 18.3% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "9월 미국 소매 신차 판매의 비조정 전년 대비 증가율도 추가 영업일의 영향을 받아 12.4%에 이른다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 9월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "판매일수 조정 시 8.0%, 비조정 시 12.4% 증가한다.",
+          "quote": "Retail sales of new vehicles this month are expected to reach 1,095,500 units, an 8% increase from September 2022 when selling day adjusted.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "비조정 증가율은 12.4%다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 12.4% from 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년보다 많은 영업일 → 추가 소매 판매 기회 → 비조정 소매 판매 증가율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to reach",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 12.4% from 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제한된 차종에만 영향을 준 UAW 작업 중단은 9월 미국 판매에 거의 영향을 주지 않았다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 9월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "UAW 작업 중단의 영향이 제한된 차종에 국한됐다.",
+          "quote": "The UAW work stoppage, which has affected only a limited number of models, had a negligible effect on September sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "작업 중단 영향 차종 제한 → 시장 전체 공급 차질 제한 → 9월 판매 영향 미미",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "had a negligible effect",
+      "quote": "The UAW work stoppage, which has affected only a limited number of models, had a negligible effect on September sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 작업 중단이 길어지거나 범위가 확대되면 10월 이후 미국 판매가 차질을 빚을 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 10월 이후",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "UAW 작업 중단의 지속 기간과 범위에 따라 판매 차질이 발생할 수 있다.",
+          "quote": "However, depending on the duration and scope of the stoppage, there could be disruption to sales results in October and beyond.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 작업 중단 장기화·확대 → 차량 공급 차질 → 10월 이후 판매 감소 위험",
+      "conditions_risks": [
+        {
+          "text": "작업 중단의 지속 기간과 범위에 좌우된다.",
+          "quote": "However, depending on the duration and scope of the stoppage, there could be disruption to sales results in October and beyond.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "there could be disruption",
+      "quote": "However, depending on the duration and scope of the stoppage, there could be disruption to sales results in October and beyond.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 증가에 따른 차량 배정 확대로 9월 미국 플릿 판매가 전년 대비 56.3% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 9월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "제조업체가 늘어난 생산량을 활용해 플릿 고객에게 더 많은 차량을 배정한다.",
+          "quote": "Sales to fleet customers are still elevated as manufacturers leverage higher vehicle production to allocate more vehicles to those fleet customers.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "플릿 판매는 전년 대비 56.3% 증가할 전망이다.",
+          "quote": "Fleet sales are projected to increase 56.3% from September 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 증가 → 플릿 고객 배정 물량 확대 → 플릿 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to increase",
+      "quote": "Sales to fleet customers are still elevated as manufacturers leverage higher vehicle production to allocate more vehicles to those fleet customers.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 소매 점유율 정체로 실질 채택률이 하락한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2023년 9월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "월간 EV 소매 점유율이 8.4%에서 정체돼 실질 채택률을 낮춘다.",
+          "quote": "Monthly EV retail share is stagnant at 8.4%, driving down true adoption, which is the measure of the percent of shoppers that purchase an EV when given a viable substitute to an ICE vehicle.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 소매 점유율 8.4% 정체 → 대체 선택지가 있는 소비자의 EV 구매 비율 약화 → 실질 채택률 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is stagnant",
+      "quote": "While the availability of EVs is increasing, the retail share is stagnant, so true adoption is declining.",
+      "quote_verified": true
+    },
+    {
+      "claim": "상대적으로 강한 수요가 글로벌 경차 판매의 전년 대비 성장을 견인했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "상대적으로 강한 수요로 글로벌 판매가 전년 대비 10.5% 성장했다.",
+          "quote": "Global year-over-year growth increased 10.5% from relative strength in demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 강한 수요 → 차량 구매 증가 → 글로벌 경차 판매 10.5% 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "increased",
+      "quote": "Global year-over-year growth increased 10.5% from relative strength in demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 자동차 시장의 지속적인 예상 상회로 2023년 판매 전망이 8,680만 대에서 8,790만 대로 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "글로벌 자동차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "월별 실적이 지속적으로 예상을 웃돌아 연간 전망이 상향됐다.",
+          "quote": "As we edge toward the end of 2023, the global automotive market has consistently outperformed expectations monthly, leading to another increase to the forecast from 86.8 million units to 87.9 million units",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "월별 글로벌 판매의 지속적인 예상 상회 → 연간 실적 기대 상승 → 2023년 전망 상향",
+      "conditions_risks": [
+        {
+          "text": "UAW 파업의 미국 시장 영향과 중국 가격 전쟁이 연말 전망의 변수다.",
+          "quote": "The wildcards to the finish of 2023 are the U.S. market—which may be influenced by the ongoing UAW strike—and China, with a price war",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "leading to another increase",
+      "quote": "As we edge toward the end of 2023, the global automotive market has consistently outperformed expectations monthly, leading to another increase to the forecast from 86.8 million units to 87.9 million units",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 가격 전쟁은 더 많은 소비자를 신차 시장으로 끌어들여 판매 수요를 높인다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 말",
+      "region": "중국",
+      "segment": "중국 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "가격 전쟁이 더 많은 소비자의 신차 시장 진입을 유도한다.",
+          "quote": "China, with a price war that is attracting more consumers into the new-vehicle market but is negatively affecting OEM margins.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격 전쟁 → 신차의 소비자 유인 강화 → 신차 시장 유입 및 판매 수요 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is attracting",
+      "quote": "China, with a price war that is attracting more consumers into the new-vehicle market but is negatively affecting OEM margins.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 전망 상향의 이월 효과와 중국 단기 전망 개선으로 2024년 글로벌 판매 전망이 9,020만 대에서 9,160만 대로 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "글로벌 자동차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "2023년 전망 상향이 2024년 전망에도 반영됐다.",
+          "quote": "The lift in the forecast for 2023 has spilled into 2024, with the outlook being increased to 91.6 million units from 90.2 million.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "상향 조정의 상당 부분은 중국 단기 전망에 대한 낙관 강화 때문이다.",
+          "quote": "Much of the change is due to a more optimistic view of the short-term outlook in China.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2023년 전망 상향 및 중국 단기 전망 개선 → 2024년 기대 판매 증가 → 글로벌 전망 상향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "being increased",
+      "quote": "The lift in the forecast for 2023 has spilled into 2024, with the outlook being increased to 91.6 million units from 90.2 million.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023년 9월",
+      "units": 1309900,
+      "unit_label": "대",
+      "yoy_pct": 13.8,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for September 2023, including retail and non-retail transactions, are projected to reach 1,309,900 units, a 13.8% increase from September 2022",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2023년 9월",
+      "units": 15.4,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.4 million units, up 2 million units from September 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023년 3분기",
+      "units": 3941700,
+      "unit_label": "대",
+      "yoy_pct": 17,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales in Q3 2023 are projected to reach 3,941,700 units, a 17% increase from Q3 2022 with one more selling day.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매",
+      "period": "2023년 9월",
+      "units": 1095500,
+      "unit_label": "대",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles this month are expected to reach 1,095,500 units, an 8% increase from September 2022 when selling day adjusted.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 SAAR",
+      "period": "2023년 9월",
+      "units": 13.1,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.1 million units\t11.6 million units\t11.9 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매",
+      "period": "2023년 3분기",
+      "units": 3270000,
+      "unit_label": "대",
+      "yoy_pct": 11.9,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales in Q3 2023 are projected to reach 3,270,000 units, an 11.9% increase from Q3 2022 with one more selling day.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 누적 판매",
+      "period": "2023년 1~9월",
+      "units": 11.6,
+      "unit_label": "백만 대 초과",
+      "yoy_pct": 14.5,
+      "is_forecast": true,
+      "quote": "Year-to-date total sales through September will be slightly more than 11.6 million units—an increase of 14.5% from a year ago",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2023년 9월",
+      "units": 214360,
+      "unit_label": "대",
+      "yoy_pct": 56.3,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 214,360 units in September, up 56.3% from September 2022 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 SAAR",
+      "period": "2023년 9월",
+      "units": 90,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": 5,
+      "is_forecast": true,
+      "quote": "September is expected to have a selling rate of 90 million units, making it the fourth consecutive month above the 90-million threshold. Volume is forecasted to be up nearly 5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 자동차 판매",
+      "period": "2023년",
+      "units": 87.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "leading to another increase to the forecast from 86.8 million units to 87.9 million units, an increase of 8% from 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 자동차 판매",
+      "period": "2024년",
+      "units": 91.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The lift in the forecast for 2023 has spilled into 2024, with the outlook being increased to 91.6 million units from 90.2 million.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

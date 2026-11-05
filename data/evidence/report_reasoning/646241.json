@@ -1,0 +1,131 @@
+{
+  "report_idx": "646241",
+  "company": "Hyundai",
+  "date": "2026-01-30",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 악재는 해소, 스마트카∙휴머노이드 양산 임박",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:10:43+00:00",
+  "input_chars": {
+    "raw": 13327,
+    "cleaned": 1361,
+    "sent": 1361
+  },
+  "usage": {
+    "completion_tokens": 2291,
+    "prompt_tokens": 2994,
+    "total_tokens": 5285,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 950,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "flat",
+  "summary": "2026년 글로벌 판매량은 406.6만대로 전년 대비 0.3% 증가에 그칠 전망이며, 4Q25에는 신차 투입 준비로 터키·전주 공장이 일시 셧다운됐다.",
+  "chains": [
+    {
+      "claim": "신차 투입 준비로 터키·전주 공장이 일시적으로 셧다운됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "4Q25",
+      "region": "국내·터키",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 투입 준비",
+          "quote": "터키/전주 공장 셧다운(신차 투입 준비)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 투입 준비 → 터키·전주 공장 셧다운 → 생산 일시 중단",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "일시적인",
+      "quote": "다만, 터키/전주 공장 셧다운(신차 투입 준비)에 따른 일시적인 고정비 2,000억원",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 4054,
+      "unit_label": "천대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "판매량  4,013  4,054  4,066  971  1,035  1,006  1,042  974  1,037  1,011  1,044\n\n%yoy  1.0%  1.0%  0.3%  1.3%  1.3%  1.6%  0.0%  0.3%  0.2%  0.5%  0.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2026E",
+      "units": 4066,
+      "unit_label": "천대",
+      "yoy_pct": 0.3,
+      "is_forecast": true,
+      "quote": "판매량  4,013  4,054  4,066  971  1,035  1,006  1,042  974  1,037  1,011  1,044\n\n%yoy  1.0%  1.0%  0.3%  1.3%  1.3%  1.6%  0.0%  0.3%  0.2%  0.5%  0.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q26E",
+      "units": 974,
+      "unit_label": "천대",
+      "yoy_pct": 0.3,
+      "is_forecast": true,
+      "quote": "판매량  4,013  4,054  4,066  971  1,035  1,006  1,042  974  1,037  1,011  1,044\n\n%yoy  1.0%  1.0%  0.3%  1.3%  1.3%  1.6%  0.0%  0.3%  0.2%  0.5%  0.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q26E",
+      "units": 1037,
+      "unit_label": "천대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "판매량  4,013  4,054  4,066  971  1,035  1,006  1,042  974  1,037  1,011  1,044\n\n%yoy  1.0%  1.0%  0.3%  1.3%  1.3%  1.6%  0.0%  0.3%  0.2%  0.5%  0.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q26E",
+      "units": 1011,
+      "unit_label": "천대",
+      "yoy_pct": 0.5,
+      "is_forecast": true,
+      "quote": "판매량  4,013  4,054  4,066  971  1,035  1,006  1,042  974  1,037  1,011  1,044\n\n%yoy  1.0%  1.0%  0.3%  1.3%  1.3%  1.6%  0.0%  0.3%  0.2%  0.5%  0.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q26E",
+      "units": 1044,
+      "unit_label": "천대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "판매량  4,013  4,054  4,066  971  1,035  1,006  1,042  974  1,037  1,011  1,044\n\n%yoy  1.0%  1.0%  0.3%  1.3%  1.3%  1.6%  0.0%  0.3%  0.2%  0.5%  0.2%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

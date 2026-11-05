@@ -1,0 +1,43 @@
+{
+  "report_idx": "635816",
+  "company": "Hyundai",
+  "date": "2024-10-23",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 인도법인 상장 완료",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:11+00:00",
+  "input_chars": {
+    "raw": 10622,
+    "cleaned": 1049,
+    "sent": 1049
+  },
+  "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 2811,
+    "total_tokens": 2991,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 95,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 767,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "자동차 수요 및 인도 신차 업황 둔화 우려를 언급했으나, 판매량·생산·믹스에 미치는 구체적인 인과관계나 판매 전망은 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

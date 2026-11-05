@@ -1,0 +1,559 @@
+{
+  "report_idx": "t1-ffae60c3f545",
+  "company": "미국 시장",
+  "date": "2022-12-21",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power - LMC Automotive U.S. Automotive Forecast for December 2022",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2022-12-21-jd-power-lmc-automotive-us-automotive-forecast-for-december-2022",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:17+00:00",
+  "input_chars": {
+    "raw": 10787,
+    "cleaned": 10787,
+    "sent": 10787
+  },
+  "usage": {
+    "completion_tokens": 5118,
+    "prompt_tokens": 4570,
+    "total_tokens": 9688,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1017,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2534,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 47,
+    "verified": 47
+  },
+  "volume_stance": "mixed",
+  "summary": "미국은 재고·출하 개선으로 2023년 판매 증가가 예상되지만 2022년은 생산 제약으로 감소하며, 글로벌 판매는 공급 제약·인플레이션·지정학적 불확실성으로 단기 약세와 높은 하방 위험이 전망된다.",
+  "chains": [
+    {
+      "claim": "12월 미국 신차 총판매가 전년 대비 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 12월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 수준이 개선되고 있다.",
+          "quote": "With the improving inventory levels, December total sales volume will be up from a year ago, however there are still not enough vehicles produced to meet demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 수준 개선 → 판매 가능한 차량 증가 → 신차 총판매 증가",
+      "conditions_risks": [
+        {
+          "text": "생산량은 여전히 수요를 충족하기에 부족하다.",
+          "quote": "With the improving inventory levels, December total sales volume will be up from a year ago, however there are still not enough vehicles produced to meet demand.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will be up",
+      "quote": "With the improving inventory levels, December total sales volume will be up from a year ago, however there are still not enough vehicles produced to meet demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 미국 신차 총판매가 전년 대비 감소한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "생산 제약이 연간 판매를 제한했다.",
+          "quote": "Full year 2022 will show a total sales decrease from 2021 due to production constraints.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "마지막 5개월의 판매 증가가 상반기 감소를 상쇄하지 못했다.",
+          "quote": "The year-over-year sales increases experienced for the final five months of 2022 were not enough to offset the year-over-year sales declines in the first half of 2022",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 제약 → 판매 가능한 차량 부족 → 연간 총판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will show",
+      "quote": "Full year 2022 will show a total sales decrease from 2021 due to production constraints.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 미국 신차 소매판매가 2022년보다 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "연중 딜러 출하량이 점진적으로 증가할 조짐이 있다.",
+          "quote": "Indications are that shipments will rise incrementally throughout the year, allowing sales to increase from 2022 levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "딜러 출하량의 점진적 증가 → 판매 가능 재고 확대 → 소매판매 증가",
+      "conditions_risks": [
+        {
+          "text": "소매판매는 딜러에 출하되는 차량 수에 좌우된다.",
+          "quote": "Looking at 2023, retail sales will continue to be dictated by the number of vehicles shipped to dealerships.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "Indications are that",
+      "quote": "Indications are that shipments will rise incrementally throughout the year, allowing sales to increase from 2022 levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 미국 신차 재고 수준은 상대적으로 낮게 유지된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "지난 2년간 누적된 대기수요가 존재한다.",
+          "quote": "However, even with the probability of an economic downturn, pent-up consumer demand from the past two years will keep inventory levels relatively low.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지난 2년간 누적된 소비자 수요 → 출하 차량 흡수 → 재고 수준이 낮게 유지",
+      "conditions_risks": [
+        {
+          "text": "경기 하강 가능성이 있다.",
+          "quote": "However, even with the probability of an economic downturn, pent-up consumer demand from the past two years will keep inventory levels relatively low.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will keep",
+      "quote": "However, even with the probability of an economic downturn, pent-up consumer demand from the past two years will keep inventory levels relatively low.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 증가로 차량의 딜러 체류 기간이 늘어난다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 12월",
+      "region": "미국",
+      "segment": "딜러 재고",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산량이 증가했다.",
+          "quote": "Dealerships are continuing to pre-sell a good portion of their available inventory allocation, but increased production means vehicles are spending slightly more time at dealerships.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 증가 → 딜러 도착 차량 증가 → 판매 전 딜러 체류 기간 증가",
+      "conditions_risks": [
+        {
+          "text": "딜러들은 가용 재고의 상당 부분을 계속 선판매하고 있다.",
+          "quote": "Dealerships are continuing to pre-sell a good portion of their available inventory allocation, but increased production means vehicles are spending slightly more time at dealerships.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "means",
+      "quote": "Dealerships are continuing to pre-sell a good portion of their available inventory allocation, but increased production means vehicles are spending slightly more time at dealerships.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량당 제조사 인센티브 지출이 낮은 수준에 머문다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 12월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 차량 할인이 부재하다.",
+          "quote": "One of the factors contributing to the low level of spending is the absence of discounts on vehicles that are leased.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 차량 할인 부재 → 할인 지출 축소 → 차량당 인센티브 지출 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributing to",
+      "quote": "One of the factors contributing to the low level of spending is the absence of discounts on vehicles that are leased.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 가격과 공공 충전 부족이 EV 채택을 억제한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "가격과 공공 충전 부족이 EV 채택의 양대 장벽이다.",
+          "quote": "Right now, price and lack of public charging are the top two barriers to EV adoption.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "테슬라 가격 인상, 고가의 F-150 라이트닝 출시, 세액공제 대상 제외로 구매가능성이 악화됐다.",
+          "quote": "Affordability declined primarily because of Tesla price hikes, the rich launch of the Ford F-150 Lightning and the Inflation Reduction Act that disqualified 15 vehicles from receiving the tax credit",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격 상승·세액공제 대상 축소 및 공공 충전 부족 → 구매가능성과 이용 편의 저하 → EV 채택 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "top two barriers",
+      "quote": "Right now, price and lack of public charging are the top two barriers to EV adoption.",
+      "quote_verified": true
+    },
+    {
+      "claim": "11월 글로벌 경차 판매가 예상보다 약했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 11월",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 변동성이 글로벌 시장 회복에 계속 영향을 미쳤다.",
+          "quote": "Volume was up just 3% year over year, as market volatility continued to affect the overall global recovery.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시장 변동성 지속 → 글로벌 회복 제약 → 판매가 예상보다 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "slightly weaker than expected",
+      "quote": "November global light-vehicle sales came in slightly weaker than expected with an 83.6 million unit selling rate, but it was still nearly 3 million units stronger than November 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "12월 글로벌 경차 판매 전망이 전년 대비 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 12월",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급 제약이 지속된다.",
+          "quote": "Volume is projected at 7.1 million units, a contraction of 4% year over year as the compounding issues of supply constraints, weaker demand from inflationary pressure and geopolitical uncertainty drives the lower forecast.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "인플레이션 압력에 따른 수요 약화와 지정학적 불확실성이 겹친다.",
+          "quote": "Volume is projected at 7.1 million units, a contraction of 4% year over year as the compounding issues of supply constraints, weaker demand from inflationary pressure and geopolitical uncertainty drives the lower forecast.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 제약·인플레이션발 수요 약화·지정학적 불확실성 → 시장 회복 저해 → 글로벌 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is projected",
+      "quote": "Volume is projected at 7.1 million units, a contraction of 4% year over year as the compounding issues of supply constraints, weaker demand from inflationary pressure and geopolitical uncertainty drives the lower forecast.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 경차 판매 전망이 추가 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "12월까지 실적이 예상보다 약했다.",
+          "quote": "With less than one month of sales to finish the year, the outlook has been trimmed further on weaker-than-expected performance continuing through December.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "12월까지 예상보다 약한 판매 실적 → 연간 전망 재평가 → 2022년 판매 전망 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has been trimmed further",
+      "quote": "With less than one month of sales to finish the year, the outlook has been trimmed further on weaker-than-expected performance continuing through December.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 조기 판매 둔화로 2023년 글로벌 판매 전망이 소폭 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국의 현재 판매 둔화가 당초 예상보다 일찍 나타났다.",
+          "quote": "This is up slightly from last month, as the current pullback in China is sooner than initially expected, raising the outlook for next year slightly.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 둔화의 조기 발생 → 2023년 비교 기반 및 회복 여지 확대 → 글로벌 전망 소폭 상향",
+      "conditions_risks": [
+        {
+          "text": "여러 시장이 경기침체를 겪을 수 있어 위험과 불확실성이 높다.",
+          "quote": "We expect 2023 to carry a high level of risk and uncertainty as several markets could be dealing with a recession.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "up slightly",
+      "quote": "This is up slightly from last month, as the current pullback in China is sooner than initially expected, raising the outlook for next year slightly.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 경기 약화와 구매가능성 우려가 현실화되면 2023년 글로벌 판매 전망이 최대 200만 대 낮아질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "글로벌 경제 약화와 다수 시장의 구매가능성 우려가 존재한다.",
+          "quote": "There remains a high level of risk related to a weaker global economy and affordability concerns in many markets.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 경기 약화·구매가능성 저하 → 차량 수요 감소 → 글로벌 판매 전망 최대 200만 대 하락",
+      "conditions_risks": [
+        {
+          "text": "위험 반영 시 연간 전망은 8,350만 대까지 낮아질 수 있다.",
+          "quote": "Factoring risk could bring the forecast down by as much as 2 million units to 83.5 million units for the year.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could bring",
+      "quote": "Factoring risk could bring the forecast down by as much as 2 million units to 83.5 million units for the year.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2022년 12월",
+      "units": 1254700,
+      "unit_label": "대",
+      "yoy_pct": 5.3,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for December 2022, including retail and non-retail transactions, are projected to reach 1,254,700 units, a 5.3% increase from December 2021",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2022년 12월",
+      "units": 13.2,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 13.2 million units, down 0.7 million units from 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2022년 4분기",
+      "units": 3549800,
+      "unit_label": "대",
+      "yoy_pct": 9.6,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales in Q4 2022 are projected to reach 3,549,800 units, a 9.6% increase from Q4 2021 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2022년",
+      "units": 13687000,
+      "unit_label": "대",
+      "yoy_pct": -8.4,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for 2022 are projected to reach 13,687,000 units, an 8.4% decrease from 2021 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2022년 12월",
+      "units": 1039200,
+      "unit_label": "대",
+      "yoy_pct": -2.8,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles this month are expected to reach 1,039,200 units, a 2.8% decrease from December 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2022년 12월",
+      "units": 11.1,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t11.1 million units\t11.1 million units\t11.4 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2022년 4분기",
+      "units": 2938500,
+      "unit_label": "대",
+      "yoy_pct": 1.3,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales in Q4 2022 are projected to reach 2,938,500 units, a 1.3% increase from Q4 2021 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2022년",
+      "units": 11648200,
+      "unit_label": "대",
+      "yoy_pct": -11.3,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for 2022 are projected to reach 11,648,200 units, an 11.3% decrease from 2021 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2022년 12월",
+      "units": 215500,
+      "unit_label": "대",
+      "yoy_pct": 76.0,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 215,500 units in December, up 76.0% from December 2021 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년 12월",
+      "units": 7.1,
+      "unit_label": "백만 대",
+      "yoy_pct": -4.0,
+      "is_forecast": true,
+      "quote": "Volume is projected at 7.1 million units, a contraction of 4% year over year as the compounding issues of supply constraints, weaker demand from inflationary pressure and geopolitical uncertainty drives the lower forecast.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2022년 12월",
+      "units": 80,
+      "unit_label": "백만 대 미만(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "December’s selling rate is expected to slip below 80 million units, the weakest level since May of this year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년",
+      "units": 80.7,
+      "unit_label": "백만 대",
+      "yoy_pct": -1.0,
+      "is_forecast": true,
+      "quote": "The year is projected to finish at 80.7 million units, a contraction of 1% from 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2023년",
+      "units": 85.7,
+      "unit_label": "백만 대",
+      "yoy_pct": 6.0,
+      "is_forecast": true,
+      "quote": "Nonetheless, we forecast a 6% increase to 85.7 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매 하방 시나리오",
+      "period": "2023년",
+      "units": 83.5,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Factoring risk could bring the forecast down by as much as 2 million units to 83.5 million units for the year.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

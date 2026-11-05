@@ -1,0 +1,274 @@
+{
+  "report_idx": "633217",
+  "company": "Hyundai",
+  "date": "2024-07-26",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 2Q24 Review: 호실적에 무뎌지지 않기를…",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=633217",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:26+00:00",
+  "input_chars": {
+    "raw": 12927,
+    "cleaned": 1825,
+    "sent": 1825
+  },
+  "usage": {
+    "completion_tokens": 3413,
+    "prompt_tokens": 3269,
+    "total_tokens": 6682,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1074,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1225,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "up",
+  "summary": "2024~2025년 판매량의 완만한 증가를 전망하며, 북미·SUV·하이브리드 믹스 개선과 신형 싼타페 효과, HMGMA의 하이브리드 생산 대응을 핵심 동인으로 본다.",
+  "chains": [
+    {
+      "claim": "북미 중심의 지역 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2H24",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "높아진 펀더멘탈이 북미 중심의 지역 믹스 개선을 견인",
+          "quote": "또한 높아진 펀더멘탈이 북미 중심의지역 믹스 개선, SUV와 하이브리드 중심의 차종 믹스 개선을 이끌고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높아진 펀더멘탈 → 북미 중심 판매 확대 → 지역 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이끌고 있다",
+      "quote": "또한 높아진 펀더멘탈이 북미 중심의지역 믹스 개선, SUV와 하이브리드 중심의 차종 믹스 개선을 이끌고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 차종 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2H24",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "높아진 펀더멘탈이 SUV 중심의 차종 믹스 개선을 견인",
+          "quote": "또한 높아진 펀더멘탈이 북미 중심의지역 믹스 개선, SUV와 하이브리드 중심의 차종 믹스 개선을 이끌고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높아진 펀더멘탈 → SUV 판매 비중 확대 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이끌고 있다",
+      "quote": "또한 높아진 펀더멘탈이 북미 중심의지역 믹스 개선, SUV와 하이브리드 중심의 차종 믹스 개선을 이끌고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 차종 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2H24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "높아진 펀더멘탈이 하이브리드 중심의 차종 믹스 개선을 견인",
+          "quote": "또한 높아진 펀더멘탈이 북미 중심의지역 믹스 개선, SUV와 하이브리드 중심의 차종 믹스 개선을 이끌고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높아진 펀더멘탈 → 하이브리드 판매 비중 확대 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이끌고 있다",
+      "quote": "또한 높아진 펀더멘탈이 북미 중심의지역 믹스 개선, SUV와 하이브리드 중심의 차종 믹스 개선을 이끌고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 싼타페 효과로 인센티브 상승폭이 제한될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2H24",
+      "region": "글로벌",
+      "segment": "신형 싼타페",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 싼타페의 신차 효과",
+          "quote": "특히 신형싼타페 신차 효과가 인센티브의 상승폭을 제한할 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 싼타페 출시 효과 → 상품성·수요 지지 → 인센티브 상승폭 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "제한할 것으로 예상된다",
+      "quote": "특히 신형싼타페 신차 효과가 인센티브의 상승폭을 제한할 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA에서 하이브리드 차종 생산이 가능해질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "HMGMA 생산 레이아웃을 하이브리드 생산이 가능하도록 변경 중",
+          "quote": "다만 하이브리드 차종 생산이 가능하도록레이아웃 변경 중에 있기 때문에 트럼프의 자국 중심주의, 초기 공장 가동의 고정비부담에 대한 대응이 가능할 것으로 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA 레이아웃 변경 → 하이브리드 생산 가능 → 전기차 수요 둔화와 정책 변화에 대한 생산 대응력 확대",
+      "conditions_risks": [
+        {
+          "text": "트럼프의 자국 중심주의와 초기 공장 가동의 고정비 부담",
+          "quote": "다만 하이브리드 차종 생산이 가능하도록레이아웃 변경 중에 있기 때문에 트럼프의 자국 중심주의, 초기 공장 가동의 고정비부담에 대한 대응이 가능할 것으로 판단된다.",
+          "quote_verified": true
+        },
+        {
+          "text": "HMGMA 가동을 앞두고 전기차 수요 둔화 우려가 부각",
+          "quote": "미국 시장의 성장도 점차 둔화되기 시작했으며, HMGMA 공장 가동을앞두고 전기차 수요 둔화 우려가 불거졌다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대응이 가능할 것으로 판단된다",
+      "quote": "다만 하이브리드 차종 생산이 가능하도록레이아웃 변경 중에 있기 때문에 트럼프의 자국 중심주의, 초기 공장 가동의 고정비부담에 대한 대응이 가능할 것으로 판단된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 포함 판매량",
+      "period": "3Q24E",
+      "units": 1035941,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,199  1,060,857  1,007,371  1,086,154  985,060  1,053,585  1,035,941  1,173,312  4,173,581  4,247,898  4,308,633",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "4Q24E",
+      "units": 1173312,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,199  1,060,857  1,007,371  1,086,154  985,060  1,053,585  1,035,941  1,173,312  4,173,581  4,247,898  4,308,633",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2024E",
+      "units": 4247898,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,199  1,060,857  1,007,371  1,086,154  985,060  1,053,585  1,035,941  1,173,312  4,173,581  4,247,898  4,308,633",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2025E",
+      "units": 4308633,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,199  1,060,857  1,007,371  1,086,154  985,060  1,053,585  1,035,941  1,173,312  4,173,581  4,247,898  4,308,633",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q24E",
+      "units": 973994,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  960,155  1,001,571  952,268  1,017,141  937,286  1,011,735  973,994  1,074,459  3,931,135  3,997,474  4,058,209",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q24E",
+      "units": 1074459,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  960,155  1,001,571  952,268  1,017,141  937,286  1,011,735  973,994  1,074,459  3,931,135  3,997,474  4,058,209",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2024E",
+      "units": 3997474,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  960,155  1,001,571  952,268  1,017,141  937,286  1,011,735  973,994  1,074,459  3,931,135  3,997,474  4,058,209",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2025E",
+      "units": 4058209,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  960,155  1,001,571  952,268  1,017,141  937,286  1,011,735  973,994  1,074,459  3,931,135  3,997,474  4,058,209",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

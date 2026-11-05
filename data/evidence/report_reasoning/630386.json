@@ -1,0 +1,266 @@
+{
+  "report_idx": "630386",
+  "company": "Hyundai",
+  "date": "2024-04-26",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 1Q24 Review: 환율 냠냠, 하이브리드 냠냠",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=630386",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:43+00:00",
+  "input_chars": {
+    "raw": 13167,
+    "cleaned": 1695,
+    "sent": 1695
+  },
+  "usage": {
+    "completion_tokens": 3100,
+    "prompt_tokens": 3166,
+    "total_tokens": 6266,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 738,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1122,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "up",
+  "summary": "1분기 도매 판매는 계절적 비수기와 생산 설비 공사로 감소했지만, 2분기에는 성수기 진입으로 물량이 회복되고 HMGMA는 전기차 수요 둔화에 대응해 HEV와 BEV를 50:50으로 생산할 전망이다.",
+  "chains": [
+    {
+      "claim": "1분기 도매 판매 대수가 전년 동기 대비 1.5% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "계절적 비수기와 생산 설비 공사가 도매 판매 감소에 영향을 미쳤다.",
+          "quote": "계절적 비수기와 생산 설비 공사의 영향으로 1분기 도매 판매 대수는 YoY -1.5%를기록했으나",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "계절적 비수기와 생산 설비 공사 → 생산·판매 물량 제약 → 1분기 도매 판매 YoY 1.5% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향으로",
+      "quote": "계절적 비수기와 생산 설비 공사의 영향으로 1분기 도매 판매 대수는 YoY -1.5%를기록했으나",
+      "quote_verified": true
+    },
+    {
+      "claim": "2분기 판매 물량 효과가 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2분기가 계절적 성수기에 진입한다.",
+          "quote": "2분기는 계절적 성수기로 물량 효과가 다시 회복될 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "계절적 성수기 진입 → 판매 물량 증가 → 물량 효과 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복될 것으로 예상된다",
+      "quote": "2분기는 계절적 성수기로 물량 효과가 다시 회복될 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HMGMA의 ICE+HEV와 BEV 생산 비중은 50:50이 될 것으로 예상된다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "4분기 HMGMA 공장 가동 이후",
+      "region": "미국",
+      "segment": "ICE+HEV·BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HMGMA 가동을 앞두고 전기차 수요 둔화 우려가 제기됐다.",
+          "quote": "다만 4분기 HMGMA 공장 가동을 앞두고 전기차 수요 둔화에 대한 우려가불거졌다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "하이브리드 생산이 가능하도록 HMGMA 레이아웃을 변경하고 있다.",
+          "quote": "이에 대해서는 하이브리드 차종 생산이가능하도록 레이아웃 변경 중에 있다 언급하였다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 수요 둔화 우려 → 하이브리드 생산이 가능하도록 공장 레이아웃 변경 → ICE+HEV와 BEV 생산 비중 50:50 예상",
+      "conditions_risks": [
+        {
+          "text": "신공장 가동에 따른 고정비를 분담할 생산 물량 규모가 관건이다.",
+          "quote": "신공장을 가동하기 시작하면 고정비 부담이 높아질 수 밖에 없기 때문에이를 분담할 물량의 규모가 관건이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "예상된다",
+      "quote": "국내 공장 ICE+HEV, BEV 생산비중을 감안했을 때 50:50의 비중일 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 상업용 전기차의 실제 인센티브는 2,700달러로 산업 평균보다 소폭 낮은 수준으로 추정된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "1분기",
+      "region": "미국",
+      "segment": "상업용 EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 정부가 상업용 전기차에 보조금을 제공한다.",
+          "quote": "또한 상업용 전기차에 대한미국 정부의 보조금을 감안했을 때, 실제 인센티브는 $2,700으로 산업 평균보다 소폭낮은 수준인 것으로 추정된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 정부의 상업용 전기차 보조금 → 제조사 부담 인센티브 완화 → 실제 인센티브 2,700달러로 산업 평균보다 낮게 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정된다",
+      "quote": "또한 상업용 전기차에 대한미국 정부의 보조금을 감안했을 때, 실제 인센티브는 $2,700으로 산업 평균보다 소폭낮은 수준인 것으로 추정된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2Q24E",
+      "units": 1105593,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "3Q24E",
+      "units": 1036339,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "4Q24E",
+      "units": 1091671,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2024E",
+      "units": 4249409,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 포함 판매량",
+      "period": "2025E",
+      "units": 4310370,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 포함 판매량  1,019,955  1,063,839  1,014,214  1,083,322  1,015,807  1,105,593  1,036,339  1,091,671  4,181,330  4,249,409  4,310,370",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2Q24E",
+      "units": 1042737,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q24E",
+      "units": 974392,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q24E",
+      "units": 1026679,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2024E",
+      "units": 3998985,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2025E",
+      "units": 4059946,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중국 제외 판매량  959,927  1,001,571  952,267  1,017,141  955,178  1,042,737  974,392  1,026,679  3,930,906  3,998,985  4,059,946",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,617 @@
+{
+  "report_idx": "646456",
+  "company": "Kia",
+  "date": "2026-02-04",
+  "brokerage": "SK증권",
+  "title": "기아(000270) 26년은 미국 HEV와 유럽 EV가 성장의 축",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646456",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:19+00:00",
+  "input_chars": {
+    "raw": 11413,
+    "cleaned": 4709,
+    "sent": 4709
+  },
+  "usage": {
+    "completion_tokens": 7280,
+    "prompt_tokens": 5026,
+    "total_tokens": 12306,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1366,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2982,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 52,
+    "verified": 52
+  },
+  "volume_stance": "up",
+  "summary": "2026년 글로벌 판매는 335만 대로 증가하며, 미국 HEV 신차·현지생산 확대와 유럽 EV 라인업 확충·보조금 수혜가 핵심 성장축이다.",
+  "chains": [
+    {
+      "claim": "2026년 글로벌 판매가 335만 대로 6.8% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "미국 HEV와 유럽 EV 성장이 2026년 핵심 성장축",
+          "quote": "Key: 미국의 HEV 성장과 유럽의 EV 성장이 26년 실적의 핵심",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2026년 판매 목표 335만 대, 전년 대비 6.8% 증가",
+          "quote": "목표: 판매 335 만 대(+6.8%), 매출 122.3 조원(+7.2%), 영업이익 10.2 조원",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV 성장 및 유럽 EV 성장 → 지역·파워트레인별 물량 확대 → 글로벌 판매 6.8% 증가",
+      "conditions_risks": [
+        {
+          "text": "관세와 인센티브가 주요 리스크",
+          "quote": "주요 리스크 요인: 관세 및 인센티브",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "26 년은 미국 HEV 와 유럽 EV 가 성장의 축",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q25 글로벌 판매가 전년 대비 1.6% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q25",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 HEV 판매 호조",
+          "quote": "판매 성과: 글로벌 산업 수요는 1.6% 감소했으나, 기아는 미국 HEV 호조와 인도 GST 인하 효과로 1.6% 판매 증가 기록",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "인도 GST 인하 효과",
+          "quote": "판매 성과: 글로벌 산업 수요는 1.6% 감소했으나, 기아는 미국 HEV 호조와 인도 GST 인하 효과로 1.6% 판매 증가 기록",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV 호조 및 인도 GST 인하 → 해당 지역 판매 확대 → 산업 수요 감소에도 글로벌 판매 1.6% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록",
+      "quote": "판매 성과: 글로벌 산업 수요는 1.6% 감소했으나, 기아는 미국 HEV 호조와 인도 GST 인하 효과로 1.6% 판매 증가 기록",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 미국 HEV 판매를 전년 대비 90% 늘리고 판매 비중을 26%까지 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드와 셀토스에 HEV 추가",
+          "quote": "텔루라이드/셀토스 HEV 추가 및 조지아 공장 스포티지 HEV 양산(3~4 만 대 순증).",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "미국 HEV 판매 90% 증가 및 비중 26% 목표",
+          "quote": "계획. 전체 미국 판매 비중 중 HEV 비중을 26%까지 확대(전년 15% 미만)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드·셀토스 HEV 출시 및 스포티지 HEV 현지 양산 → HEV 공급·라인업 확대 → 미국 HEV 판매 90% 증가 및 비중 26% 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "미국 (HEV 올인): HEV 비중 26% 목표(전년비 물량 +90%). 텔루라이드/셀토스 HEV 추가 및 조지아 공장 스포티지 HEV 양산(3~4 만 대 순증).",
+      "quote_verified": true
+    },
+    {
+      "claim": "텔루라이드 연간 생산능력을 17~18만 대로 확대하고 이 중 HEV 5~6만 대를 생산한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026",
+      "region": "미국",
+      "segment": "텔루라이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드 풀체인지 모델에 HEV 추가",
+          "quote": "텔루라이드(Telluride): 풀체인지 모델에 하이브리드가 추가.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "기존 12만 대 생산능력을 17~18만 대로 증설",
+          "quote": "기존 12 만 대 생산 능력(CAPA)을 17~18만 대까지 증설 예정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 풀체인지에 HEV 추가 → 생산능력 증설 → 연간 생산 17~18만 대 중 HEV 5~6만 대 확보",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "17~18 만대중 하이브리드가 5~6 만 대를 차지 전망. 기존 12 만 대 생산 능력(CAPA)을 17~18만 대까지 증설 예정.",
+      "quote_verified": true
+    },
+    {
+      "claim": "조지아 공장의 스포티지 HEV 생산으로 미국 물량이 3~4만 대 순증한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2026",
+      "region": "미국",
+      "segment": "스포티지 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HMGMA에서 스포티지 HEV를 신규 생산",
+          "quote": "스포티지 하이브리드: HMGMA(조지아 신공장)에서 첫 생산되는 기아",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "국내 물량 대체가 아닌 3~4만 대 순증",
+          "quote": "모델. 국내 물량 대체가 아닌 약 3~4만 대 규모의 순증 물량.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "조지아 신공장 스포티지 HEV 신규 생산 → 기존 국내 물량을 대체하지 않는 추가 공급 → 미국 물량 3~4만 대 순증",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "약 3~4만 대 규모",
+      "quote": "모델. 국내 물량 대체가 아닌 약 3~4만 대 규모의 순증 물량.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 미국 EV 판매 비중 목표를 4% 미만으로 낮춘다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2026",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "보조금 폐지로 미국 EV 수익성 저하",
+          "quote": "전기차(EV) 전략 축소: 보조금 폐지 등으로 미국 내 EV 수익성이 낮아짐",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "EV 판매 비중 목표를 4% 미만으로 하향",
+          "quote": "에 따라, EV 판매 비중 목표를 4% 미만으로 낮춤. 무리하게 인센티브를써서 판매하지 않고, 혼류 생산을 통해 유연하게 대응할 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 보조금 폐지 → 미국 EV 수익성 저하 → 인센티브를 통한 무리한 판매를 지양하고 혼류생산 → EV 비중 목표 4% 미만으로 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "낮춤",
+      "quote": "에 따라, EV 판매 비중 목표를 4% 미만으로 낮춤. 무리하게 인센티브를써서 판매하지 않고, 혼류 생산을 통해 유연하게 대응할 계획",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 유럽 EV 판매를 전년 대비 60% 이상 늘리고 전체 판매 중 EV 비중을 30% 이상으로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 시장이 EV 중심으로 재편",
+          "quote": "전기차 집중: 유럽은 EV 중심으로 시장이 재편됨에 따라, 전기차 판매를",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EV2부터 EV5까지 EV 풀라인업 구축",
+          "quote": "EV2(현지생산/보조금 수혜)~EV5 풀라인업 구축으로 판매 +60% 성장 및 M/S 4.2% 달성 추진",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 시장의 EV 전환 및 EV2~EV5 풀라인업 구축 → EV 수요 대응 범위 확대 → EV 판매 60% 이상 증가 및 비중 30% 이상",
+      "conditions_risks": [
+        {
+          "text": "중국 업체 진출 등으로 유럽 경쟁과 인센티브가 상승",
+          "quote": "유럽: 경쟁 심화(중국업체 진출 등)로 인센티브가 상승 추세에 있어 다소",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획",
+      "quote": "전년 대비 60% 이상 성장시킬 계획. 전체 판매의 30% 이상을 EV 로구성 목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 시장점유율을 3.8%에서 4.2%로 높인다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2026",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽에서 EV 전환이 가속화",
+          "quote": "많이 팔리는 등 EV 전환이 가속화. 시장 점유율(M/S) 목표를 전년 3.8% 에서 4.2%로 상향",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EV3·EV4·EV5·PBV5 판매 본격화와 EV2 출시",
+          "quote": "소형 모델인 EV2가 새롭게 출시되어 라인업이 완성",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV 전환 가속 및 EV 풀라인업 완성 → EV 판매 확대 → 시장점유율 4.2% 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "많이 팔리는 등 EV 전환이 가속화. 시장 점유율(M/S) 목표를 전년 3.8% 에서 4.2%로 상향",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 현지생산과 보조금 수혜를 바탕으로 EV2 판매 4만 대를 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026",
+      "region": "유럽",
+      "segment": "EV2",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "EV2 판매 목표 4만 대",
+          "quote": "판매 목표 세분화: EV2(4 만 대), EV3(5 만 대), EV4(2.5 만 대),",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "유럽 현지생산으로 프랑스 등 보조금 수혜 가능",
+          "quote": "EV2 특징: 유럽 현지 생산으로 프랑스 등 보조금 혜택 수혜 가능",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV2 유럽 현지생산 → 프랑스 등 보조금 수혜 → EV2 판매 4만 대 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "EV2 특징: 유럽 현지 생산으로 프랑스 등 보조금 혜택 수혜 가능",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 인도 판매가 약 7% 성장하고 시장점유율 6% 수준을 목표로 한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "셀토스 풀체인지, 시로스 EV, 쏘렌토 출시",
+          "quote": "인도 시장: 셀토스 풀체인지 및 시로스 EV(2 분기), 쏘렌토(3 분기) 출시",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "약 7% 성장과 시장점유율 6% 목표",
+          "quote": "등으로 약 7%대 성장 및 M/S 6% 수준 목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "셀토스 풀체인지·시로스 EV·쏘렌토 출시 → 신차 판매 확대 → 인도 판매 약 7% 성장 및 점유율 6% 수준",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "목표",
+      "quote": "인도 시장: 셀토스 풀체인지 및 시로스 EV(2 분기), 쏘렌토(3 분기) 출시",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q25 유럽 인센티브 비용이 약 3,400억 원 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q25",
+      "region": "유럽",
+      "segment": "EV 중심",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전기차 중심의 유럽 시장 경쟁 심화",
+          "quote": "인센티브 증가: 유럽 시장 경쟁 심화(전기차 중심)로 인센티브 비용이 약 3,400 억 원 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV 시장 경쟁 심화 → 판매 촉진 비용 확대 → 인센티브 비용 약 3,400억 원 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가",
+      "quote": "인센티브 증가: 유럽 시장 경쟁 심화(전기차 중심)로 인센티브 비용이 약 3,400 억 원 증가.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 인센티브가 산업 평균 수준까지 추가 상승할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2026",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 업체 진출 등에 따른 경쟁 심화",
+          "quote": "유럽: 경쟁 심화(중국업체 진출 등)로 인센티브가 상승 추세에 있어 다소",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "산업 평균 70~80% 수준까지 인센티브 상향 계획",
+          "quote": "부정적 요인으로 작용할 수 있음. 산업 평균 수준(약 70~80%)까지 인센티브 상향 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 업체 진출 등 경쟁 심화 → 판매 경쟁 대응 필요 → 유럽 인센티브를 산업 평균 수준까지 상향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상향 계획",
+      "quote": "부정적 요인으로 작용할 수 있음. 산업 평균 수준(약 70~80%)까지 인센티브 상향 계획",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q25 고부가가치 차종과 옵션 판매로 차종 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q25",
+      "region": "글로벌",
+      "segment": "고부가가치 차종",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "고부가가치 차종 판매와 옵션 채택 증가",
+          "quote": "믹스 개선: 고부가가치 차종 판매와 옵션 채택 등으로 가격 효과가 발생(+5,000 억 원 수준)하며 믹스 개선",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고부가가치 차종 판매 및 옵션 채택 증가 → 고가 제품 판매 비중 확대 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "개선",
+      "quote": "믹스 개선: 고부가가치 차종 판매와 옵션 채택 등으로 가격 효과가 발생(+5,000 억 원 수준)하며 믹스 개선",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q25 인도 등 저수익 지역의 판매 비중이 늘면서 지역 믹스가 악화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "4Q25",
+      "region": "글로벌",
+      "segment": "지역 믹스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "인도 등 수익성이 낮은 지역의 판매 비중 증가",
+          "quote": "지역 믹스: 인도 등 수익성이 낮은 지역의 판매 비중이 늘면서 약 1,300 억 원의마이너스 영향",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 등 저수익 지역 판매 비중 증가 → 지역별 판매 구성이 저수익 지역으로 이동 → 지역 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "늘면서",
+      "quote": "지역 믹스: 인도 등 수익성이 낮은 지역의 판매 비중이 늘면서 약 1,300 억 원의마이너스 영향",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2026",
+      "units": 335,
+      "unit_label": "만 대",
+      "yoy_pct": 6.8,
+      "is_forecast": true,
+      "quote": "목표: 판매 335 만 대(+6.8%), 매출 122.3 조원(+7.2%), 영업이익 10.2 조원",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 HEV 판매",
+      "period": "2026",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 90,
+      "is_forecast": true,
+      "quote": "미국 (HEV 올인): HEV 비중 26% 목표(전년비 물량 +90%).",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 스포티지 HEV 순증 생산",
+      "period": "2026",
+      "units": null,
+      "unit_label": "3~4만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "모델. 국내 물량 대체가 아닌 약 3~4만 대 규모의 순증 물량.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 텔루라이드 연간 생산",
+      "period": "2026",
+      "units": null,
+      "unit_label": "17~18만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기존 12 만 대 생산 능력(CAPA)을 17~18만 대까지 증설 예정.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 텔루라이드 HEV 생산",
+      "period": "2026",
+      "units": null,
+      "unit_label": "5~6만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "17~18 만대중 하이브리드가 5~6 만 대를 차지 전망.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV 판매",
+      "period": "2026",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 60,
+      "is_forecast": true,
+      "quote": "전년 대비 60% 이상 성장시킬 계획. 전체 판매의 30% 이상을 EV 로구성 목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV2 판매",
+      "period": "2026",
+      "units": 4,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매 목표 세분화: EV2(4 만 대), EV3(5 만 대), EV4(2.5 만 대),",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV3 판매",
+      "period": "2026",
+      "units": 5,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매 목표 세분화: EV2(4 만 대), EV3(5 만 대), EV4(2.5 만 대),",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV4 판매",
+      "period": "2026",
+      "units": 2.5,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매 목표 세분화: EV2(4 만 대), EV3(5 만 대), EV4(2.5 만 대),",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "2026",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 7,
+      "is_forecast": true,
+      "quote": "등으로 약 7%대 성장 및 M/S 6% 수준 목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PBV 판매",
+      "period": "2026",
+      "units": 5,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "• PBV 사업: 2026 년 글로벌 판매 목표 5 만 대(PV5 중심), 2027 년",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,178 @@
+{
+  "report_idx": "620384",
+  "company": "Kia",
+  "date": "2023-04-06",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 2023 CEO Investor Day",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=620384",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:08+00:00",
+  "input_chars": {
+    "raw": 8522,
+    "cleaned": 1297,
+    "sent": 1297
+  },
+  "usage": {
+    "completion_tokens": 3343,
+    "prompt_tokens": 2846,
+    "total_tokens": 6189,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1775,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 802,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "mixed",
+  "summary": "IRA 대응으로 미국 전기차 현지 생산과 북미 플릿 비중을 확대하고 중국에서는 EV 라인업·대형 딜러망을 통해 판매 회복을 추진하지만, 과거 중국 판매는 전기차 투입 지연과 구형 모델로 부진했다.",
+  "chains": [
+    {
+      "claim": "미국에서 주요 전기차 현지 생산을 추진하고 신차 출시에 맞춰 전기차 공장을 신설할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "24년 및 신차 나오는 타이밍",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA상 전기차 보조금을 받으려면 현지 생산이 필요하다.",
+          "quote": "전기차의 경우 현지 생산을 해야 보조금을 받는 구조여서 가장 빠른 시점에 미국에서 전기차를 생산하는 방향으로 검토.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2024년 주요 전기차 현지 생산과 신차 출시 시점의 전기차 공장 신설을 검토한다.",
+          "quote": "24년에는 주요 전기차에 대해 현지 생산을 검토하고 있고, 신차 나오는 타이밍에 전기차 공장을 새로 건설하는 계획.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA의 현지 생산 보조금 요건 → 미국 내 전기차 생산 필요 → 주요 EV 현지 생산 및 전기차 공장 신설",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "검토하고 있고",
+      "quote": "전기차의 경우 현지 생산을 해야 보조금을 받는 구조여서 가장 빠른 시점에 미국에서 전기차를 생산하는 방향으로 검토. 24년에는 주요 전기차에 대해 현지 생산을 검토하고 있고, 신차 나오는 타이밍에 전기차 공장을 새로 건설하는 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 현지 생산 전까지 플릿을 활용해 전기차를 판매하고, 플릿 비중을 북미 전체 판매의 30%로 높일 방침이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "전기차의 북미 현지 생산까지 공백기간",
+      "region": "북미",
+      "segment": "플릿(전기차 대응)",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "현지 생산 전에도 전기차 보조금을 받을 수 있는 판매 채널이 플릿이다.",
+          "quote": "현재는 보조금을 받고 전기차를 판매할수 있는 채널이 플릿이므로 북미 전체 판매의 30%로 높여서 전기차 보조금 공백을메운다는 방침.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 현지 생산 전 보조금 공백 → 보조금 적용이 가능한 플릿 채널 활용 → 북미 판매 중 플릿 비중 30%로 확대",
+      "conditions_risks": [
+        {
+          "text": "북미 전기차 현지 생산까지 공백기간에 한정된 대응이다.",
+          "quote": "전기차의 북미 현지 생산까지 공백기간은 플릿을 활용해서 대응 예정.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "방침",
+      "quote": "현재는 보조금을 받고 전기차를 판매할수 있는 채널이 플릿이므로 북미 전체 판매의 30%로 높여서 전기차 보조금 공백을메운다는 방침.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 시장 변화에 맞는 전기차를 투입하지 못하고 구형 모델을 판매해 판매가 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "과거 5년",
+      "region": "중국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 시장이 전기차 중심으로 빠르게 변화했지만 기아는 전기차를 제대로 투입하지 못했다.",
+          "quote": "중국이 작년 전기차 450만대, 전기차 침투율이 21% 수준까지 왔는데 전기차를제대로 투입하지 못함.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "신기술·전기차 중심 시장에서 구형 모델을 판매했다.",
+          "quote": "결국 빠르게 신기술과 전기차로 가고 있는데 구형 구모델로 판매하다 보니 판매가 어렵게 진행이 되어왔고 결과적으로 딜러가 이익을 못내고 떠나게 되는 악순환이 발생해 몇 년간 고생.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 시장의 전기차 전환 → 전기차 투입 지연과 구형 모델 판매 → 판매 부진 → 딜러 수익 악화 및 이탈",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매가 어렵게 진행이 되어왔고",
+      "quote": "결국 빠르게 신기술과 전기차로 가고 있는데 구형 구모델로 판매하다 보니 판매가 어렵게 진행이 되어왔고 결과적으로 딜러가 이익을 못내고 떠나게 되는 악순환이 발생해 몇 년간 고생.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 라인업을 기반으로 대형 딜러 그룹을 확보해 중국 도심 전기차 판매 여건을 개선할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "중국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "기아의 EV 라인업 계획을 보고 중국 대형 딜러 그룹이 딜러십 참여를 결정했다.",
+          "quote": "특히 중국의 대형 딜러 그룹들이 있는데 기아의 EV 라인업 계획을 보고 딜러쉽을 하기로 결정.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "대형 딜러 그룹은 기존 딜러망보다 도심 판매에 강점이 있다.",
+          "quote": "과거 기아의 딜러쉽들이 주로 3선 4선 도시쪽이다 보니 전기차를 론칭하는데 매칭이 잘 안되는 측면이 있었는데 대형딜러그룹들은 도심 지역에서의 판매 강점이 있어 중요한 변화가 될 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 라인업 제시 → 대형 딜러 그룹의 딜러십 참여 → 도심 판매망 강화 → 중국 전기차 판매 여건 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "중요한 변화가 될 것으로 기대",
+      "quote": "과거 기아의 딜러쉽들이 주로 3선 4선 도시쪽이다 보니 전기차를 론칭하는데 매칭이 잘 안되는 측면이 있었는데 대형딜러그룹들은 도심 지역에서의 판매 강점이 있어 중요한 변화가 될 것으로 기대.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

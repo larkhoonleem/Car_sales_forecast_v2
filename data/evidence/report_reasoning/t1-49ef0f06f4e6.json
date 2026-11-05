@@ -1,0 +1,543 @@
+{
+  "report_idx": "t1-49ef0f06f4e6",
+  "company": "미국 시장",
+  "date": "2023-02-24",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power & LMC Automotive U.S. Automotive Forecast for February 2023",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2023-2-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-february-2023",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:49+00:00",
+  "input_chars": {
+    "raw": 9979,
+    "cleaned": 9979,
+    "sent": 9979
+  },
+  "usage": {
+    "completion_tokens": 7563,
+    "prompt_tokens": 4368,
+    "total_tokens": 11931,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2041,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2332,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 43,
+    "verified": 43
+  },
+  "volume_stance": "up",
+  "summary": "2023년 2월 미국 신차 판매는 생산·공급 개선과 대기수요의 구매 전환, 특히 플릿 공급 확대에 힘입어 증가하고, 글로벌 연간 판매도 공급 차질 완화와 견조한 시장·경제를 바탕으로 회복할 전망이다.",
+  "chains": [
+    {
+      "claim": "2023년 2월 미국 전체 신차 판매는 전년 대비 7.2% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 2월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 가용성 개선으로 구매를 미뤘던 소매·플릿 고객이 신차를 구매한다.",
+          "quote": "Improving vehicle availability is allowing more retail and fleet customers who have been waiting on the sidelines to finally buy a new vehicle.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "전체 판매는 111만7,100대로 전년 대비 7.2% 증가할 전망이다.",
+          "quote": "Total new-vehicle sales for February 2023, including retail and non-retail transactions, are projected to reach 1,117,100 units, a 7.2% increase from February 2022 according to a joint forecast from J.D. Power and LMC Automotive.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 가용성 개선 → 대기 중이던 소매·플릿 고객의 구매 실행 → 미국 전체 신차 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to reach",
+      "quote": "Improving vehicle availability is allowing more retail and fleet customers who have been waiting on the sidelines to finally buy a new vehicle.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 2월 미국 플릿 판매는 전년 대비 약 54% 증가하며 전체 판매 증가를 주도한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 2월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "제조업체의 생산 확대가 플릿 채널에 공급되는 차량을 늘린다.",
+          "quote": "The February total sales growth is due primarily to increased sales to fleet customers—up 54%—as manufacturers increase production and make more vehicles available to this segment of the industry.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제조업체 생산 확대 → 플릿용 차량 가용성 증가 → 플릿 판매 약 54% 증가 → 전체 판매 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is due primarily to",
+      "quote": "The February total sales growth is due primarily to increased sales to fleet customers—up 54%—as manufacturers increase production and make more vehicles available to this segment of the industry.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 2월 미국 신차 소매 판매는 전년 대비 0.1% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 2월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소매 차량 가용성 개선이 대기 고객의 구매를 가능하게 한다.",
+          "quote": "Improving vehicle availability is allowing more retail and fleet customers who have been waiting on the sidelines to finally buy a new vehicle.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "소매 판매는 90만7,900대로 전년 대비 0.1% 증가할 전망이다.",
+          "quote": "Retail sales of new vehicles this month are expected to reach 907,900 units, a 0.1% increase from February 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소매용 차량 가용성 개선 → 구매를 미뤘던 고객의 신차 구매 → 소매 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "소매 차량 가용성은 개선되고 있지만 여전히 극히 낮다.",
+          "quote": "Availability for retail customers is improving but remains extremely low, which is keeping prices and dealer profitability well above historic levels.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to reach",
+      "quote": "Retail sales of new vehicles this month are expected to reach 907,900 units, a 0.1% increase from February 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 2월 미국 자동차 판매량은 증가했지만 잠재 판매량에는 미치지 못한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 2월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급은 계속 늘고 있지만 재고가 월별 수요를 충족하기에는 부족하다.",
+          "quote": "While supply is consistently increasing, the inventory levels are still not sufficient to fulfill demand each month.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "불충분한 재고 → 월별 수요를 모두 충족하지 못함 → 실제 판매량이 잠재 판매량을 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is still not reaching",
+      "quote": "Even with the positive gains in February, the industry is still not reaching its sales volume potential. While supply is consistently increasing, the inventory levels are still not sufficient to fulfill demand each month.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급 증가로 딜러 재고의 초고속 판매 비중은 낮아지고 평균 보유일수는 늘어난다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 2월",
+      "region": "미국",
+      "segment": "딜러 재고",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급 증가로 더 많은 고객이 딜러가 실제 보유한 재고 차량을 구매한다.",
+          "quote": "Dealerships are still pre-selling a large portion of their inventory allocation, but increased supply means more buyers are purchasing vehicles that are in inventory at a dealership.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "입고 10일 이내 판매 비중은 43%로 낮아지고 평균 보유일수는 29일로 늘어난다.",
+          "quote": "This month, 43% of vehicles will be sold within 10 days of arriving at a dealership, down from a high of 57% in March 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 공급 증가 → 딜러의 즉시 판매 가능한 재고 확대 → 10일 이내 판매 비중 하락 및 평균 재고 보유일수 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "increased supply means",
+      "quote": "Dealerships are still pre-selling a large portion of their inventory allocation, but increased supply means more buyers are purchasing vehicles that are in inventory at a dealership.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 인센티브 지출은 소폭 늘지만 역사적으로 낮은 수준에 머문다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 2월",
+      "region": "미국",
+      "segment": "신차 인센티브",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 차량에 대한 할인이 없는 점이 낮은 인센티브 지출의 한 원인이다.",
+          "quote": "One of the factors contributing to the low level of spending is the absence of discounts on vehicles that are leased.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 차량 할인 부재 → 인센티브 지출 억제 → 역사적으로 낮은 인센티브 수준 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "One of the factors contributing",
+      "quote": "Manufacturer discounts are up slightly from a month ago, but they remain historically low.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 2월 미국 BEV 소매 비중은 기록적인 8.5%로 상승하고 PHEV 포함 EV 비중은 처음으로 10%를 넘는다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023년 2월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2022년 4분기 레벨2 충전 만족도 상승 이후 EV 수요가 급증했다.",
+          "quote": "This surge in demand for vehicles follows consumers having higher satisfaction with Level 2 charging in Q4 2022, but the industry must address declining satisfaction with DCFC fast charging or risk getting out over their skis with EV owners.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "레벨2 충전 만족도 상승 → EV 수요 증가 → BEV 및 전체 EV 소매 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "DC 급속충전 만족도 하락을 해결하지 못하면 EV 소유자 확대에 위험이 될 수 있다.",
+          "quote": "This surge in demand for vehicles follows consumers having higher satisfaction with Level 2 charging in Q4 2022, but the industry must address declining satisfaction with DCFC fast charging or risk getting out over their skis with EV owners.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "follows",
+      "quote": "Retail share of battery electric vehicles (BEVs) in the United States is on track to end February at a record 8.5%, an increase of 74% from February 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 EV 가용성은 개선된다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인기 모델의 저가·하위 트림 공급 확대가 EV 가용성 지수를 5포인트 높였다.",
+          "quote": "According to the J.D. Power EV Index, overall EV availability has increased 5 index points, driven largely by an increase of lower-priced, lower trim-level versions of popular models, such as the Ford F-150 Lightning.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인기 EV의 저가·하위 트림 확대 → 선택 가능한 EV 공급 증가 → 전체 EV 가용성 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "driven largely by",
+      "quote": "According to the J.D. Power EV Index, overall EV availability has increased 5 index points, driven largely by an increase of lower-priced, lower trim-level versions of popular models, such as the Ford F-150 Lightning.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 1월 글로벌 경차 판매는 전년 대비 8% 감소했고 예상보다 소폭 부진했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 1월",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "글로벌 공급 제약과 인플레이션이 주요 문제로 남았고 세제 변경에 따른 왜곡도 판매를 억제했다.",
+          "quote": "Global supply constraints and inflation remain key issues, though distortions from tax changes also held back the global total last month.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 제약·인플레이션·세제 변경 왜곡 → 글로벌 판매 제약 → 전년 대비 감소 및 예상 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "slightly weaker than expected",
+      "quote": "January’s global light-vehicle sales were down 8.0% year over year and the selling rate stood at 83 million units, broadly in line with Q4 2022 but slightly weaker than expected.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 1월 중국 신차 판매는 전년 대비 34% 감소하며 부진하게 출발했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 1월",
+      "region": "중국",
+      "segment": "중국 자동차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "코로나19 감염 급증과 세제 인센티브 종료가 판매 급감의 주된 원인이다.",
+          "quote": "China’s market got off to a sluggish start in 2023 with sales down 34% year over year, largely due to the spike in COVID-19 infections and the termination of the tax incentives.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "코로나19 감염 급증·세제 인센티브 종료 → 구매 및 수요 위축 → 중국 판매 34% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "largely due to",
+      "quote": "China’s market got off to a sluggish start in 2023 with sales down 34% year over year, largely due to the spike in COVID-19 infections and the termination of the tax incentives.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 1월 북미와 서유럽 판매의 전년 대비 증가는 2022년의 낮은 비교 기준 영향을 받았다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 1월",
+      "region": "북미·서유럽",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2022년 판매가 낮아 전년 대비 증가율이 확대됐다.",
+          "quote": "Both North America (up 7%) and Western Europe (up 10%) had positive year-over-year growth in January, but this should not be overemphasized since 2022 was a weak base of comparison.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2022년의 낮은 판매 기준 → 기저효과 → 북미 7%·서유럽 10% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should not be overemphasized",
+      "quote": "Both North America (up 7%) and Western Europe (up 10%) had positive year-over-year growth in January, but this should not be overemphasized since 2022 was a weak base of comparison.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 1월 동유럽 판매는 전년 대비 9% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 1월",
+      "region": "동유럽",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "우크라이나 전쟁의 장기화가 동유럽 판매를 압박했다.",
+          "quote": "As war lingers on in Ukraine, Eastern Europe is down 9% from January 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "우크라이나 전쟁 장기화 → 동유럽 자동차 수요·시장 압박 → 판매 9% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "As war lingers",
+      "quote": "As war lingers on in Ukraine, Eastern Europe is down 9% from January 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 2월 동유럽 판매의 22% 감소가 글로벌 판매량을 제약한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 2월",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장·동유럽",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "동유럽 판매가 전년 대비 22% 감소해 글로벌 판매량의 하방 요인으로 남는다.",
+          "quote": "Eastern Europe remains the drag on global volume with an expected decline of 22% from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "동유럽 판매 22% 감소 → 글로벌 판매량에 하방 압력 → 글로벌 판매 증가폭 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remains the drag",
+      "quote": "Eastern Europe remains the drag on global volume with an expected decline of 22% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 글로벌 경차 판매는 6% 증가한 8,590만 대로 회복한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급 차질이 일부 완화되고 기타 위험도 더 균형적으로 바뀌고 있다.",
+          "quote": "While the outlook still bears a high level of uncertainty, disruption is easing some and other risks also appear to be more balanced.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "시장 회복력과 양호한 세계 경제가 자동차 시장 회복을 지지한다.",
+          "quote": "Markets are resilient and economies around the world are holding up fairly well, which should keep the automotive recovery on track.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 차질 완화·위험 균형 개선·견조한 시장과 경제 → 자동차 시장 회복 지속 → 글로벌 판매 6% 증가",
+      "conditions_risks": [
+        {
+          "text": "글로벌 판매 전망에는 높은 불확실성이 남아 있다.",
+          "quote": "While the outlook still bears a high level of uncertainty, disruption is easing some and other risks also appear to be more balanced.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "should keep the automotive recovery on track",
+      "quote": "The forecast for 2023 is holding at a 6% increase, with global light-vehicle sales rounding up to 85.9 million units.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023년 2월",
+      "units": 1117100,
+      "unit_label": "대",
+      "yoy_pct": 7.2,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for February 2023, including retail and non-retail transactions, are projected to reach 1,117,100 units, a 7.2% increase from February 2022 according to a joint forecast from J.D. Power and LMC Automotive.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2023년 2월",
+      "units": 907900,
+      "unit_label": "대",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles this month are expected to reach 907,900 units, a 0.1% increase from February 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2023년 2월",
+      "units": 209200,
+      "unit_label": "대",
+      "yoy_pct": 54.2,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 209,200 units in February, up 54.2% from February 2022 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 SAAR",
+      "period": "2023년 2월",
+      "units": 12.2,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t12.2 million units\t13.6 million units\t12.2 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 SAAR",
+      "period": "2023년 2월",
+      "units": 14.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR\t14.6 million units\t16.0 million units\t13.7 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2023년 2월",
+      "units": null,
+      "unit_label": "판매량 미제시",
+      "yoy_pct": 7,
+      "is_forecast": true,
+      "quote": "Global light-vehicle sales in February are forecast to be positive, with volume forecast to increase 7%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "동유럽 경차 판매",
+      "period": "2023년 2월",
+      "units": null,
+      "unit_label": "판매량 미제시",
+      "yoy_pct": -22,
+      "is_forecast": true,
+      "quote": "Eastern Europe remains the drag on global volume with an expected decline of 22% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2023년",
+      "units": 85.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "The forecast for 2023 is holding at a 6% increase, with global light-vehicle sales rounding up to 85.9 million units.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

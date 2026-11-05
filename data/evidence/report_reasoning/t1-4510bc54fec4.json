@@ -1,0 +1,648 @@
+{
+  "report_idx": "t1-4510bc54fec4",
+  "company": "미국 시장",
+  "date": "2022-08-24",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive: U.S. Automotive Forecast for August 2022",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2022-8-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2022",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:00+00:00",
+  "input_chars": {
+    "raw": 10445,
+    "cleaned": 10445,
+    "sent": 10445
+  },
+  "usage": {
+    "completion_tokens": 7808,
+    "prompt_tokens": 4500,
+    "total_tokens": 12308,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2786,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2464,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 52,
+    "verified": 52
+  },
+  "volume_stance": "mixed",
+  "summary": "2022년 8월 미국 소매 판매는 재고 부족으로 잠재 수요를 충족하지 못하지만 총판매와 플릿은 증가하며, 중국·아시아의 강세는 글로벌 판매 전망을 상향시키는 요인이다.",
+  "chains": [
+    {
+      "claim": "2022년 8월 미국 신차 소매 판매는 재고 부족으로 잠재 판매 수준에 미치지 못한다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "강한 소비자 수요를 충족할 재고가 부족하다.",
+          "quote": "This August, the industry is still constrained by insufficient inventory to meet robust consumer demand.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "그 결과 소매 판매 속도가 잠재 수준을 달성하지 못한다.",
+          "quote": "The result is a retail sales pace that fails to fulfill its potential.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 → 강한 소비자 수요를 충족하지 못함 → 소매 판매 속도가 잠재 수준에 미달",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "fails to fulfill its potential",
+      "quote": "This August, the industry is still constrained by insufficient inventory to meet robust consumer demand. The result is a retail sales pace that fails to fulfill its potential.",
+      "quote_verified": true
+    },
+    {
+      "claim": "추가 영업일로 인해 2022년 8월 미국 소매 판매는 미조정 기준 전년 대비 1.3% 증가로 나타난다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2022년 8월은 전년 동월보다 영업일이 하루 더 많다.",
+          "quote": "August 2022 has one additional selling day compared with August 2021.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "영업일 미조정 판매량은 전년 대비 1.3% 증가한다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 1.3% from 2021.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "영업일 1일 증가 → 영업 기회 확대 → 미조정 소매 판매량이 전년 대비 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to an increase",
+      "quote": "August 2022 has one additional selling day compared with August 2021. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 1.3% from 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "추가 영업일을 반영한 미조정 기준으로 2022년 8월 미국 총 신차 판매는 전년 대비 4.6% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "신차 총판매",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2022년 8월은 전년 동월보다 영업일이 하루 더 많다.",
+          "quote": "August 2022 has one additional selling day compared with August 2021.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "영업일 미조정 총판매량은 전년 대비 4.6% 증가한다.",
+          "quote": "Comparing the sales volume without adjusting for the number of selling days translates to an increase of 4.6% from 2021.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "영업일 1일 증가 → 영업 기회 확대 → 미조정 총판매량 증가율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to an increase",
+      "quote": "Comparing the sales volume without adjusting for the number of selling days translates to an increase of 4.6% from 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 8월의 재고 부족에 따른 낮은 비교 기준 때문에 2022년 8월 판매 감소폭은 최근 몇 달보다 작다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2021년 8월은 재고 부족이 신차 판매에 큰 영향을 미친 첫 달이었다.",
+          "quote": "It should be noted that August 2021 was the first month where inventory shortages had a significant influence on new-vehicle sales.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "이에 따라 2022년 8월의 전년 대비 판매 감소폭이 최근보다 작아졌다.",
+          "quote": "Consequently, the year-over-year sales decline for August 2022 is smaller than it has been in recent months, whereas sales in August 2021 were more reflective of actual consumer demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2021년 8월 재고 부족으로 비교 기준 약화 → 기저효과 발생 → 2022년 8월 전년 대비 감소폭 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Consequently",
+      "quote": "Consequently, the year-over-year sales decline for August 2022 is smaller than it has been in recent months, whereas sales in August 2021 were more reflective of actual consumer demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족과 강한 수요로 제조업체의 할인 및 차량당 인센티브가 감소한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 부족과 강한 수요가 제조업체의 할인 축소를 가능하게 한다.",
+          "quote": "The lack of inventory, coupled with strong demand, continues to allow manufacturers to walk back discounts.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "차량당 평균 인센티브는 전년 대비 47.1% 감소한 969달러로 예상된다.",
+          "quote": "The average incentive spend per vehicle is tracking toward $969, a decrease of 47.1% from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족·강한 수요 → 할인 필요성 감소 → 차량당 인센티브 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continues to allow",
+      "quote": "The lack of inventory, coupled with strong demand, continues to allow manufacturers to walk back discounts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스 차량 할인의 부재가 차량당 인센티브 지출 감소에 기여한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 8월",
+      "region": "미국",
+      "segment": "리스 신차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 차량에 대한 할인 부재가 인센티브 지출 축소 요인이다.",
+          "quote": "One of the factors contributing to the reduction in incentive sending is the absence of discounts on vehicles that are leased.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 차량 할인 부재 → 리스 관련 판촉비 축소 → 평균 인센티브 지출 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributing to",
+      "quote": "One of the factors contributing to the reduction in incentive sending is the absence of discounts on vehicles that are leased.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 9월 미국 신차 판매는 가용 재고 부족으로 제약을 받을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 9월",
+      "region": "미국",
+      "segment": "신차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "재고 제약이 지속되며 가용 재고가 판매를 방해할 것으로 예상된다.",
+          "quote": "In September, the constraints are expected to continue with sales being hampered by available inventory.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 제약 지속 → 판매 가능한 차량 부족 → 신차 판매 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to continue",
+      "quote": "In September, the constraints are expected to continue with sales being hampered by available inventory.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 7월 중국의 인센티브가 중국 경차 판매를 전년 대비 31% 늘렸다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 7월",
+      "region": "중국",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인센티브가 중국 판매의 전년 대비 31% 증가를 견인했다.",
+          "quote": "Global sales growth accelerated in July, increasing 5.1% from a year ago thanks to China’s incentive-driven 31% year-over-year boost.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 인센티브 → 차량 수요 및 구매 확대 → 중국 판매 31% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "incentive-driven",
+      "quote": "Global sales growth accelerated in July, increasing 5.1% from a year ago thanks to China’s incentive-driven 31% year-over-year boost.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 인센티브 주도 판매 급증으로 2022년 7월 글로벌 판매가 전년 대비 5.1% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 7월",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 판매가 인센티브에 힘입어 전년 대비 31% 증가했다.",
+          "quote": "Global sales growth accelerated in July, increasing 5.1% from a year ago thanks to China’s incentive-driven 31% year-over-year boost.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 인센티브 → 중국 판매 31% 증가 → 글로벌 판매 성장률 5.1%로 가속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "thanks to",
+      "quote": "Global sales growth accelerated in July, increasing 5.1% from a year ago thanks to China’s incentive-driven 31% year-over-year boost.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급 제약과 인플레이션 압력으로 2022년 7월 서유럽 판매가 전년 대비 9% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 7월",
+      "region": "서유럽",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "공급 제약과 인플레이션 압력이 서유럽 판매 감소에 기여했다.",
+          "quote": "Supply constraints and inflationary pressure contributed to a 9% decline in Western Europe and a 12% decline in North America.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 제약·인플레이션 압력 → 차량 공급 및 구매 여력 악화 → 서유럽 판매 9% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributed to",
+      "quote": "Supply constraints and inflationary pressure contributed to a 9% decline in Western Europe and a 12% decline in North America.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급 제약과 인플레이션 압력으로 2022년 7월 북미 판매가 전년 대비 12% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 7월",
+      "region": "북미",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "공급 제약과 인플레이션 압력이 북미 판매 감소에 기여했다.",
+          "quote": "Supply constraints and inflationary pressure contributed to a 9% decline in Western Europe and a 12% decline in North America.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 제약·인플레이션 압력 → 차량 공급 및 구매 여력 악화 → 북미 판매 12% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributed to",
+      "quote": "Supply constraints and inflationary pressure contributed to a 9% decline in Western Europe and a 12% decline in North America.",
+      "quote_verified": true
+    },
+    {
+      "claim": "우크라이나 전쟁으로 2022년 7월 러시아 판매가 전년 대비 74% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 7월",
+      "region": "러시아",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "지속 중인 우크라이나 전쟁이 러시아 판매 급감을 초래했다.",
+          "quote": "The ongoing conflict in Ukraine caused a staggering 74% decline in Russia.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "우크라이나 전쟁 지속 → 러시아 자동차 시장 충격 → 판매 74% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "caused",
+      "quote": "The ongoing conflict in Ukraine caused a staggering 74% decline in Russia.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국과 주요 아시아 시장의 강세로 2022년 8월 글로벌 판매율은 9,150만 대, 판매량 증가율은 14%에 이를 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 8월",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국과 주요 아시아 시장의 판매 강세가 글로벌 판매율 상승을 견인한다.",
+          "quote": "The strength in China and other key market in Asia are expected to drive the August selling rate up to 91.5 million units, as volume growth is projected to hit 14%.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·아시아 시장 강세 → 글로벌 판매량 확대 → 글로벌 판매율 9,150만 대 및 14% 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to drive",
+      "quote": "The strength in China and other key market in Asia are expected to drive the August selling rate up to 91.5 million units, as volume growth is projected to hit 14%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국 판매 급증으로 2022년 글로벌 경차 판매 전망이 약 100만 대 상향된 8,180만 대로 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 판매량 급증이 글로벌 연간 전망을 약 100만 대 높였다.",
+          "quote": "The surge of volume in China is expected to drive the forecast for 2022 global light-vehicle sales higher by nearly 1 million units to 81.8 million, tipping the market to an increase of 0.4% from 2021.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 급증 → 글로벌 전망치 상향 → 2022년 글로벌 판매 전망 8,180만 대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to drive",
+      "quote": "The surge of volume in China is expected to drive the forecast for 2022 global light-vehicle sales higher by nearly 1 million units to 81.8 million, tipping the market to an increase of 0.4% from 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "세액공제 변경은 높은 EV 구매 고려도와 제한된 공급 때문에 단기 EV 판매량에 중대한 영향을 주지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "단기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "세액공제 가용성은 EV 수요에 영향을 주지만, 높은 구매 고려도와 제한된 공급이 단기 판매 영향을 완충한다.",
+          "quote": "Availability of tax credits will inevitably affect EV demand this year, but the high level of consideration relative to the limited availability suggests that these changes will not materially influence EV sales volume in the near term.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "세액공제 변경 → EV 수요 변화 → 높은 구매 고려도와 제한된 공급이 영향 흡수 → 단기 판매량 영향 제한",
+      "conditions_risks": [
+        {
+          "text": "세액공제 가용성은 2022년 EV 수요에 영향을 준다.",
+          "quote": "Availability of tax credits will inevitably affect EV demand this year",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "suggests that these changes will not materially influence",
+      "quote": "Availability of tax credits will inevitably affect EV demand this year, but the high level of consideration relative to the limited availability suggests that these changes will not materially influence EV sales volume in the near term.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 공급이 늘어나면서 전체 EV 판매는 계속 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 가용성 확대가 전체 EV 판매 증가를 뒷받침한다.",
+          "quote": "While overall EV sales will continue to grow as availability increases, the potential exists for disruption of sales of specific models because the changes in tax credit availability will vary significantly by model.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 가용성 증가 → 구매 가능한 차량 확대 → 전체 EV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to grow",
+      "quote": "While overall EV sales will continue to grow as availability increases, the potential exists for disruption of sales of specific models because the changes in tax credit availability will vary significantly by model.",
+      "quote_verified": true
+    },
+    {
+      "claim": "모델별 세액공제 가용성 차이로 특정 EV 모델의 판매가 교란될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "특정 EV 모델",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "세액공제 가용성 변화가 모델별로 크게 달라 특정 모델 판매를 교란할 가능성이 있다.",
+          "quote": "While overall EV sales will continue to grow as availability increases, the potential exists for disruption of sales of specific models because the changes in tax credit availability will vary significantly by model.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "모델별 세액공제 가용성 변화 → 모델별 구매 유인 차별화 → 특정 EV 모델 판매 교란",
+      "conditions_risks": [
+        {
+          "text": "세액공제 가용성 변화가 모델별로 크게 다를 수 있다.",
+          "quote": "the changes in tax credit availability will vary significantly by model.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "the potential exists",
+      "quote": "While overall EV sales will continue to grow as availability increases, the potential exists for disruption of sales of specific models because the changes in tax credit availability will vary significantly by model.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2022년 8월",
+      "units": 980425,
+      "unit_label": "대",
+      "yoy_pct": -2.6,
+      "is_forecast": true,
+      "quote": "Retail Sales 980,425 units (-2.6% lower than August 2021)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2022년 8월",
+      "units": 1136756,
+      "unit_label": "대",
+      "yoy_pct": 0.6,
+      "is_forecast": true,
+      "quote": "Total Sales 1,136,756 units (0.6% higher August 2021)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2022년 8월",
+      "units": 10.7,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 10.7 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2022년 8월",
+      "units": 13.3,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR 13.3 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2022년 8월",
+      "units": 156300,
+      "unit_label": "대",
+      "yoy_pct": 26,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 156,300 units in August, up 26% from August 2021 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2022년 8월",
+      "units": 91.5,
+      "unit_label": "백만 대",
+      "yoy_pct": 14,
+      "is_forecast": true,
+      "quote": "The strength in China and other key market in Asia are expected to drive the August selling rate up to 91.5 million units, as volume growth is projected to hit 14%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서유럽 경차 판매",
+      "period": "2022년 8월",
+      "units": null,
+      "unit_label": "대(수치 미제시)",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "We expect forecast increases of 3% in Western Europe and 6% in North America.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 경차 판매",
+      "period": "2022년 8월",
+      "units": null,
+      "unit_label": "대(수치 미제시)",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "We expect forecast increases of 3% in Western Europe and 6% in North America.",
+      "quote_verified": true
+    },
+    {
+      "scope": "남미 경차 판매",
+      "period": "2022년 8월",
+      "units": null,
+      "unit_label": "대(수치 미제시)",
+      "yoy_pct": 15,
+      "is_forecast": true,
+      "quote": "As the year-over-year changes turn more positive, South America is expected to increase 15%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년",
+      "units": 81.8,
+      "unit_label": "백만 대",
+      "yoy_pct": 0.4,
+      "is_forecast": true,
+      "quote": "The surge of volume in China is expected to drive the forecast for 2022 global light-vehicle sales higher by nearly 1 million units to 81.8 million, tipping the market to an increase of 0.4% from 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 경차 판매",
+      "period": "2022년",
+      "units": 27.4,
+      "unit_label": "백만 대",
+      "yoy_pct": 8,
+      "is_forecast": true,
+      "quote": "China sales projections have been increased to 27.4 for the year, up 8% from 2021.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

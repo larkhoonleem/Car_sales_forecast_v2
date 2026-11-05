@@ -1,0 +1,227 @@
+{
+  "report_idx": "637235",
+  "company": "Kia",
+  "date": "2024-12-04",
+  "brokerage": "LS증권",
+  "title": "기아(000270) TSR 35%로 상향",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=637235",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:30+00:00",
+  "input_chars": {
+    "raw": 3876,
+    "cleaned": 994,
+    "sent": 994
+  },
+  "usage": {
+    "completion_tokens": 2876,
+    "prompt_tokens": 2688,
+    "total_tokens": 5564,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 752,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 644,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "up",
+  "summary": "기아는 북미·유럽에서 EV 풀라인업과 HEV를 통해 친환경차 판매를 늘리고, 신흥시장에서는 중국 공장 활용으로 수출 물량을 확대할 계획이다.",
+  "chains": [
+    {
+      "claim": "북미 친환경차 판매를 확대할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV 풀라인업 구축과 HEV 판매",
+          "quote": "주요 시장인 북미와 유럽은 친환경차를 통해 판매를 확대할 계획, EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 풀라인업 구축 및 HEV 판매 → 친환경차 성장 → 북미 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매를 확대할 계획",
+      "quote": "주요 시장인 북미와 유럽은 친환경차를 통해 판매를 확대할 계획, EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 친환경차 판매를 확대할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV 풀라인업 구축과 HEV 판매",
+          "quote": "주요 시장인 북미와 유럽은 친환경차를 통해 판매를 확대할 계획, EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 풀라인업 구축 및 HEV 판매 → 친환경차 성장 → 유럽 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매를 확대할 계획",
+      "quote": "주요 시장인 북미와 유럽은 친환경차를 통해 판매를 확대할 계획, EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 판매가 2024년 32만대에서 2030년 163만대로 증가할 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV 풀라인업 구축",
+          "quote": "EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다. 파워트레인별로 살펴보면, EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%),",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 풀라인업 구축 → EV 판매 성장 → 2030년 EV 판매 163만대 및 비중 38%",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장을 지속할 전망이다",
+      "quote": "EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다. 파워트레인별로 살펴보면, EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%),",
+      "quote_verified": true
+    },
+    {
+      "claim": "xHEV 판매가 2024년 45만대에서 2030년 86만대로 증가할 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "xHEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HEV 판매를 통한 성장 지속",
+          "quote": "EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다. 파워트레인별로 살펴보면, EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%), xHEV는 2024년 45만대(14%) → 2030년 86만대(20%)다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 판매 확대 → 친환경차 성장 지속 → 2030년 xHEV 판매 86만대 및 비중 20%",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장을 지속할 전망이다",
+      "quote": "EV 풀라인업 구축 및 HEV 판매를 통한 성장을 지속할 전망이다. 파워트레인별로 살펴보면, EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%), xHEV는 2024년 45만대(14%) → 2030년 86만대(20%)다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신흥시장 대상 수출 물량을 늘릴 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "신흥국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "중국 공장을 수출 생산기지로 활용",
+          "quote": "신흥 시장은 인도 판매 확대와 중국 공장을 활용한 수출 물량 증대를 통해 판매 경쟁력을 강화할 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 공장 활용 → 신흥시장 수출 물량 증대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "강화할 계획이다",
+      "quote": "신흥 시장은 인도 판매 확대와 중국 공장을 활용한 수출 물량 증대를 통해 판매 경쟁력을 강화할 계획이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전체 판매 목표",
+      "period": "원문 기간 누락",
+      "units": 430,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "년 430만대로, CID에 제시한 수치와 동일했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2024년",
+      "units": 32,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%), xHEV는 2024년 45만대(14%) → 2030년 86만대(20%)다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 163,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%), xHEV는 2024년 45만대(14%) → 2030년 86만대(20%)다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 xHEV 판매",
+      "period": "2024년",
+      "units": 45,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%), xHEV는 2024년 45만대(14%) → 2030년 86만대(20%)다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 xHEV 판매",
+      "period": "2030년",
+      "units": 86,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV 판매 목표는 2024년 32 만대(비중 10%) → 2030년 163만대(38%), xHEV는 2024년 45만대(14%) → 2030년 86만대(20%)다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

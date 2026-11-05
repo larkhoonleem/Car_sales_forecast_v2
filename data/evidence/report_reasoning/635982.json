@@ -1,0 +1,351 @@
+{
+  "report_idx": "635982",
+  "company": "Kia",
+  "date": "2024-10-28",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [3Q24 Review] 미흡했던 물량 4Q 확대가 관건",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635982",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:57+00:00",
+  "input_chars": {
+    "raw": 12259,
+    "cleaned": 1365,
+    "sent": 1365
+  },
+  "usage": {
+    "completion_tokens": 4487,
+    "prompt_tokens": 2922,
+    "total_tokens": 7409,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 816,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 878,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 26,
+    "verified": 26
+  },
+  "volume_stance": "up",
+  "summary": "3Q 물량은 전동화 라인 전환과 리오·K5 단산으로 부진했으나, 4Q 라인 정상화와 K8·카니발 HEV 및 유럽 EV3 투입을 통해 글로벌 판매와 xEV 믹스가 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "3Q 글로벌 도매 판매가 전년 대비 감소했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "광명·미국 전동화 라인 전환과 리오·K5 단산으로 판매 물량 차질이 발생했다.",
+          "quote": "동사는 그동안 광명/미국 전동화 라인 전환에 따른 리오/K5 단산 등으로발생된 판매 물량 차질 영향을 4Q 라인 정상화 및 신차 확대 통해 회복하는 것이 관건.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "광명·미국 전동화 라인 전환 → 리오·K5 단산 → 판매 물량 차질 → 3Q 글로벌 도매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "미흡했던",
+      "quote": "글로벌 도매 판매 물량 감소 (76.4만대, -1.9% 이하 YoY)",
+      "quote_verified": true
+    },
+    {
+      "claim": "3Q 미국·유럽의 판매 인센티브 집행이 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "3Q24",
+      "region": "미국·유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국·유럽의 경쟁 심화로 판매 촉진 목적의 인센티브가 확대됐다.",
+          "quote": "미국/유럽 경쟁 심화에 따른 판매 촉진 목적의 인센티브 집행(+4,670억원) 등이 비용 증가에 영향.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국·유럽 경쟁 심화 → 판매 촉진 필요성 확대 → 인센티브 집행 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향",
+      "quote": "미국/유럽 경쟁 심화에 따른 판매 촉진 목적의 인센티브 집행(+4,670억원) 등이 비용 증가에 영향.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q 글로벌 판매 물량이 80.1만대로 확대될 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "전동화 라인의 정상화와 신차 확대를 통해 기존 물량 차질을 회복할 계획이다.",
+          "quote": "동사는 그동안 광명/미국 전동화 라인 전환에 따른 리오/K5 단산 등으로발생된 판매 물량 차질 영향을 4Q 라인 정상화 및 신차 확대 통해 회복하는 것이 관건.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "회사는 4Q 글로벌 물량 계획으로 80.1만대, 전년 대비 9.0% 증가를 제시했다.",
+          "quote": "이에, 동사는 4Q 글로벌 물량 계획 80.1만대(+9.0%) 제시하며 물량 차질 영향 최소화 계획을 발표했으며, HEV 판매 비중을 글로벌전반으로 확대하는 물량 계획 제시.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동화 라인 정상화 및 신차 확대 → 단산에 따른 물량 차질 회복 → 4Q 글로벌 판매 80.1만대로 증가",
+      "conditions_risks": [
+        {
+          "text": "HEV 공급 제약을 4Q에 얼마나 빠르게 해소하는지가 중요하다.",
+          "quote": "특히 HEV 공급 제약 등을 4Q에 얼마나 빠르게 해소할 수있는가가 중요.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획을 발표",
+      "quote": "이에, 동사는 4Q 글로벌 물량 계획 80.1만대(+9.0%) 제시하며 물량 차질 영향 최소화 계획을 발표했으며, HEV 판매 비중을 글로벌전반으로 확대하는 물량 계획 제시.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q 글로벌 HEV 판매 비중이 확대될 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "회사가 글로벌 전반에서 HEV 판매 비중을 확대하는 물량 계획을 제시했다.",
+          "quote": "이에, 동사는 4Q 글로벌 물량 계획 80.1만대(+9.0%) 제시하며 물량 차질 영향 최소화 계획을 발표했으며, HEV 판매 비중을 글로벌전반으로 확대하는 물량 계획 제시.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 공급 제약 해소 및 HEV 물량 확대 → 글로벌 HEV 판매 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "HEV 공급 제약의 신속한 해소가 필요하다.",
+          "quote": "특히 HEV 공급 제약 등을 4Q에 얼마나 빠르게 해소할 수있는가가 중요.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획 제시",
+      "quote": "HEV 판매 비중을 글로벌전반으로 확대하는 물량 계획 제시.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q 국내 K8 HEV 판매가 6천대 확대될 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "국내",
+      "segment": "K8 HEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "K8 HEV 판매를 6천대 확대해 HEV 공급 제약에 따른 비중 확대 어려움을 해소한다.",
+          "quote": "국내는 K8 HEV(+6천대), 북미는 카니발HEV(+7천대) 판매 확대 통해 그동안 HEV 공급 제약에 따른 비중 확대 어려움을 해소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "K8 HEV 공급·판매 확대 → 기존 HEV 공급 제약 완화 → 국내 K8 HEV 판매 6천대 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 확대",
+      "quote": "국내는 K8 HEV(+6천대), 북미는 카니발HEV(+7천대) 판매 확대 통해 그동안 HEV 공급 제약에 따른 비중 확대 어려움을 해소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q 북미 카니발 HEV 판매가 7천대 확대될 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "북미",
+      "segment": "카니발 HEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "카니발 HEV 판매를 7천대 확대해 HEV 공급 제약에 따른 비중 확대 어려움을 해소한다.",
+          "quote": "국내는 K8 HEV(+6천대), 북미는 카니발HEV(+7천대) 판매 확대 통해 그동안 HEV 공급 제약에 따른 비중 확대 어려움을 해소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "카니발 HEV 공급·판매 확대 → 기존 HEV 공급 제약 완화 → 북미 카니발 HEV 판매 7천대 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 확대",
+      "quote": "국내는 K8 HEV(+6천대), 북미는 카니발HEV(+7천대) 판매 확대 통해 그동안 HEV 공급 제약에 따른 비중 확대 어려움을 해소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q 유럽 EV3 투입으로 BEV 판매 차질을 만회할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "유럽",
+      "segment": "EV·EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에 EV3 9천대를 투입해 소형차 단산에 따른 판매 차질을 만회한다.",
+          "quote": "또한, BEV의 경우는 4Q 유럽 EV3(+9천대) 투입을 통해 그동안 소형 단산에 따른 유럽 판매 차질을 만회할 계획.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소형차 단산 → 유럽 판매 차질 → EV3 9천대 투입 → 판매 차질 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회할 계획",
+      "quote": "또한, BEV의 경우는 4Q 유럽 EV3(+9천대) 투입을 통해 그동안 소형 단산에 따른 유럽 판매 차질을 만회할 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV·BEV 라인업 확대가 북미·유럽의 판매 물량과 제품 믹스를 개선할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "북미·유럽",
+      "segment": "HEV·BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "HEV·BEV 라인업 확대 시 기존 주력 차종이 ASP가 높은 차종으로 대체된다.",
+          "quote": "HEV/BEV 라인업 확대 시 북미/유럽 등 기존 해당 권역 주력 차종이 ASP 높은 차종으로 대체됨에 따라, 물량 효과 뿐아니라 제품 믹스 개선에도 기여할 것으로예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV·BEV 라인업 확대 → 기존 주력 차종을 ASP 높은 차종으로 대체 → 판매 물량 및 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기여할 것으로예상",
+      "quote": "HEV/BEV 라인업 확대 시 북미/유럽 등 기존 해당 권역 주력 차종이 ASP 높은 차종으로 대체됨에 따라, 물량 효과 뿐아니라 제품 믹스 개선에도 기여할 것으로예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 xEV 중심 신차가 판매 물량을 늘릴 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "xEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "전동화 라인 전환에 따른 단산 영향 정상화와 xEV 중심 신차가 물량 증대로 이어진다.",
+          "quote": "그러나, 전동화 라인 전환에 따른 단산 영향 정상화와 xEV 중심 ’25년 신차 통한 물량 증대는 인센티브 상승 등 실적 둔화 영향을 상쇄가능.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전동화 라인 단산 영향 정상화 및 xEV 중심 신차 출시 → 공급·판매 확대 → 2025년 물량 증가",
+      "conditions_risks": [
+        {
+          "text": "미국 대선에 따른 업황 불확실성과 미국·유럽 경쟁 심화에 따른 인센티브 증가가 존재한다.",
+          "quote": "미국 대선 등 업황 불확실성과 미국/유럽 경쟁 심화에 따른 인센티브 증가는 최근 동사의 실적 Peak-out 우려를 고조시키며 주가 흐름에 부정적 요소로 작용.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "상쇄가능",
+      "quote": "그러나, 전동화 라인 전환에 따른 단산 영향 정상화와 xEV 중심 ’25년 신차 통한 물량 증대는 인센티브 상승 등 실적 둔화 영향을 상쇄가능.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매 물량",
+      "period": "4Q24",
+      "units": 80.1,
+      "unit_label": "만대",
+      "yoy_pct": 9.0,
+      "is_forecast": true,
+      "quote": "이에, 동사는 4Q 글로벌 물량 계획 80.1만대(+9.0%) 제시하며 물량 차질 영향 최소화 계획을 발표했으며, HEV 판매 비중을 글로벌전반으로 확대하는 물량 계획 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 K8 HEV 판매 확대",
+      "period": "4Q24",
+      "units": 6,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "국내는 K8 HEV(+6천대), 북미는 카니발HEV(+7천대) 판매 확대 통해 그동안 HEV 공급 제약에 따른 비중 확대 어려움을 해소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 카니발 HEV 판매 확대",
+      "period": "4Q24",
+      "units": 7,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "국내는 K8 HEV(+6천대), 북미는 카니발HEV(+7천대) 판매 확대 통해 그동안 HEV 공급 제약에 따른 비중 확대 어려움을 해소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV3 투입",
+      "period": "4Q24",
+      "units": 9,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "또한, BEV의 경우는 4Q 유럽 EV3(+9천대) 투입을 통해 그동안 소형 단산에 따른 유럽 판매 차질을 만회할 계획.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

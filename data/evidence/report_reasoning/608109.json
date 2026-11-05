@@ -1,0 +1,208 @@
+{
+  "report_idx": "608109",
+  "company": "Hyundai",
+  "date": "2022-04-26",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 1Q22Review: 올해 영업이익 전망치 9조원 으로 상향 조정",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=608109",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:13+00:00",
+  "input_chars": {
+    "raw": 14192,
+    "cleaned": 877,
+    "sent": 877
+  },
+  "usage": {
+    "completion_tokens": 2785,
+    "prompt_tokens": 2669,
+    "total_tokens": 5454,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1271,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 625,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "up",
+  "summary": "반도체 수급 개선에 따라 분기별 생산량이 회복되고 전기차·SUV 라인업 확대의 판매 증가 효과가 하반기로 갈수록 본격화될 전망이다.",
+  "chains": [
+    {
+      "claim": "제네시스 판매 증가로 차종 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q22",
+      "region": "미명시",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "제네시스 판매가 증가했다.",
+          "quote": "판매 감소와 원자재 가격 상승 압력에도 불구하고 제네시스, SUV 판매 증가에 따른 믹스 개선과 환율효과, 인센티브 감소 효과로 수익성 개선됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 판매 증가 → 고급 차종 비중 확대 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "판매 감소와 원자재 가격 상승 압력에도 불구하고 제네시스, SUV 판매 증가에 따른 믹스 개선과 환율효과, 인센티브 감소 효과로 수익성 개선됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 판매 증가로 차종 믹스가 개선됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q22",
+      "region": "미명시",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "SUV 판매가 증가했다.",
+          "quote": "판매 감소와 원자재 가격 상승 압력에도 불구하고 제네시스, SUV 판매 증가에 따른 믹스 개선과 환율효과, 인센티브 감소 효과로 수익성 개선됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV 판매 증가 → SUV 판매 비중 확대 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "판매 감소와 원자재 가격 상승 압력에도 불구하고 제네시스, SUV 판매 증가에 따른 믹스 개선과 환율효과, 인센티브 감소 효과로 수익성 개선됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1분기를 저점으로 매 분기 생산량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2Q22 이후",
+      "region": "미명시",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 차질이 개선되는 흐름이다.",
+          "quote": "반도체 수급 차질 개선 흐름에 따른 변수가 있지만 1 분기를 저점으로 매 분기 생산량 증가를 기대할 수 있을 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 차질 개선 → 생산 제약 완화 → 매 분기 생산량 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급 차질 개선 흐름에는 변수가 있다.",
+          "quote": "반도체 수급 차질 개선 흐름에 따른 변수가 있지만 1 분기를 저점으로 매 분기 생산량 증가를 기대할 수 있을 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대할 수 있을 것",
+      "quote": "반도체 수급 차질 개선 흐름에 따른 변수가 있지만 1 분기를 저점으로 매 분기 생산량 증가를 기대할 수 있을 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전기차 라인업 확대에 따른 판매 증가 효과가 하반기로 갈수록 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 하반기",
+      "region": "미명시",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "전기차 라인업이 확대된다.",
+          "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "반도체 수급 개선이 판매 증가 효과 발현의 전제다.",
+          "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 개선 → 전기차 라인업 확대 효과 현실화 → 전기차 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급이 개선돼야 한다.",
+          "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "반도체 수급 개선되면",
+      "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV 라인업 확대에 따른 판매 증가 효과가 하반기로 갈수록 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년 하반기",
+      "region": "미명시",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "SUV 라인업이 확대된다.",
+          "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "반도체 수급 개선이 판매 증가 효과 발현의 전제다.",
+          "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 수급 개선 → SUV 라인업 확대 효과 현실화 → SUV 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 수급이 개선돼야 한다.",
+          "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "반도체 수급 개선되면",
+      "quote": "반도체 수급 개선되면 전기차/SUV 라인업확대에 따른 판매 증가 효과 본격적으로 발현되기 때문에 하반기로 갈수록 매력도 높아질 것.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

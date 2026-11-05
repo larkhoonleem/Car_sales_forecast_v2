@@ -1,0 +1,243 @@
+{
+  "report_idx": "620943",
+  "company": "Hyundai",
+  "date": "2023-04-26",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) Quality Q",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=620943",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:33+00:00",
+  "input_chars": {
+    "raw": 16368,
+    "cleaned": 1379,
+    "sent": 1379
+  },
+  "usage": {
+    "completion_tokens": 2355,
+    "prompt_tokens": 2889,
+    "total_tokens": 5244,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 642,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 845,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "up",
+  "summary": "전 세계 Retail 수요는 소비 둔화로 정체되지만, Fleet 수요 정상화와 대기 수요 소화, 현대차의 BEV 공급 경쟁력을 바탕으로 판매량과 총수요의 증가가 적어도 2년간 지속될 것으로 본다.",
+  "chains": [
+    {
+      "claim": "중국 제외 연결 판매량이 전년 대비 14% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌(중국 제외)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "BEV 판매가 80%, SUV 판매가 15% 증가하며 전체 판매 증가를 이끌었다.",
+          "quote": "판매 증가를 이끈 차종은 BEV와 SUV이다. BEV +80%, SUV +15% 늘었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV·SUV 판매 증가 → 중국 제외 연결 판매량 14% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "연결 대상 (중국 제외) 판매량이 +14% YoY (이하 YoY) 증가했다. 월간 흐름도 인상적이다. 1월 +4%, 2월 +11%, 3월 +24% 늘어났다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV와 SUV 판매 증가가 판매가격 상승을 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "pricing",
+      "horizon": "미명시",
+      "region": "글로벌(중국 제외)",
+      "segment": "BEV·SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "상대적으로 가격이 높은 BEV와 SUV의 판매가 증가했다.",
+          "quote": "상대적으로 가격이 높은 이들 차종의 판매 증가는 판매량 확대뿐 아니라판매가격의 상승도 이끌어간다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 고가인 BEV·SUV 판매 증가 → 고가 차종 믹스 확대 → 판매가격 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "상대적으로 가격이 높은 이들 차종의 판매 증가는 판매량 확대뿐 아니라판매가격의 상승도 이끌어간다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전 세계 Retail 수요는 정체될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "Retail",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전 세계적인 소비 둔화 기조가 이어지고 있다.",
+          "quote": "전세계적인 소비 둔화 기조 속 Retail 수요 정체는어쩔 수 없다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전 세계 소비 둔화 → Retail 구매 수요 약화 → Retail 수요 정체",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "어쩔 수 없다",
+      "quote": "전세계적인 소비 둔화 기조 속 Retail 수요 정체는어쩔 수 없다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Fleet 수요의 폭발적 성장이 나타나고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "Fleet",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "지난 3년간 Fleet 수요가 눌려 있었다.",
+          "quote": "그러나 지난 3년간 눌려왔던 Fleet 수요가 폭발적 성장을 보이고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지난 3년간 억눌린 Fleet 수요 → 수요 정상화 → Fleet 수요의 폭발적 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "그러나 지난 3년간 눌려왔던 Fleet 수요가 폭발적 성장을 보이고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Retail과 Fleet을 합한 총수요의 전년 대비 증가가 적어도 2년간 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "앞으로 적어도 2년",
+      "region": "글로벌",
+      "segment": "전체(Retail+Fleet)",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Fleet 업계의 수요 정상화와 대기 수요 소화가 진행되고 있다.",
+          "quote": "Fleet 업계의 수요 정상화와 대기 수요 소화가 작동하며 총 수요 (Retail + Fleet) 의 YoY 확장이 앞으로 적어도 2년은 지속된다고 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Fleet 수요 정상화·대기 수요 소화 → Fleet 수요 확대 → Retail 정체를 상쇄하며 총수요의 전년 대비 증가 지속",
+      "conditions_risks": [
+        {
+          "text": "전 세계 소비 둔화로 Retail 수요는 정체된다.",
+          "quote": "전세계적인 소비 둔화 기조 속 Retail 수요 정체는어쩔 수 없다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속된다고 판단한다",
+      "quote": "Fleet 업계의 수요 정상화와 대기 수요 소화가 작동하며 총 수요 (Retail + Fleet) 의 YoY 확장이 앞으로 적어도 2년은 지속된다고 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Fleet 수요를 선도하는 현대차의 판매량 증가가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "앞으로 적어도 2년",
+      "region": "글로벌",
+      "segment": "BEV·Fleet",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "Fleet 팽창의 중심인 BEV를 현대차·기아가 선도하고 있다.",
+          "quote": "Fleet 팽창의 중심에 있는 BEV를 현대/기아가 선도하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "현대차·기아는 BEV 대량 공급 역량을 바탕으로 Fleet 업계와 장기 공급 계약을 맺고 있다.",
+          "quote": "기존 OEM 중 소수에 불과한 BEV 대량 공급 업체로써, Fleet 업계와 장기 공급 계약을 맺으며 높은 수익성을 보존하고 ICE 묶어팔기까지 가능하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Fleet 중심의 BEV 수요 팽창 → 현대차의 BEV 대량 공급 및 장기 공급 계약 → 현대차 판매량 증가 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속",
+      "quote": "Fleet 수요 선도 중인 현대차 판매량 증대 지속",
+      "quote_verified": true
+    },
+    {
+      "claim": "BEV 장기 공급 계약을 통해 ICE 묶어팔기가 가능하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "ICE",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "BEV 대량 공급 업체로서 Fleet 업계와 장기 공급 계약을 맺고 있다.",
+          "quote": "기존 OEM 중 소수에 불과한 BEV 대량 공급 업체로써, Fleet 업계와 장기 공급 계약을 맺으며 높은 수익성을 보존하고 ICE 묶어팔기까지 가능하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 대량 공급 역량 → Fleet 업계와 장기 공급 계약 → ICE 묶어팔기 가능",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능하다",
+      "quote": "기존 OEM 중 소수에 불과한 BEV 대량 공급 업체로써, Fleet 업계와 장기 공급 계약을 맺으며 높은 수익성을 보존하고 ICE 묶어팔기까지 가능하다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

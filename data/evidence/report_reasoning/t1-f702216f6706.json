@@ -1,0 +1,630 @@
+{
+  "report_idx": "t1-f702216f6706",
+  "company": "미국 시장",
+  "date": "2025-12-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData Forecast December 2025",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2025-12-26-jd-power-globaldata-forecast-december-2025",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:47:00+00:00",
+  "input_chars": {
+    "raw": 14620,
+    "cleaned": 14620,
+    "sent": 14620
+  },
+  "usage": {
+    "completion_tokens": 8352,
+    "prompt_tokens": 5521,
+    "total_tokens": 13873,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2852,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3485,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 48,
+    "verified": 48
+  },
+  "volume_stance": "mixed",
+  "summary": "2025년 미국 연간 판매는 증가하지만 12월은 관세·EV 세액공제 만료 전 수요 선반영의 후유증으로 감소하며, 2026년에는 금리 하락 등 호재와 낮은 구매여력 등 악재가 혼재한다.",
+  "chains": [
+    {
+      "claim": "관세발 가격 인상 우려로 2025년 3~4월 미국 신차 판매가 17만3천 대 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3~4월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "향후 관세 관련 가격 인상 우려가 구매를 앞당겨 3~4월 판매를 17만3천 대 늘렸다.",
+          "quote": "Fears of future tariff-related price hikes caused sales to jump by 173,000 vehicles between March and April, followed by a sales slowdown in subsequent months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 관련 가격 인상 우려 → 소비자의 구매 선반영 → 3~4월 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "caused",
+      "quote": "Fears of future tariff-related price hikes caused sales to jump by 173,000 vehicles between March and April, followed by a sales slowdown in subsequent months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 우려에 따른 판매 급증 이후 미국 신차 판매가 둔화했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 3~4월 이후",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "관세발 가격 인상 전 구매가 앞당겨진 뒤 후속 월의 판매가 둔화했다.",
+          "quote": "Fears of future tariff-related price hikes caused sales to jump by 173,000 vehicles between March and April, followed by a sales slowdown in subsequent months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 우려에 따른 구매 선반영 → 미래 수요 소진 → 이후 판매 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "followed by",
+      "quote": "Fears of future tariff-related price hikes caused sales to jump by 173,000 vehicles between March and April, followed by a sales slowdown in subsequent months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연방 EV 세액공제 만료 전 구매로 2025년 8~9월 EV 판매가 급증했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 8~9월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "9월 30일 연방 EV 세액공제 만료 전에 30만4,200명의 소비자가 구매했다.",
+          "quote": "Another sales jump occurred between August and September as 304,200 electric vehicle shoppers made purchases before the September 30th expiration of federal EV tax credits, followed by another sales slowdown whose effects are still being felt in December.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 세액공제 만료 예정 → EV 구매 선반영 → 8~9월 EV 판매 급증",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "occurred",
+      "quote": "Another sales jump occurred between August and September as 304,200 electric vehicle shoppers made purchases before the September 30th expiration of federal EV tax credits, followed by another sales slowdown whose effects are still being felt in December.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 세액공제 만료 전 수요 선반영의 후유증으로 판매 둔화가 2025년 12월까지 이어졌다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 12월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "세액공제 만료 전 EV 구매 급증 뒤 나타난 판매 둔화의 영향이 12월에도 지속됐다.",
+          "quote": "Another sales jump occurred between August and September as 304,200 electric vehicle shoppers made purchases before the September 30th expiration of federal EV tax credits, followed by another sales slowdown whose effects are still being felt in December.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "세액공제 만료 전 EV 구매 선반영 → 이후 수요 공백 → 12월까지 판매 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are still being felt",
+      "quote": "Another sales jump occurred between August and September as 304,200 electric vehicle shoppers made purchases before the September 30th expiration of federal EV tax credits, followed by another sales slowdown whose effects are still being felt in December.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 판매 둔화가 2025년 12월 미국 소매판매 감소의 상당 부분을 초래한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 12월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 소매 비중이 전년 11.2%에서 6.6%로 낮아져 12월 소매판매 감소에 기여한다.",
+          "quote": "Much of the decline in December is attributable to slower sales of EV’s, which are on track to account for just 6.6% of retail sales in December, down from 11.2% a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 판매 및 소매 비중 하락 → 전체 소매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is attributable to",
+      "quote": "Much of the decline in December is attributable to slower sales of EV’s, which are on track to account for just 6.6% of retail sales in December, down from 11.2% a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 판매 감소로 높은 EV 물량을 유도하던 대규모 할인 필요성이 줄어 제조사·딜러 할인이 축소되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 판매가 낮아지면서 과거 고판매량을 위해 필요했던 가파른 할인이 되돌려지고 있다.",
+          "quote": "Lower EV sales are providing a boost to manufacturer and retailer profitability as the steep discounts once required to drive high EV volumes begin to unwind.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 판매량 감소 → 고판매량 유도용 할인 필요성 감소 → EV 할인 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "begin to unwind",
+      "quote": "Lower EV sales are providing a boost to manufacturer and retailer profitability as the steep discounts once required to drive high EV volumes begin to unwind.",
+      "quote_verified": true
+    },
+    {
+      "claim": "최근 연식 중고차의 공급 부족이 지속되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 12월",
+      "region": "미국",
+      "segment": "중고차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "팬데믹 당시 신차 생산 감소, 리스 만기 감소, 제조사 할인 조절이 최근 연식 중고차 공급을 낮췄다.",
+          "quote": "This reflects the continued low supply of recent model-year used vehicles due to lower new-vehicle production during the pandemic, fewer lease maturities, and manufacturers moderating discounts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팬데믹 당시 신차 생산 감소·리스 만기 감소·할인 조절 → 중고차 유입 감소 → 최근 연식 중고차 공급 부족",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "due to",
+      "quote": "This reflects the continued low supply of recent model-year used vehicles due to lower new-vehicle production during the pandemic, fewer lease maturities, and manufacturers moderating discounts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 하락, 리스 만기 증가, 생산계획 재조정이 2026년 신차 수요를 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "금리 하락 기대, 리스 만기 물량 증가, 관세와 EV 요건을 반영한 OEM 생산계획 재조정이 수요를 지원한다.",
+          "quote": "Among the positives, anticipation of lower interest rates, an increase in the number of leases maturing, and the recalibration of OEM production schedules to accommodate new tariff realities and EV requirements will help boost demand and reduce pressure on OEM and retailer profit margins.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 하락·리스 만기 증가·OEM 생산계획 재조정 → 구매 및 차량 공급 여건 개선 → 신차 수요 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will help boost demand",
+      "quote": "Among the positives, anticipation of lower interest rates, an increase in the number of leases maturing, and the recalibration of OEM production schedules to accommodate new tariff realities and EV requirements will help boost demand and reduce pressure on OEM and retailer profit margins.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 신차 구매여력과 중고차 가치 하락 압력은 2026년 신차시장에 하방 요인으로 작용한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "신차 구매여력은 사상 최저이고 중고차 가치는 2026년 내내 압력을 받을 전망이다.",
+          "quote": "Conversely, new vehicle affordability remains at an all-time low and used vehicle values will be under pressure throughout 2026.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 구매여력·중고차 가치 압력 → 신차 구매 부담 및 보상판매 지원 약화 → 판매 하방 압력",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will be under pressure",
+      "quote": "Conversely, new vehicle affordability remains at an all-time low and used vehicle values will be under pressure throughout 2026.",
+      "quote_verified": true
+    },
+    {
+      "claim": "세액공제 만료 후 수요가 새 인센티브 환경에 적응하면서 2025년 4분기 전동화차 판매 비중이 하락했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2025년 4분기",
+      "region": "미국",
+      "segment": "전동화차",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 세액공제 만료 후 전동화차 비중은 전년 24.9%에서 22.6%로 2.3%포인트 하락했다.",
+          "quote": "Electrified vehicles, including battery electric (EVs), hybrids, plug-in hybrid (PHEVs), and extended range EVs (EREVs), accounted for 22.6% of sales in Q4, compared with 24.9% in the same quarter last year.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "소비자 수요가 새로운 인센티브 환경에 맞춰 조정되고 있다.",
+          "quote": "While overall share declined by 2.3 percentage points, the market is finding its footing as consumer demand adjusts to the new incentive landscape.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 세액공제 만료와 인센티브 환경 변화 → 소비자 수요 조정 → 전동화차 판매 비중 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "as consumer demand adjusts",
+      "quote": "While overall share declined by 2.3 percentage points, the market is finding its footing as consumer demand adjusts to the new incentive landscape.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국과 미국의 판매 감소가 2025년 11월 글로벌 경량차 판매 감소의 주된 요인이었다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 11월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "세계 최대 시장인 중국과 미국의 전년 대비 완만한 감소가 글로벌 판매 하락에 가장 크게 기여했다.",
+          "quote": "With China and the U.S. being the largest markets worldwide, moderate year over year declines in these countries contributed the most to the global fall in sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·미국 판매 감소 → 글로벌 판매 합계 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "contributed the most",
+      "quote": "With China and the U.S. being the largest markets worldwide, moderate year over year declines in these countries contributed the most to the global fall in sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 보상판매 지원제도 활용을 위한 수요 급증의 기저효과로 2025년 11월 중국 판매가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 11월",
+      "region": "중국",
+      "segment": "중국 경량차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "2024년 11월 소비자들이 정부 보상판매 제도를 활용하려 몰리며 비교 기준이 매우 높아졌다.",
+          "quote": "In China, the year over year decrease was linked to extremely strong volumes in November 2024, as consumers rushed to take advantage of a government trade-in scheme, which was eventually extended anyway.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "정부 보상판매 제도 활용을 위한 2024년 수요 집중 → 높은 전년 기저 → 2025년 11월 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was linked to",
+      "quote": "In China, the year over year decrease was linked to extremely strong volumes in November 2024, as consumers rushed to take advantage of a government trade-in scheme, which was eventually extended anyway.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일반판매세 인하와 축제철 수요 증가로 2025년 11월 인도 판매가 늘었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 11월",
+      "region": "인도",
+      "segment": "인도 경량차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "일반판매세 인하와 인도 축제철의 강한 수요가 판매를 높였다.",
+          "quote": "On a more positive note, sales in India increased in November, thanks to reductions in the General Sales Tax, as well as heightened demand during India’s festival season.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "일반판매세 인하·축제철 수요 증가 → 구매 확대 → 인도 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "thanks to",
+      "quote": "On a more positive note, sales in India increased in November, thanks to reductions in the General Sales Tax, as well as heightened demand during India’s festival season.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국·캐나다의 높은 전년 수요 기저와 유럽 판매 감소로 2025년 12월 글로벌 판매가 전년 대비 1.1% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 12월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "미국과 캐나다가 전년의 강한 수요를 따라잡지 못하고 유럽도 완만하게 감소할 전망이다.",
+          "quote": "The U.S. and Canada are expected to be unable to match strong year-ago demand, while Europe is forecast to see a modest year-over-year decline, especially in France, where political instability appears to be impacting consumer confidence.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국·캐나다의 높은 전년 기저와 유럽 판매 감소 → 글로벌 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "are expected to decrease",
+      "quote": "December sales are expected to decrease 1.1% from December 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "프랑스의 정치적 불안이 소비자 신뢰를 약화시켜 유럽의 2025년 12월 판매 감소에 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 12월",
+      "region": "유럽",
+      "segment": "유럽 경량차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "프랑스의 정치적 불안이 소비자 신뢰에 영향을 주는 것으로 보인다.",
+          "quote": "The U.S. and Canada are expected to be unable to match strong year-ago demand, while Europe is forecast to see a modest year-over-year decline, especially in France, where political instability appears to be impacting consumer confidence.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "프랑스 정치 불안 → 소비자 신뢰 약화 → 프랑스를 중심으로 유럽 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "appears to be impacting",
+      "quote": "The U.S. and Canada are expected to be unable to match strong year-ago demand, while Europe is forecast to see a modest year-over-year decline, especially in France, where political instability appears to be impacting consumer confidence.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도의 강한 판매 모멘텀과 예상보다 작은 관세·무역갈등 영향으로 2025년 글로벌 판매 전망이 약 70만 대 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "인도 전망이 강한 모멘텀으로 상향됐고 관세·무역갈등의 판매 영향은 이전 우려보다 작았다.",
+          "quote": "The outlook for India has been upgraded, with that market carrying strong momentum, while tariffs and trade tensions appear to be having a less significant impact on sales than was once feared.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도 판매 모멘텀 강화·관세 및 무역갈등 영향 축소 → 지역 전망 상향 → 글로벌 연간 전망 약 70만 대 상향",
+      "conditions_risks": [
+        {
+          "text": "12월 전망이 실제로 실현돼야 연간 9,210만 대 전망에 도달한다.",
+          "quote": "Should the December forecast be borne out, it would result in total 2025 global sales of 92.1 million units (+3.7% year over year), up by around 700k units from our forecast a month ago.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "appear to be having a less significant impact",
+      "quote": "The outlook for India has been upgraded, with that market carrying strong momentum, while tariffs and trade tensions appear to be having a less significant impact on sales than was once feared.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 12월",
+      "units": 1454000,
+      "unit_label": "대",
+      "yoy_pct": -7.5,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for December 2025, including retail and non-retail transactions, are projected to reach 1,454,000, a 7.5% decrease year over year, according to a joint forecast from J.D. Power and GlobalData.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2025년 12월",
+      "units": 15.9,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.9 million units, down 1.1 million units from December 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 4분기",
+      "units": 4019200,
+      "unit_label": "대",
+      "yoy_pct": -5.0,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for Q4 2025 sales are projected to reach 4,019,200 units, a 5.0% decrease from Q4 2024 when adjusting for the number of selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 하반기",
+      "units": 8061500,
+      "unit_label": "대",
+      "yoy_pct": -1.3,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for the second half of 2025 are projected to reach 8,061,500 units, a decrease of 1.3% from a year ago when adjusting for the number of selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 연간",
+      "units": 16275300,
+      "unit_label": "대",
+      "yoy_pct": 2.3,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for full-year 2025 are projected to reach 16,275,300, an increase of 2.3% when adjusting for the number of selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 12월",
+      "units": 1222800,
+      "unit_label": "대",
+      "yoy_pct": -7.4,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for December 2025 are projected to reach 1,222,800, a 7.4% decrease from December 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2025년 12월",
+      "units": 13.6,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.6 million units\t12.7 million units\t14.5 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 4분기",
+      "units": 3374300,
+      "unit_label": "대",
+      "yoy_pct": -4.8,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for Q4 2025 sales are projected to reach 3,374,300 units, a 4.8% decrease from Q4 2024 when adjusting for the number of selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 하반기",
+      "units": 6905900,
+      "unit_label": "대",
+      "yoy_pct": 0.4,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for the second half of 2025 are projected to reach 6,905,900 units, an increase of 0.4% from a year ago when adjusting for the number of selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 연간",
+      "units": 13599300,
+      "unit_label": "대",
+      "yoy_pct": 4.0,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for full-year 2025 are projected to reach 13,599,300, an increase of 4.0% when adjusting for the number of selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2025년 12월",
+      "units": 231247,
+      "unit_label": "대",
+      "yoy_pct": -7.6,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 231,247 units in December, down 7.6% from December 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2025년 12월",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -1.1,
+      "is_forecast": true,
+      "quote": "December sales are expected to decrease 1.1% from December 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2025년 12월",
+      "units": 93.3,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The global selling rate is expected to reach 93.3 million units in December, down from a rate of 96.4 million units in December 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2025년 연간",
+      "units": 92.1,
+      "unit_label": "백만 대",
+      "yoy_pct": 3.7,
+      "is_forecast": true,
+      "quote": "Should the December forecast be borne out, it would result in total 2025 global sales of 92.1 million units (+3.7% year over year), up by around 700k units from our forecast a month ago.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

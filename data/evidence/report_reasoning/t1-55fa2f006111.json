@@ -1,0 +1,287 @@
+{
+  "report_idx": "t1-55fa2f006111",
+  "company": "미국 시장",
+  "date": "2025-08-01",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: U.S. auto sales expected to post modest gains in July",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-auto-sales-expected-to-post-modest-gains-in-july-302519335.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:46:03+00:00",
+  "input_chars": {
+    "raw": 2139,
+    "cleaned": 2139,
+    "sent": 2139
+  },
+  "usage": {
+    "completion_tokens": 3722,
+    "prompt_tokens": 2600,
+    "total_tokens": 6322,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1473,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 564,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "up",
+  "summary": "2025년 7월 미국 신차 판매는 고착된 구매여력 부담으로 증가 폭이 제한되지만, 연방 EV 인센티브 종료 전 BEV 수요 선구매로 직전 두 달보다 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "7월 미국 자동차 수요는 구매여력 우려로 완만한 수준에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2025년 7월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "구매여력 우려가 고착돼 있다.",
+          "quote": "Overall, auto demand in July is expected to remain modest, as affordability concerns remain entrenched.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "구매여력 우려 고착 → 소비자의 차량 구매 제약 → 자동차 수요가 완만한 수준에 머묾",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to remain modest",
+      "quote": "Overall, auto demand in July is expected to remain modest, as affordability concerns remain entrenched.",
+      "quote_verified": true
+    },
+    {
+      "claim": "7월 미국 신차 판매 속도는 직전 두 달보다 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 7월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2025년 두 번째 선구매 수요가 시작될 가능성이 있다.",
+          "quote": "The pace of sales is expected to improve compared to the previous two months as the market digests the likely beginning of a second wave of pull-ahead demand in 2025.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "9월 30일 연방 EV 인센티브 종료를 앞두고 BEV 판매가 증가한다.",
+          "quote": "This time sales will be buoyed by a run up in battery electric vehicle (BEV) in advance of the September 30th expiration of federal EV incentives.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 인센티브 종료 임박 → BEV 선구매 수요 발생 → 전체 신차 판매 속도 개선",
+      "conditions_risks": [
+        {
+          "text": "3월과 4월에 나타난 증가 효과보다는 작을 전망이다.",
+          "quote": "While the expiration of federal EV incentives will create longer-term headwinds for BEV growth, price-conscious consumers looking to take advantage of the savings are likely to do so before the end of the third quarter, helping to push overall new vehicle volumes, although to a lesser degree than realized back in March and April.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to improve",
+      "quote": "The pace of sales is expected to improve compared to the previous two months as the market digests the likely beginning of a second wave of pull-ahead demand in 2025.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연방 EV 인센티브 종료 전에 BEV 판매가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3분기 말까지",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 EV 인센티브가 2025년 9월 30일 종료된다.",
+          "quote": "This time sales will be buoyed by a run up in battery electric vehicle (BEV) in advance of the September 30th expiration of federal EV incentives.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "가격에 민감한 소비자들이 인센티브 절감 혜택을 3분기 말 전에 이용할 가능성이 크다.",
+          "quote": "While the expiration of federal EV incentives will create longer-term headwinds for BEV growth, price-conscious consumers looking to take advantage of the savings are likely to do so before the end of the third quarter, helping to push overall new vehicle volumes, although to a lesser degree than realized back in March and April.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인센티브 종료 임박 → 가격 민감 소비자의 혜택 이용 시점 앞당김 → BEV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are likely to do so",
+      "quote": "This time sales will be buoyed by a run up in battery electric vehicle (BEV) in advance of the September 30th expiration of federal EV incentives.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연방 EV 인센티브 종료는 장기적으로 BEV 판매 성장에 하방 압력을 줄 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "장기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 EV 인센티브가 종료된다.",
+          "quote": "While the expiration of federal EV incentives will create longer-term headwinds for BEV growth, price-conscious consumers looking to take advantage of the savings are likely to do so before the end of the third quarter, helping to push overall new vehicle volumes, although to a lesser degree than realized back in March and April.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 인센티브 종료 → 구매 혜택 축소 → 장기 BEV 판매 성장 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will create longer-term headwinds",
+      "quote": "While the expiration of federal EV incentives will create longer-term headwinds for BEV growth, price-conscious consumers looking to take advantage of the savings are likely to do so before the end of the third quarter, helping to push overall new vehicle volumes, although to a lesser degree than realized back in March and April.",
+      "quote_verified": true
+    },
+    {
+      "claim": "OBBBA의 자동차 정책 영향은 장기 BEV 수요 성장을 추가로 둔화시킬 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "장기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "One Big Beautiful Bill Act의 자동차 정책 영향이 발생한다.",
+          "quote": "The auto policy implications of the One Big Beautiful Bill Act (OBBBA) could further temper long-term BEV demand growth.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "OBBBA의 자동차 정책 영향 → BEV 수요 여건 약화 → 장기 BEV 수요 성장 둔화",
+      "conditions_risks": [
+        {
+          "text": "BEV 판매의 지속적인 성장은 불확실성이 커지고 있다.",
+          "quote": "Continued development of battery-electric vehicle sales remains increasingly uncertain.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "could further temper",
+      "quote": "The auto policy implications of the One Big Beautiful Bill Act (OBBBA) could further temper long-term BEV demand growth.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 판매 비중은 7~9월 상승한 뒤 2025년 4분기에 크게 낮아질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2025년 7월~4분기",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 EV 인센티브 종료 전 선구매가 발생하고 종료 후에는 성장 역풍이 예상된다.",
+          "quote": "While the expiration of federal EV incentives will create longer-term headwinds for BEV growth, price-conscious consumers looking to take advantage of the savings are likely to do so before the end of the third quarter, helping to push overall new vehicle volumes, although to a lesser degree than realized back in March and April.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV 비중은 7~9월 상승한 뒤 4분기에 훨씬 낮아질 것으로 예상된다.",
+          "quote": "In the immediate term, even more month-to-month BEV sales and market share volatility is anticipated, as EV share mix from July-September is expected to advance, followed by much lower take rates in the fourth quarter of 2025.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인센티브 종료 전 선구매 → 7~9월 EV 비중 상승 → 인센티브 종료 후 4분기 채택률 급락",
+      "conditions_risks": [
+        {
+          "text": "월별 BEV 판매와 시장점유율의 변동성이 더 커질 전망이다.",
+          "quote": "In the immediate term, even more month-to-month BEV sales and market share volatility is anticipated, as EV share mix from July-September is expected to advance, followed by much lower take rates in the fourth quarter of 2025.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to advance, followed by much lower take rates",
+      "quote": "In the immediate term, even more month-to-month BEV sales and market share volatility is anticipated, as EV share mix from July-September is expected to advance, followed by much lower take rates in the fourth quarter of 2025.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 경량차 판매량",
+      "period": "2025년 7월",
+      "units": 1325200,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total Light Vehicle\tUnits, NSA\t1,325,200\t1,254,418\t1,285,711",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 경량차 SAAR",
+      "period": "2025년 7월",
+      "units": 15.9,
+      "unit_label": "백만 대 연율(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In millions, SAAR\t15.9\t15.3\t15.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량트럭 SAAR",
+      "period": "2025년 7월",
+      "units": 13.1,
+      "unit_label": "백만 대 연율(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.1\t12.8\t12.9",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2025년 7월",
+      "units": 2.8,
+      "unit_label": "백만 대 연율(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.8\t2.5\t2.9",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

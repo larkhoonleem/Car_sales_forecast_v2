@@ -1,0 +1,99 @@
+{
+  "report_idx": "629587",
+  "company": "Kia",
+  "date": "2024-04-05",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 꾸준함의 매력",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629587",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:23+00:00",
+  "input_chars": {
+    "raw": 14155,
+    "cleaned": 1261,
+    "sent": 1261
+  },
+  "usage": {
+    "completion_tokens": 1486,
+    "prompt_tokens": 2909,
+    "total_tokens": 4395,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 865,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 5,
+    "verified": 5
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q24 연결 판매 물량은 국내 수요 부진과 북미 세단 물량 감소로 하락하지만, 회사는 2024년 중국 제외 연결 판매를 308만대로 전년 대비 2.5% 늘릴 계획이다.",
+  "chains": [
+    {
+      "claim": "국내 수요 부진과 북미 세단 물량 감소로 1Q24 연결 물량이 하락했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "국내 수요가 부진했다.",
+          "quote": "국내 수요부진 및 북미 세단 물량 감소로 1Q24 연결 물량 하락",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "북미 세단 물량이 감소했다.",
+          "quote": "국내 수요부진 및 북미 세단 물량 감소로 1Q24 연결 물량 하락",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 수요 부진 및 북미 세단 물량 감소 → 1Q24 연결 물량 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "하락",
+      "quote": "국내 수요부진 및 북미 세단 물량 감소로 1Q24 연결 물량 하락",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 연결 판매",
+      "period": "2024년",
+      "units": 308,
+      "unit_label": "만대",
+      "yoy_pct": 2.5,
+      "is_forecast": true,
+      "quote": "기아는 2024년 가이던스: 판매 308만대(+2.5%, 중국 제외 연결기준)",
+      "quote_verified": true
+    },
+    {
+      "scope": "PHEV 판매",
+      "period": "2024년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 3.2,
+      "is_forecast": true,
+      "quote": "주2: 2024년 PHEV 판매량은 전체 판매 성장률 가이던스(+3.2%) 가정",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

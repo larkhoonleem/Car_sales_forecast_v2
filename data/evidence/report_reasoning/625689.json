@@ -1,0 +1,150 @@
+{
+  "report_idx": "625689",
+  "company": "Kia",
+  "date": "2023-11-21",
+  "brokerage": "하이투자증권",
+  "title": "기아(000270) 못 해도 더블디짓",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=625689",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:09+00:00",
+  "input_chars": {
+    "raw": 5265,
+    "cleaned": 564,
+    "sent": 564
+  },
+  "usage": {
+    "completion_tokens": 2817,
+    "prompt_tokens": 2502,
+    "total_tokens": 5319,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1739,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 458,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "up",
+  "summary": "2024년 도매판매는 신흥국 회복에도 선진시장 이연수요 해소와 비우호적 매크로로 323만대(+2.5%) 증가에 그치지만, 하반기부터 저가 EV 판매가 본격화될 전망이다.",
+  "chains": [
+    {
+      "claim": "2024년 도매판매는 323만대로 전년 대비 2.5% 증가에 그칠 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주요 선진시장의 이연수요가 해소되고 있다.",
+          "quote": "그러나주요선진시장에서의이연수요해소와비우호적인매크로상황을감안했을때, 도매판매대수는323만대(YoY +2.5%) 수준에그칠것으로예상",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "비우호적인 매크로 환경이 판매 증가를 제약한다.",
+          "quote": "그러나주요선진시장에서의이연수요해소와비우호적인매크로상황을감안했을때, 도매판매대수는323만대(YoY +2.5%) 수준에그칠것으로예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "선진시장 이연수요 해소·비우호적 매크로 → 차량 수요 제약 → 도매판매 증가율이 2.5%에 그침",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "수준에그칠것으로예상",
+      "quote": "그러나주요선진시장에서의이연수요해소와비우호적인매크로상황을감안했을때, 도매판매대수는323만대(YoY +2.5%) 수준에그칠것으로예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "신흥국 판매 회복으로 지역 판매 믹스가 악화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2024년",
+      "region": "신흥국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신흥국 시장의 판매가 회복된다.",
+          "quote": "미국시장에서의인센티브상승과신흥국시장판매회복으로인한지역믹스악화부정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신흥국 판매 회복 → 전체 판매에서 신흥국 비중 확대 → 지역 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "미국시장에서의인센티브상승과신흥국시장판매회복으로인한지역믹스악화부정적.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 하반기부터 저가 전기차 판매가 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 하반기",
+      "region": "글로벌",
+      "segment": "저가 EV(레이 EV·EV5·EV3·EV4)",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "레이 EV, EV5, EV3, EV4가 순차 출시된다.",
+          "quote": "LFP 배터리와내연기관파생플랫폼을기반으로한레이EV(3Q23), 중국시장전략모델EV5(4Q23), e-GMP 기반의EV3(1H24), EV4(2H24), 의출시를앞두고있음.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "LFP 배터리와 내연기관 파생 플랫폼을 기반으로 저가 전기차 라인업을 구축한다.",
+          "quote": "■저가전기차를기반으로다시전기차시장에드라이브걸고있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "LFP 배터리·내연기관 파생 플랫폼 활용 및 저가 EV 신차 순차 출시 → 저가 EV 라인업 확대 → 2024년 하반기 판매 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매가본격화되는",
+      "quote": "저가전기차판매가본격화되는2024년하반기부터Valuation의Re-rating 충분히가능.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2024년",
+      "units": 323,
+      "unit_label": "만대",
+      "yoy_pct": 2.5,
+      "is_forecast": true,
+      "quote": "도매판매대수는323만대(YoY +2.5%) 수준에그칠것으로예상",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

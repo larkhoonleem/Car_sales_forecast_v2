@@ -1,0 +1,222 @@
+{
+  "report_idx": "t1-551815606040",
+  "company": "미국 시장",
+  "date": "2023-09-27",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Stay Healthy in Q3 Ahead of UAW Strike Impact, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/gnwcq-2023-9-27-new-vehicle-sales-expected-to-stay-healthy-in-q3-ahead-of-uaw-strike-impact-according-to-edmunds",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:44+00:00",
+  "input_chars": {
+    "raw": 3785,
+    "cleaned": 3785,
+    "sent": 3785
+  },
+  "usage": {
+    "completion_tokens": 3458,
+    "prompt_tokens": 3212,
+    "total_tokens": 6670,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2048,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1176,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 16,
+    "verified": 16
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 억눌린 수요 덕분에 2023년 3분기까지 견조했지만, 파업이 장기화되면 디트로이트 3사의 재고 불확실성을 통해 2023년 판매가 약화될 수 있다.",
+  "chains": [
+    {
+      "claim": "억눌린 수요가 경제적 어려움을 상쇄해 신차 판매를 대체로 일정하게 유지했다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023 Q3",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "억눌린 수요가 경제적 어려움에도 판매를 지탱했다.",
+          "quote": "Still, new-vehicle sales have remained somewhat consistent as pent-up demand keeps sales afloat despite economic challenges.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "억눌린 수요 → 경제적 어려움의 부정적 영향 상쇄 → 신차 판매 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have remained somewhat consistent",
+      "quote": "Still, new-vehicle sales have remained somewhat consistent as pent-up demand keeps sales afloat despite economic challenges.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 파업의 초기 영향이 제한적이어서 3분기 신차 판매는 타격을 받지 않았다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023 Q3",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업의 현재 영향이 제한적이었다.",
+          "quote": "Right now, the effects are limited, and third-quarter sales were left unscathed.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업의 제한적인 초기 영향 → 판매 차질 부재 → 3분기 판매 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "were left unscathed",
+      "quote": "Right now, the effects are limited, and third-quarter sales were left unscathed.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 파업이 지속되면 디트로이트 3사의 재고 불확실성이 커져 2023년 판매를 약화시킬 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "미국",
+      "segment": "디트로이트 3사",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "UAW 파업이 디트로이트 3사의 재고 불확실성을 일으켜 2023년 판매를 교란할 수 있다.",
+          "quote": "That said, the UAW strike could soon begin to throw a monkey wrench into 2023 sales — creating much inventory uncertainty among the Detroit Three moving forward.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업 지속 → 디트로이트 3사 재고 불확실성 확대 → 2023년 판매 차질",
+      "conditions_risks": [
+        {
+          "text": "파업이 계속될 경우 영향이 빠르게 크게 바뀔 수 있다.",
+          "quote": "However, the landscape can change dramatically, and quickly, if the strike continues.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could soon begin to throw a monkey wrench",
+      "quote": "That said, the UAW strike could soon begin to throw a monkey wrench into 2023 sales — creating much inventory uncertainty among the Detroit Three moving forward.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 GM 판매",
+      "period": "2023 Q3",
+      "units": 680009,
+      "unit_label": "대",
+      "yoy_pct": 22.4,
+      "is_forecast": true,
+      "quote": "GM\t680,009\t555,774\t692,176\t22.4%\t-1.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 토요타 판매",
+      "period": "2023 Q3",
+      "units": 583661,
+      "unit_label": "대",
+      "yoy_pct": 11.0,
+      "is_forecast": true,
+      "quote": "Toyota\t583,661\t526,020\t568,965\t11.0%\t2.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 포드 판매",
+      "period": "2023 Q3",
+      "units": 499964,
+      "unit_label": "대",
+      "yoy_pct": 7.6,
+      "is_forecast": true,
+      "quote": "Ford\t499,964\t464,674\t531,662\t7.6%\t-6.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 현대차·기아 판매",
+      "period": "2023 Q3",
+      "units": 424434,
+      "unit_label": "대",
+      "yoy_pct": 10.3,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t424,434\t384,904\t438,536\t10.3%\t-3.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 스텔란티스 판매",
+      "period": "2023 Q3",
+      "units": 390822,
+      "unit_label": "대",
+      "yoy_pct": 0.9,
+      "is_forecast": true,
+      "quote": "Stellantis\t390,822\t387,297\t437,001\t0.9%\t-10.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 혼다 판매",
+      "period": "2023 Q3",
+      "units": 338706,
+      "unit_label": "대",
+      "yoy_pct": 52.5,
+      "is_forecast": true,
+      "quote": "Honda\t338,706\t222,050\t347,026\t52.5%\t-2.4%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 닛산 판매",
+      "period": "2023 Q3",
+      "units": 221446,
+      "unit_label": "대",
+      "yoy_pct": 43.7,
+      "is_forecast": true,
+      "quote": "Nissan\t221,446\t154,086\t244,353\t43.7%\t-9.4%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 폭스바겐·아우디 판매",
+      "period": "2023 Q3",
+      "units": 139843,
+      "unit_label": "대",
+      "yoy_pct": 1.4,
+      "is_forecast": true,
+      "quote": "VW/Audi\t139,843\t137,860\t135,071\t1.4%\t3.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023 Q3",
+      "units": 3942617,
+      "unit_label": "대",
+      "yoy_pct": 16.0,
+      "is_forecast": true,
+      "quote": "Industry\t3,942,617\t3,398,743\t4,110,471\t16.0%\t-4.1%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

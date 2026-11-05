@@ -1,0 +1,23 @@
+target,brand,segment,powertrains,us_plant,first_us_sales,notes,source,verified
+Hyundai_Elantra,Hyundai,준중형 세단,ICE;HEV,,2015-01 이전,,segment·powertrain: Claude 초안,no
+Hyundai_Tucson,Hyundai,준중형 SUV,ICE;HEV;PHEV,,2015-01 이전,,segment·powertrain: Claude 초안,no
+Hyundai_Kona,Hyundai,소형 SUV,ICE;BEV,,2018-02,,segment·powertrain: Claude 초안,no
+Hyundai_Ioniq5,Hyundai,준중형 전기 SUV,BEV,HMGMA(조지아),2021-12,,segment·powertrain: Claude 초안; plant: 2025-11 리포트,no
+Hyundai_Palisade,Hyundai,대형 3열 SUV,ICE;HEV,,2019-06,HEV는 2세대부터,segment·powertrain: Claude 초안,no
+Hyundai_SantaFe,Hyundai,중형 SUV,ICE;HEV,,2015-01 이전,,segment·powertrain: Claude 초안,no
+Hyundai_Sonata,Hyundai,중형 세단,ICE;HEV,,2015-01 이전,,segment·powertrain: Claude 초안,no
+Hyundai_Venue,Hyundai,소형 SUV,ICE,,2019-11,,segment·powertrain: Claude 초안,no
+Hyundai_SantaCruz,Hyundai,소형 픽업,ICE,,2021-07,,segment·powertrain: Claude 초안,no
+Hyundai_Ioniq6,Hyundai,중형 전기 세단,BEV,,2023-03,,segment·powertrain: Claude 초안,no
+Hyundai_Ioniq9,Hyundai,대형 3열 전기 SUV,BEV,HMGMA(조지아),2025-05,,segment·powertrain: Claude 초안; plant: 2025-11 리포트,no
+Kia_Sportage,Kia,준중형 SUV,ICE;HEV;PHEV,,2015-01 이전,,segment·powertrain: Claude 초안,no
+Kia_Sorento,Kia,중형 SUV,ICE;HEV;PHEV,,2015-01 이전,,segment·powertrain: Claude 초안,no
+Kia_Telluride,Kia,중형 3열 SUV,ICE;HEV,,2019-02,HEV는 2세대(2026~)부터,segment·powertrain: Claude 초안,no
+Kia_K5,Kia,중형 세단,ICE,,2020-07,,segment·powertrain: Claude 초안,no
+Kia_Forte,Kia,준중형 세단,ICE,,2015-01 이전,후속 K4,segment·powertrain: Claude 초안,no
+Kia_Carnival,Kia,MPV,ICE;HEV,,2015-12,GCBC 집계는 Sedona 포함,segment·powertrain: Claude 초안,no
+Kia_Soul,Kia,소형 크로스오버,ICE,,2015-01 이전,,segment·powertrain: Claude 초안,no
+Kia_Seltos,Kia,소형 SUV,ICE,,2020-01,,segment·powertrain: Claude 초안,no
+Kia_Niro,Kia,소형 SUV,HEV;PHEV;BEV,,2017-01,,segment·powertrain: Claude 초안,no
+Kia_EV6,Kia,준중형 전기 크로스오버,BEV,,2022-02,,segment·powertrain: Claude 초안,no
+Kia_EV9,Kia,대형 3열 전기 SUV,BEV,,2023-11,,segment·powertrain: Claude 초안,no

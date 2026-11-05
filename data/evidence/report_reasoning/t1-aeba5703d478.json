@@ -1,0 +1,335 @@
+{
+  "report_idx": "t1-aeba5703d478",
+  "company": "미국 시장",
+  "date": "2022-03-16",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility Significantly Lowers its Light Vehicle Production Outlook; 81.6 Million Units Expected in 2022",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2022-3-16-s-and-p-global-mobility-significantly-lowers-its-light-vehicle-production-outlook-816-million-units-expected-in-2022",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:19+00:00",
+  "input_chars": {
+    "raw": 6000,
+    "cleaned": 6000,
+    "sent": 6000
+  },
+  "usage": {
+    "completion_tokens": 4027,
+    "prompt_tokens": 3257,
+    "total_tokens": 7284,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1004,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1221,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 30,
+    "verified": 30
+  },
+  "volume_stance": "down",
+  "summary": "우크라이나 전쟁과 대러 제재가 반도체·배선 하니스 등 공급망을 훼손해 글로벌·유럽·북미 생산 전망을 낮췄으며, 중기 판매량도 수요보다 공급망의 제약을 받을 전망이다.",
+  "chains": [
+    {
+      "claim": "2022년과 2023년 글로벌 경량차 생산 전망이 각각 260만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2022년·2023년",
+      "region": "글로벌",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "우크라이나 전쟁과 대러 제재가 에너지 가격, 원자재 및 자동차 공급망에 심각한 영향을 주고 있다.",
+          "quote": "The damaging war and severe sanctions against Russia are already having a serious effect on energy prices, raw materials and agricultural goods.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "우크라이나 서부 국경 지역의 물류 문제와 생산 중단이 자동차 공급망을 교란하고 있다.",
+          "quote": "On top comes the disruption of the automotive supply chain due to logistical challenges and production stops related to operations on the West Ukrainian border.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "우크라이나 전쟁·대러 제재 → 에너지·원자재 및 자동차 공급망 교란 → 글로벌 경량차 생산 전망 하향",
+      "conditions_risks": [
+        {
+          "text": "하방 위험이 커 최악의 경우 2022년과 2023년 생산이 각각 최대 400만 대 추가 감소할 수 있다.",
+          "quote": "Our worst case contingency shows possible reductions up to 4 million units for this and next year,",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has downgraded",
+      "quote": "As a result, S&P Global Mobility (formerly the automotive team at IHS Markit) has downgraded its 2022 and 2023 global light vehicle production forecast in the latest update by 2.6 million units for both years, to 81.6 million for 2022 and 88.5 million units for 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 유럽 경량차 생산 전망이 170만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2022년",
+      "region": "유럽",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아와 우크라이나의 수요 손실로 약 100만 대가 감소했다.",
+          "quote": "In 2022, 1.7 million units are cut from Europe alone, which broadly includes just under 1 million units from lost demand in Russia and Ukraine.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "반도체 공급난 악화와 우크라이나산 배선 하니스 및 기타 부품 손실이 다른 시장의 생산에도 영향을 준다.",
+          "quote": "The remainder is split between 1) worsening semiconductor supply issues, and 2) loss of Ukraine-sourced wiring harnesses and other components, both of which will impact production in other markets.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아·우크라이나 수요 손실 및 반도체·우크라이나산 부품 공급 차질 → 유럽과 다른 시장의 생산 감소 → 유럽 생산 전망 하향",
+      "conditions_risks": [
+        {
+          "text": "러시아산 팔라듐 공급이 완전히 끊기면 자동차 산업 최대의 공급 제약이 될 수 있다.",
+          "quote": "In addition, the complete loss of Russian palladium is a tail risk with the potential to become the industry’s biggest supply constraint.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are cut",
+      "quote": "In 2022, 1.7 million units are cut from Europe alone, which broadly includes just under 1 million units from lost demand in Russia and Ukraine.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 경량차 생산 전망이 2022년 48만 대, 2023년 54만9천 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2022년·2023년",
+      "region": "북미",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아·우크라이나 전쟁과 제재가 2022년 하반기 반도체 생산에 영향을 줄 가능성 때문에 거의 모든 완성차 업체의 전망이 낮아졌다.",
+          "quote": "Amid the backdrop of the Russia/Ukraine conflict, the March 2022 forecast update for North America reflects broad-based reductions spanning virtually every automaker amid the potential for the conflict and subsequent sanctions to impact the production of semiconductors in the second half of 2022.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "지속되는 공급망, 노동 및 물류 문제가 추가 생산 위험으로 남아 있다.",
+          "quote": "Further, lingering supply chain, labor and logistics challenges remain material concerns.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전쟁·제재 → 반도체 생산 차질 가능성 및 기존 공급망·노동·물류 문제 지속 → 북미 완성차 생산 감소 → 생산 전망 하향",
+      "conditions_risks": [
+        {
+          "text": "반도체 생산 영향은 2022년 하반기에 발생할 가능성이 있다.",
+          "quote": "Amid the backdrop of the Russia/Ukraine conflict, the March 2022 forecast update for North America reflects broad-based reductions spanning virtually every automaker amid the potential for the conflict and subsequent sanctions to impact the production of semiconductors in the second half of 2022.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was reduced",
+      "quote": "The outlook for North America light vehicle production was reduced by 480,000 units and by 549,000 units for 2022 and 2023, respectively.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중기 차량 판매량의 상한은 소비자 수요가 아니라 공급망 제약이 결정할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "중기",
+      "region": "글로벌",
+      "segment": "자동차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급망이 기초 소비자 수요보다 차량 판매량을 제약하는 요인으로 지속된다.",
+          "quote": "While the macro concerns are significant, the supply chain (and not underlying consumer demand) will continue to set the upper limit for vehicle unit sales in the medium term.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 제약 → 생산 가능한 차량 수 제한 → 중기 차량 판매량 상한 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to set the upper limit",
+      "quote": "While the macro concerns are significant, the supply chain (and not underlying consumer demand) will continue to set the upper limit for vehicle unit sales in the medium term.",
+      "quote_verified": true
+    },
+    {
+      "claim": "우크라이나산 네온과 러시아산 팔라듐 공급 차질 및 중국의 코로나19 봉쇄가 반도체 관련 생산 손실 위험을 높인다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "우크라이나 업체들이 반도체 산업용 고순도 네온 공급의 거의 절반을 담당해 네온 공급 중단 위험이 있다.",
+          "quote": "Suppliers in Ukraine control nearly half of high purity neon supply to the semiconductor industry, where the element is used in lasers that etch patterns onto chips.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "중국의 코로나19 확산이 선전과 창춘 등 제조 거점의 격리와 공장 폐쇄를 유발하고 있다.",
+          "quote": "In an additional negative twist, China COVID-19 cases at a 2-year high are triggering quarantines and plant closures in northeastern manufacturing hubs, including Shenzhen and Changchun.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "네온·팔라듐 공급 차질 및 중국 공장 폐쇄 → 반도체 공급·완성차 조립의 불일치 심화 → 사용하지 못하는 반도체와 차량 생산 손실 위험 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 업체의 네온 재고가 충분해 즉각적인 위험은 낮지만 가시성은 부족하다.",
+          "quote": "Our primary research suggests immediate risks are low based on semiconductor makers holding sufficient gas (neon) inventory, but visibility is poor.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "raise the risk",
+      "quote": "All of the above raise the risk of losses from ‘stranded’ chips, i.e. semiconductors for which the ‘right’ car cannot be built due to other constraints.",
+      "quote_verified": true
+    },
+    {
+      "claim": "우크라이나산 배선 하니스의 대체 지연이 유럽 자동차 생산을 제약하지만, 증산 체계가 마련되면 2022년 말 이후 손실 생산을 빠르게 회복할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "production",
+      "horizon": "2022년 말 이후",
+      "region": "유럽",
+      "segment": "경량차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "침공 전 우크라이나산 배선 하니스는 약 50만~100만 대의 차량에 공급될 예정이었다.",
+          "quote": "According to S&P Global Mobility research, Ukraine-built wiring harnesses were likely destined for approximately 500,000 to 1 million vehicles pre-invasion.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "유럽 주변의 하니스 생산능력이 이미 제약돼 대체 공급처 전환이 어렵다.",
+          "quote": "Although some dual sourcing arrangements exist, switching will be difficult due to already-constrained harness capacity in and around Europe.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "생산 이전에는 기계 대기와 직원 훈련 때문에 3~10개월이 걸릴 수 있다.",
+          "quote": "If the situation is not resolved soon, it is estimated that production relocations could take 3-10 months due to wait times on machinery and multi-month staff training times.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "우크라이나산 배선 하니스 손실·대체 생산능력 부족 → 공급처 전환 및 생산 이전 지연 → 단기 생산 감소 → 대체 생산 증대 후 2022년 말 이후 회복 가능",
+      "conditions_risks": [
+        {
+          "text": "상황이 조속히 해결되지 않으면 생산 이전에 3~10개월이 소요될 수 있다.",
+          "quote": "If the situation is not resolved soon, it is estimated that production relocations could take 3-10 months due to wait times on machinery and multi-month staff training times.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could be recovered quickly",
+      "quote": "On the plus side, once ramped up – lost production could be recovered quickly into late 2022 and beyond.",
+      "quote_verified": true
+    },
+    {
+      "claim": "러시아산 팔라듐 공급이 중단되면 해당 소재를 사용하는 차량과 하이브리드의 생산이 멈출 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "팔라듐 사용 차량·하이브리드",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "러시아는 세계 채굴 팔라듐의 40%를 생산한다.",
+          "quote": "Russia produces 40% of the world’s mined palladium according to United States Geological Survey.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "팔라듐 사용량의 약 3분의 2가 차량 배기가스 후처리용 촉매변환기에 투입된다.",
+          "quote": "Around two thirds of palladium use is in vehicles, where it is the active element in catalytic converters for exhaust aftertreatment.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "대체 소재를 적용하려면 규제 재인증이 필요해 수개월이 걸릴 수 있다.",
+          "quote": "Substitution of any kind is a regulatory minefield since design changes require regulatory re-homologation, which can take months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "서방의 보이콧 또는 러시아의 공급 중단 → 차량용 팔라듐 부족 → 신속한 소재 대체도 규제상 곤란 → 팔라듐 사용 차량 생산 중단 가능",
+      "conditions_risks": [
+        {
+          "text": "팔라듐 공급 중단 가능성은 현재 낮으며, 전망에는 대규모 팔라듐 차질이 반영되지 않았다.",
+          "quote": "However, at this time, S&P Global Mobility does not currently incorporate major palladium disruptions in its forecast.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "could potentially stop",
+      "quote": "If Russian palladium supply were suddenly interrupted (due to a western boycott, or Russia stopping supply), production of all vehicles using such sourcing (including hybrids) could potentially stop.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 경량차 생산",
+      "period": "2022년",
+      "units": 81.6,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "As a result, S&P Global Mobility (formerly the automotive team at IHS Markit) has downgraded its 2022 and 2023 global light vehicle production forecast in the latest update by 2.6 million units for both years, to 81.6 million for 2022 and 88.5 million units for 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 생산",
+      "period": "2023년",
+      "units": 88.5,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "As a result, S&P Global Mobility (formerly the automotive team at IHS Markit) has downgraded its 2022 and 2023 global light vehicle production forecast in the latest update by 2.6 million units for both years, to 81.6 million for 2022 and 88.5 million units for 2023.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

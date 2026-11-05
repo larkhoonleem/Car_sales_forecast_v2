@@ -1,0 +1,103 @@
+{
+  "report_idx": "599773",
+  "company": "Hyundai",
+  "date": "2021-10-27",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380)3Q21Review: 우려 대비 선방한 실적과 가이던스 상향",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599773",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:07+00:00",
+  "input_chars": {
+    "raw": 13465,
+    "cleaned": 897,
+    "sent": 897
+  },
+  "usage": {
+    "completion_tokens": 2001,
+    "prompt_tokens": 2670,
+    "total_tokens": 4671,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1442,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 626,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 5,
+    "verified": 5
+  },
+  "volume_stance": "down",
+  "summary": "연간 글로벌 판매목표를 400만대로 낮췄으며, 중국 시장 판매 감소 영향으로 4분기 도매 판매도 전년 대비 소폭 감소한 108만대로 전망한다.",
+  "chains": [
+    {
+      "claim": "4분기 글로벌 도매 판매는 전년 114만대보다 감소한 108만대로 추정된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "판매 감소분의 대부분이 중국 시장 감소분일 것으로 추정된다.",
+          "quote": "단, 판매 감소분의 대부분은 연결 실적이 아닌 중국 시장 감소분일 것으로 추정됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 시장 판매 감소 → 글로벌 판매 감소분의 대부분을 차지 → 4분기 도매 판매 108만대로 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정됨",
+      "quote": "3 분기 누적 도매 판매는 292 만대로, 4 분기판매는 지난 해 114 만대 대비 소폭 감소한 108 만대 수준으로 추정됨. 단, 판매 감소분의 대부분은 연결 실적이 아닌 중국 시장 감소분일 것으로 추정됨.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매 수정 목표",
+      "period": "2021년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "먼저, 연간 글로벌 판매목표치를 416 만대에서 400 만대로 하향 조정함.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2021년 3분기 누적",
+      "units": 292,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "3 분기 누적 도매 판매는 292 만대로, 4 분기판매는 지난 해 114 만대 대비 소폭 감소한 108 만대 수준으로 추정됨.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2021년 4분기",
+      "units": 108,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "3 분기 누적 도매 판매는 292 만대로, 4 분기판매는 지난 해 114 만대 대비 소폭 감소한 108 만대 수준으로 추정됨.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

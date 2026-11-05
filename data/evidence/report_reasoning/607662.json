@@ -1,0 +1,132 @@
+{
+  "report_idx": "607662",
+  "company": "Hyundai",
+  "date": "2022-04-14",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) 선방 후 역습 시작",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=607662",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:46+00:00",
+  "input_chars": {
+    "raw": 13691,
+    "cleaned": 1074,
+    "sent": 1074
+  },
+  "usage": {
+    "completion_tokens": 1943,
+    "prompt_tokens": 2730,
+    "total_tokens": 4673,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 983,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 686,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "up",
+  "summary": "차량용 반도체 부족 완화에 따른 생산 정상화와 전기차 라인업·생산능력 확대를 바탕으로 생산 및 글로벌·미국 전기차 시장점유율 상승을 전망한다.",
+  "chains": [
+    {
+      "claim": "2H22 생산이 빠르게 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2H22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족이 점진적으로 완화될 전망",
+          "quote": "불확실성이상존하나 차량용 반도체 부족의 점진적 완화에 따라 1Q22를 저점으로분기별 실적 개선 추세가 이어질 것으로 기대된다(특히 2H22 빠른 생산 정상화 및 기저 효과→실적 모멘텀 大).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 부족의 점진적 완화 → 부품 공급 제약 완화 → 2H22 생산 정상화",
+      "conditions_risks": [
+        {
+          "text": "불확실성이 상존함",
+          "quote": "불확실성이상존하나 차량용 반도체 부족의 점진적 완화에 따라 1Q22를 저점으로분기별 실적 개선 추세가 이어질 것으로 기대된다(특히 2H22 빠른 생산 정상화 및 기저 효과→실적 모멘텀 大).",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "불확실성이상존하나 차량용 반도체 부족의 점진적 완화에 따라 1Q22를 저점으로분기별 실적 개선 추세가 이어질 것으로 기대된다(특히 2H22 빠른 생산 정상화 및 기저 효과→실적 모멘텀 大).",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 전기차 시장점유율의 반등세가 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "전기차 라인업 확대와 아이오닉5 증산",
+          "quote": "최근전기차 라인업 확대, 아이오닉5 증산 등으로 글로벌 전기차 M/S의 반등세가 이어질 것으로 보이기 때문이다(중장기 성장성↑).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 라인업 확대·아이오닉5 증산 → 전기차 판매 기반 확대 → 글로벌 전기차 M/S 반등 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어질 것으로 보이기 때문이다",
+      "quote": "최근전기차 라인업 확대, 아이오닉5 증산 등으로 글로벌 전기차 M/S의 반등세가 이어질 것으로 보이기 때문이다(중장기 성장성↑).",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 전기차 시장점유율의 상승 추세가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "향후",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "전기차 생산 라인 증설 등을 통한 현지생산 확대",
+          "quote": "특히 전기차판매가 高 성장 중인 미국 시장에서 전기차 M/S가 큰 폭으로 상승하고 있는 점은 고무적인 요인이다(전기차 생산 라인 증설 등 향후 현지생산 확대를 통해 미국 시장 내 전기차 M/S 상승 추세 지속 기대).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 생산 라인 증설 → 미국 현지생산 확대 → 미국 전기차 M/S 상승 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승 추세 지속 기대",
+      "quote": "특히 전기차판매가 高 성장 중인 미국 시장에서 전기차 M/S가 큰 폭으로 상승하고 있는 점은 고무적인 요인이다(전기차 생산 라인 증설 등 향후 현지생산 확대를 통해 미국 시장 내 전기차 M/S 상승 추세 지속 기대).",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

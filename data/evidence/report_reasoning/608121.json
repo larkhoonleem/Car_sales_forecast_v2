@@ -1,0 +1,120 @@
+{
+  "report_idx": "608121",
+  "company": "Kia",
+  "date": "2022-04-26",
+  "brokerage": "하이투자증권",
+  "title": "기아(000270) 팔팔한 영업이익률은 주가에 좋다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=608121",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:24+00:00",
+  "input_chars": {
+    "raw": 9143,
+    "cleaned": 1401,
+    "sent": 1401
+  },
+  "usage": {
+    "completion_tokens": 3336,
+    "prompt_tokens": 2967,
+    "total_tokens": 6303,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2482,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 923,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "down",
+  "summary": "1Q22 글로벌 도매판매량은 전년 대비 0.6% 감소했으나, 신차 사이클로 인센티브가 절감됐고 러시아 물량 일부는 수익성이 높은 권역으로 재배치됐다.",
+  "chains": [
+    {
+      "claim": "1Q22 신차 사이클로 인센티브가 절감됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "1Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 사이클에 기인해 인센티브 절감 효과 3,880억 원이 발생했다.",
+          "quote": "그러나 신차 사이클에 기인한 전년 동기 대비 증익이 ① 가격인상: 1,460 억 원, 인센티브 절감: 3,880 억 원 발생했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 사이클 → 인센티브 절감",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "발생했다",
+      "quote": "그러나 신차 사이클에 기인한 전년 동기 대비 증익이 ① 가격인상: 1,460 억 원, 인센티브 절감: 3,880 억 원 발생했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "러시아 물량 10만 대를 수익성이 높은 권역의 수출 물량으로 재배치했다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "2Q22",
+      "region": "러시아 및 기타 수익성 높은 권역",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아-우크라이나 전쟁에 따른 손실을 줄이기 위해 사업계획 20만 대 중 10만 대를 다른 권역으로 재배치했다.",
+          "quote": "또한 기존에수출로 대응해오던 러시아 물량(사업계획 20 만대중 10 만 대)을 보다 수익률이 좋은권역으로의 수출로 재배치하면서 러시아-우크라이나 전쟁에 따른 손실을 최소화하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아-우크라이나 전쟁 → 러시아 대응 물량 10만 대 → 수익성이 높은 권역으로 수출 재배치",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "최소화하고 있다",
+      "quote": "또한 기존에수출로 대응해오던 러시아 물량(사업계획 20 만대중 10 만 대)을 보다 수익률이 좋은권역으로의 수출로 재배치하면서 러시아-우크라이나 전쟁에 따른 손실을 최소화하고 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매량",
+      "period": "1Q22",
+      "units": 686000,
+      "unit_label": "대",
+      "yoy_pct": -0.6,
+      "is_forecast": false,
+      "quote": "1Q22 부터 수익성보다는 안정성을 택한 동사의 글로벌 도매판매량은 68.6 만 대(YoY - 0.6%)를 기록하며",
+      "quote_verified": true
+    },
+    {
+      "scope": "러시아 물량 사업계획",
+      "period": "미명시",
+      "units": 200000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "또한 기존에수출로 대응해오던 러시아 물량(사업계획 20 만대중 10 만 대)을 보다 수익률이 좋은권역으로의 수출로 재배치하면서 러시아-우크라이나 전쟁에 따른 손실을 최소화하고 있다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

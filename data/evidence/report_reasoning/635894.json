@@ -1,0 +1,324 @@
+{
+  "report_idx": "635894",
+  "company": "Hyundai",
+  "date": "2024-10-25",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 예상치 못한 비용으로 컨센 하회",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635894",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:51+00:00",
+  "input_chars": {
+    "raw": 12027,
+    "cleaned": 3441,
+    "sent": 3441
+  },
+  "usage": {
+    "completion_tokens": 5350,
+    "prompt_tokens": 4233,
+    "total_tokens": 9583,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2560,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2189,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 25,
+    "verified": 25
+  },
+  "volume_stance": "mixed",
+  "summary": "3Q24 글로벌 도매판매는 시장 성장 둔화와 지정학적 리스크로 감소했지만, 북미 메타플랜트의 점진적 램프업과 HEV 대체·믹스 확대가 향후 물량과 믹스를 보완할 전망이다.",
+  "chains": [
+    {
+      "claim": "3Q24 글로벌 도매판매량이 전년 대비 3.3% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 등 글로벌 시장 성장률이 2.2% 둔화했다.",
+          "quote": "글로벌 도매판매량은 유럽 등 글로벌 시장 성장률 둔화(-2.2%)와 지정학적리스크 확대로 101.2 만대(-3.3%YoY) 기록.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "지정학적 리스크가 확대됐다.",
+          "quote": "글로벌 도매판매량은 유럽 등 글로벌 시장 성장률 둔화(-2.2%)와 지정학적리스크 확대로 101.2 만대(-3.3%YoY) 기록.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 시장 성장률 둔화 및 지정학적 리스크 확대 → 글로벌 자동차 수요·판매 제약 → 도매판매량 3.3% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록",
+      "quote": "글로벌 도매판매량은 유럽 등 글로벌 시장 성장률 둔화(-2.2%)와 지정학적리스크 확대로 101.2 만대(-3.3%YoY) 기록.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 등의 경쟁 심화로 인센티브가 증가하고 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "연말 및 25년",
+      "region": "북미 등",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 등에서 경쟁이 심화되고 있다.",
+          "quote": "지속되는 글로벌 판매량 둔화, 북미 등에서의 경쟁 심화에 따른 인센티브 증가, 중국의차량 수출 증가 등 연말 및 25 년 경영환경에 대한 우려가 점증하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 등 시장 경쟁 심화 → 판매 촉진 필요성 확대 → 인센티브 증가",
+      "conditions_risks": [
+        {
+          "text": "글로벌 판매량 둔화와 중국의 차량 수출 증가가 경영환경 우려를 높이고 있다.",
+          "quote": "지속되는 글로벌 판매량 둔화, 북미 등에서의 경쟁 심화에 따른 인센티브 증가, 중국의차량 수출 증가 등 연말 및 25 년 경영환경에 대한 우려가 점증하고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "우려가 점증하고 있다",
+      "quote": "지속되는 글로벌 판매량 둔화, 북미 등에서의 경쟁 심화에 따른 인센티브 증가, 중국의차량 수출 증가 등 연말 및 25 년 경영환경에 대한 우려가 점증하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 수요 둔화에 대응해 HEV 판매 믹스를 확대하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 캐즘이 나타나고 있다.",
+          "quote": "하지만현대차는 EV캐즘을 두자리수 이익률의 HEV로 대체하고 있으며, 25년에도 이익 증가가 가능할 것으로 전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 캐즘 → EV 수요 공백 발생 → 두 자릿수 이익률의 HEV로 대체 → HEV 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대체하고 있으며",
+      "quote": "하지만현대차는 EV캐즘을 두자리수 이익률의 HEV로 대체하고 있으며, 25년에도 이익 증가가 가능할 것으로 전망한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3Q24 상승한 HEV 판매 믹스를 4Q24에도 유지할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "3Q24 HEV 판매는 13만1천대로 전체 판매의 13%였고, 비중은 전년 대비 4.5%p·전분기 대비 1.3%p 상승했다.",
+          "quote": "- 하이브리드는 3 분기 131,000 대 판매 - 전체 판매에서 13% 비중 차지. 전년 대비 4.5%, 전분기 1.3% 상승한 추세 (하이브리드믹스는 상승 추세) - 4분기에도 유지해 나갈 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3Q24 HEV 믹스 상승 추세 → 4Q24에도 해당 믹스 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "유지해 나갈 것",
+      "quote": "- 전체 판매에서 13% 비중 차지. 전년 대비 4.5%, 전분기 1.3% 상승한 추세 (하이브리드믹스는 상승 추세) - 4분기에도 유지해 나갈 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 메타플랜트는 램프업 단계여서 현재 생산 물량이 많지 않다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "메타플랜트·아이오닉 5",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "메타플랜트가 현재 램프업 기간에 있다.",
+          "quote": "- 10/3 부로 일단 가동 중 - 현재는 램프업 기간으로 물량은 다소 많지 않음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "메타플랜트 초기 램프업 → 가동률 제한 → 생산 물량이 많지 않음",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "다소 많지 않음",
+      "quote": "- 10/3 부로 일단 가동 중 - 현재는 램프업 기간으로 물량은 다소 많지 않음",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 메타플랜트 생산 속도와 가동률을 점진적으로 높일 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "메타플랜트·아이오닉 5",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "생산 속도를 점진적으로 높여 가동률 정상화를 추진한다.",
+          "quote": "- 점진적으로 속도를 늘려가며 가동률을 정상화시키려고 함",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 속도 점진적 확대 → 가동률 정상화 → 생산 물량 증가",
+      "conditions_risks": [
+        {
+          "text": "현재는 램프업 기간으로 물량이 많지 않다.",
+          "quote": "- 현재는 램프업 기간으로 물량은 다소 많지 않음",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "정상화시키려고 함",
+      "quote": "- 점진적으로 속도를 늘려가며 가동률을 정상화시키려고 함",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q24 소매·도매 판매를 최대한 확대해 부족한 실적을 만회할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "4Q24 어려운 영업환경에서 소매·도매를 최대한 끌어올려 만회를 추진한다.",
+          "quote": "- 4분기가 그렇게 상황이 좋지 않음 - 인센티브 증가 - 소도매를 최대한 이끌어 메이크업 추진중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "4Q24 영업환경 악화 및 인센티브 증가 → 소매·도매 확대 추진 → 판매 부족분 만회",
+      "conditions_risks": [
+        {
+          "text": "4Q24 상황이 좋지 않고 인센티브가 증가하고 있다.",
+          "quote": "- 4분기가 그렇게 상황이 좋지 않음 - 인센티브 증가",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "메이크업 추진중",
+      "quote": "- 4분기가 그렇게 상황이 좋지 않음 - 인센티브 증가 - 소도매를 최대한 이끌어 메이크업 추진중",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q24",
+      "units": 1057,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,057  1,022  1,073  1,027  1,073  3,943  4,218  4,133  4,195",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q25",
+      "units": 1022,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,057  1,022  1,073  1,027  1,073  3,943  4,218  4,133  4,195",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25",
+      "units": 1073,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,057  1,022  1,073  1,027  1,073  3,943  4,218  4,133  4,195",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25",
+      "units": 1027,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,057  1,022  1,073  1,027  1,073  3,943  4,218  4,133  4,195",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25",
+      "units": 1073,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,057  1,022  1,073  1,027  1,073  3,943  4,218  4,133  4,195",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2024",
+      "units": 4133,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,057  1,022  1,073  1,027  1,073  3,943  4,218  4,133  4,195",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2024",
+      "units": 4195,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "(단위: 십억원, 천대, %)  1Q24  2Q24  3Q24  4Q24  1Q25  2Q25  3Q25  4Q25  2022  2023  2024  2024\n\n글로벌 판매량  1,007  1,057  1,012  1,057  1,022  1,073  1,027  1,073  3,943  4,218  4,133  4,195",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

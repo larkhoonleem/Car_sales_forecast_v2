@@ -1,0 +1,323 @@
+{
+  "report_idx": "t1-df5b4f75d577",
+  "company": "미국 시장",
+  "date": "2022-01-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive U.S. Automotive Forecast for January 2022",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2022-1-26-jd-power-and-lmc-automotive-us-automotive-forecast-for-january-2022",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:13+00:00",
+  "input_chars": {
+    "raw": 7285,
+    "cleaned": 7285,
+    "sent": 7285
+  },
+  "usage": {
+    "completion_tokens": 4187,
+    "prompt_tokens": 3757,
+    "total_tokens": 7944,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1099,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1721,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "mixed",
+  "summary": "미국의 1월·2월 신차 판매는 공급망 차질과 부족한 딜러 인도로 억제되지만, 글로벌 판매는 연말까지의 차량 공급 안정과 팬데믹 차질 완화로 2022년에 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "미국의 2022년 1월 신차 판매 속도는 크게 둔화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 1월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "딜러에게 인도되는 신차 물량이 강한 소비자 수요를 충족하기에 부족하다.",
+          "quote": "The volume of new vehicles being delivered to dealerships in January has been insufficient to meet strong consumer demand, resulting in a significantly diminished sales pace.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "부족한 딜러 인도 물량 → 강한 소비자 수요를 충족하지 못함 → 신차 판매 속도 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "resulting in a significantly diminished sales pace",
+      "quote": "The volume of new vehicles being delivered to dealerships in January has been insufficient to meet strong consumer demand, resulting in a significantly diminished sales pace.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 2022년 1월 말 소매 신차 재고는 8개월 연속 100만 대를 밑돌 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 1월 말",
+      "region": "미국",
+      "segment": "미국 신차 소매",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급망 차질 완화 기대와 달리 신차 공급 상황이 유의미하게 개선되지 않았다.",
+          "quote": "Despite optimism towards the end of 2021 that diminishing supply chain disruption would result in more vehicles being delivered to dealerships, the new-vehicle supply situation has shown no meaningful improvement.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 차질 지속 → 딜러 인도 확대 실패 → 소매 재고가 100만 대 미만에 머묾",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to be below",
+      "quote": "January month-end retail inventory is expected to be below one million units for the eighth consecutive month.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 제조사 인센티브는 재고 부족으로 더욱 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 1월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신차 재고 부족이 제조사의 인센티브 제안을 줄이고 있다.",
+          "quote": "Inventory shortages are resulting in even fewer incentive offers from manufacturers.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 재고 부족 → 할인 필요성 및 인센티브 제안 축소 → 대당 제조사 인센티브 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are resulting in",
+      "quote": "The average manufacturer incentive spend per vehicle is on pace to be $1,319, a decrease of $2,163 from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 2022년 2월 신차 판매량도 억제된 수준에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 2월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "조달·생산·유통 제약이 지속되고 업계 전체 인도량도 크게 늘지 않을 것으로 보인다.",
+          "quote": "Looking forward to February, the overall industry sales pace will continue to be constrained by procurement, production and distribution and all indications are that deliveries will not rise substantially for the industry in aggregate.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "조달·생산·유통 제약 → 업계 인도량의 유의미한 증가 제한 → 2월 판매량 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will likely be another month",
+      "quote": "This means February will likely be another month of suppressed sales volume offset by near record level pricing and profitability.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 경차 판매는 2022년 1월에 전년 대비 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 1월",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "중국·한국·일본 등 주요 시장이 정점에 이른 오미크론 변이와 방역 제한의 영향을 받는다.",
+          "quote": "January is shaping up to give back some of the sales momentum from the fourth quarter as major markets—notably China, South Korea and Japan—are affected by the peaking Omicron variant and restrictions.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "오미크론 확산 정점과 방역 제한 → 중국·한국·일본 등 주요 시장 위축 → 글로벌 판매 모멘텀 약화 및 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is shaping up to give back",
+      "quote": "Volume is projected at 6.2 million units, a 7% decline from January 2021.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 경차 판매는 2022년에 6% 증가한 8,620만 대로 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "연말까지 차량 공급이 안정되고 팬데믹에 따른 차질이 줄어들 것으로 예상된다.",
+          "quote": "However, we continue to expect the automotive market to weather the short-term risk and improve 6% to 86.2 million units in 2022 on a stabilizing supply of vehicles by year-end, as well as reduced disruption from the pandemic.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연말까지 차량 공급 안정 및 팬데믹 차질 완화 → 생산·공급 여건 개선 → 글로벌 판매량 6% 증가",
+      "conditions_risks": [
+        {
+          "text": "오미크론 변이, 공급망 부족, 글로벌 인플레이션이 연초 시장 위험 요인이다.",
+          "quote": "The start of 2022 faces risk from a multitude of drivers that have been affecting the market for several months, such as the Omicron variant, supply chain shortages and global inflation.",
+          "quote_verified": true
+        },
+        {
+          "text": "러시아·우크라이나 분쟁 가능성에 따른 지정학적 우려가 추가 경제 위험을 높인다.",
+          "quote": "The addition of geo-political concerns with a potential Russia-Ukraine conflict is adding additional economic risk.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "we continue to expect",
+      "quote": "However, we continue to expect the automotive market to weather the short-term risk and improve 6% to 86.2 million units in 2022 on a stabilizing supply of vehicles by year-end, as well as reduced disruption from the pandemic.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 글로벌 경차 판매가 예상보다 강했던 것은 중국과 인도의 견조한 연말 판매 때문이다.",
+      "causal_type": "miss_attribution",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국과 인도가 견조하게 연말을 마치며 기대를 웃돌았다.",
+          "quote": "Global light-vehicle sales finished 2021 at 81.3 million units, a 5% increase from 2020, as both China and India ended on a robust note and outperformed expectations.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·인도의 견조한 연말 실적 → 기대치 상회 → 글로벌 경차 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "outperformed expectations",
+      "quote": "Global light-vehicle sales finished 2021 at 81.3 million units, a 5% increase from 2020, as both China and India ended on a robust note and outperformed expectations.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2022년 1월",
+      "units": 828853,
+      "unit_label": "대",
+      "yoy_pct": -8.3,
+      "is_forecast": true,
+      "quote": "Retail Sales 828,853 units (-8.3% lower than January 2021)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2022년 1월",
+      "units": 932099,
+      "unit_label": "대",
+      "yoy_pct": -15.6,
+      "is_forecast": true,
+      "quote": "Total Sales 932,099 units (-15.6% lower January 2021)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2022년 1월",
+      "units": 13.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 13.1 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2022년 1월",
+      "units": 14.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 14.1 million units, down 2.6 million units from 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2022년 1월",
+      "units": 103200,
+      "unit_label": "대",
+      "yoy_pct": -48.6,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 103,200 units in January, down 48.6% from January 2021 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년 1월",
+      "units": 6.2,
+      "unit_label": "백만 대",
+      "yoy_pct": -7,
+      "is_forecast": true,
+      "quote": "Volume is projected at 6.2 million units, a 7% decline from January 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2022년 1월",
+      "units": 78.5,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The selling rate is forecast to slip to 78.5 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년",
+      "units": 86.2,
+      "unit_label": "백만 대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "However, we continue to expect the automotive market to weather the short-term risk and improve 6% to 86.2 million units in 2022 on a stabilizing supply of vehicles by year-end, as well as reduced disruption from the pandemic.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

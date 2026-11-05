@@ -1,0 +1,98 @@
+{
+  "report_idx": "648282",
+  "company": "Kia",
+  "date": "2026-04-10",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 2026 CID Takeaways",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648282",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:32+00:00",
+  "input_chars": {
+    "raw": 10876,
+    "cleaned": 1042,
+    "sent": 1042
+  },
+  "usage": {
+    "completion_tokens": 910,
+    "prompt_tokens": 2646,
+    "total_tokens": 3556,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 405,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 602,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 4,
+    "verified": 4
+  },
+  "volume_stance": "up",
+  "summary": "기아는 현대차와 같은 일정으로 스마트카 상용화를 추진해 2027년 B세그먼트 해치백, 2028년 C세그먼트 SUV의 판매를 순차적으로 시작할 전망이다.",
+  "chains": [
+    {
+      "claim": "기존 모델을 개조한 B세그먼트 해치백 스마트카 판매가 시작된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2027년말",
+      "region": "미명시",
+      "segment": "스마트카·B세그먼트 해치백",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "기아가 현대차와 동일한 일정으로 스마트카 상용화를 전개하며 기존 모델 개조형을 출시한다.",
+          "quote": "2027년말, 첫 번째 스마트카 판매 개시 (기존 모델 개조, B세그먼트 해치백).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기존 모델의 스마트카 개조·상용화 → 첫 스마트카 판매 개시",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 개시",
+      "quote": "2027년말, 첫 번째 스마트카 판매 개시 (기존 모델 개조, B세그먼트 해치백).",
+      "quote_verified": true
+    },
+    {
+      "claim": "도심 자율주행이 가능한 C세그먼트 SUV 스마트카 판매가 시작된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2028년말",
+      "region": "미명시",
+      "segment": "스마트카·C세그먼트 SUV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "도심 자율주행이 가능한 완성형 스마트카를 상용화한다.",
+          "quote": "2028년말, 도심 자율주행 가능한 완성형 스마트카 판매 시작 (C세그먼트 SUV).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "도심 자율주행 완성형 스마트카 상용화 → C세그먼트 SUV 판매 시작",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 시작",
+      "quote": "2028년말, 도심 자율주행 가능한 완성형 스마트카 판매 시작 (C세그먼트 SUV).",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

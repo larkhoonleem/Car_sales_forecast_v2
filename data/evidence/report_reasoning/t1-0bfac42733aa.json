@@ -1,0 +1,358 @@
+{
+  "report_idx": "t1-0bfac42733aa",
+  "company": "미국 시장",
+  "date": "2023-03-23",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power & LMC Automotive U.S. Automotive Forecast for March 2023",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2023-3-23-jd-power-and-lmc-automotive-us-automotive-forecast-for-march-2023",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:52+00:00",
+  "input_chars": {
+    "raw": 10152,
+    "cleaned": 10152,
+    "sent": 10152
+  },
+  "usage": {
+    "completion_tokens": 5281,
+    "prompt_tokens": 4478,
+    "total_tokens": 9759,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2668,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2442,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 28,
+    "verified": 28
+  },
+  "volume_stance": "up",
+  "summary": "미국 판매는 억눌린 수요와 생산분의 플릿 배정으로 증가하고, 글로벌 판매 전망은 공급 차질 완화에 힘입어 상향됐지만 중국 부진이 3월 실적을 제약한다.",
+  "chains": [
+    {
+      "claim": "상당한 억눌린 수요가 미국 신차 소매판매 증가세를 지지한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "상당한 억눌린 수요로 차량 소매수요가 강하게 유지되고 있다.",
+          "quote": "Retail demand for vehicles remains strong, due primarily to considerable pent-up demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상당한 억눌린 수요 → 강한 차량 소매수요 유지 → 신차 소매판매 증가",
+      "conditions_risks": [
+        {
+          "text": "업계 전반의 공급 제약은 지속되고 있다.",
+          "quote": "But, overall, the industry remains supply constrained, and profitability is well above historical norms.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remains strong",
+      "quote": "Retail demand for vehicles remains strong, due primarily to considerable pent-up demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "딜러 재고 가용성 개선으로 제조사 인센티브 지출이 증가한다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "신차 인센티브",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소매점의 신차 재고 가용성이 개선되고 있다.",
+          "quote": "The availability of new vehicles in inventory at retailers is improving, resulting in a softening of dealer margins and increased manufacturer incentive spending.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 재고 가용성 개선 → 공급 여건 완화 → 제조사 인센티브 지출 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is improving",
+      "quote": "The availability of new vehicles in inventory at retailers is improving, resulting in a softening of dealer margins and increased manufacturer incentive spending.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제조사의 증산 물량 우선 배정으로 플릿 판매가 전년 대비 약 31% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "제조사들이 추가 생산분을 소매점보다 플릿 구매자에게 더 많이 판매한다.",
+          "quote": "Rather than allocate incremental production to retailers, manufacturers are selling more vehicles to fleet buyers. Sales to fleet buyers are expected to increase 31% from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "추가 생산분의 플릿 배정 확대 → 플릿 구매자 대상 공급 증가 → 플릿 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to increase",
+      "quote": "Rather than allocate incremental production to retailers, manufacturers are selling more vehicles to fleet buyers. Sales to fleet buyers are expected to increase 31% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스 차량 할인의 부재가 제조사 인센티브 지출을 낮은 수준에 머물게 한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 3월",
+      "region": "미국",
+      "segment": "신차 인센티브",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 차량에 대한 할인이 없다.",
+          "quote": "One of the factors contributing to the low level of spending is the absence of discounts on vehicles that are leased.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 차량 할인 부재 → 리스 관련 판촉 지출 제한 → 전체 인센티브 지출의 낮은 수준 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "One of the factors contributing",
+      "quote": "One of the factors contributing to the low level of spending is the absence of discounts on vehicles that are leased.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 공급 제약이 2023년 2월 글로벌 경차량 판매 실적을 억제했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 2월",
+      "region": "글로벌",
+      "segment": "경차량 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "글로벌 공급 제약의 부담이 2월에도 지속됐다.",
+          "quote": "On a year-over-year basis, volume was up 10% to 6.5 million units, as drag from global supply constraints remain a factor in the month’s performance.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 공급 제약 지속 → 판매 가능한 차량 제한 → 2월 판매 실적 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remain a factor",
+      "quote": "On a year-over-year basis, volume was up 10% to 6.5 million units, as drag from global supply constraints remain a factor in the month’s performance.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 판매 감소가 2023년 3월 글로벌 판매를 끌어내린다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 3월",
+      "region": "글로벌",
+      "segment": "경차량 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 판매량이 전년 대비 2% 감소할 전망이다.",
+          "quote": "Of the major markets, China is expected to pull down sales in March with volume projected to be 2% lower year over year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매량 전년 대비 2% 감소 → 주요 시장의 글로벌 판매 기여 축소 → 글로벌 판매 하방 압력",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to pull down",
+      "quote": "Of the major markets, China is expected to pull down sales in March with volume projected to be 2% lower year over year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급 차질 완화 전망과 함께 2023년 글로벌 차량 판매 전망이 전월보다 20만 대 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "차량 전체 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "공급 차질이 계속 완화될 것으로 예상된다.",
+          "quote": "Supply disruption is expected to continue to ease, shifting the level of recovery over to the consumer to decide.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 차질 완화 → 판매 회복의 공급 측 제약 축소 → 글로벌 판매 전망 20만 대 상향",
+      "conditions_risks": [
+        {
+          "text": "은행업과 전반적인 경제에 경고 신호가 존재한다.",
+          "quote": "The automotive environment in 2023 remains challenging and while there are some warning signs in the banking industry and with the general economy, the outlook for global vehicle sales has been increased by 200,000 from a month ago to 86.1 million units, up 6.2% from 2022.",
+          "quote_verified": true
+        },
+        {
+          "text": "실제 회복 수준은 소비자 선택에 달려 있다.",
+          "quote": "Supply disruption is expected to continue to ease, shifting the level of recovery over to the consumer to decide.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is expected to continue to ease",
+      "quote": "The automotive environment in 2023 remains challenging and while there are some warning signs in the banking industry and with the general economy, the outlook for global vehicle sales has been increased by 200,000 from a month ago to 86.1 million units, up 6.2% from 2022.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2023년 3월",
+      "units": 1330743,
+      "unit_label": "대",
+      "yoy_pct": 6.2,
+      "is_forecast": true,
+      "quote": "Total Sales 1,330,743 units (6.2% higher than March 2022)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2023년 1분기",
+      "units": 3526700,
+      "unit_label": "대",
+      "yoy_pct": 7.3,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for Q1 2023 are projected to reach 3,526,700 units, a 7.3% increase from Q1 2022 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2023년 3월",
+      "units": 1090495,
+      "unit_label": "대",
+      "yoy_pct": 1.9,
+      "is_forecast": true,
+      "quote": "Retail Sales 1,090,495 units (1.9% higher than March 2022)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2023년 1분기",
+      "units": 2858500,
+      "unit_label": "대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for Q1 2023 are projected to reach 2,858,500 units, a 0.2% increase from Q1 2022 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2023년 3월",
+      "units": 11.9,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 11.9 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2023년 3월",
+      "units": 14.4,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR 14.4 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2023년 3월",
+      "units": 240200,
+      "unit_label": "대",
+      "yoy_pct": 31.4,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 240,200 units in March, up 31.4% from March 2022 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매",
+      "period": "2023년 3월",
+      "units": 7.7,
+      "unit_label": "백만 대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "As March ends, we expect global light-vehicle sales to finish at 7.7 million units, up nearly 5% from March 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 연환산 판매율",
+      "period": "2023년 3월",
+      "units": 79.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The selling rate is expected to slip to 79.1 million units, which is still an increase from 76.7 million units in March 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 차량 판매",
+      "period": "2023년 3월",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -2.0,
+      "is_forecast": true,
+      "quote": "Of the major markets, China is expected to pull down sales in March with volume projected to be 2% lower year over year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 차량 판매",
+      "period": "2023년",
+      "units": 86.1,
+      "unit_label": "백만 대",
+      "yoy_pct": 6.2,
+      "is_forecast": true,
+      "quote": "The automotive environment in 2023 remains challenging and while there are some warning signs in the banking industry and with the general economy, the outlook for global vehicle sales has been increased by 200,000 from a month ago to 86.1 million units, up 6.2% from 2022.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

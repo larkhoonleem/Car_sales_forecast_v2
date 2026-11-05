@@ -1,0 +1,296 @@
+{
+  "report_idx": "t1-a03ebb31e394",
+  "company": "미국 시장",
+  "date": "2023-10-25",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: October US auto sales reflect uneasiness and volatility; projection of 1.2 million units",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-october-us-auto-sales-reflect-uneasiness-and-volatility-projection-of-1-2-million-units-301967336.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:41:52+00:00",
+  "input_chars": {
+    "raw": 3576,
+    "cleaned": 3576,
+    "sent": 3576
+  },
+  "usage": {
+    "completion_tokens": 4384,
+    "prompt_tokens": 2875,
+    "total_tokens": 7259,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2050,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 839,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 10월 판매는 전월과 같은 SAAR가 예상되지만, 파업·재고 부족·고금리와 가격 부담은 연말 판매와 특정 업체의 생산·재고를 압박하고 신형 BEV 출시는 BEV 판매를 늘릴 전망이다.",
+  "chains": [
+    {
+      "claim": "UAW 파업에 따른 생산 차질로 GM·포드·스텔란티스의 판매 영향이 10월에 나타나고 11월에도 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 10~11월",
+      "region": "미국",
+      "segment": "GM·포드·스텔란티스",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "UAW 파업에 따른 생산 차질이 특정 완성차 업체의 판매를 제약한다.",
+          "quote": "While sales impacts for September were limited, the production disruptions and consequent sales effects caused by the strike are expected to emerge in October sales levels for these specific automakers – and are very likely to be sustained in November.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업 → 생산 차질 → GM·포드·스텔란티스의 판매 감소 영향",
+      "conditions_risks": [
+        {
+          "text": "추가 영향은 현재 대상 공장을 넘어선 가동 중단의 기간과 확대 여부에 달려 있다.",
+          "quote": "Further impact will be determined by the length and expansion of shutdowns beyond the current plants.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to emerge; are very likely to be sustained",
+      "quote": "While sales impacts for September were limited, the production disruptions and consequent sales effects caused by the strike are expected to emerge in October sales levels for these specific automakers – and are very likely to be sustained in November.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 구매력 우려와 경기 둔화 가능성, 심각한 재고 부족이 2023년 남은 기간 미국 자동차 판매를 끌어내릴 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 잔여 기간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "여전히 큰 차량 구매력 부담과 경기 둔화 가능성이 수요를 압박한다.",
+          "quote": "Underlying pressure by way of still-notable vehicle affordability concerns, potential economic slowdown and specific instances of severely limited inventory levels are likely to be a drag on auto sales for the remainder of the year.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "일부 차종의 심각하게 제한된 재고가 판매를 제약한다.",
+          "quote": "Underlying pressure by way of still-notable vehicle affordability concerns, potential economic slowdown and specific instances of severely limited inventory levels are likely to be a drag on auto sales for the remainder of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "구매력 부담·경기 둔화 가능성·재고 부족 → 소비 및 판매 가능 물량 제약 → 자동차 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are likely to be a drag",
+      "quote": "Underlying pressure by way of still-notable vehicle affordability concerns, potential economic slowdown and specific instances of severely limited inventory levels are likely to be a drag on auto sales for the remainder of the year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "공장 파업으로 2023년 10월 22일까지 약 15만 대의 생산 손실이 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2023년 10월 22일까지",
+      "region": "미국",
+      "segment": "파업 대상 공장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "각 공장 파업으로 약 15만 대의 생산이 손실됐다.",
+          "quote": "According to the S&P Global Mobility analysis, as of the week ending October 22, 2023, approximately 150,000 units of production have been lost due to the respective plant strikes.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공장 파업 → 조립공장 가동 중단 → 약 15만 대 생산 손실",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have been lost due to",
+      "quote": "According to the S&P Global Mobility analysis, as of the week ending October 22, 2023, approximately 150,000 units of production have been lost due to the respective plant strikes.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 파업이 지속되면 재고는 11월부터 12월까지 압박받을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2023년 11~12월",
+      "region": "미국",
+      "segment": "미국 전체 시장 재고",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "UAW 파업 지속이 향후 재고 수준을 압박한다.",
+          "quote": "Inventory levels, which will continue to be a closely followed metric as long as the UAW strike persists, will be pressured moving through November and into December.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업 지속 → 생산 차질 누적 → 11~12월 재고 압박",
+      "conditions_risks": [
+        {
+          "text": "UAW 파업이 지속되는 동안의 전망이다.",
+          "quote": "Inventory levels, which will continue to be a closely followed metric as long as the UAW strike persists, will be pressured moving through November and into December.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will be pressured",
+      "quote": "Inventory levels, which will continue to be a closely followed metric as long as the UAW strike persists, will be pressured moving through November and into December.",
+      "quote_verified": true
+    },
+    {
+      "claim": "파업에 따른 생산 손실로 파업 영향 차종의 소매 재고가 12% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "파업 영향 차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업으로 발생한 생산 손실이 영향 차종의 소매 재고 감소로 이어졌다.",
+          "quote": "This production loss is reflected in retail vehicle inventory listings which have decreased by 12% for the models affected by the strikes.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "파업 → 생산 손실 → 영향 차종의 소매 재고 12% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is reflected in",
+      "quote": "This production loss is reflected in retail vehicle inventory listings which have decreased by 12% for the models affected by the strikes.",
+      "quote_verified": true
+    },
+    {
+      "claim": "다른 차종의 재고 증가가 파업 영향 차종의 재고 감소를 상쇄해 향후 수개월간 시장점유율 변동성이 커질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "market_share",
+      "horizon": "향후 수개월",
+      "region": "미국",
+      "segment": "파업 영향 차종 및 기타 차종",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "다른 차종의 재고 증가가 파업 영향 차종의 재고 감소를 초과해 상쇄했다.",
+          "quote": "However, this decrease has been more than offset by increases in other models, leading to potential market share volatility in the upcoming months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차종별 재고 증감 차이 → 판매 가능 물량의 차종별 재배분 → 시장점유율 변동성",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "potential market share volatility",
+      "quote": "However, this decrease has been more than offset by increases in other models, leading to potential market share volatility in the upcoming months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "여러 신형 BEV 출시가 2023년 말로 갈수록 BEV 판매를 추가로 늘릴 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 잔여 기간",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "여러 신형 BEV 출시가 추가 판매 증가를 유발할 것으로 예상된다.",
+          "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, the launch of several new BEVs is expected to produce incremental sales gains as the year comes to a close.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "여러 신형 BEV 출시 → 선택 가능한 BEV 제품 확대 → BEV 추가 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "테슬라의 향후 가격 정책이 추가 변수다.",
+          "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, the launch of several new BEVs is expected to produce incremental sales gains as the year comes to a close.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to produce",
+      "quote": "Looking at the remainder of the year, beyond potential future pricing developments by Tesla, the launch of several new BEVs is expected to produce incremental sales gains as the year comes to a close.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경자동차 전체 판매",
+      "period": "2023년 10월",
+      "units": 1220000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects sales volume of 1.22 million units for the month, which would translate to a seasonally adjusted selling rate (SAAR) of 15.7 million units for the month, in line with the month-prior level.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경자동차 전체 SAAR",
+      "period": "2023년 10월",
+      "units": 15.7,
+      "unit_label": "백만 대, SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects sales volume of 1.22 million units for the month, which would translate to a seasonally adjusted selling rate (SAAR) of 15.7 million units for the month, in line with the month-prior level.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 SAAR",
+      "period": "2023년 10월",
+      "units": 12.6,
+      "unit_label": "백만 대, SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.6\t12.5\t11.7",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2023년 10월",
+      "units": 3.1,
+      "unit_label": "백만 대, SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.1\t3.2\t3.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

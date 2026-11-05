@@ -1,0 +1,173 @@
+{
+  "report_idx": "650523",
+  "company": "Hyundai",
+  "date": "2026-07-07",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 실적은 개선, 기대감은 현실로",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:11:19+00:00",
+  "input_chars": {
+    "raw": 14055,
+    "cleaned": 1320,
+    "sent": 1320
+  },
+  "usage": {
+    "completion_tokens": 2938,
+    "prompt_tokens": 2943,
+    "total_tokens": 5881,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1274,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 899,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q26 판매는 안전공업·인도 공장 화재에 따른 생산 차질로 감소했지만, 7월부터 대체 부품 공급으로 생산이 정상화되고 하반기 HEV 판매 증가에 따른 믹스 개선이 예상된다.",
+  "chains": [
+    {
+      "claim": "글로벌 도매 및 중국 제외 판매량이 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "안전공업 및 인도 공장 화재로 약 2만대의 생산 차질이 발생했다.",
+          "quote": "안전공업, 인도 공장 화재로 인한 생산 차질로 인해 판매량이감소했다. 생산 차질 규모는 2만대 수준으로 추정된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안전공업·인도 공장 화재 → 약 2만대 생산 차질 → 글로벌 도매 99.0만대 및 중국 제외 판매 96.8만대로 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "추정된다",
+      "quote": "현대차는 글로벌 도매 판매 99.0만대(-7.1% 이하 YoY), 중국 제외 판매량은 96.8만대(-6.5%)를 기록했다. 안전공업, 인도 공장 화재로 인한 생산 차질로 인해 판매량이감소했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "7월부터 생산이 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "7월부터",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "중국 부품사로부터 대체품 공급을 시작한다.",
+          "quote": "7월부터는 중국 부품사로부터대체품을 공급받아 생산 정상화가 나타날 것이며, 하반기 환율 효과와 HEV 판매량 증가를 통한 믹스 개선이 본격화될 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 부품사의 대체품 공급 → 부품 조달 차질 완화 → 생산 정상화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "나타날 것이며",
+      "quote": "7월부터는 중국 부품사로부터대체품을 공급받아 생산 정상화가 나타날 것이며, 하반기 환율 효과와 HEV 판매량 증가를 통한 믹스 개선이 본격화될 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 HEV 중심의 차종 믹스 개선이 본격화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 판매량이 증가할 전망이다.",
+          "quote": "7월부터는 중국 부품사로부터대체품을 공급받아 생산 정상화가 나타날 것이며, 하반기 환율 효과와 HEV 판매량 증가를 통한 믹스 개선이 본격화될 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 판매량 증가 → HEV 판매 비중 확대 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "본격화될 전망이다",
+      "quote": "7월부터는 중국 부품사로부터대체품을 공급받아 생산 정상화가 나타날 것이며, 하반기 환율 효과와 HEV 판매량 증가를 통한 믹스 개선이 본격화될 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2026E",
+      "units": 4004,
+      "unit_label": "천대",
+      "yoy_pct": -1.2,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,004  4,034  971  1,035  1,006  1,042  949  968  1,026  1,061\n\n%yoy  1.0%  -1.2%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.5%  2.0%  1.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2027E",
+      "units": 4034,
+      "unit_label": "천대",
+      "yoy_pct": 0.7,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,004  4,034  971  1,035  1,006  1,042  949  968  1,026  1,061\n\n%yoy  1.0%  -1.2%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.5%  2.0%  1.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2Q26E",
+      "units": 968,
+      "unit_label": "천대",
+      "yoy_pct": -6.5,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,004  4,034  971  1,035  1,006  1,042  949  968  1,026  1,061\n\n%yoy  1.0%  -1.2%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.5%  2.0%  1.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q26E",
+      "units": 1026,
+      "unit_label": "천대",
+      "yoy_pct": 2.0,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,004  4,034  971  1,035  1,006  1,042  949  968  1,026  1,061\n\n%yoy  1.0%  -1.2%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.5%  2.0%  1.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q26E",
+      "units": 1061,
+      "unit_label": "천대",
+      "yoy_pct": 1.8,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,004  4,034  971  1,035  1,006  1,042  949  968  1,026  1,061\n\n%yoy  1.0%  -1.2%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  -6.5%  2.0%  1.8%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

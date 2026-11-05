@@ -1,0 +1,167 @@
+{
+  "report_idx": "642339",
+  "company": "Hyundai",
+  "date": "2025-07-10",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 배당 수익률 5.7% 예상되는 고배당주",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642339",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:42+00:00",
+  "input_chars": {
+    "raw": 10111,
+    "cleaned": 1193,
+    "sent": 1193
+  },
+  "usage": {
+    "completion_tokens": 2772,
+    "prompt_tokens": 2863,
+    "total_tokens": 5635,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1537,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 819,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q25 글로벌 판매는 미국 HEV·제네시스 호조로 소폭 증가했지만 서유럽은 감소했으며, 장기적으로 미국 현지생산 확대를 통해 현지 공급 비중이 60%까지 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q25 글로벌 판매량은 미국 HEV·제네시스 판매 증가에 힘입어 0.8% 증가했지만 서유럽 판매는 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q25",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국에서 하이브리드와 제네시스 판매가 큰 폭으로 증가했고 서유럽 판매량은 감소",
+          "quote": "글로벌 판매량은 +0.8% 증가한 106.5 만대로 미국시장에서 하이브리드와 제네시스 판매가 큰 폭으로 증가 했으며, 서유럽 판매량은 감소했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV·제네시스 판매 증가 및 서유럽 판매 감소 → 지역·차종별 판매 증감 합산 → 글로벌 판매량 0.8% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "글로벌 판매량은 +0.8% 증가한 106.5 만대로 미국시장에서 하이브리드와 제네시스 판매가 큰 폭으로 증가 했으며, 서유럽 판매량은 감소했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 생산비 때문에 미국으로의 공장 이전은 제한될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미국 공장 이전 시 생산비가 30~40% 증가",
+          "quote": "미국으로의 공장 이전은 생산비가 30~40% 증가하기때문에 쉽지 않을 것으로 판단하며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 이전 시 생산비 30~40% 증가 → 공장 이전 부담 확대 → 미국으로의 생산 이전 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "쉽지 않을 것으로 판단하며",
+      "quote": "미국으로의 공장 이전은 생산비가 30~40% 증가하기때문에 쉽지 않을 것으로 판단하며",
+      "quote_verified": true
+    },
+    {
+      "claim": "장기적으로 미국 현지 공급 비중은 미국 판매량의 60%까지 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "장기",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "조지아 메타플랜트에서 30만대를 생산하고 알라바마 공장도 현지 공급에 활용",
+          "quote": "장기적으로 미국 조지아 메타플랜트에서 30 만대생산하며 알라바마 공장까지 포함해 미국 시장 판매량의 60%를 현지 공급할 것으로전망한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "조지아 메타플랜트 30만대 생산 및 알라바마 공장 공급 → 미국 현지 생산 확대 → 미국 판매량의 60% 현지 공급",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망한다",
+      "quote": "장기적으로 미국 조지아 메타플랜트에서 30 만대생산하며 알라바마 공장까지 포함해 미국 시장 판매량의 60%를 현지 공급할 것으로전망한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25E",
+      "units": 1065,
+      "unit_label": "천대",
+      "yoy_pct": 0.8,
+      "is_forecast": true,
+      "quote": "글로벌 판매량은 +0.8% 증가한 106.5 만대로 미국시장에서 하이브리드와 제네시스 판매가 큰 폭으로 증가 했으며, 서유럽 판매량은 감소했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 992,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,065  992  1,055  4,218  4,142  4,113  4,196",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 1055,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,065  992  1,055  4,218  4,142  4,113  4,196",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 4196,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,065  992  1,055  4,218  4,142  4,113  4,196",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

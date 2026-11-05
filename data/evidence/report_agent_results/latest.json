@@ -1,0 +1,543 @@
+{
+  "generated_at": "2026-10-31T04:46:20+00:00",
+  "companies": [
+    "Hyundai",
+    "Kia"
+  ],
+  "as_of": "2026-10-31",
+  "latest_report_date": "2026-10-16",
+  "lookback_months": 12,
+  "comparison_windows": {
+    "recent_start": "2025-10-31",
+    "end": "2026-10-31",
+    "previous_start": "2024-10-31",
+    "previous_end_exclusive": "2025-10-31"
+  },
+  "coverage": {
+    "manifest_records": 394,
+    "reports_loaded": 379,
+    "duplicate_files_collapsed": 15,
+    "reports_recent_window": 83,
+    "reports_previous_window": 65
+  },
+  "assessment": "보고서에서 판매에 영향을 줄 수 있는 다섯 가지 요인의 단서를 정리했습니다. 아래의 출처별 인용과 이전 기간 비교를 검토하세요. 현재 단계에서는 판매 방향을 단정하지 않습니다.",
+  "tone_screen_note": "긍정·주의 표현 집계는 키워드로 문장을 찾는 용도입니다. 부정 표현이 포함되거나 차량 판매가 아닌 실적·주가를 가리킬 수 있으므로 판매 전망으로 해석하면 안 됩니다. 각 에이전트는 검토할 수 있도록 출처가 표시된 문장을 제시합니다.",
+  "subagents": [
+    {
+      "id": "demand_market",
+      "name": "시장 수요",
+      "description": "소비자 수요, 지역별 판매, 시장점유율, 재고 및 주문 상황",
+      "matching_reports_5y": 374,
+      "matching_reports_recent": 82,
+      "matching_reports_previous": 64,
+      "change_vs_previous_window": 18,
+      "recent_tone_counts": {
+        "supportive": 39,
+        "cautionary": 6,
+        "mixed": 37
+      },
+      "reading": "최근 비교 기간에 82건, 직전 비교 기간에 64건의 관련 보고서가 있습니다. 이 수치는 주제별 보고서 범위를 나타내며, 판매에 유리하거나 불리한 영향을 뜻하지 않습니다.",
+      "recent_evidence": [
+        {
+          "report_idx": "653014",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-16",
+          "title": "현대차(005380) 4분기 반등 기대",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653014",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-16_Hyundai_005380_653014.pdf",
+          "relevance": 5,
+          "tone": "supportive",
+          "excerpt": "생산 정상화 및 신차 확대를 통한 수익성 개선 기대 현대차는 글로벌 도매 판매 91.8만대(-11.5% 이하 YoY), 중국 제외 판매량은 90.9 만대(-9.6%)를 기록했다. 7~8월에 발생한 파업 영향으로 약 5.5만대 규모의 생산 차 질이 발생했다. 파업 영향으로 HEV 판매 증가율이 1%에 그치면서, HEV 판매 확대에",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652981",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-15",
+          "title": "기아(000270) 잘 싸웠지만 아쉬운 3분기",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652981",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-15_Kia_000270_652981.pdf",
+          "relevance": 3,
+          "tone": "mixed",
+          "excerpt": "기아는 3Q26E 매출액 31.1조원(+8.2% YoY, -6.0% QoQ), 영업이익 2.2조원 (+53.1% YoY, -14.9% QoQ, OPM 7.2%)을 기록, 컨센서스를 하회할 전망이다. 물량은 좋았으나, 아쉬운 믹스와 환율 글로벌 도매 판매 84.7만대(+7.8% 이하 YoY), 중국 제외 판매량은 83.0만대",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652810",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-08",
+          "title": "현대차(005380) 실적 부진의 깊이는 실적 반등의 강도로",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652810",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Hyundai_005380_652810.pdf",
+          "relevance": 8,
+          "tone": "supportive",
+          "excerpt": "[그림1] 현대차 도매판매 및 증가율 추이 [그림2] 현대차 미국판매(도매) 및 증가율 추이 자료: 현대차, 한화투자증권 리서치센터 자료: 현대차, 한화투자증권 리서치센터 [그림3] 현대차 유럽판매(도매) 및 증가율 추이 [그림4] 현대차 인도판매(도매) 및 증가율 추이 자료: 현대차, 한화투자증권 리서치센터 자료: 현대차, 한화투자증권 리서치센터",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652811",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-08",
+          "title": "기아(000270) 물량 확대는 증익으로 귀결",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652811",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Kia_000270_652811.pdf",
+          "relevance": 6,
+          "tone": "supportive",
+          "excerpt": "*주: xEV 판매량 및 비중은 소매기준 기아 (000270) [한화리서치] 3 [표3] 기아 지역별 도매판매(3Q26 기준) – 북미 판매 회복 시작, 유럽/인도 견조한 판매 증가세 지속 (단위: 대, %)",
+          "period": "recent"
+        }
+      ],
+      "previous_evidence": [
+        {
+          "report_idx": "644069",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2025-10-14",
+          "title": "기아(000270) 버티면 이긴다",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644069",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-14_Kia_000270_644069.pdf",
+          "relevance": 7,
+          "tone": "supportive",
+          "excerpt": "의 소비 경기 부진에 따른 인센티브 증가 등 영업이익 감소 요인이 지속되고 있다. 글 로벌 판매량은 +5.0%YoY(이하 YoY 생략) 증가한 80.2 만대, 미국 판매량이 22.0 만대로 +11.1% 증가하며 역대 최대 판매량을 기록했다. 미국 시장은 관세에 따른 차 량 가격 인상 전에 구매하려는 수요 증가로 호조를 보였으며, 기아 판매량은 전기차",
+          "period": "previous"
+        },
+        {
+          "report_idx": "644021",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2025-10-13",
+          "title": "현대차(005380) 시계 제로",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-13_Hyundai_005380_644021.pdf",
+          "relevance": 5,
+          "tone": "supportive",
+          "excerpt": "경쟁 확대, 유럽 및 아태시장의 소비 경기 부진에 따른 인센티브 증가 등 비용 증가 요 인으로 영업이익 감소가 지속되고 있다. 글로벌 판매량은 +3.2%YoY(이하 YoY 생 략) 증가한 104.4만대, 특히 미국 판매량이 26.1만대로 +12.7% 증가하며 역대 최대 판매량을 기록했다. 미국 자동차 시장은 관세에 따른 차량 가격 인상 전에 구매하려는",
+          "period": "previous"
+        }
+      ]
+    },
+    {
+      "id": "cost_macro",
+      "name": "비용 및 거시경제",
+      "description": "유가, 환율, 관세, 금리, 원자재 및 차량 구매 여건",
+      "matching_reports_5y": 333,
+      "matching_reports_recent": 74,
+      "matching_reports_previous": 62,
+      "change_vs_previous_window": 12,
+      "recent_tone_counts": {
+        "supportive": 28,
+        "cautionary": 5,
+        "mixed": 41
+      },
+      "reading": "최근 비교 기간에 74건, 직전 비교 기간에 62건의 관련 보고서가 있습니다. 이 수치는 주제별 보고서 범위를 나타내며, 판매에 유리하거나 불리한 영향을 뜻하지 않습니다.",
+      "recent_evidence": [
+        {
+          "report_idx": "652981",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-15",
+          "title": "기아(000270) 잘 싸웠지만 아쉬운 3분기",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652981",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-15_Kia_000270_652981.pdf",
+          "relevance": 3,
+          "tone": "mixed",
+          "excerpt": "판매보증충당부채 환입 등으로 상쇄돼 3분기 환율 영향은 제한적일 전망이다. 판매보 증충당부채 환입은 QoQ +5,000억원 수준으로 추정된다. 4분기부터 환율 효과는 부정 적일 것이며, 환율 10원 변동 시 연간 손익 민감도는 약 1,500억원 수준이다. 투자의견은 Buy를 유지하고 목표주가는 165,000원으로 하향",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652811",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-08",
+          "title": "기아(000270) 물량 확대는 증익으로 귀결",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652811",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Kia_000270_652811.pdf",
+          "relevance": 3,
+          "tone": "mixed",
+          "excerpt": "*주: 소매 기준 [표6] 미국 관세 영향 추정 – 환율 및 현지 물량 확대로 점진적 완화 (단위: 십억 원, %, %YoY) 1Q25 2Q25 3Q25 4Q25 1Q26 2Q26 3Q26E 4Q26E 2025 2026E 2027E 관세 물량 추정(대)* - 89,565 142,543 112,751 137,512 143,485 148,070 133,650 344,858 562,717 564,586",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652810",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-08",
+          "title": "현대차(005380) 실적 부진의 깊이는 실적 반등의 강도로",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652810",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Hyundai_005380_652810.pdf",
+          "relevance": 3,
+          "tone": "mixed",
+          "excerpt": "부정적 환율 고려 필요하나 ’27년 강한 증익 기대 ’27년 동사 영 업 이 익 추 정 치 는 12.4조원(+22.3%)으로 ’26년 감 익 에 서 ’27년 증익 전환 예상. 최근 환율 추세 고려 시 내년 상 반 기 까 지 부정적인 환율 영향 확대 가 능 성 존재하나, 기존 노후 차 종 에 서 현지 수요 대응 가능한 신차 중심",
+          "period": "recent"
+        },
+        {
+          "report_idx": "651941",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-08-27",
+          "title": "현대차(005380) CID 2026 Review: 자동차라는 본질에 집중",
+          "brokerage": "iM증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651941",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-08-27_Hyundai_005380_651941.pdf",
+          "relevance": 6,
+          "tone": "mixed",
+          "excerpt": "Q. 환율, 관세, 원자재 가격 등이 지난 1년간 여러 변화가 있는데 이를 2030년 수익성 목표에 어떻게 가정을 했는지? 관세는 현재 수준과 동일하다는 가정 하에 산출. 원자재 가격의 경우 26.1H 대비 하락 안정세에 들어서고 있다는 점은 반영. 환율의 경우 1,300원 중반을 가정. 2030년 550만대",
+          "period": "recent"
+        }
+      ],
+      "previous_evidence": [
+        {
+          "report_idx": "644069",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2025-10-14",
+          "title": "기아(000270) 버티면 이긴다",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644069",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-14_Kia_000270_644069.pdf",
+          "relevance": 5,
+          "tone": "mixed",
+          "excerpt": "자료: SK증권 현대차·기아 미국 25% 관세로 인한 영업이익 영향 추정 미국 시장 판매량(천대) 미국 현지 생산량(천대) 관세 노출 물량 (천대) 추정 FOB 가격 (USD) 대당 관세 (USD) 2Q25 관세비용 (조원) 3Q25 관세비용 (조원) 현대차 1,000 368 589 25,664 6,416 0.83 1.40",
+          "period": "previous"
+        },
+        {
+          "report_idx": "644021",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2025-10-13",
+          "title": "현대차(005380) 시계 제로",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-13_Hyundai_005380_644021.pdf",
+          "relevance": 5,
+          "tone": "mixed",
+          "excerpt": "영업이익률 5.7% 6.1% - 6.0% - 6.4% 6.7% - 6.8% - 자료: SK증권 현대차·기아 미국 25% 관세로 인한 영업이익 영향 추정 미국 시장 판매량(천대) 미국 현지 생산량(천대) 관세 노출 물량 (천대) 추정 FOB 가격 (USD) 대당 관세 (USD) 3Q25 관세비용 (조원) 4Q25 관세비용 (조원)",
+          "period": "previous"
+        }
+      ]
+    },
+    {
+      "id": "ev_policy",
+      "name": "전기차·하이브리드·정책",
+      "description": "전기차·하이브리드 수요, 보조금, 세액공제, 규제 및 충전 인프라",
+      "matching_reports_5y": 374,
+      "matching_reports_recent": 82,
+      "matching_reports_previous": 62,
+      "change_vs_previous_window": 20,
+      "recent_tone_counts": {
+        "supportive": 28,
+        "cautionary": 0,
+        "mixed": 54
+      },
+      "reading": "최근 비교 기간에 82건, 직전 비교 기간에 62건의 관련 보고서가 있습니다. 이 수치는 주제별 보고서 범위를 나타내며, 판매에 유리하거나 불리한 영향을 뜻하지 않습니다.",
+      "recent_evidence": [
+        {
+          "report_idx": "653014",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-16",
+          "title": "현대차(005380) 4분기 반등 기대",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653014",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-16_Hyundai_005380_653014.pdf",
+          "relevance": 3,
+          "tone": "supportive",
+          "excerpt": "전분기 대비 매출 및 수익성 개선이 기대된다. 동사는 보급형 전기차 아이오닉3의 튀 르키예 생산을 9월부터 시작했으며, 이를 통해 유럽 시장 판매량은 점차 회복될 전망 이다. 또한, 1) HMGMA를 통한 HEV 미국 현지 생산 확대, 2) 제네시스 HEV 모델 순 차적 출시를 통해 내년부터 북미를 중심으로 믹스 개선이 본격화될 전망이다.",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652981",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-15",
+          "title": "기아(000270) 잘 싸웠지만 아쉬운 3분기",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652981",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-15_Kia_000270_652981.pdf",
+          "relevance": 4,
+          "tone": "supportive",
+          "excerpt": "미국 조지아 공장의 텔루라이드 HEV(2.8만대)와 HMGMA의 스포티지 HEV(1.0만대) 신규 생산으로 북미의 견조한 HEV 수요에 대응하며, 2027년 믹스 개선이 기대된다. 유럽은 EV3·EV5로 점유율을 확대하는 가운데 유럽 내 할인율 하락과 EV 잔존가치 회복으로 판매 여건이 개선되고 있다. 향후 IAA 규제에 따른 법인·플릿 혜택 제한은",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652811",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-08",
+          "title": "기아(000270) 물량 확대는 증익으로 귀결",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652811",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Kia_000270_652811.pdf",
+          "relevance": 7,
+          "tone": "supportive",
+          "excerpt": "드 HEV 신규 생산(2.8만대) 및 HMGMA 스 포 티 지HEV신규 생산(1.0만 대) 등 수 요 가 높은 북미 현 지 에 서 HEV 물량 확대 중으로 4Q에도 텔루라이 드 HEV와 스포티지 HEV의 현지 생산/판매 확대를 비롯하여 셀토스 HEV 출시로 ’27년 북미 중심 HEV 신차 물량 증가 및 믹스 개선 기대. 유럽은 강한",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652810",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-08",
+          "title": "현대차(005380) 실적 부진의 깊이는 실적 반등의 강도로",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652810",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Hyundai_005380_652810.pdf",
+          "relevance": 3,
+          "tone": "mixed",
+          "excerpt": "[표5] 현대차 글로벌 친환경차 판매(3Q26 기준) – 파업은 HEV 증가세 둔화에도 영향 (단위: 대, %%p) 3Q26 3Q25 YoY 2Q26 QoQ 2026YTD 2025YTD YoY 합계(대)* 246,397 252,343 -2.4 266,628 -7.6 755,639 726,857 4.0 EV 70,560 76,153 -7.3 69,366 1.7 198,714 219,046 -9.3",
+          "period": "recent"
+        }
+      ],
+      "previous_evidence": [
+        {
+          "report_idx": "644069",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2025-10-14",
+          "title": "기아(000270) 버티면 이긴다",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644069",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-14_Kia_000270_644069.pdf",
+          "relevance": 2,
+          "tone": "supportive",
+          "excerpt": "+26%, 세단 +19%, SUV +6% 증가, 특히 가장 메인 모델인 스포티지가 +20.6% 증가한 4.7만대, 텔룰라이드와 카니발이 각각 +10.5%, +32.3% 증가했다. 시계제로: 관세협상 시점, 미국 전기차 시장 침체 등 10 월부터는 미국 전기차 시장이 급랭하고, 관세부과전에 확보했던 재고가 소진되면서",
+          "period": "previous"
+        },
+        {
+          "report_idx": "644021",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2025-10-13",
+          "title": "현대차(005380) 시계 제로",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-13_Hyundai_005380_644021.pdf",
+          "relevance": 4,
+          "tone": "supportive",
+          "excerpt": "수요 등에 따라 호조를 보였으며, 현대차 HEV 차량 판매량이 전년대비 30~40% 가 량 증가하고 있으며, 전기차는 IRA 보조금 종료(9/30)에 맞춰서 높은 판매량을 보였 고, 특히 아이오닉 시리즈는 전년대비 +103.1% 증가한 2.8만대 판매됐다. 시계제로: 관세협상 시점, 미국 전기차 시장 침체, 자사주 매입 시점 등",
+          "period": "previous"
+        }
+      ]
+    },
+    {
+      "id": "production_supply",
+      "name": "생산 및 공급",
+      "description": "공장 생산량, 생산능력, 부품 수급, 물류 및 생산 차질",
+      "matching_reports_5y": 324,
+      "matching_reports_recent": 71,
+      "matching_reports_previous": 49,
+      "change_vs_previous_window": 22,
+      "recent_tone_counts": {
+        "supportive": 18,
+        "cautionary": 11,
+        "mixed": 42
+      },
+      "reading": "최근 비교 기간에 71건, 직전 비교 기간에 49건의 관련 보고서가 있습니다. 이 수치는 주제별 보고서 범위를 나타내며, 판매에 유리하거나 불리한 영향을 뜻하지 않습니다.",
+      "recent_evidence": [
+        {
+          "report_idx": "653014",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-16",
+          "title": "현대차(005380) 4분기 반등 기대",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653014",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-16_Hyundai_005380_653014.pdf",
+          "relevance": 5,
+          "tone": "supportive",
+          "excerpt": "만대(-9.6%)를 기록했다. 7~8월에 발생한 파업 영향으로 약 5.5만대 규모의 생산 차 질이 발생했다. 파업 영향으로 HEV 판매 증가율이 1%에 그치면서, HEV 판매 확대에 따른 믹스 개선 효과도 시장 기대에 미치지 못했다. 4분기부터는 3분기 파업 영향으로 지연된 생산량 회복 및 신차 확대가 본격화되면서,",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652981",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-15",
+          "title": "기아(000270) 잘 싸웠지만 아쉬운 3분기",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652981",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-15_Kia_000270_652981.pdf",
+          "relevance": 2,
+          "tone": "mixed",
+          "excerpt": "적일 것이며, 환율 10원 변동 시 연간 손익 민감도는 약 1,500억원 수준이다. 투자의견은 Buy를 유지하고 목표주가는 165,000원으로 하향 미국 조지아 공장의 텔루라이드 HEV(2.8만대)와 HMGMA의 스포티지 HEV(1.0만대) 신규 생산으로 북미의 견조한 HEV 수요에 대응하며, 2027년 믹스 개선이 기대된다.",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652811",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-08",
+          "title": "기아(000270) 물량 확대는 증익으로 귀결",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652811",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Kia_000270_652811.pdf",
+          "relevance": 3,
+          "tone": "supportive",
+          "excerpt": "드 HEV 신규 생산(2.8만대) 및 HMGMA 스 포 티 지HEV신규 생산(1.0만 대) 등 수 요 가 높은 북미 현 지 에 서 HEV 물량 확대 중으로 4Q에도 텔루라이 드 HEV와 스포티지 HEV의 현지 생산/판매 확대를 비롯하여 셀토스 HEV 출시로 ’27년 북미 중심 HEV 신차 물량 증가 및 믹스 개선 기대. 유럽은 강한",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652810",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-08",
+          "title": "현대차(005380) 실적 부진의 깊이는 실적 반등의 강도로",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652810",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Hyundai_005380_652810.pdf",
+          "relevance": 3,
+          "tone": "mixed",
+          "excerpt": "되며 올해 부진했던 물량/믹스 개선에 기여할 것으로 기대. ’27년 HMGMA에 서 HEV 신차 생산 투입 예정되어 있어 상 대 적 으 로 높은 수요가 지속되는 북미 에서의 HEV 현지 생산 확대로 가동률 증 가 와 관세 부담 완화도 수익성 개선에 기여할 것으로 기대.",
+          "period": "recent"
+        }
+      ],
+      "previous_evidence": [
+        {
+          "report_idx": "644069",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2025-10-14",
+          "title": "기아(000270) 버티면 이긴다",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644069",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-14_Kia_000270_644069.pdf",
+          "relevance": 1,
+          "tone": "mixed",
+          "excerpt": "자료: SK증권 현대차·기아 미국 25% 관세로 인한 영업이익 영향 추정 미국 시장 판매량(천대) 미국 현지 생산량(천대) 관세 노출 물량 (천대) 추정 FOB 가격 (USD) 대당 관세 (USD) 2Q25 관세비용 (조원) 3Q25 관세비용 (조원) 현대차 1,000 368 589 25,664 6,416 0.83 1.40",
+          "period": "previous"
+        },
+        {
+          "report_idx": "644021",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2025-10-13",
+          "title": "현대차(005380) 시계 제로",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-13_Hyundai_005380_644021.pdf",
+          "relevance": 1,
+          "tone": "mixed",
+          "excerpt": "영업이익률 5.7% 6.1% - 6.0% - 6.4% 6.7% - 6.8% - 자료: SK증권 현대차·기아 미국 25% 관세로 인한 영업이익 영향 추정 미국 시장 판매량(천대) 미국 현지 생산량(천대) 관세 노출 물량 (천대) 추정 FOB 가격 (USD) 대당 관세 (USD) 3Q25 관세비용 (조원) 4Q25 관세비용 (조원)",
+          "period": "previous"
+        }
+      ]
+    },
+    {
+      "id": "product_mix",
+      "name": "제품 및 차종 구성",
+      "description": "신차 출시, 상품 변경 주기, 가격 결정력 및 차종 구성",
+      "matching_reports_5y": 347,
+      "matching_reports_recent": 76,
+      "matching_reports_previous": 57,
+      "change_vs_previous_window": 19,
+      "recent_tone_counts": {
+        "supportive": 38,
+        "cautionary": 3,
+        "mixed": 35
+      },
+      "reading": "최근 비교 기간에 76건, 직전 비교 기간에 57건의 관련 보고서가 있습니다. 이 수치는 주제별 보고서 범위를 나타내며, 판매에 유리하거나 불리한 영향을 뜻하지 않습니다.",
+      "recent_evidence": [
+        {
+          "report_idx": "653014",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-16",
+          "title": "현대차(005380) 4분기 반등 기대",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653014",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-16_Hyundai_005380_653014.pdf",
+          "relevance": 4,
+          "tone": "supportive",
+          "excerpt": "전분기 대비 매출 및 수익성 개선이 기대된다. 동사는 보급형 전기차 아이오닉3의 튀 르키예 생산을 9월부터 시작했으며, 이를 통해 유럽 시장 판매량은 점차 회복될 전망 이다. 또한, 1) HMGMA를 통한 HEV 미국 현지 생산 확대, 2) 제네시스 HEV 모델 순 차적 출시를 통해 내년부터 북미를 중심으로 믹스 개선이 본격화될 전망이다.",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652981",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-15",
+          "title": "기아(000270) 잘 싸웠지만 아쉬운 3분기",
+          "brokerage": "LS증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652981",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-15_Kia_000270_652981.pdf",
+          "relevance": 1,
+          "tone": "mixed",
+          "excerpt": "기아는 3Q26E 매출액 31.1조원(+8.2% YoY, -6.0% QoQ), 영업이익 2.2조원 (+53.1% YoY, -14.9% QoQ, OPM 7.2%)을 기록, 컨센서스를 하회할 전망이다. 물량은 좋았으나, 아쉬운 믹스와 환율 글로벌 도매 판매 84.7만대(+7.8% 이하 YoY), 중국 제외 판매량은 83.0만대",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652810",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2026-10-08",
+          "title": "현대차(005380) 실적 부진의 깊이는 실적 반등의 강도로",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652810",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Hyundai_005380_652810.pdf",
+          "relevance": 4,
+          "tone": "mixed",
+          "excerpt": "터 터키에서 아이오닉3 생산이 본격화되면서 유럽에서의 시장 부진 회복이 기 대. 또한, GV80과 G80 HEV 모델 출시로 내년부터 국내/북미 중심 판매 확대 되며 올해 부진했던 물량/믹스 개선에 기여할 것으로 기대. ’27년 HMGMA에 서 HEV 신차 생산 투입 예정되어 있어 상 대 적 으 로 높은 수요가 지속되는 북미",
+          "period": "recent"
+        },
+        {
+          "report_idx": "652811",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2026-10-08",
+          "title": "기아(000270) 물량 확대는 증익으로 귀결",
+          "brokerage": "한화투자증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652811",
+          "local_path": "data/evidence/investment_reports/hankyung/2026-10-08_Kia_000270_652811.pdf",
+          "relevance": 3,
+          "tone": "supportive",
+          "excerpt": "드 HEV 신규 생산(2.8만대) 및 HMGMA 스 포 티 지HEV신규 생산(1.0만 대) 등 수 요 가 높은 북미 현 지 에 서 HEV 물량 확대 중으로 4Q에도 텔루라이 드 HEV와 스포티지 HEV의 현지 생산/판매 확대를 비롯하여 셀토스 HEV 출시로 ’27년 북미 중심 HEV 신차 물량 증가 및 믹스 개선 기대. 유럽은 강한",
+          "period": "recent"
+        }
+      ],
+      "previous_evidence": [
+        {
+          "report_idx": "644069",
+          "company": "Kia",
+          "ticker": "000270",
+          "date": "2025-10-14",
+          "title": "기아(000270) 버티면 이긴다",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644069",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-14_Kia_000270_644069.pdf",
+          "relevance": 1,
+          "tone": "supportive",
+          "excerpt": "의 소비 경기 부진에 따른 인센티브 증가 등 영업이익 감소 요인이 지속되고 있다. 글 로벌 판매량은 +5.0%YoY(이하 YoY 생략) 증가한 80.2 만대, 미국 판매량이 22.0 만대로 +11.1% 증가하며 역대 최대 판매량을 기록했다. 미국 시장은 관세에 따른 차 량 가격 인상 전에 구매하려는 수요 증가로 호조를 보였으며, 기아 판매량은 전기차",
+          "period": "previous"
+        },
+        {
+          "report_idx": "644021",
+          "company": "Hyundai",
+          "ticker": "005380",
+          "date": "2025-10-13",
+          "title": "현대차(005380) 시계 제로",
+          "brokerage": "SK증권",
+          "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+          "local_path": "data/evidence/investment_reports/hankyung/2025-10-13_Hyundai_005380_644021.pdf",
+          "relevance": 2,
+          "tone": "supportive",
+          "excerpt": "고, 특히 아이오닉 시리즈는 전년대비 +103.1% 증가한 2.8만대 판매됐다. 시계제로: 관세협상 시점, 미국 전기차 시장 침체, 자사주 매입 시점 등 10 월부터는 미국 전기차 시장이 급랭하고 관세부과 전에 확보했던 재고가 소진되면서 관세 관련 비용이 상승할 수 있고, 9~10월 출시되는 Model Year 변경 차량 가격 인",
+          "period": "previous"
+        }
+      ]
+    }
+  ],
+  "source": "Hankyung Consensus downloaded company research reports"
+}

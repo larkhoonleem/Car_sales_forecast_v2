@@ -1,0 +1,269 @@
+{
+  "report_idx": "625884",
+  "company": "Kia",
+  "date": "2023-11-27",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 24년 EV 라인업 확장, PBV 공장 가시화",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=625884",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:17+00:00",
+  "input_chars": {
+    "raw": 11116,
+    "cleaned": 1600,
+    "sent": 1600
+  },
+  "usage": {
+    "completion_tokens": 3892,
+    "prompt_tokens": 3109,
+    "total_tokens": 7001,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1581,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1065,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "up",
+  "summary": "EV3·EV4 및 중국 EV5 출시, 판매채널 강화, PBV 신공장 가동으로 EV·PBV 생산과 판매 확대를 전망하며 전체 판매량도 2024년 증가를 예상한다.",
+  "chains": [
+    {
+      "claim": "EV3·EV4 출시로 전기차 라인업이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 2분기말~4분기말",
+      "region": "글로벌",
+      "segment": "EV3·EV4",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2024년 2분기말 EV3, 4분기말 EV4 출시 예정",
+          "quote": "기아는 2024년 2분기말 EV3, 그리고 같은 해 4분기말 EV4를 출시할 예정이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "라인업 확장으로 다양해진 소비자 니즈 충족 기대",
+          "quote": "전기차 라인업 확장을 통해 다양해진 소비자 니즈를 충족시켜 줄 것으로 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV4 출시 → 전기차 라인업 확장 → 다양해진 소비자 니즈 충족",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "기아는 2024년 2분기말 EV3, 그리고 같은 해 4분기말 EV4를 출시할 예정이다. 전기차 라인업 확장을 통해 다양해진 소비자 니즈를 충족시켜 줄 것으로 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "광명 소하동 공장 라인 개조를 통해 전기차를 20만대 규모로 생산한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "기존 공장 라인을 개조해 전기차를 생산하고 20만대 규모의 볼륨 생산 추진",
+          "quote": "노후화된 광명 소하동 공장의 라인을 개조해서 전기차를 생산(브라운 필드)하기 때문에 전기차 신공장(그린 필드) 투자대비 1/3 수준으로 낮고, 20만대 규모의 볼륨 생산으로 내연기관 이상의 수익구조를 갖출 수 있을 것으로 전망된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "광명 소하동 공장 라인 개조 → 전기차 생산 전환 → 20만대 규모의 볼륨 생산",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망된다",
+      "quote": "노후화된 광명 소하동 공장의 라인을 개조해서 전기차를 생산(브라운 필드)하기 때문에 전기차 신공장(그린 필드) 투자대비 1/3 수준으로 낮고, 20만대 규모의 볼륨 생산으로 내연기관 이상의 수익구조를 갖출 수 있을 것으로 전망된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV5 출시와 판매채널 강화로 중국의 위축된 수요가 반전될 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 11월 이후",
+      "region": "중국",
+      "segment": "EV5",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2023년 11월부터 EV5 출시",
+          "quote": "중국에서는 2023년 11월부터 EV5 출시 및 판매채널이 강화된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "대형딜러의 긍정적인 상품성 평가를 바탕으로 판매채널 강화",
+          "quote": "중국내 대형딜러들이 기아의 상품성에 긍정적인 시각을 가지고 있어서 추진될 수 있었던 사업이기 때문에 사드사태 이후 위축된 수요에 반전을 가져올 수 있을지 귀추가 주목된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV5 출시 및 판매채널 강화 → 사드사태 이후 위축된 중국 수요의 반전 가능",
+      "conditions_risks": [
+        {
+          "text": "수요 반전 여부는 아직 불확실",
+          "quote": "사드사태 이후 위축된 수요에 반전을 가져올 수 있을지 귀추가 주목된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "low",
+      "hedge_wording": "귀추가 주목된다",
+      "quote": "중국에서는 2023년 11월부터 EV5 출시 및 판매채널이 강화된다. 중국내 대형딜러들이 기아의 상품성에 긍정적인 시각을 가지고 있어서 추진될 수 있었던 사업이기 때문에 사드사태 이후 위축된 수요에 반전을 가져올 수 있을지 귀추가 주목된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "화성 PBV 신공장은 연산 15만대 능력을 확보하고 2025년 상반기 첫 모델을 양산한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2024년 11월~2025년 상반기",
+      "region": "국내",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "1조원을 투자해 연산 15만대 생산능력 확보 계획",
+          "quote": "화성오토랜드 PBV 신공장은 국내 최초 신설 전기차 공장으로 1조원을 투입해 연산 15만대 생산능력을 확보할 계획이며, 2024년 11월시험생산을 거쳐 2025년 상반기 PBV 라인업 첫 모델(Mid PBV, 프로젝트명 SW)을본격 양산할 예정이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2024년 11월 시험생산 후 2025년 상반기 Mid PBV 본격 양산",
+          "quote": "2024년 11월시험생산을 거쳐 2025년 상반기 PBV 라인업 첫 모델(Mid PBV, 프로젝트명 SW)을본격 양산할 예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PBV 신공장에 1조원 투자 → 연산 15만대 생산능력 확보 → 시험생산 → Mid PBV 본격 양산",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획이며, 예정이다",
+      "quote": "화성오토랜드 PBV 신공장은 국내 최초 신설 전기차 공장으로 1조원을 투입해 연산 15만대 생산능력을 확보할 계획이며, 2024년 11월시험생산을 거쳐 2025년 상반기 PBV 라인업 첫 모델(Mid PBV, 프로젝트명 SW)을본격 양산할 예정이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q23E",
+      "units": 752,
+      "unit_label": "미명시",
+      "yoy_pct": 5.3,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  737  791  762  752  2,894  3,057  3,167",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2023E",
+      "units": 3057,
+      "unit_label": "미명시",
+      "yoy_pct": 5.6,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  737  791  762  752  2,894  3,057  3,167",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2024E",
+      "units": 3167,
+      "unit_label": "미명시",
+      "yoy_pct": 3.6,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  737  791  762  752  2,894  3,057  3,167",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q23E",
+      "units": 754,
+      "unit_label": "미명시",
+      "yoy_pct": 3.3,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  808  778  754  2,902  3,108  3,210",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023E",
+      "units": 3108,
+      "unit_label": "미명시",
+      "yoy_pct": 7.1,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  808  778  754  2,902  3,108  3,210",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2024E",
+      "units": 3210,
+      "unit_label": "미명시",
+      "yoy_pct": 3.3,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  808  778  754  2,902  3,108  3,210",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q23E",
+      "units": 732,
+      "unit_label": "미명시",
+      "yoy_pct": 3.1,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  788  757  732  2,813  3,028  3,129",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2023E",
+      "units": 3028,
+      "unit_label": "미명시",
+      "yoy_pct": 7.6,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  788  757  732  2,813  3,028  3,129",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2024E",
+      "units": 3129,
+      "unit_label": "미명시",
+      "yoy_pct": 3.3,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  788  757  732  2,813  3,028  3,129",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

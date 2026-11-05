@@ -1,0 +1,279 @@
+{
+  "report_idx": "t1-c03a9dd375f6",
+  "company": "미국 시장",
+  "date": "2026-09-30",
+  "brokerage": "Edmunds",
+  "title": "New-Vehicle Sales Expected to Dip Slightly in Q3 Amid Economic Headwinds, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/gnwcq-2026-9-30-new-vehicle-sales-expected-to-dip-slightly-in-q3-amid-economic-headwinds-according-to-edmunds",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:47:10+00:00",
+  "input_chars": {
+    "raw": 3212,
+    "cleaned": 3212,
+    "sent": 3212
+  },
+  "usage": {
+    "completion_tokens": 3838,
+    "prompt_tokens": 3093,
+    "total_tokens": 6931,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1818,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1057,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "down",
+  "summary": "2026년 3분기 미국 신차 판매는 고금리·고유가·생활비 부담으로 소폭 감소하지만, 교체 수요와 고소득층 구매가 급락을 막을 전망이다.",
+  "chains": [
+    {
+      "claim": "2026년 3분기 미국 신차 판매는 전년 동기 대비 0.7% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026 Q3",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "고금리와 높은 휘발유 가격, 전반적인 생활비 부담이 신차 구매자의 결정을 지연시킨다.",
+          "quote": "“High interest rates, elevated gas prices and broader cost-of-living pressures are giving car shoppers plenty of reasons to hesitate, but the new-vehicle market isn’t stalling out,”",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "산업 판매량은 408만755대로 전년 동기 대비 0.7% 감소할 전망이다.",
+          "quote": "Industry\t4,080,755\t4,110,388\t4,232,059\t-0.7%\t-3.6%",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고금리·고유가·생활비 부담 → 소비자의 신차 구매 주저 → 3분기 신차 판매 소폭 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Expected to Dip Slightly",
+      "quote": "New-Vehicle Sales Expected to Dip Slightly in Q3 Amid Economic Headwinds",
+      "quote_verified": true
+    },
+    {
+      "claim": "교체 수요가 2026년 3분기 미국 신차 판매의 급락을 막는다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026 Q3",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소비자에게 신뢰할 수 있는 이동수단이 계속 필요해 교체 수요가 유지된다.",
+          "quote": "“Ultimately, people still need reliable transportation, and that replacement demand is helping keep sales from plummeting.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신뢰할 수 있는 이동수단의 필요성 → 차량 교체 수요 유지 → 신차 판매 급락 방지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is helping keep sales from plummeting",
+      "quote": "“Ultimately, people still need reliable transportation, and that replacement demand is helping keep sales from plummeting.",
+      "quote_verified": true
+    },
+    {
+      "claim": "고소득층 구매가 2026년 3분기 미국 신차 판매를 지탱한다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026 Q3",
+      "region": "미국",
+      "segment": "미국 신차 시장(고소득층)",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "고소득 구매자는 차입 비용의 압박을 상대적으로 덜 받아 구매를 주도한다.",
+          "quote": "Higher-income buyers who aren't as squeezed by borrowing costs are likely doing the heavy lifting right now, while budget-conscious households are forced to hang onto older cars much longer or seek used-car alternatives.”",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차입 비용에 대한 낮은 민감도 → 고소득층의 신차 구매 지속 → 3분기 판매 지지",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are likely doing the heavy lifting right now",
+      "quote": "“But make no mistake: Q3 was primarily powered by the top half of a K-shaped economy.",
+      "quote_verified": true
+    },
+    {
+      "claim": "예산에 민감한 가구의 신차 구매는 생활비와 차입 비용 부담으로 약화된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026 Q3",
+      "region": "미국",
+      "segment": "미국 신차 시장(예산 민감 가구)",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "예산 민감 가구는 기존 차량을 더 오래 보유하거나 중고차를 선택한다.",
+          "quote": "Higher-income buyers who aren't as squeezed by borrowing costs are likely doing the heavy lifting right now, while budget-conscious households are forced to hang onto older cars much longer or seek used-car alternatives.”",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차입 비용·생활비 압박 → 기존 차량 장기 보유 또는 중고차 대안 선택 → 신차 판매 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are forced to hang onto older cars much longer or seek used-car alternatives",
+      "quote": "Higher-income buyers who aren't as squeezed by borrowing costs are likely doing the heavy lifting right now, while budget-conscious households are forced to hang onto older cars much longer or seek used-car alternatives.”",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년형 차량의 판매 속도가 양호해 대규모 연말 할인 인센티브를 기대하기 어렵다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2026년 연말",
+      "region": "미국",
+      "segment": "2026년형 신차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2026년형 차량이 여전히 양호한 속도로 판매되고 있다.",
+          "quote": "But that's not what the data is showing: 2026 models are still selling at a healthy pace.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "재고 회전이 느릴 때에만 더 큰 재고 소진 인센티브가 필요하다는 설명이다.",
+          "quote": "“Normally, seeing this many current-model-year vehicles still in the market would raise a red flag that inventory isn't moving quickly enough and bigger incentives are needed to clear it out.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2026년형 차량의 양호한 판매 속도 → 재고 소진 압력 제한 → 대규모 연말 인센티브 필요성 감소",
+      "conditions_risks": [
+        {
+          "text": "판매 속도가 느려질 경우에는 재고 소진을 위한 더 큰 인센티브가 필요할 수 있다.",
+          "quote": "“Normally, seeing this many current-model-year vehicles still in the market would raise a red flag that inventory isn't moving quickly enough and bigger incentives are needed to clear it out.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "shouldn't assume they're a given",
+      "quote": "Shoppers holding out for massive year-end blowout sales shouldn't assume they're a given.”",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 GM 신차 판매",
+      "period": "2026 Q3",
+      "units": 669044,
+      "unit_label": "대",
+      "yoy_pct": -5.8,
+      "is_forecast": true,
+      "quote": "GM\t669,044\t710,462\t715,024\t-5.8%\t-6.4%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 토요타 신차 판매",
+      "period": "2026 Q3",
+      "units": 642253,
+      "unit_label": "대",
+      "yoy_pct": 2.1,
+      "is_forecast": true,
+      "quote": "Toyota\t642,253\t629,140\t674,118\t2.1%\t-4.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 포드 신차 판매",
+      "period": "2026 Q3",
+      "units": 507632,
+      "unit_label": "대",
+      "yoy_pct": -7.0,
+      "is_forecast": true,
+      "quote": "Ford\t507,632\t545,553\t549,200\t-7.0%\t-7.6%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 현대차·기아 신차 판매",
+      "period": "2026 Q3",
+      "units": 506709,
+      "unit_label": "대",
+      "yoy_pct": 5.5,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t506,709\t480,176\t492,986\t5.5%\t2.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 혼다 신차 판매",
+      "period": "2026 Q3",
+      "units": 400545,
+      "unit_label": "대",
+      "yoy_pct": 11.6,
+      "is_forecast": true,
+      "quote": "Honda\t400,545\t358,848\t420,089\t11.6%\t-4.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 스텔란티스 신차 판매",
+      "period": "2026 Q3",
+      "units": 315631,
+      "unit_label": "대",
+      "yoy_pct": -3.0,
+      "is_forecast": true,
+      "quote": "Stellantis\t315,631\t325,426\t328,816\t-3.0%\t-4.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 닛산 신차 판매",
+      "period": "2026 Q3",
+      "units": 225387,
+      "unit_label": "대",
+      "yoy_pct": 0.9,
+      "is_forecast": true,
+      "quote": "Nissan\t225,387\t223,378\t242,826\t0.9%\t-7.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2026 Q3",
+      "units": 4080755,
+      "unit_label": "대",
+      "yoy_pct": -0.7,
+      "is_forecast": true,
+      "quote": "Industry\t4,080,755\t4,110,388\t4,232,059\t-0.7%\t-3.6%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

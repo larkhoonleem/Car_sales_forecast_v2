@@ -1,0 +1,354 @@
+{
+  "report_idx": "644467",
+  "company": "Hyundai",
+  "date": "2025-11-04",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 미국 전기차 시장 급랭과 기아의 판매 선방",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644467",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:04+00:00",
+  "input_chars": {
+    "raw": 9306,
+    "cleaned": 3038,
+    "sent": 3038
+  },
+  "usage": {
+    "completion_tokens": 5608,
+    "prompt_tokens": 3986,
+    "total_tokens": 9594,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2808,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1942,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 28,
+    "verified": 28
+  },
+  "volume_stance": "mixed",
+  "summary": "10월 현대차·기아 판매는 추석 연휴와 미국 EV 수요 급랭으로 부진했으며, 미국 EV 및 전체 시장은 보조금 종료와 신차 가격 인상으로 연말까지 둔화가 예상되지만 기아 해외 판매는 상대적으로 선방했다.",
+  "chains": [
+    {
+      "claim": "10월 현대차·기아 글로벌 판매가 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "10월",
+      "region": "글로벌",
+      "segment": "현대차·기아 전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "추석 연휴에 따른 조업일수 차이",
+          "quote": "Signal: 추석연휴 조업일수 차이와 미국 전기차 시장 급랭으로 판매 부진",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "미국 전기차 시장 급랭",
+          "quote": "Signal: 추석연휴 조업일수 차이와 미국 전기차 시장 급랭으로 판매 부진",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "추석 연휴에 따른 조업일수 차이·미국 EV 수요 급랭 → 글로벌 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 부진",
+      "quote": "Signal: 추석연휴 조업일수 차이와 미국 전기차 시장 급랭으로 판매 부진",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 현대차와 기아의 국내 판매가 크게 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "10월",
+      "region": "국내",
+      "segment": "현대차·기아 전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "추석이 10월에 위치해 조업일수가 전년보다 3일 감소",
+          "quote": "- 올해는 추석이 10 월에 있는 관계로 10 월 조업일수가 3 일 감소하며 내수판매 크게 감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "10월 추석 연휴 → 조업일수 3일 감소 → 내수 판매 큰 폭 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "크게 감소",
+      "quote": "- 올해는 추석이 10 월에 있는 관계로 10 월 조업일수가 3 일 감소하며 내수판매 크게 감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 자동차 수출 물량이 크게 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "10월",
+      "region": "한국 수출",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "추석 연휴가 열흘에 달해 10월 수출 물량 일부가 9월에 집행",
+          "quote": "수출도 추석 연휴가 열흘에 달하면서 10 월 수출 물량 일부가 9월에 집행되면서 크게 감소함",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "미국 수출 감소와 조업일수 감소가 수출액 감소에 영향",
+          "quote": "최대 수출국인 미국으로의 수출 감소 (-35.6%, 1~25일 수치)와 조업일수 감소 영향(하이브리드 +7.8%, BEV -7.3%, 내연기관 -18.5%)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "장기 추석 연휴 → 10월 수출 물량의 9월 선집행 및 조업일수 감소 → 10월 수출 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "크게 감소함",
+      "quote": "수출도 추석 연휴가 열흘에 달하면서 10 월 수출 물량 일부가 9월에 집행되면서 크게 감소함",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 미국 전체 자동차 판매량이 감소할 것으로 예상됐다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "10월",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전기차 판매 급감",
+          "quote": "Comment: 전기차 판매 급감으로 전체 자동차 판매량 감소. 도요타, 포드, 혼다 선방",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "10월 미국 자동차 시장은 3~7% 감소 예상",
+          "quote": "- 10 월 미국 자동차 시장은 3~7% 감소가 예상되며, 토요타·포드·혼다·기아 10 월 미국 판매량 증가, 현대·스바루·마쓰다 판매량감소를 기록함",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 전기차 판매 급감 → 전체 자동차 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "3~7% 감소가 예상",
+      "quote": "Comment: 전기차 판매 급감으로 전체 자동차 판매량 감소. 도요타, 포드, 혼다 선방",
+      "quote_verified": true
+    },
+    {
+      "claim": "9월 미국 전기차 판매가 보조금 종료 전 선수요로 대폭 호조를 보였다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "9월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "9월 30일 IRA 전기차 보조금 종료를 앞둔 선수요",
+          "quote": "- 미국 전기차 시장은 9/30 IRA 보조금 종료를 앞두고 9월 대폭 호조, 10월에는 업체별로 모델별로 다르겠지만 -40~60% 감소가 예상됨",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 종료 임박 → 종료 전 전기차 구매 수요 집중 → 9월 판매 대폭 호조",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대폭 호조",
+      "quote": "- 미국 전기차 시장은 9/30 IRA 보조금 종료를 앞두고 9월 대폭 호조, 10월에는 업체별로 모델별로 다르겠지만 -40~60% 감소가 예상됨",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 미국 전기차 판매는 업체·모델별로 40~60% 감소할 것으로 예상됐다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "10월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "9월 30일 IRA 보조금 종료",
+          "quote": "- 미국 전기차 시장은 9/30 IRA 보조금 종료를 앞두고 9월 대폭 호조, 10월에는 업체별로 모델별로 다르겠지만 -40~60% 감소가 예상됨",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 종료 전 9월 수요 집중 → 10월 수요 공백 → 전기차 판매 40~60% 감소",
+      "conditions_risks": [
+        {
+          "text": "감소 폭은 업체와 모델별로 다를 수 있다.",
+          "quote": "업체별로 모델별로 다르겠지만 -40~60% 감소가 예상됨",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "업체별로 모델별로 다르겠지만 -40~60% 감소가 예상됨",
+      "quote": "- 미국 전기차 시장은 9/30 IRA 보조금 종료를 앞두고 9월 대폭 호조, 10월에는 업체별로 모델별로 다르겠지만 -40~60% 감소가 예상됨",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 자동차 판매는 신차 가격 인상과 전기차 수요 감소로 연말까지 둔화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "연말까지",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 부과 모델이 비관세 재고 차량을 대체하면서 가격 상승 예상",
+          "quote": "-  관세가 부과되는 모델이 관세가 부과되지 않는 재고 차량을 대체함에 따라 가격이 상승이 예상되며, 연말에 매출 감소 전망됨.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2026년형 일부 모델의 신차 가격이 최대 8% 상승 예상",
+          "quote": "26 년형 모델들이 출시되면서, 일부 모델의 신차 가격이 최대 8%까지 상승할 것으로 예상",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "전기차 수요 감소",
+          "quote": "Step: 미국 시장은 신차 가격 인상과 전기차 수요 감소 연말까지 둔화 전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "비관세 재고 소진·2026년형 모델 출시 → 신차 가격 상승 → 전기차 수요 감소와 결합 → 연말까지 미국 시장 판매 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "연말까지 둔화 전망",
+      "quote": "Step: 미국 시장은 신차 가격 인상과 전기차 수요 감소 연말까지 둔화 전망",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 전기차 판매 성장률은 2025년 7~8월 전년의 낮은 기저로 높게 나타났다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "25년 7~8월",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "전년도의 낮은 판매 기저",
+          "quote": "- 유럽의 경우 전년도의 낮은 기저로 25년 7~8월 전기차 성장률 높았으나, 9월에도 BEV 성장률 5%로 성장 둔화",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년도 낮은 판매 기저 → 2025년 7~8월 전기차 판매 성장률 상승",
+      "conditions_risks": [
+        {
+          "text": "9월 BEV 성장률은 5%로 둔화했다.",
+          "quote": "9월에도 BEV 성장률 5%로 성장 둔화",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장률 높았으나",
+      "quote": "- 유럽의 경우 전년도의 낮은 기저로 25년 7~8월 전기차 성장률 높았으나, 9월에도 BEV 성장률 5%로 성장 둔화",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "현대차 글로벌 판매목표",
+      "period": "2025년",
+      "units": 417.4,
+      "unit_label": "만대",
+      "yoy_pct": 0.8,
+      "is_forecast": true,
+      "quote": "- 현대차 25년 판매목표 +0.8% 증가한 417.4만대, HEV를 포함한 친환경차 판매 강화(EV 33.6만대로 +53%, HEV 64.7만대로 +30%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 글로벌 EV 판매목표",
+      "period": "2025년",
+      "units": 33.6,
+      "unit_label": "만대",
+      "yoy_pct": 53,
+      "is_forecast": true,
+      "quote": "- 현대차 25년 판매목표 +0.8% 증가한 417.4만대, HEV를 포함한 친환경차 판매 강화(EV 33.6만대로 +53%, HEV 64.7만대로 +30%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 글로벌 HEV 판매목표",
+      "period": "2025년",
+      "units": 64.7,
+      "unit_label": "만대",
+      "yoy_pct": 30,
+      "is_forecast": true,
+      "quote": "- 현대차 25년 판매목표 +0.8% 증가한 417.4만대, HEV를 포함한 친환경차 판매 강화(EV 33.6만대로 +53%, HEV 64.7만대로 +30%) 목표.",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 글로벌 판매목표",
+      "period": "2025년",
+      "units": 321.6,
+      "unit_label": "만대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "기아 25년 판매목표 +4.1% 증가한 321.6만대, 친환경 차량 판매 전년대비 39% 증가한 88.8만대 전망",
+      "quote_verified": true
+    },
+    {
+      "scope": "기아 글로벌 친환경차 판매전망",
+      "period": "2025년",
+      "units": 88.8,
+      "unit_label": "만대",
+      "yoy_pct": 39,
+      "is_forecast": true,
+      "quote": "기아 25년 판매목표 +4.1% 증가한 321.6만대, 친환경 차량 판매 전년대비 39% 증가한 88.8만대 전망",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

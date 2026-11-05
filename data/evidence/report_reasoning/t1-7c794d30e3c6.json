@@ -1,0 +1,275 @@
+{
+  "report_idx": "t1-7c794d30e3c6",
+  "company": "미국 시장",
+  "date": "2021-06-29",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Stay Strong in the Second Quarter, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-stay-strong-in-the-second-quarter-according-to-edmunds-301322013.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:25+00:00",
+  "input_chars": {
+    "raw": 3715,
+    "cleaned": 3715,
+    "sent": 3715
+  },
+  "usage": {
+    "completion_tokens": 3589,
+    "prompt_tokens": 3192,
+    "total_tokens": 6781,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1610,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1156,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "up",
+  "summary": "미국 2021년 2분기 신차 판매는 백신 보급 가속과 이동·차량 구매 수요로 크게 증가하지만, 6월부터 반도체 및 재고 부족이 공급을 제약할 것으로 전망된다.",
+  "chains": [
+    {
+      "claim": "백신 보급 가속과 정상적인 이동을 원하는 소비자 수요로 2021년 4월 신차 판매가 강하게 출발했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년 4월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "예상보다 빠른 백신 보급과 새 차를 타고 정상적인 생활로 돌아가려는 미국인의 수요가 판매를 견인했다.",
+          "quote": "New vehicle sales in the second quarter started off with a bang in April thanks to a combination of a speedier-than-anticipated vaccine rollout and many Americans itching to jump into a new vehicle and on the road toward some semblance of normal life,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "백신 보급 가속 및 정상 생활 복귀 욕구 → 신차 구매·이동 수요 확대 → 4월 신차 판매 호조",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "thanks to",
+      "quote": "New vehicle sales in the second quarter started off with a bang in April thanks to a combination of a speedier-than-anticipated vaccine rollout and many Americans itching to jump into a new vehicle and on the road toward some semblance of normal life,",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 및 재고 부족이 심화되면서 2021년 6월 차량 공급이 크게 제약됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2021년 6월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 및 차량 재고 부족이 6월에 본격적으로 심화됐다.",
+          "quote": "Unfortunately the chipset and inventory shortages really came to a head and outstripped supply in June.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 및 재고 고갈 → 공급 제약 심화 → 6월 가용 신차 재고 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "really came to a head",
+      "quote": "Unfortunately the chipset and inventory shortages really came to a head and outstripped supply in June.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 및 재고 부족에 따른 신차 공급 제약은 당분간 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "당분간",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "6월에 심화된 반도체 및 재고 부족 문제가 곧 해소되지 않을 것으로 평가됐다.",
+          "quote": "Unfortunately the chipset and inventory shortages really came to a head and outstripped supply in June. This isn't a problem that's going away anytime soon, but the silver lining for automakers and dealers in the meantime is that consumer demand continues to run high and shoppers are clearly willing to pay inflated prices for the vehicles that they want.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 및 재고 부족 지속 → 차량 공급 회복 지연 → 낮은 재고 수준 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "isn't a problem that's going away anytime soon",
+      "quote": "This isn't a problem that's going away anytime soon, but the silver lining for automakers and dealers in the meantime is that consumer demand continues to run high and shoppers are clearly willing to pay inflated prices for the vehicles that they want.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 인기로 인해 트럭과 SUV는 다른 차종보다 재고를 찾기 어렵다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "현재",
+      "region": "미국",
+      "segment": "트럭·SUV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "트럭과 SUV가 가장 인기 있는 차량이어서 가격이 높고 구하기도 어렵다.",
+          "quote": "Trucks and SUVs are by far the most popular vehicles today, which means that they will be more expensive and harder to find.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "트럭·SUV의 높은 인기 → 수요 집중 → 딜러 재고에서 차량을 찾기 어려워짐",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "which means",
+      "quote": "Trucks and SUVs are by far the most popular vehicles today, which means that they will be more expensive and harder to find.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 금리로 인해 현금 할인보다 리스 계약을 통한 인센티브가 더 유리할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "inventory_incentive",
+      "horizon": "2021년 독립기념일 주말",
+      "region": "미국",
+      "segment": "신차 인센티브",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "현재의 낮은 금리가 리스 인센티브의 상대적 매력을 높인다.",
+          "quote": "And given current lower interest rates, consumers might find the best incentives through lease deals rather than cash discounts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 금리 → 리스 금융 조건 개선 → 현금 할인보다 리스 인센티브의 상대적 매력 상승",
+      "conditions_risks": [
+        {
+          "text": "현재의 낮은 금리가 유지되는 경우다.",
+          "quote": "And given current lower interest rates, consumers might find the best incentives through lease deals rather than cash discounts.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "might find",
+      "quote": "And given current lower interest rates, consumers might find the best incentives through lease deals rather than cash discounts.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2021년 2분기",
+      "units": 4468791,
+      "unit_label": "대",
+      "yoy_pct": 51.6,
+      "is_forecast": true,
+      "quote": "Industry\t4,468,791\t2,948,382\t3,894,156\t51.6%\t14.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 692169,
+      "unit_label": "대",
+      "yoy_pct": 40.5,
+      "is_forecast": true,
+      "quote": "GM\t692,169\t492,745\t642,571\t40.5%\t7.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 686539,
+      "unit_label": "대",
+      "yoy_pct": 72.5,
+      "is_forecast": true,
+      "quote": "Toyota\t686,539\t398,029\t603,066\t72.5%\t13.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 519070,
+      "unit_label": "대",
+      "yoy_pct": 41.4,
+      "is_forecast": true,
+      "quote": "Stellantis\t519,070\t367,086\t476,909\t41.4%\t8.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 508409,
+      "unit_label": "대",
+      "yoy_pct": 87.8,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t508,409\t270,699\t335,137\t87.8%\t51.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 488297,
+      "unit_label": "대",
+      "yoy_pct": 66.4,
+      "is_forecast": true,
+      "quote": "Honda\t488,297\t293,502\t347,091\t66.4%\t40.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 479538,
+      "unit_label": "대",
+      "yoy_pct": 10.5,
+      "is_forecast": true,
+      "quote": "Ford\t479,538\t433,869\t521,334\t10.5%\t-8.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 298474,
+      "unit_label": "대",
+      "yoy_pct": 68.3,
+      "is_forecast": true,
+      "quote": "Nissan\t298,474\t177,328\t285,553\t68.3%\t4.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "폭스바겐·아우디 미국 신차 판매",
+      "period": "2021년 2분기",
+      "units": 200570,
+      "unit_label": "대",
+      "yoy_pct": 97.4,
+      "is_forecast": true,
+      "quote": "VW/Audi\t200,570\t101,605\t144,256\t97.4%\t39.0%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

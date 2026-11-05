@@ -1,0 +1,106 @@
+{
+  "report_idx": "638469",
+  "company": "Hyundai",
+  "date": "2025-01-24",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 2025년에도 견조한 실적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638469",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:54+00:00",
+  "input_chars": {
+    "raw": 13598,
+    "cleaned": 1324,
+    "sent": 1324
+  },
+  "usage": {
+    "completion_tokens": 1481,
+    "prompt_tokens": 2966,
+    "total_tokens": 4447,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 808,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 922,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "up",
+  "summary": "2025년과 2026년 판매량은 각각 0.7%, 1.3% 소폭 증가할 전망이나 증가 원인은 명시되지 않았으며, 북미 중심의 고부가 차종 판매 호조 지속을 예상했다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 3931,
+      "unit_label": "미명시",
+      "yoy_pct": 0.7,
+      "is_forecast": true,
+      "quote": "판매량  3,903  3,931  3,981  954  995  944  1,010  955  1,003  953  1,020",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2026E",
+      "units": 3981,
+      "unit_label": "미명시",
+      "yoy_pct": 1.3,
+      "is_forecast": true,
+      "quote": "판매량  3,903  3,931  3,981  954  995  944  1,010  955  1,003  953  1,020",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q25E",
+      "units": 955,
+      "unit_label": "미명시",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "%yoy  -2.0%  0.7%  1.3%  -2.0%  -1.7%  -2.0%  -2.3%  0.1%  0.9%  0.9%  1.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25E",
+      "units": 1003,
+      "unit_label": "미명시",
+      "yoy_pct": 0.9,
+      "is_forecast": true,
+      "quote": "판매량  3,903  3,931  3,981  954  995  944  1,010  955  1,003  953  1,020",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 953,
+      "unit_label": "미명시",
+      "yoy_pct": 0.9,
+      "is_forecast": true,
+      "quote": "판매량  3,903  3,931  3,981  954  995  944  1,010  955  1,003  953  1,020",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 1020,
+      "unit_label": "미명시",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "%yoy  -2.0%  0.7%  1.3%  -2.0%  -1.7%  -2.0%  -2.3%  0.1%  0.9%  0.9%  1.0%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

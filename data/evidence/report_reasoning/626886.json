@@ -1,0 +1,117 @@
+{
+  "report_idx": "626886",
+  "company": "Hyundai",
+  "date": "2024-01-08",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 4Q23Preview: 불안한 시작",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=626886",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:26:31+00:00",
+  "input_chars": {
+    "raw": 14586,
+    "cleaned": 737,
+    "sent": 737
+  },
+  "usage": {
+    "completion_tokens": 1757,
+    "prompt_tokens": 2558,
+    "total_tokens": 4315,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 514,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "down",
+  "summary": "내수 수요 둔화로 2024년 국내 판매가 감소하고, 미국에서는 재고 누적으로 인센티브 증가세가 강화될 전망이다.",
+  "chains": [
+    {
+      "claim": "2024년 내수 판매가 7.6% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "내수 시장 수요가 둔화되고 있다.",
+          "quote": "내수 시장 수요 둔화 현상이 나타나고 있으며 24년 연간 판매도 약세를 나타낼 전망.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "신형 싼타페 출시 효과가 있지만 내수 판매 감소를 상쇄하지 못한다.",
+          "quote": "신형 싼타페 출시 효과에도 불구하고 24년 내수 판매가 7.6% 감소할 것으로 가이던스 제시한 점도 부정적",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내수 수요 둔화 → 신형 싼타페 출시 효과에도 시장 약세 지속 → 2024년 내수 판매 7.6% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "약세를 나타낼 전망",
+      "quote": "내수 시장 수요 둔화 현상이 나타나고 있으며 24년 연간 판매도 약세를 나타낼 전망. 신형 싼타페 출시 효과에도 불구하고 24년 내수 판매가 7.6% 감소할 것으로 가이던스 제시한 점도 부정적",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 시장의 대당 인센티브 증가 추세가 강화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q23",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고 누적으로 현대차의 4Q23 대당 인센티브가 2,495달러까지 증가했다.",
+          "quote": "재고 누적으로 인센티브 증가 추세가 강화되고 있음. 현대차의 4Q23 대당 인센티브는 2,495달러 (+158.4%yoy, +6.5%qoq)를 기록.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 누적 → 판매 촉진 필요성 확대 → 대당 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 추세가 강화되고 있음",
+      "quote": "재고 누적으로 인센티브 증가 추세가 강화되고 있음. 현대차의 4Q23 대당 인센티브는 2,495달러 (+158.4%yoy, +6.5%qoq)를 기록.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "국내 판매",
+      "period": "2024년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -7.6,
+      "is_forecast": true,
+      "quote": "신형 싼타페 출시 효과에도 불구하고 24년 내수 판매가 7.6% 감소할 것으로 가이던스 제시한 점도 부정적",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

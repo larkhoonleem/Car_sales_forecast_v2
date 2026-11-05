@@ -1,0 +1,142 @@
+{
+  "report_idx": "639968",
+  "company": "Hyundai",
+  "date": "2025-04-02",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 로봇, 자율주행의 스포트라이트를 기다리며…",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=639968",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:40+00:00",
+  "input_chars": {
+    "raw": 10522,
+    "cleaned": 1578,
+    "sent": 1578
+  },
+  "usage": {
+    "completion_tokens": 1565,
+    "prompt_tokens": 3112,
+    "total_tokens": 4677,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 599,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1068,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "mixed",
+  "summary": "1분기 도매 판매는 계절적 비수기와 국내 공장라인 공사로 감소하지만, 북미 및 하이브리드 비중 상승으로 차종·지역 믹스는 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "1분기 도매 판매가 전년 동기 대비 0.7% 감소한 99.9만 대에 그친다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 1분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "계절적 비수기가 도매 판매를 제약했다.",
+          "quote": "1분기 도매 판매 대수는 99.9만 대(YoY -0.7%)로 계절적 비수기와 국내 공장라인 공사 영향이 있었다.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "국내 공장라인 공사가 도매 판매에 영향을 미쳤다.",
+          "quote": "1분기 도매 판매 대수는 99.9만 대(YoY -0.7%)로 계절적 비수기와 국내 공장라인 공사 영향이 있었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "계절적 비수기 및 국내 공장라인 공사 → 수요·생산 제약 → 1분기 도매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 있었다",
+      "quote": "1분기 도매 판매 대수는 99.9만 대(YoY -0.7%)로 계절적 비수기와 국내 공장라인 공사 영향이 있었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 판매 비중 상승이 지역 믹스 개선을 이끈다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 1분기",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "북미 비중이 전년 동기 대비 0.3%p 상승했다.",
+          "quote": "북미 비중 상승(YoY +0.3%p), 하이브리드 비중상승(YoY +4.5%p)이 믹스 개선을 이끌고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 비중 0.3%p 상승 → 지역 판매 구성 변화 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌고 있다",
+      "quote": "북미 비중 상승(YoY +0.3%p), 하이브리드 비중상승(YoY +4.5%p)이 믹스 개선을 이끌고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 판매 비중 상승이 차종 믹스 개선을 이끈다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 1분기",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "하이브리드 비중이 전년 동기 대비 4.5%p 상승했다.",
+          "quote": "북미 비중 상승(YoY +0.3%p), 하이브리드 비중상승(YoY +4.5%p)이 믹스 개선을 이끌고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하이브리드 비중 4.5%p 상승 → HEV 중심으로 차종 구성 변화 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌고 있다",
+      "quote": "북미 비중 상승(YoY +0.3%p), 하이브리드 비중상승(YoY +4.5%p)이 믹스 개선을 이끌고 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2025년 1분기",
+      "units": 99.9,
+      "unit_label": "만대",
+      "yoy_pct": -0.7,
+      "is_forecast": true,
+      "quote": "1분기 도매 판매 대수는 99.9만 대(YoY -0.7%)로 계절적 비수기와 국내 공장라인 공사 영향이 있었다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

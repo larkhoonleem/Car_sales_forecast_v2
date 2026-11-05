@@ -1,0 +1,205 @@
+{
+  "report_idx": "t1-6c59e9157a7a",
+  "company": "미국 시장",
+  "date": "2025-06-30",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility projects moderate U.S. auto sales for June 2025 at 1.27 million units",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-projects-moderate-us-auto-sales-for-june-2025-at-1-27-million-units-302494877.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:53+00:00",
+  "input_chars": {
+    "raw": 2360,
+    "cleaned": 2360,
+    "sent": 2360
+  },
+  "usage": {
+    "completion_tokens": 3388,
+    "prompt_tokens": 2644,
+    "total_tokens": 6032,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1976,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 608,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "down",
+  "summary": "미국 6월 신차 판매는 판매일수 감소와 3~4월 수요 선반영 영향으로 완만해지고, 정체된 수요와 정책 불확실성은 BEV 점유율과 향후 성장률을 제약할 전망이다.",
+  "chains": [
+    {
+      "claim": "2025년 6월 비조정 신차 판매량은 전년 동월과 전월보다 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "6월 판매일은 24일로 2024년 6월의 26일과 2025년 5월의 27일보다 적다.",
+          "quote": "With only 24 selling days for the month, unadjusted volume comparisons would be down compared to June 2024 (26 selling days) and the month-prior (27 selling days in May 2025), absent other impacts.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일수 감소 → 차량을 판매할 수 있는 일수 축소 → 비조정 판매량의 전년 동월·전월 대비 감소",
+      "conditions_risks": [
+        {
+          "text": "다른 영향이 없다는 전제다.",
+          "quote": "absent other impacts.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "would be down",
+      "quote": "With only 24 selling days for the month, unadjusted volume comparisons would be down compared to June 2024 (26 selling days) and the month-prior (27 selling days in May 2025), absent other impacts.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3~4월 수요 선반영 이후 5~6월 미국 신차 판매 속도가 낮아졌다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 5~6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "3~4월 판매에는 수요 선반영 효과가 나타났다.",
+          "quote": "aligned with the May downshift (15.7M SAAR), as both months declined after the pull-ahead effect evident in the March-April results.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3~4월 구매 수요 선반영 → 이후 수요 감소 → 5~6월 판매 속도 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "declined after the pull-ahead effect",
+      "quote": "aligned with the May downshift (15.7M SAAR), as both months declined after the pull-ahead effect evident in the March-April results.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 5~6월 BEV 판매 비중은 약 7%에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "2025년 5~6월",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "BEV 판매 성장세가 둔화되고 수요가 정체됐다.",
+          "quote": "estimated share of BEV sales for both May and June is expected around the 7% level as BEV sales growth is moderating and share will be reflective of the stalled conditions for BEV demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 수요 정체 → BEV 판매 성장 둔화 → 판매 비중 약 7% 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected around the 7% level",
+      "quote": "estimated share of BEV sales for both May and June is expected around the 7% level as BEV sales growth is moderating and share will be reflective of the stalled conditions for BEV demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "규제·인센티브 정책 불확실성으로 장기 BEV 판매 성장률이 더 완만해질 가능성이 커졌다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "장기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "BEV 관련 규제와 인센티브 정책 환경이 불안정하다.",
+          "quote": "an unsettled regulatory and incentive policy environment has raised the potential that future growth rates will be more mild.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "규제·인센티브 정책 불확실성 → BEV 수요·판매 확대 제약 → 향후 판매 성장률 둔화 가능성",
+      "conditions_risks": [
+        {
+          "text": "단기적으로 BEV의 월별 판매 비중 변동성이 예상된다.",
+          "quote": "In the immediate term, month-to-month share volatility is anticipated.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "has raised the potential",
+      "quote": "an unsettled regulatory and incentive policy environment has raised the potential that future growth rates will be more mild.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 경량 신차 전체 비조정 판매",
+      "period": "2025년 6월",
+      "units": 1272300,
+      "unit_label": "대(NSA)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects new light vehicle sales volume in June 2025 will reach 1.27 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량 신차 전체 SAAR",
+      "period": "2025년 6월",
+      "units": 15.6,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The anticipated June 2025 volume translates to an estimated annual sales pace of 15.6 million units (seasonally adjusted annual rate: SAAR)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량 트럭 SAAR",
+      "period": "2025년 6월",
+      "units": 13.0,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t13.0\t13.1\t12.3",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2025년 6월",
+      "units": 2.6,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.6\t2.6\t2.7",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

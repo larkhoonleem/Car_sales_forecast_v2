@@ -1,0 +1,73 @@
+{
+  "report_idx": "649328",
+  "company": "Kia",
+  "date": "2026-05-14",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 매력적인 모범생",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=649328",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:14+00:00",
+  "input_chars": {
+    "raw": 18445,
+    "cleaned": 1160,
+    "sent": 1160
+  },
+  "usage": {
+    "completion_tokens": 810,
+    "prompt_tokens": 2845,
+    "total_tokens": 3655,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 801,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 2,
+    "verified": 2
+  },
+  "volume_stance": "up",
+  "summary": "2026년 주요 차종인 스포티지·카니발·텔루라이드의 판매 호조가 지속되며 차종 믹스 개선을 이끌 것으로 본다.",
+  "chains": [
+    {
+      "claim": "주요 차종 판매 호조로 차종 믹스 효과가 지속된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년",
+      "region": "미명시",
+      "segment": "스포티지·카니발·텔루라이드 등 주요 차종",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "스포티지·카니발·텔루라이드 등 주요 차종의 판매가 호조를 보이고 있다.",
+          "quote": "1) 주요 차종(스포티지/카니발/텔루 등) 판매 호조로 외형 성장/Mix 효과 지속",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 차종 판매 호조 → 해당 차종 판매 비중 확대 → 믹스 효과 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속",
+      "quote": "1) 주요 차종(스포티지/카니발/텔루 등) 판매 호조로 외형 성장/Mix 효과 지속",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

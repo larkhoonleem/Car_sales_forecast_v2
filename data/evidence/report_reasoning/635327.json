@@ -1,0 +1,310 @@
+{
+  "report_idx": "635327",
+  "company": "Kia",
+  "date": "2024-10-07",
+  "brokerage": "iM증권",
+  "title": "기아(000270) 3Q24 Preview: 다시 찾아온 저가 매수의 기회",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635327",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:30+00:00",
+  "input_chars": {
+    "raw": 11657,
+    "cleaned": 2455,
+    "sent": 2455
+  },
+  "usage": {
+    "completion_tokens": 5409,
+    "prompt_tokens": 3686,
+    "total_tokens": 9095,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2693,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1642,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "mixed",
+  "summary": "3분기 도매 판매는 계절적 비수기와 내수·유럽 수요 부진으로 감소했지만, 유럽 EV3의 가격 경쟁력과 보조금 강화, EV9 미국 판매 개시에 따른 전기차 믹스 개선은 긍정적으로 전망했다.",
+  "chains": [
+    {
+      "claim": "계절적 비수기와 내수 수요 부진이 3분기 도매 판매 감소에 영향을 미쳤다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3분기",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "계절적 비수기와 내수 수요 부진",
+          "quote": "3분기 도매 판매 대수는 76.2만 대(YoY -1.9%)으로 계절적 비수기와 내수, 유럽수요 부진의 영향이 컸다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "계절적 비수기·내수 수요 부진 → 차량 수요 약화 → 3분기 도매 판매 1.9% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 컸다",
+      "quote": "3분기 도매 판매 대수는 76.2만 대(YoY -1.9%)으로 계절적 비수기와 내수, 유럽수요 부진의 영향이 컸다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 수요 부진이 3분기 도매 판매 감소에 영향을 미쳤다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3분기",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 수요 부진",
+          "quote": "3분기 도매 판매 대수는 76.2만 대(YoY -1.9%)으로 계절적 비수기와 내수, 유럽수요 부진의 영향이 컸다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 수요 부진 → 유럽 판매 약화 → 3분기 도매 판매 1.9% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 컸다",
+      "quote": "3분기 도매 판매 대수는 76.2만 대(YoY -1.9%)으로 계절적 비수기와 내수, 유럽수요 부진의 영향이 컸다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전기차 판매 촉진 정책으로 3분기 인센티브가 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "5월부터 전기차 판매 촉진을 위해 인센티브를 확대하고, 3분기에는 전기차에 1,000~2,000달러를 추가 지급",
+          "quote": "5월부터 전기차 판매 촉진을 위해 인센티브를 늘리면서 상승세가 가팔라졌다. 특히 3분기에는 2분기보다 전기차에 $1,000~2,000의 인센티브를 추가적으로 지급했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 판매 촉진 필요 → 전기차 추가 인센티브 지급 → 3분기 인센티브 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승세가 가팔라졌다",
+      "quote": "5월부터 전기차 판매 촉진을 위해 인센티브를 늘리면서 상승세가 가팔라졌다. 특히 3분기에는 2분기보다 전기차에 $1,000~2,000의 인센티브를 추가적으로 지급했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 비중 상승에도 고마진 내연기관 비중 하락으로 믹스 개선이 더뎠다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "HEV·ICE",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "하이브리드 비중은 1.2%p 상승했지만 더 높은 마진의 내연기관 비중이 1.2%p 하락",
+          "quote": "하이브리드 비중은 YoY +1.2%p 상승을 기록했지만, 하이브리드보다 더 마진이 높은 내연기관의 비중이 YoY -1.2%p 하락을 기록하면서이로 인한 믹스 개선은 더뎠을 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV보다 마진이 높은 내연기관 비중 하락 → HEV 비중 상승 효과 상쇄 → 믹스 개선 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "더뎠을 것으로 예상된다",
+      "quote": "하이브리드 비중은 YoY +1.2%p 상승을 기록했지만, 하이브리드보다 더 마진이 높은 내연기관의 비중이 YoY -1.2%p 하락을 기록하면서이로 인한 믹스 개선은 더뎠을 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드와 SUV 비중 상승은 믹스에 긍정적이다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "HEV·SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "옵션 선택률이 높은 하이브리드와 SUV 비중 상승",
+          "quote": "다만 하이브리드 차종은 옵션 선택율이 더 높다는 점을 감안했을 때, 하이브리드 비중 상승과 SUV 비중 상승은여전히 긍정적이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "옵션 선택률이 높은 HEV 비중 상승·SUV 비중 상승 → 고부가 차종 구성 확대 → 믹스에 긍정적 영향",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "여전히 긍정적이다",
+      "quote": "다만 하이브리드 차종은 옵션 선택율이 더 높다는 점을 감안했을 때, 하이브리드 비중 상승과 SUV 비중 상승은여전히 긍정적이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "가격 경쟁력과 전기차 보조금 강화 흐름을 바탕으로 EV3 유럽 판매를 긍정적으로 전망했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3를 3.5만 유로에 출시해 가격 경쟁 우위 예상",
+          "quote": "유럽에서는 3.5만 유로로 출시해 가격 경쟁에서 우위를 가져갈 것으로 예상된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "환경 규제에 대한 관심과 전기차 보조금 강화 흐름",
+          "quote": "유럽 전기차 시장의 역성장세는 우려되지만, 환경 규제에 대한 관심과 전기차 보조금 강화 흐름을 감안했을 때 EV3 유럽 판매에 대해서는 긍정적인 시각을 유지한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3.5만 유로 출시·전기차 보조금 강화 → 가격 경쟁력 및 구매 유인 확대 → EV3 유럽 판매에 긍정적 영향",
+      "conditions_risks": [
+        {
+          "text": "유럽 전기차 시장의 역성장세",
+          "quote": "유럽 전기차 시장의 역성장세는 우려되지만, 환경 규제에 대한 관심과 전기차 보조금 강화 흐름을 감안했을 때 EV3 유럽 판매에 대해서는 긍정적인 시각을 유지한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "긍정적인 시각을 유지한다",
+      "quote": "유럽 전기차 시장의 역성장세는 우려되지만, 환경 규제에 대한 관심과 전기차 보조금 강화 흐름을 감안했을 때 EV3 유럽 판매에 대해서는 긍정적인 시각을 유지한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV9의 미국 판매 개시가 전기차 믹스를 개선할 것으로 예상했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV9·EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV9 미국 판매 개시",
+          "quote": "초기 가동의 부담은 있지만, 급격히 낮아진 배터리 관련 재료비와 EV9의 미국 판매 개시로 인한 믹스 개선이 미드~하이 싱글의 전기차 수익성을 뒷받침해 줄 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV9 미국 판매 개시 → 고부가 전기차 판매 구성 확대 → 전기차 믹스 개선",
+      "conditions_risks": [
+        {
+          "text": "EV3 신공장의 초기 가동 부담",
+          "quote": "초기 가동의 부담은 있지만, 급격히 낮아진 배터리 관련 재료비와 EV9의 미국 판매 개시로 인한 믹스 개선이 미드~하이 싱글의 전기차 수익성을 뒷받침해 줄 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상된다",
+      "quote": "초기 가동의 부담은 있지만, 급격히 낮아진 배터리 관련 재료비와 EV9의 미국 판매 개시로 인한 믹스 개선이 미드~하이 싱글의 전기차 수익성을 뒷받침해 줄 것으로 예상된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "3Q24",
+      "units": 762000,
+      "unit_label": "대",
+      "yoy_pct": -1.9,
+      "is_forecast": false,
+      "quote": "3분기 도매 판매 대수는 76.2만 대(YoY -1.9%)으로 계절적 비수기와 내수, 유럽수요 부진의 영향이 컸다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 EV3 판매 목표",
+      "period": "2H24",
+      "units": 18000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "하반기 판매 목표는 국내 1.8만 대, 유럽 1만대이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV3 판매 목표",
+      "period": "2H24",
+      "units": 10000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "하반기 판매 목표는 국내 1.8만 대, 유럽 1만대이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 EV3 판매",
+      "period": "3Q24",
+      "units": 8004,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "7월 1,975대→8월 4,007대→9월 2,022대 (총 8,004대)로 국내 판매는목표 대비는 다소 부진하지만, 순항 중인 편이다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매",
+      "period": "3Q24",
+      "units": 53000,
+      "unit_label": "대",
+      "yoy_pct": 20.0,
+      "is_forecast": false,
+      "quote": "기아 3분기 전기차 판매 대수 5.3만 대(YoY +20.0%, 비중그림5.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 하이브리드 판매",
+      "period": "3Q24",
+      "units": 83000,
+      "unit_label": "대",
+      "yoy_pct": 10.0,
+      "is_forecast": false,
+      "quote": "기아 3분기 하이브리드 판매 대수 8.3만 대(YoY +10.0%, 그림6.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

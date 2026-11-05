@@ -1,0 +1,217 @@
+{
+  "report_idx": "629501",
+  "company": "Hyundai",
+  "date": "2024-04-03",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 생각보다 양호한 1 분기 예상",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629501",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:28+00:00",
+  "input_chars": {
+    "raw": 12396,
+    "cleaned": 1367,
+    "sent": 1367
+  },
+  "usage": {
+    "completion_tokens": 3351,
+    "prompt_tokens": 2929,
+    "total_tokens": 6280,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1469,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 885,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q24 글로벌 도매 판매는 국내의 고금리·경기 침체·공장 전환 공사·개별소비세 인하 종료의 기저효과로 감소했지만, 북미 성장과 HEV 비중 확대 및 미국향 물량 배정이 일부 상쇄하며 2024년 연간 판매는 소폭 증가할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "국내 판매량이 전년 동기 대비 16.3% 감소한 16.0만대를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 금리와 경기 침체가 국내 판매를 제약했다.",
+          "quote": "국내 판매량은 높은 금리와 경기 침체, 국내 공장 전환 공사, 그리고 23 년 6 월까지 5 년간 이어졌던 자동차 개별소비세 인하 (5%에서 3.5%로)에 따른 높은 기저 효과로 부진했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "국내 공장 전환 공사가 판매 부진에 영향을 미쳤다.",
+          "quote": "국내 판매량은 높은 금리와 경기 침체, 국내 공장 전환 공사, 그리고 23 년 6 월까지 5 년간 이어졌던 자동차 개별소비세 인하 (5%에서 3.5%로)에 따른 높은 기저 효과로 부진했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "자동차 개별소비세 인하가 2023년 6월까지 이어져 높은 기저가 형성됐다.",
+          "quote": "국내 판매량은 높은 금리와 경기 침체, 국내 공장 전환 공사, 그리고 23 년 6 월까지 5 년간 이어졌던 자동차 개별소비세 인하 (5%에서 3.5%로)에 따른 높은 기저 효과로 부진했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 금리·경기 침체 및 공장 전환 공사와 개별소비세 인하의 높은 기저 효과 → 국내 수요·공급 제약 및 전년 대비 비교 부담 → 국내 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부진했다",
+      "quote": "국내 판매량은 높은 금리와 경기 침체, 국내 공장 전환 공사, 그리고 23 년 6 월까지 5 년간 이어졌던 자동차 개별소비세 인하 (5%에서 3.5%로)에 따른 높은 기저 효과로 부진했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "해외 판매량은 북미의 7% 이상 증가에 힘입어 전년 동기 대비 1.4% 증가한 84.3만대를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "해외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 판매가 7% 이상 증가해 해외 판매 성장을 견인했다.",
+          "quote": "해외 판매량은 북미가 7% 이상 증가하며, 성장을 이끌었을 것으로 추정한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 판매량 7% 이상 증가 → 해외 판매 성장 견인 → 해외 판매량 1.4% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "이끌었을 것으로 추정한다",
+      "quote": "해외 판매량은 북미가 7% 이상 증가하며, 성장을 이끌었을 것으로 추정한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 대체 수요로 HEV 비중이 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV가 EV를 대체하는 효과가 나타났다.",
+          "quote": "영업이익은 분기평균 환율도 4%YoY 상승했고, HEV 의 EV 대체효과, 특히 수익성과 판가가 높은 미국으로 수출 물량을 많이 배정하고 있기 때문에 추가적인 업사이드가 있을 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV의 EV 대체효과 → HEV 수요 확대 → 하이브리드 차량 비중 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "대체효과",
+      "quote": "매출액은 판매량 감소에도 불구하고, 환율상승, SUV, 하이브리드 차량 비중 증가, 제네시스 판매 호조 등에 따라 ASP 가 상승하고 있어 성장이 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수익성과 판가가 높은 미국으로 수출 물량을 많이 배정하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q24",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "미국 시장의 수익성과 판가가 다른 지역보다 높다.",
+          "quote": "영업이익은 분기평균 환율도 4%YoY 상승했고, HEV 의 EV 대체효과, 특히 수익성과 판가가 높은 미국으로 수출 물량을 많이 배정하고 있기 때문에 추가적인 업사이드가 있을 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국의 높은 수익성과 판가 → 미국향 물량 배정 확대 → 미국 수출 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "많이 배정하고 있기 때문에",
+      "quote": "영업이익은 분기평균 환율도 4%YoY 상승했고, HEV 의 EV 대체효과, 특히 수익성과 판가가 높은 미국으로 수출 물량을 많이 배정하고 있기 때문에 추가적인 업사이드가 있을 것으로 판단한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q24",
+      "units": 1003,
+      "unit_label": "천대",
+      "yoy_pct": -1.9,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,022  1,060  1,046  1,090  1,003  1,066  1,077  1,096  3,891  3,943  4,218  4,242",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q24",
+      "units": 1066,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,022  1,060  1,046  1,090  1,003  1,066  1,077  1,096  3,891  3,943  4,218  4,242",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q24",
+      "units": 1077,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,022  1,060  1,046  1,090  1,003  1,066  1,077  1,096  3,891  3,943  4,218  4,242",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q24",
+      "units": 1096,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,022  1,060  1,046  1,090  1,003  1,066  1,077  1,096  3,891  3,943  4,218  4,242",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2024",
+      "units": 4242,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,022  1,060  1,046  1,090  1,003  1,066  1,077  1,096  3,891  3,943  4,218  4,242",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,253 @@
+{
+  "report_idx": "650138",
+  "company": "Kia",
+  "date": "2026-06-18",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) 실적에서 기대감으로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650138",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:39+00:00",
+  "input_chars": {
+    "raw": 15418,
+    "cleaned": 1470,
+    "sent": 1470
+  },
+  "usage": {
+    "completion_tokens": 3251,
+    "prompt_tokens": 2969,
+    "total_tokens": 6220,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 994,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 925,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "up",
+  "summary": "글로벌 수요 둔화와 협력사 화재에도 HEV·BEV 확대가 2Q26 판매 증가를 지지하고, 하반기에는 북미 텔루라이드·스포티지 HEV와 유럽 EV2 물량 증가로 판매 성장세가 확대될 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q26 판매량은 82.8만대로 전년 동기 대비 증가세가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 시장 수요가 둔화됐다.",
+          "quote": "글로벌 시장 수요 둔화와 협력사 화재에도 불구하고 권역별 성장 세그먼트중심의 HEV/BEV 판매 확대로 부정적 시장환경 영향 최소화 중.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "협력사 화재가 발생했다.",
+          "quote": "글로벌 시장 수요 둔화와 협력사 화재에도 불구하고 권역별 성장 세그먼트중심의 HEV/BEV 판매 확대로 부정적 시장환경 영향 최소화 중.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "권역별 성장 세그먼트 중심으로 HEV·BEV 판매가 확대됐다.",
+          "quote": "글로벌 시장 수요 둔화와 협력사 화재에도 불구하고 권역별 성장 세그먼트중심의 HEV/BEV 판매 확대로 부정적 시장환경 영향 최소화 중.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "권역별 성장 세그먼트 중심 HEV·BEV 판매 확대 → 글로벌 수요 둔화와 협력사 화재의 부정적 영향 최소화 → 2Q26 전체 판매 증가세 확대",
+      "conditions_risks": [
+        {
+          "text": "글로벌 시장 수요 둔화와 협력사 화재가 판매의 부정적 요인이다.",
+          "quote": "글로벌 시장 수요 둔화와 협력사 화재에도 불구하고 권역별 성장 세그먼트중심의 HEV/BEV 판매 확대로 부정적 시장환경 영향 최소화 중.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "2Q26 판매량은 82.8만대(+1.7% 이하 YoY)로 전년 동기 대비 증가세 확대 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q26 친환경차 비중 확대에 따라 제품 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "친환경차(xEV)",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2Q26 친환경차 판매가 전년 동기 대비 40%대 증가할 것으로 예상된다.",
+          "quote": "2Q 친환경차 (xEV) 판매는 전년 동기 대비 40%대 증가 예상하며, 친환경차 비중 확대에 따른 제품 믹스 개선 효과 또한 긍정적 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 판매 증가 → 친환경차 비중 확대 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "긍정적 기대",
+      "quote": "2Q 친환경차 (xEV) 판매는 전년 동기 대비 40%대 증가 예상하며, 친환경차 비중 확대에 따른 제품 믹스 개선 효과 또한 긍정적 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기에는 친환경차 중심의 권역별 물량 회복과 판매 증가 흐름이 가속화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "상반기에 친환경차 중심의 권역별 물량 회복이 확인됐다.",
+          "quote": "그러나, 동사는 상반기에 확인된 친환경차 중심 권역별 물량 회복 및 믹스 개선 효과가 하반기에는 가속화되며 매출/이익 성장 흐름이 전개될 것으로 기대.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "텔루라이드·스포티지 HEV·유럽 EV2의 생산 및 물량 확대가 예정됐다.",
+          "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시·양산 확대 및 경제형 EV 물량 증가 → 친환경차 중심 권역별 물량 회복 가속 → 하반기 판매 증가 흐름 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대될 것으로 예상",
+      "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 텔루라이드 물량이 확대돼 하반기 판매 증가에 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "북미",
+      "segment": "텔루라이드",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2Q26 북미에서 텔루라이드가 출시되고 양산이 본격화됐다.",
+          "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 텔루라이드 출시 및 양산 본격화 → 텔루라이드 물량 확대 → 하반기 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대될 것으로 예상",
+      "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "스포티지 HEV 물량 확대가 하반기 판매 증가에 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "HMGMA",
+      "segment": "스포티지 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "스포티지 HEV의 HMGMA 양산 및 램프업이 진행된다.",
+          "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "스포티지 HEV HMGMA 양산 및 램프업 → 공급 물량 확대 → 하반기 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대될 것으로 예상",
+      "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV2 중심의 경제형 EV 물량 증가가 하반기 판매 증가를 확대할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "EV2·경제형 EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에서 EV2 중심의 경제형 EV 물량이 증가한다.",
+          "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV2 중심 경제형 EV 물량 증가 → 유럽 EV 판매 확대 → 하반기 전체 판매 증가 흐름 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대될 것으로 예상",
+      "quote": "2Q 북미 출시 및 양산 본격화된 텔루라이드의 물량 확대와 스포티지 HEV HMGMA 양산/ramp-up, 그리고 유럽 EV2 중심의 경제형 EV 물량증가로 상반기 판매 증가 흐름이 하반기 더욱 확대될 것으로 예상.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q26",
+      "units": 82.8,
+      "unit_label": "만대",
+      "yoy_pct": 1.7,
+      "is_forecast": true,
+      "quote": "2Q26 판매량은 82.8만대(+1.7% 이하 YoY)로 전년 동기 대비 증가세 확대 전망.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차(xEV) 판매",
+      "period": "2Q26",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2Q 친환경차 (xEV) 판매는 전년 동기 대비 40%대 증가 예상하며, 친환경차 비중 확대에 따른 제품 믹스 개선 효과 또한 긍정적 기대.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

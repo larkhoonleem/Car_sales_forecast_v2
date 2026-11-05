@@ -1,0 +1,114 @@
+{
+  "report_idx": "642749",
+  "company": "Kia",
+  "date": "2025-07-28",
+  "brokerage": "LS증권",
+  "title": "기아(000270) 불확실성 해소에 집중",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642749",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:44+00:00",
+  "input_chars": {
+    "raw": 11673,
+    "cleaned": 1174,
+    "sent": 1174
+  },
+  "usage": {
+    "completion_tokens": 1175,
+    "prompt_tokens": 2873,
+    "total_tokens": 4048,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 829,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "up",
+  "summary": "2025년과 2026년 판매량의 완만한 증가를 전망하며, 유럽에서는 스포티지·EV4·EV5 신차 출시로 인센티브 상승을 상쇄할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "유럽의 인센티브 상승 부담이 신차 출시로 상쇄될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "스포티지·EV4·EV5",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "하반기 스포티지·EV4·EV5 등 신차 론칭",
+          "quote": "유럽 내 인센티브 상승은 하반기 스포티지와 EV4, EV5 등 신차 론칭을 통해 상쇄할 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "스포티지·EV4·EV5 신차 론칭 → 유럽 내 인센티브 상승 상쇄",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상쇄할 것으로 예상된다",
+      "quote": "유럽 내 인센티브 상승은 하반기 스포티지와 EV4, EV5 등 신차 론칭을 통해 상쇄할 것으로 예상된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 3044,
+      "unit_label": "천대",
+      "yoy_pct": 1.1,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,011  3,044  3,053  741  776  745  749  755  794  746  749",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2026E",
+      "units": 3053,
+      "unit_label": "천대",
+      "yoy_pct": 0.3,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,011  3,044  3,053  741  776  745  749  755  794  746  749",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 746,
+      "unit_label": "천대",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,011  3,044  3,053  741  776  745  749  755  794  746  749",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 749,
+      "unit_label": "천대",
+      "yoy_pct": 0.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,011  3,044  3,053  741  776  745  749  755  794  746  749",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

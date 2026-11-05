@@ -1,0 +1,124 @@
+{
+  "report_idx": "635995",
+  "company": "Kia",
+  "date": "2024-10-28",
+  "brokerage": "상상인증권",
+  "title": "기아(000270) 3Q24 Revirw - 일회성 비용만 제외한다면",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635995",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:52+00:00",
+  "input_chars": {
+    "raw": 3336,
+    "cleaned": 1095,
+    "sent": 1095
+  },
+  "usage": {
+    "completion_tokens": 1773,
+    "prompt_tokens": 2781,
+    "total_tokens": 4554,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1025,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 737,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "mixed",
+  "summary": "3Q24 글로벌 판매는 국내 공장 생산 전환·설비공사로 감소했지만 인도는 상품성 보강으로 성장했고, 유럽은 EV3를 통해 2025년 친환경차 비중 50%를 목표로 한다.",
+  "chains": [
+    {
+      "claim": "3Q24 글로벌 도매판매가 전년 동기 대비 1.9% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "광명공장의 EV 생산 전환과 화성공장의 Tasman 트럭 설비공사로 공장 가동이 중단됐다.",
+          "quote": "글로벌 판매대수 전반적으로는 광명공장의 EV 생산 전환 & 화성\n\n공장 Tasman 트럭 설비공사에 따른 Shut down 영향이 언급되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 생산 전환 및 Tasman 설비공사 → 공장 Shut down → 글로벌 도매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 언급되었다",
+      "quote": "글로벌 판매대수 전반적으로는 광명공장의 EV 생산 전환 & 화성\n\n공장 Tasman 트럭 설비공사에 따른 Shut down 영향이 언급되었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 친환경차 판매 비중을 2025년 50%까지 높이는 목표를 제시했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년",
+      "region": "유럽",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3 판매 등을 통해 친환경차 판매 비중을 확대한다.",
+          "quote": "친환경차 판매가\n\n부진했던 유럽시장은 EV3 판매 등을 통해 2025년 목표비중 50%를 제시했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3 판매 → 유럽 친환경차 판매 확대 → 친환경차 비중 50% 목표",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표비중 50%를 제시했다",
+      "quote": "친환경차 판매가\n\n부진했던 유럽시장은 EV3 판매 등을 통해 2025년 목표비중 50%를 제시했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3Q24 인도 판매가 전년 동기 대비 12.3% 성장했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q24",
+      "region": "인도",
+      "segment": "Sonet",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "Sonet의 선호 사양을 보강하고 GT라인을 확대했다.",
+          "quote": "인도시장은 Sonet의 선호 사양 보강 및 GT라인 확대로 +12.3% YoY 성장했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Sonet 선호 사양 보강 및 GT라인 확대 → 인도 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "성장했다",
+      "quote": "인도시장은 Sonet의 선호 사양 보강 및 GT라인 확대로 +12.3% YoY 성장했다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

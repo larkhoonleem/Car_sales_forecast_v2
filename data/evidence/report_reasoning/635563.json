@@ -1,0 +1,220 @@
+{
+  "report_idx": "635563",
+  "company": "Hyundai",
+  "date": "2024-10-16",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 자사주 매입 전 수급 공백기 = 저가매수 시기",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:09:38+00:00",
+  "input_chars": {
+    "raw": 12151,
+    "cleaned": 1391,
+    "sent": 1391
+  },
+  "usage": {
+    "completion_tokens": 3208,
+    "prompt_tokens": 2977,
+    "total_tokens": 6185,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 933,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "3분기 글로벌 도매 판매는 유럽 소비 부진으로 감소했지만 미국의 주요 SUV·제네시스 판매와 친환경차 판매가 증가했고, 2025년 글로벌 판매량은 소폭 증가할 것으로 추정한다.",
+  "chains": [
+    {
+      "claim": "유럽 판매량이 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3분기",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "8월의 극심한 소비 부진",
+          "quote": "해외 판매는 유럽 판매량이 8 월의 극심한 소비부진에따른 감소 영향이 컸지만",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "8월 극심한 소비 부진 → 유럽 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 컸지만",
+      "quote": "해외 판매는 유럽 판매량이 8 월의 극심한 소비부진에따른 감소 영향이 컸지만",
+      "quote_verified": true
+    },
+    {
+      "claim": "펠리세이드·GV70·GV80의 성장으로 미국 판매량 감소 영향을 보완했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3분기",
+      "region": "미국",
+      "segment": "펠리세이드·GV70·GV80",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "펠리세이드·GV70·GV80 판매량이 전년 대비 크게 성장",
+          "quote": "특히 펠리세이드, GV70, GV80 판매량이 전년대비 크게 성장해 판매량과 수익성을 크게 보완했을 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "펠리세이드·GV70·GV80 판매 성장 → 미국 판매량 보완",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판단한다",
+      "quote": "특히 펠리세이드, GV70, GV80 판매량이 전년대비 크게 성장해 판매량과 수익성을 크게 보완했을 것으로 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "SUV·하이브리드 비중 확대와 제네시스 판매 호조로 ASP가 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "pricing",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "SUV·HEV·제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "SUV·하이브리드 차량 비중 증가와 제네시스 판매 호조",
+          "quote": "SUV, 하이브리드 차량 비중 증가, 제네시스 판매 호조 등에 따라 ASP 상승도 지속된것으로 추정된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "SUV·하이브리드 비중 증가 및 제네시스 판매 호조 → 고가 차종 믹스 개선 → ASP 상승 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "추정된다",
+      "quote": "SUV, 하이브리드 차량 비중 증가, 제네시스 판매 호조 등에 따라 ASP 상승도 지속된것으로 추정된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 내 하이브리드 판매 비중 증가로 전체 인센티브가 낮아지고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "3분기",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미국 하이브리드 판매 비중 증가",
+          "quote": "미국에서도 하이브리드 판매 비중 증가가 전체적인 인센티브를 낮춰주고 있어양호한 실적이 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 하이브리드 판매 비중 증가 → 전체 인센티브 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "낮춰주고 있어",
+      "quote": "미국에서도 하이브리드 판매 비중 증가가 전체적인 인센티브를 낮춰주고 있어양호한 실적이 예상된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q24E",
+      "units": 1068,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,068  1,027  1,078  1,032  1,089  3,943  4,218  4,144  4,227",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q25E",
+      "units": 1027,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,068  1,027  1,078  1,032  1,089  3,943  4,218  4,144  4,227",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25E",
+      "units": 1078,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,068  1,027  1,078  1,032  1,089  3,943  4,218  4,144  4,227",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 1032,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,068  1,027  1,078  1,032  1,089  3,943  4,218  4,144  4,227",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 1089,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,068  1,027  1,078  1,032  1,089  3,943  4,218  4,144  4,227",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2024E",
+      "units": 4144,
+      "unit_label": "천대",
+      "yoy_pct": -1.8,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,068  1,027  1,078  1,032  1,089  3,943  4,218  4,144  4,227",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 4227,
+      "unit_label": "천대",
+      "yoy_pct": 2.0,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,068  1,027  1,078  1,032  1,089  3,943  4,218  4,144  4,227",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

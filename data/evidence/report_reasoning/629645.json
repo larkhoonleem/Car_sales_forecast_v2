@@ -1,0 +1,264 @@
+{
+  "report_idx": "629645",
+  "company": "Kia",
+  "date": "2024-04-08",
+  "brokerage": "유안타증권",
+  "title": "기아(000270) PER 6.0x, 가지 못할 이유가 있을까?",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629645",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:51+00:00",
+  "input_chars": {
+    "raw": 12018,
+    "cleaned": 1369,
+    "sent": 1369
+  },
+  "usage": {
+    "completion_tokens": 4392,
+    "prompt_tokens": 2895,
+    "total_tokens": 7287,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2359,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 851,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "mixed",
+  "summary": "완성차 경쟁 심화와 EV 수요 증가 둔화로 전체·EV 중기 판매 목표는 하향됐지만, 미국 HEV 판매는 수요 호조로 크게 증가했고 2030년 장기 판매 목표는 유지됐다.",
+  "chains": [
+    {
+      "claim": "전체 400만대 판매 목표 달성 시점이 2026년에서 2027년으로 1년 지연됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2027년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "완성차 시장 내 경쟁 심화와 EV 수요 증가 둔화를 중기 판매계획에 반영했다.",
+          "quote": "23년 하반기 이후 진행되고 있는 완성차 시장\n\n내 경쟁 심화와 EV 수요 증가 둔화를 반영한 결과라고 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "기존 2026년 401만대 목표에서 2027년 400만대 목표로 변경됐다.",
+          "quote": "23년 CID\n\n에서 26년 401만대를 제시했던 바 있어 400만대 판매 달성 시점이 1년 지연.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "완성차 시장 경쟁 심화·EV 수요 증가 둔화 반영 → 중기 전체 판매계획 조정 → 400만대 달성 시점 1년 지연",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "반영한 결과라고 판단",
+      "quote": "4/5일 CEO Investor Day(이하 CID)에서 동사는 27년 400만대 판매 목표 제시.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 EV 판매 목표가 100만대 초과에서 89만대 수준으로 하향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "완성차 시장 경쟁 심화와 EV 수요 증가 둔화를 반영했다.",
+          "quote": "23년 하반기 이후 진행되고 있는 완성차 시장\n\n내 경쟁 심화와 EV 수요 증가 둔화를 반영한 결과라고 판단.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "기존 2026년 100만대 초과 목표가 89만대 수준으로 감소했다.",
+          "quote": "EV 판매 역\n\n시 23년 CID에서 26년 100만대를 상회하는 목표를 발표했었으나 이번 CID에서 새롭게 제\n\n시한 26년 EV 판매는 89만대 수준으로 감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "완성차 시장 경쟁 심화·EV 수요 증가 둔화 → EV 판매 성장 기대 조정 → 2026년 EV 판매 목표 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "반영한 결과라고 판단",
+      "quote": "EV 판매 역\n\n시 23년 CID에서 26년 100만대를 상회하는 목표를 발표했었으나 이번 CID에서 새롭게 제\n\n시한 26년 EV 판매는 89만대 수준으로 감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 HEV 판매가 2023년 53%, 2024년 1~2월 57% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 및 2024년 1~2월",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "ICE에서 EV로 전환되는 과정에서 HEV 수요가 호조를 보였다.",
+          "quote": "글로벌 완성차 수요가 ICE에서 EV로 옮겨가는 과정에서 경유지 정도로 생각했던 HEV 수\n\n요가 호조세 보이는 중.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "미국 HEV 판매는 2023년 53%, 2024년 1~2월 57% 증가했다.",
+          "quote": "미국 HEV 판매는 22년 yoy -4% 감소했으나 23년 yoy +53% 증\n\n가한 것으로 파악. 24년 1~2월 미국 판매에서 EV는 yoy +13% 증가했으며 HEV는 yoy\n\n+57% 증가 추정.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "ICE에서 EV로 이동하는 전환기 → HEV 수요 호조 → 미국 HEV 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가 추정",
+      "quote": "미국 HEV 판매는 22년 yoy -4% 감소했으나 23년 yoy +53% 증\n\n가한 것으로 파악. 24년 1~2월 미국 판매에서 EV는 yoy +13% 증가했으며 HEV는 yoy\n\n+57% 증가 추정.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "1Q24",
+      "units": 76,
+      "unit_label": "만대",
+      "yoy_pct": -1.2,
+      "is_forecast": false,
+      "quote": "1Q24 판매대수 약 76만대(중국 제외 74만대)로 yoy -1.2%(중국 제외 yoy -1.5%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 판매",
+      "period": "1Q24",
+      "units": 74,
+      "unit_label": "만대",
+      "yoy_pct": -1.5,
+      "is_forecast": false,
+      "quote": "1Q24 판매대수 약 76만대(중국 제외 74만대)로 yoy -1.2%(중국 제외 yoy -1.5%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 판매",
+      "period": "1Q24",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 3,
+      "is_forecast": false,
+      "quote": "북미 및 유럽 권역 판매가 각각 yoy +3%, +2% 증가했으며 한국과 인도 권역 판매는 각각\n\nyoy -3%, -13% 감소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "1Q24",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 2,
+      "is_forecast": false,
+      "quote": "북미 및 유럽 권역 판매가 각각 yoy +3%, +2% 증가했으며 한국과 인도 권역 판매는 각각\n\nyoy -3%, -13% 감소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "한국 판매",
+      "period": "1Q24",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -3,
+      "is_forecast": false,
+      "quote": "북미 및 유럽 권역 판매가 각각 yoy +3%, +2% 증가했으며 한국과 인도 권역 판매는 각각\n\nyoy -3%, -13% 감소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "1Q24",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -13,
+      "is_forecast": false,
+      "quote": "북미 및 유럽 권역 판매가 각각 yoy +3%, +2% 증가했으며 한국과 인도 권역 판매는 각각\n\nyoy -3%, -13% 감소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "기존 글로벌 판매 목표",
+      "period": "2026년",
+      "units": 401,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "23년 CID\n\n에서 26년 401만대를 제시했던 바 있어 400만대 판매 달성 시점이 1년 지연.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 목표",
+      "period": "2027년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4/5일 CEO Investor Day(이하 CID)에서 동사는 27년 400만대 판매 목표 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "기존 글로벌 EV 판매 목표 하한",
+      "period": "2026년",
+      "units": 100,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV 판매 역\n\n시 23년 CID에서 26년 100만대를 상회하는 목표를 발표했었으나 이번 CID에서 새롭게 제\n\n시한 26년 EV 판매는 89만대 수준으로 감소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매 목표",
+      "period": "2026년",
+      "units": 89,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV 판매 역\n\n시 23년 CID에서 26년 100만대를 상회하는 목표를 발표했었으나 이번 CID에서 새롭게 제\n\n시한 26년 EV 판매는 89만대 수준으로 감소.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 목표",
+      "period": "2030년",
+      "units": 430,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "30년 판매 목표는 기존과 동일한 전체 430만대, EV 160만대 유지.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매 목표",
+      "period": "2030년",
+      "units": 160,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "30년 판매 목표는 기존과 동일한 전체 430만대, EV 160만대 유지.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

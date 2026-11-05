@@ -1,0 +1,228 @@
+{
+  "report_idx": "t1-08df3ded921e",
+  "company": "미국 시장",
+  "date": "2022-12-21",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: December auto sales wrap up year on a familiar note",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-december-auto-sales-wrap-up-year-on-a-familiar-note-301708401.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:21+00:00",
+  "input_chars": {
+    "raw": 3214,
+    "cleaned": 3214,
+    "sent": 3214
+  },
+  "usage": {
+    "completion_tokens": 3499,
+    "prompt_tokens": 2824,
+    "total_tokens": 6323,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1804,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 788,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "mixed",
+  "summary": "2022년 12월 판매 속도는 약화되지만, 생산·재고 회복과 누적된 소매·플릿 수요로 2023년 미국 판매는 반등하고 신차 출시·IRA 인센티브로 BEV 비중도 확대될 전망이다.",
+  "chains": [
+    {
+      "claim": "낮은 재고로 2022년 연말 재고정리 인센티브가 억제된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 연말",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "낮은 재고 수준이 지속되고 있다.",
+          "quote": "While stubbornly sticky low levels of inventory dampened year-end clearance incentives, the backward movement in the daily selling metric could be a signal of a retrenching auto consumer.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고 지속 → 재고정리 필요성 감소 → 연말 인센티브 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "dampened",
+      "quote": "While stubbornly sticky low levels of inventory dampened year-end clearance incentives, the backward movement in the daily selling metric could be a signal of a retrenching auto consumer.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산·재고 회복과 충족되지 않은 소매·플릿 수요가 2023년 미국 판매량을 7% 늘리지만 경기침체가 하방 위험이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산 증가, 지속되는 소매 주문잔고, 차량 재고 회복과 플릿 부문의 제품 부족이 수요를 지지한다.",
+          "quote": "The advancing production levels, along with reports of sustained retail order books, recovering stock of vehicles, and a fleet sector that remains starved for product, should provide some impetus to auto demand levels even as an economic recession looms.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2023년 미국 판매량은 1,480만 대로 2022년 추정치보다 7% 증가할 전망이다.",
+          "quote": "We project calendar-year 2023 sales volume of 14.8 million units in the U.S., a 7% increase from the estimated 2022 tally.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 증가·재고 회복 및 소매 주문잔고·플릿의 미충족 수요 → 자동차 수요 촉진 → 2023년 판매량 증가",
+      "conditions_risks": [
+        {
+          "text": "2023년 초 경제 여건 악화와 경기침체가 판매 반등을 제약할 수 있다.",
+          "quote": "Expected production levels will continue to increase, even as economic conditions are expected to deteriorate through the early stages of next year.",
+          "quote_verified": true
+        },
+        {
+          "text": "새해 진입 시 시장 불확실성이 지속된다.",
+          "quote": "But even as the industry hopes to leave 2022 in the review mirror, uncertainty awaits entering the New Year.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should provide some impetus; We project",
+      "quote": "We project calendar-year 2023 sales volume of 14.8 million units in the U.S., a 7% increase from the estimated 2022 tally.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차 출시와 테슬라 생산 확대, IRA 인센티브로 2023년 미국 BEV 판매와 비중이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "렉서스 RZ, 피스커 오션과 GM의 쉐보레 이쿼녹스 EV·블레이저 EV 등 BEV 신차 출시가 확대된다.",
+          "quote": "Further electrificaton progress in 2023 will be fueled by product rollouts including the Lexus RZ, Fisker Ocean, a wave of BEV product from GM including the Chevrolet Equinox EV and Chevrolet Blazer EV, and advancing Tesla production levels.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "IRA에 따른 인센티브가 BEV 판매를 촉진한다.",
+          "quote": "Incentives as directed by the IRA should also promote sales.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "테슬라 생산 수준이 높아진다.",
+          "quote": "Further electrificaton progress in 2023 will be fueled by product rollouts including the Lexus RZ, Fisker Ocean, a wave of BEV product from GM including the Chevrolet Equinox EV and Chevrolet Blazer EV, and advancing Tesla production levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 신차 확대·테슬라 생산 증가 및 IRA 인센티브 → BEV 공급과 구매 유인 확대 → BEV 판매·비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will be fueled; should also promote",
+      "quote": "Next year will see the sustained advance of battery-electric vehicles.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2022년 12월",
+      "units": 1193000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total Light Vehicle\tUnits, NSA\t1,193,000\t1,120,067\t1,203,993",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 SAAR",
+      "period": "2022년 12월",
+      "units": 12.7,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "In millions, SAAR\t12.7\t14.1\t12.7",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량 트럭 SAAR",
+      "period": "2022년 12월",
+      "units": 10.1,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t10.1\t11.0\t9.9",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2022년 12월",
+      "units": 2.6,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t2.6\t3.1\t2.8",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2022년",
+      "units": 13.8,
+      "unit_label": "백만 대",
+      "yoy_pct": -8,
+      "is_forecast": true,
+      "quote": "The December result will bring the full-year U.S. light vehicle sales total to 13.8 million units, an 8% decline from the CY2021 total.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 자동차 판매",
+      "period": "2023년",
+      "units": 14.8,
+      "unit_label": "백만 대",
+      "yoy_pct": 7,
+      "is_forecast": true,
+      "quote": "We project calendar-year 2023 sales volume of 14.8 million units in the U.S., a 7% increase from the estimated 2022 tally.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 BEV 판매량 전년 대비 증가분",
+      "period": "2022년",
+      "units": 260000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "BEV share of new light vehicle sales in the U.S. is expected to reach 6.2% in December 2022, which would translate to a full-year share of 5.4% – a YOY volume growth estimate of approximately 260,000 units.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

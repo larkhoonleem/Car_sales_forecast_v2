@@ -1,0 +1,269 @@
+{
+  "report_idx": "t1-7bac2a3cca89",
+  "company": "미국 시장",
+  "date": "2022-03-30",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Drop in the First Quarter, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/new-vehicle-sales-expected-to-drop-in-the-first-quarter-according-to-edmunds-301513649.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:30+00:00",
+  "input_chars": {
+    "raw": 3511,
+    "cleaned": 3511,
+    "sent": 3511
+  },
+  "usage": {
+    "completion_tokens": 2904,
+    "prompt_tokens": 3230,
+    "total_tokens": 6134,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1094,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1194,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 2022년 1분기에 전년 대비 감소하지만 전분기 대비 소폭 증가하며, 반도체 부족·코로나19에 따른 공급망 및 생산 차질과 재고 부족이 판매를 억제하고 재고 문제를 연중 지속시킬 전망이다.",
+  "chains": [
+    {
+      "claim": "재고 부족으로 2022년 1분기 미국 신차 판매가 전년 대비 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 부족이 1분기 신차 판매를 위축시켰다.",
+          "quote": "Skyrocketing gas prices were top of mind for consumers in March, but the lack of inventory is what ultimately depressed new vehicle sales in the first quarter.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "반도체 부족과 코로나19가 공급망 및 생산 차질을 일으켰다.",
+          "quote": "Automakers are still grappling with ongoing disruptions to supply chains and production created by the chip shortage and COVID-19;",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족·코로나19 → 공급망 및 생산 차질 → 재고 부족 → 1분기 신차 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expected to see a year-over-year decline",
+      "quote": "Although Q1 new-vehicle sales volumes are expected to see a year-over-year decline, Edmunds analysts note that vehicles are selling quickly:",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 및 공급망 차질로 2022년 3월 미국 신차 SAAR이 1,300만 대로 제약된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 부족과 공급망 차질이 자동차 산업을 압박한다.",
+          "quote": "Analysts forecast a SAAR of 13M in March as inventory shortages, supply chain disruptions continue to squeeze the industry",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족·공급망 차질 → 산업의 판매 여력 압박 → 3월 SAAR 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecast",
+      "quote": "Analysts forecast a SAAR of 13M in March as inventory shortages, supply chain disruptions continue to squeeze the industry",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족과 코로나19로 자동차 생산이 차질을 겪는다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 자동차 업계",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족과 코로나19가 생산 차질을 유발했다.",
+          "quote": "Automakers are still grappling with ongoing disruptions to supply chains and production created by the chip shortage and COVID-19;",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족·코로나19 → 공급망 차질 → 자동차 생산 차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are still grappling",
+      "quote": "Automakers are still grappling with ongoing disruptions to supply chains and production created by the chip shortage and COVID-19;",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급망·생산 차질과 우크라이나 침공에 따른 추가 난제로 재고 문제가 2022년 남은 기간까지 지속될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2022년 남은 기간",
+      "region": "미국",
+      "segment": "미국 자동차 업계",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족과 코로나19에 따른 공급망 및 생산 차질이 이어지고 있다.",
+          "quote": "Automakers are still grappling with ongoing disruptions to supply chains and production created by the chip shortage and COVID-19;",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "우크라이나 침공으로 새로운 문제가 발생할 가능성이 있다.",
+          "quote": "on top of that, they're likely facing new challenges as a result of the invasion of Ukraine.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족·코로나19 및 우크라이나 침공 → 공급망·생산 차질과 추가 난제 → 재고 문제 장기화",
+      "conditions_risks": [
+        {
+          "text": "우크라이나 침공으로 새로운 공급 관련 난제가 발생할 가능성",
+          "quote": "on top of that, they're likely facing new challenges as a result of the invasion of Ukraine.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could mean",
+      "quote": "This combination of headwinds could mean that these inventory issues will persist well into the rest of the year.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 시장 SAAR",
+      "period": "2022년 3월",
+      "units": 13000000,
+      "unit_label": "대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Analysts forecast a SAAR of 13M in March as inventory shortages, supply chain disruptions continue to squeeze the industry",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 미국 판매",
+      "period": "2022년 1분기",
+      "units": 513849,
+      "unit_label": "대",
+      "yoy_pct": -20.0,
+      "is_forecast": true,
+      "quote": "GM\t513,849\t642,571\t441,068\t-20.0%\t16.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 판매",
+      "period": "2022년 1분기",
+      "units": 502194,
+      "unit_label": "대",
+      "yoy_pct": -16.7,
+      "is_forecast": true,
+      "quote": "Toyota\t502,194\t603,066\t474,435\t-16.7%\t5.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 판매",
+      "period": "2022년 1분기",
+      "units": 427805,
+      "unit_label": "대",
+      "yoy_pct": -17.9,
+      "is_forecast": true,
+      "quote": "Ford\t427,805\t521,334\t508,671\t-17.9%\t-15.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 판매",
+      "period": "2022년 1분기",
+      "units": 420705,
+      "unit_label": "대",
+      "yoy_pct": -10.7,
+      "is_forecast": true,
+      "quote": "Stellantis\t420,705\t471,335\t419,821\t-10.7%\t0.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 판매",
+      "period": "2022년 1분기",
+      "units": 329713,
+      "unit_label": "대",
+      "yoy_pct": -1.7,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t329,713\t335,337\t313,905\t-1.7%\t5.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 판매",
+      "period": "2022년 1분기",
+      "units": 263344,
+      "unit_label": "대",
+      "yoy_pct": -24.1,
+      "is_forecast": true,
+      "quote": "Honda\t263,344\t347,091\t287,208\t-24.1%\t-8.3%",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산 미국 판매",
+      "period": "2022년 1분기",
+      "units": 202534,
+      "unit_label": "대",
+      "yoy_pct": -29.1,
+      "is_forecast": true,
+      "quote": "Nissan\t202,534\t285,553\t194,983\t-29.1%\t3.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "폭스바겐·아우디 미국 판매",
+      "period": "2022년 1분기",
+      "units": 103016,
+      "unit_label": "대",
+      "yoy_pct": -27.9,
+      "is_forecast": true,
+      "quote": "VW/Audi\t103,016\t142,927\t119,672\t-27.9%\t-13.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 시장 판매",
+      "period": "2022년 1분기",
+      "units": 3296280,
+      "unit_label": "대",
+      "yoy_pct": -15.2,
+      "is_forecast": true,
+      "quote": "Industry\t3,296,280\t3,887,444\t3,282,536\t-15.2%\t0.4%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

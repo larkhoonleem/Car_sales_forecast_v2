@@ -1,0 +1,221 @@
+{
+  "report_idx": "644021",
+  "company": "Hyundai",
+  "date": "2025-10-13",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 시계 제로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:22+00:00",
+  "input_chars": {
+    "raw": 10369,
+    "cleaned": 1371,
+    "sent": 1371
+  },
+  "usage": {
+    "completion_tokens": 3703,
+    "prompt_tokens": 2941,
+    "total_tokens": 6644,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2040,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 897,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "mixed",
+  "summary": "3Q25 글로벌·미국 판매는 관세발 가격 인상 전 선수요와 IRA 보조금 종료 전 수요로 증가했지만, 10월 이후 미국 전기차 시장 급랭 가능성이 제기됐다.",
+  "chains": [
+    {
+      "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q25",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "관세에 따른 차량 가격 인상 전에 구매하려는 수요가 미국 자동차 시장 호조를 견인했다.",
+          "quote": "미국 자동차 시장은 관세에 따른 차량 가격 인상 전에 구매하려는수요 등에 따라 호조를 보였으며",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세에 따른 차량 가격 인상 예상 → 가격 인상 전 선수요 발생 → 미국 시장 호조 및 현대차 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "등에 따라 호조를 보였으며",
+      "quote": "특히 미국 판매량이 26.1 만대로 +12.7% 증가하며 역대 최대판매량을 기록했다. 미국 자동차 시장은 관세에 따른 차량 가격 인상 전에 구매하려는수요 등에 따라 호조를 보였으며",
+      "quote_verified": true
+    },
+    {
+      "claim": "IRA 보조금 종료를 앞두고 미국 전기차 판매량이 높아졌으며, 아이오닉 시리즈는 2.8만대로 전년 대비 103.1% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q25",
+      "region": "미국",
+      "segment": "EV·아이오닉 시리즈",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 보조금이 9월 30일 종료될 예정이었다.",
+          "quote": "전기차는 IRA 보조금 종료(9/30)에 맞춰서 높은 판매량을 보였고, 특히 아이오닉 시리즈는 전년대비 +103.1% 증가한 2.8 만대 판매됐다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 종료 예정 → 종료 전 전기차 구매 수요 집중 → 전기차 및 아이오닉 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "높은 판매량을 보였고",
+      "quote": "전기차는 IRA 보조금 종료(9/30)에 맞춰서 높은 판매량을 보였고, 특히 아이오닉 시리즈는 전년대비 +103.1% 증가한 2.8 만대 판매됐다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 시장의 경쟁 확대로 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "3Q25",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 시장 경쟁이 확대됐다.",
+          "quote": "미국시장경쟁 확대, 유럽 및 아태시장의 소비 경기 부진에 따른 인센티브 증가 등 비용 증가 요인으로 영업이익 감소가 지속되고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 시장 경쟁 확대 → 판매 촉진 필요성 증가 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "따른",
+      "quote": "미국시장경쟁 확대, 유럽 및 아태시장의 소비 경기 부진에 따른 인센티브 증가 등 비용 증가 요인으로 영업이익 감소가 지속되고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "소비 경기 부진으로 유럽 시장의 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "3Q25",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "유럽의 소비 경기가 부진했다.",
+          "quote": "미국시장경쟁 확대, 유럽 및 아태시장의 소비 경기 부진에 따른 인센티브 증가 등 비용 증가 요인으로 영업이익 감소가 지속되고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 소비 경기 부진 → 판매 촉진 필요성 증가 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "따른",
+      "quote": "미국시장경쟁 확대, 유럽 및 아태시장의 소비 경기 부진에 따른 인센티브 증가 등 비용 증가 요인으로 영업이익 감소가 지속되고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "소비 경기 부진으로 아태 시장의 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "3Q25",
+      "region": "아태",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "아태 지역의 소비 경기가 부진했다.",
+          "quote": "미국시장경쟁 확대, 유럽 및 아태시장의 소비 경기 부진에 따른 인센티브 증가 등 비용 증가 요인으로 영업이익 감소가 지속되고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아태 소비 경기 부진 → 판매 촉진 필요성 증가 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "따른",
+      "quote": "미국시장경쟁 확대, 유럽 및 아태시장의 소비 경기 부진에 따른 인센티브 증가 등 비용 증가 요인으로 영업이익 감소가 지속되고 있다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25E",
+      "units": 1044,
+      "unit_label": "천대",
+      "yoy_pct": 3.2,
+      "is_forecast": true,
+      "quote": "글로벌 판매량은 +3.2%YoY(이하 YoY 생략) 증가한 104.4 만대",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25E",
+      "units": 1064,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,066  1,044  1,064  4,218  4,142  4,175  4,259",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025E",
+      "units": 4175,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,066  1,044  1,064  4,218  4,142  4,175  4,259",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2026E",
+      "units": 4259,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,066  1,044  1,064  4,218  4,142  4,175  4,259",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

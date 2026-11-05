@@ -1,0 +1,297 @@
+{
+  "report_idx": "607332",
+  "company": "Hyundai",
+  "date": "2022-04-06",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 일당백이 되어가는 제네시스",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:08:22+00:00",
+  "input_chars": {
+    "raw": 10402,
+    "cleaned": 1584,
+    "sent": 1584
+  },
+  "usage": {
+    "completion_tokens": 5800,
+    "prompt_tokens": 2997,
+    "total_tokens": 8797,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2732,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 953,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q22 글로벌 출고판매는 반도체 부족과 러시아·중국발 공급 차질로 감소했지만, 제네시스 우선 생산으로 믹스가 개선됐으며 회사는 3Q22 생산 정상화를 추진하고 있다.",
+  "chains": [
+    {
+      "claim": "1Q22 글로벌 출고판매량이 전년 동기 대비 10.9% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지가 지속됐다.",
+          "quote": "1Q22 글로벌 출고판매량은 차량용 반도체 쇼티지 현상 유지에 3 월에는 러시아-우크라이나 전쟁으로 인한 러시아 공장(HMMR) 가동 중단, 중국발 와이어링하네스 수급 차질까지 가세하면서 전년 동기 대비 -10.9%를 기록했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "러시아-우크라이나 전쟁으로 러시아 공장 가동이 중단됐다.",
+          "quote": "1Q22 글로벌 출고판매량은 차량용 반도체 쇼티지 현상 유지에 3 월에는 러시아-우크라이나 전쟁으로 인한 러시아 공장(HMMR) 가동 중단, 중국발 와이어링하네스 수급 차질까지 가세하면서 전년 동기 대비 -10.9%를 기록했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "중국발 와이어링하네스 수급 차질이 가세했다.",
+          "quote": "1Q22 글로벌 출고판매량은 차량용 반도체 쇼티지 현상 유지에 3 월에는 러시아-우크라이나 전쟁으로 인한 러시아 공장(HMMR) 가동 중단, 중국발 와이어링하네스 수급 차질까지 가세하면서 전년 동기 대비 -10.9%를 기록했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 지속·러시아 공장 가동 중단·중국발 부품 수급 차질 → 생산 제약 → 글로벌 출고판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기록했다",
+      "quote": "1Q22 글로벌 출고판매량은 차량용 반도체 쇼티지 현상 유지에 3 월에는 러시아-우크라이나 전쟁으로 인한 러시아 공장(HMMR) 가동 중단, 중국발 와이어링하네스 수급 차질까지 가세하면서 전년 동기 대비 -10.9%를 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 판매량 성장으로 믹스 개선 추세가 지속됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q22",
+      "region": "글로벌",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제네시스 판매량이 성장세를 보였다.",
+          "quote": "비록 볼륨 효과에서는 부진이 예상되지만 제네시스 판매량 성장세에 기인한 Mix 개선트렌드가 지속되고 있음이 고무적이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 판매량 성장 → 고급 차종 비중 확대 → 판매 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속되고 있음",
+      "quote": "비록 볼륨 효과에서는 부진이 예상되지만 제네시스 판매량 성장세에 기인한 Mix 개선트렌드가 지속되고 있음이 고무적이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 제네시스 판매 비중이 1Q21 17.7%에서 1Q22 21.2%로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q22",
+      "region": "국내",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "반도체 부족 국면에서 수익성 극대화를 위해 제네시스 라인업을 최우선 생산했다.",
+          "quote": "차량용 반도체 쇼티지 지속 국면에서 동사는 수익성을극대화하기 위해 제네시스 라인업 최우선 생산 전략을 펼치고 있는 것으로 판단한다. 제네시스판매 비중은 국내 1Q21 17.7% → 1Q22 21.2%, 미국 1Q21 4.7% → 1Q22 6.7%를기록하며 주요 시장에서 지속 성장해나가고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 제네시스 최우선 생산 → 국내 제네시스 판매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판단한다",
+      "quote": "차량용 반도체 쇼티지 지속 국면에서 동사는 수익성을극대화하기 위해 제네시스 라인업 최우선 생산 전략을 펼치고 있는 것으로 판단한다. 제네시스판매 비중은 국내 1Q21 17.7% → 1Q22 21.2%, 미국 1Q21 4.7% → 1Q22 6.7%를기록하며 주요 시장에서 지속 성장해나가고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 제네시스 판매 비중이 1Q21 4.7%에서 1Q22 6.7%로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q22",
+      "region": "미국",
+      "segment": "제네시스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "반도체 부족 국면에서 수익성 극대화를 위해 제네시스 라인업을 최우선 생산했다.",
+          "quote": "차량용 반도체 쇼티지 지속 국면에서 동사는 수익성을극대화하기 위해 제네시스 라인업 최우선 생산 전략을 펼치고 있는 것으로 판단한다. 제네시스판매 비중은 국내 1Q21 17.7% → 1Q22 21.2%, 미국 1Q21 4.7% → 1Q22 6.7%를기록하며 주요 시장에서 지속 성장해나가고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 제네시스 최우선 생산 → 미국 제네시스 판매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판단한다",
+      "quote": "차량용 반도체 쇼티지 지속 국면에서 동사는 수익성을극대화하기 위해 제네시스 라인업 최우선 생산 전략을 펼치고 있는 것으로 판단한다. 제네시스판매 비중은 국내 1Q21 17.7% → 1Q22 21.2%, 미국 1Q21 4.7% → 1Q22 6.7%를기록하며 주요 시장에서 지속 성장해나가고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q22 미국 대당 평균 인센티브가 전년 동기 대비 56.5% 감소해 산업 평균보다 낮아졌다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "1Q22",
+      "region": "미국",
+      "segment": "제네시스 중심 믹스",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미국 제네시스 판매 비중이 4.7%에서 6.7%로 상승했다.",
+          "quote": "제네시스판매 비중은 국내 1Q21 17.7% → 1Q22 21.2%, 미국 1Q21 4.7% → 1Q22 6.7%를기록하며 주요 시장에서 지속 성장해나가고 있다. 이에 따라 동사의 1Q22 미국시장 대당평균 인센티브는 $1,052(YoY -56.5%)를 기록하며 산업평균($1,681) 대비 크게 축소되었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 제네시스 판매 비중 상승 → 판매 믹스 개선 → 대당 평균 인센티브 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이에 따라",
+      "quote": "이에 따라 동사의 1Q22 미국시장 대당평균 인센티브는 $1,052(YoY -56.5%)를 기록하며 산업평균($1,681) 대비 크게 축소되었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현행 그랜저의 진부화로 아산공장 가동률이 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "1Q22",
+      "region": "국내",
+      "segment": "그랜저",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "풀체인지를 앞둔 현행 그랜저가 진부화됐다.",
+          "quote": "또한 풀체인지를 앞둔 현행 그랜저의 진부화 및 제네시스 생산 역량 집중에 따른쏘나타 생산 감소로 아산공장의 가동률이 다소 부진했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "풀체인지 전 현행 그랜저 진부화 → 아산공장 가동률 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "다소 부진했다",
+      "quote": "또한 풀체인지를 앞둔 현행 그랜저의 진부화 및 제네시스 생산 역량 집중에 따른쏘나타 생산 감소로 아산공장의 가동률이 다소 부진했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 생산 역량 집중으로 쏘나타 생산이 감소하고 아산공장 가동률이 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "1Q22",
+      "region": "국내",
+      "segment": "쏘나타",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "생산 역량을 제네시스에 집중했다.",
+          "quote": "또한 풀체인지를 앞둔 현행 그랜저의 진부화 및 제네시스 생산 역량 집중에 따른쏘나타 생산 감소로 아산공장의 가동률이 다소 부진했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 생산 역량 집중 → 쏘나타 생산 감소 → 아산공장 가동률 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "다소 부진했다",
+      "quote": "또한 풀체인지를 앞둔 현행 그랜저의 진부화 및 제네시스 생산 역량 집중에 따른쏘나타 생산 감소로 아산공장의 가동률이 다소 부진했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량용 반도체 대응책을 통해 3Q22 생산 정상화를 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "3Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "3Q22 생산 정상화 타임라인을 유지하고 있다.",
+          "quote": "동사는 여전히 3Q22 생산 정상화 타임라인을 유지하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "타사와 차량용 반도체 스왑을 추진한다.",
+          "quote": "이를 실현하기 위해 타사와의차량용 반도체 swap 추진, 차량용 반도체 필수 적용 사양이 아닌 부품 발굴 및 설계 변경등의 다각적 변화를 도모하고 있는 것으로 파악된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "반도체 필수 적용 사양이 아닌 부품을 발굴하고 설계를 변경한다.",
+          "quote": "이를 실현하기 위해 타사와의차량용 반도체 swap 추진, 차량용 반도체 필수 적용 사양이 아닌 부품 발굴 및 설계 변경등의 다각적 변화를 도모하고 있는 것으로 파악된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 스왑·대체 부품 발굴·설계 변경 → 반도체 공급 제약 완화 → 3Q22 생산 정상화",
+      "conditions_risks": [
+        {
+          "text": "대응책의 성과가 2Q22 데이터에서 점진적인 생산 회복세로 확인돼야 한다.",
+          "quote": "다만 이에 대한 성과가 2Q22 데이터에서 점진적인 생산 회복세로 확인되어야만 시장의 신뢰를 얻을 수 있을 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "타임라인을 유지하고 있다",
+      "quote": "동사는 여전히 3Q22 생산 정상화 타임라인을 유지하고 있다. 이를 실현하기 위해 타사와의차량용 반도체 swap 추진, 차량용 반도체 필수 적용 사양이 아닌 부품 발굴 및 설계 변경등의 다각적 변화를 도모하고 있는 것으로 파악된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 출고판매",
+      "period": "1Q22",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -10.9,
+      "is_forecast": false,
+      "quote": "1Q22 글로벌 출고판매량은 차량용 반도체 쇼티지 현상 유지에 3 월에는 러시아-우크라이나 전쟁으로 인한 러시아 공장(HMMR) 가동 중단, 중국발 와이어링하네스 수급 차질까지 가세하면서 전년 동기 대비 -10.9%를 기록했다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

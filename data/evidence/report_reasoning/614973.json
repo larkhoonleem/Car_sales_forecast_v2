@@ -1,0 +1,199 @@
+{
+  "report_idx": "614973",
+  "company": "Hyundai",
+  "date": "2022-10-25",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380) 3분기 품질비용 제외시 영업이익률 7.7%",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=614973",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:51+00:00",
+  "input_chars": {
+    "raw": 14174,
+    "cleaned": 1914,
+    "sent": 1914
+  },
+  "usage": {
+    "completion_tokens": 2916,
+    "prompt_tokens": 3409,
+    "total_tokens": 6325,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1418,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1365,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "mixed",
+  "summary": "러시아-우크라이나 전쟁에 따른 물량 차질로 2022년 글로벌 도매판매 가이던스는 하향됐지만, 표상 2023년 판매량은 소폭 증가가 예상되며 미국에서는 인플레이션 감축법에 따른 전기차 판매 감소가 우려된다.",
+  "chains": [
+    {
+      "claim": "2022년 글로벌 도매판매 가이던스가 432만대에서 401만대로 하향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러시아-우크라이나 전쟁 등으로 물량 차질이 발생했다.",
+          "quote": "글로벌 도매판매는 러시아-우크라이나전쟁 등 물량 차질로 기존 432만대에서 401만대로 하향조정된 반면",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아-우크라이나전쟁 등 → 물량 차질 → 글로벌 도매판매 가이던스 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "하향조정",
+      "quote": "글로벌 도매판매는 러시아-우크라이나전쟁 등 물량 차질로 기존 432만대에서 401만대로 하향조정된 반면",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 내 현대차 전기차 판매가 감소할 수 있다는 우려가 커졌다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 인플레이션 감축법 시행이 현대차의 미국 전기차 판매 감소 요인으로 지목됐다.",
+          "quote": "최근 주가 조정은 미국의 인플레이션 감축법에 따른 미국내 현대차의 전기차 판매 감소 우려",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 인플레이션 감축법 → 미국 내 현대차 전기차 판매 감소 우려",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "low",
+      "hedge_wording": "판매 감소 우려",
+      "quote": "최근 주가 조정은 미국의 인플레이션 감축법에 따른 미국내 현대차의 전기차 판매 감소 우려",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매 가이던스",
+      "period": "2022년",
+      "units": 401,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매판매는 러시아-우크라이나전쟁 등 물량 차질로 기존 432만대에서 401만대로 하향조정된 반면",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q22E",
+      "units": 1088,
+      "unit_label": "천대",
+      "yoy_pct": 10.9,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  1,031  1,109  1,022  981  952  985  1,002  1,088  4,143  4,027  4,074",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2022E",
+      "units": 4027,
+      "unit_label": "천대",
+      "yoy_pct": -2.8,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  1,031  1,109  1,022  981  952  985  1,002  1,088  4,143  4,027  4,074",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2023E",
+      "units": 4074,
+      "unit_label": "천대",
+      "yoy_pct": 1.2,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  1,031  1,109  1,022  981  952  985  1,002  1,088  4,143  4,027  4,074",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q22E",
+      "units": 1057,
+      "unit_label": "천대",
+      "yoy_pct": 10.0,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  1,000  1,031  899  961  903  976  1,025  1,057  3,891  3,961  4,018",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2022E",
+      "units": 3961,
+      "unit_label": "천대",
+      "yoy_pct": 1.8,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  1,000  1,031  899  961  903  976  1,025  1,057  3,891  3,961  4,018",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023E",
+      "units": 4018,
+      "unit_label": "천대",
+      "yoy_pct": 1.4,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  1,000  1,031  899  961  903  976  1,025  1,057  3,891  3,961  4,018",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q22E",
+      "units": 994,
+      "unit_label": "천대",
+      "yoy_pct": 15.2,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  906  936  833  863  845  939  942  994  3,538  3,720  3,766",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2022E",
+      "units": 3720,
+      "unit_label": "천대",
+      "yoy_pct": 5.2,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  906  936  833  863  845  939  942  994  3,538  3,720  3,766",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2023E",
+      "units": 3766,
+      "unit_label": "천대",
+      "yoy_pct": 1.2,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  906  936  833  863  845  939  942  994  3,538  3,720  3,766",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

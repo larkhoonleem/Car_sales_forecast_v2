@@ -1,0 +1,153 @@
+{
+  "report_idx": "614251",
+  "company": "Hyundai",
+  "date": "2022-10-04",
+  "brokerage": "유안타증권",
+  "title": "현대오토에버(307950) 현대차그룹 미래 모빌리티 Key Piece",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=614251",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:27+00:00",
+  "input_chars": {
+    "raw": 24275,
+    "cleaned": 8083,
+    "sent": 8083
+  },
+  "usage": {
+    "completion_tokens": 2305,
+    "prompt_tokens": 6847,
+    "total_tokens": 9152,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 961,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 4803,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "up",
+  "summary": "차량용 반도체 부족과 낮은 완성차 재고로 현대차·기아가 고부가가치 차종 판매에 집중하면서 제네시스·SUV·RV 판매 비중과 판매 호조가 이어질 것으로 본다.",
+  "chains": [
+    {
+      "claim": "현대차의 글로벌 제네시스 및 SUV 판매 비중이 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년 2분기 말",
+      "region": "글로벌",
+      "segment": "제네시스 및 SUV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족에 따른 생산 제약과 자동차 초과수요 환경에서 고부가가치 차종 비중 확대 전략을 추진했다.",
+          "quote": "① 현대차·기아 판매 전략: 차량용 반도체 부족으로 인한 생산 제약과 자동차 제품 초과수요환경에서 현대차와 기아가 취하고 있는 판매전략은 내비게이션 제품의 P와 Q 성장을 야기할것으로 예상한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "현대차 글로벌 제네시스 및 SUV 판매 비중은 57.8%로 전년 동기 대비 5.2%p 상승했다.",
+          "quote": "2022년 2분기 말 기준, 현대차 글로벌 제네시스 및 SUV 판매비중은 57.8%(YoY +5.2%p), 기아 RV 판매 비중은 65.4%(YoY +8.9%p)로 우상향하는모습이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 부족에 따른 생산 제약과 초과수요 → 고부가가치 차종 중심 판매전략 → 제네시스 및 SUV 판매 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확인되고 있는",
+      "quote": "최근 확인되고 있는 현대차와 기아 판매전략은 제네시스, SUV, RV 등 상대적으로 고부가가치차종에 대한 비중확대이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "기아의 글로벌 RV 판매 비중이 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2022년 2분기 말",
+      "region": "글로벌",
+      "segment": "RV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 부족에 따른 생산 제약과 자동차 초과수요 환경에서 고부가가치 차종 비중 확대 전략을 추진했다.",
+          "quote": "① 현대차·기아 판매 전략: 차량용 반도체 부족으로 인한 생산 제약과 자동차 제품 초과수요환경에서 현대차와 기아가 취하고 있는 판매전략은 내비게이션 제품의 P와 Q 성장을 야기할것으로 예상한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "기아 RV 판매 비중은 65.4%로 전년 동기 대비 8.9%p 상승했다.",
+          "quote": "2022년 2분기 말 기준, 현대차 글로벌 제네시스 및 SUV 판매비중은 57.8%(YoY +5.2%p), 기아 RV 판매 비중은 65.4%(YoY +8.9%p)로 우상향하는모습이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 부족에 따른 생산 제약과 초과수요 → 고부가가치 차종 중심 판매전략 → RV 판매 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확인되고 있는",
+      "quote": "최근 확인되고 있는 현대차와 기아 판매전략은 제네시스, SUV, RV 등 상대적으로 고부가가치차종에 대한 비중확대이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차·기아의 고부가가치 차종 판매 호조가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "적정 재고 수준 확보 전까지",
+      "region": "글로벌",
+      "segment": "고부가가치 차종",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "완성차 재고가 낮아 럭셔리 및 SUV 중심의 판매 집중 전략이 지속될 전망이다.",
+          "quote": "중단기적으로 현대차와 기아 완성차 재고가 여전히 낮은 수준을 나타내며 럭셔리 및 SUV 차량중심의 판매 집중 전략이 지속될 것으로 예상되는바, 차량용 내비게이션 제품 판매량과평균판매단가가 상승할 개연성이 높다고 판단한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "적정 재고 수준을 확보할 때까지 고부가가치 차종 중심 판매전략을 지속할 전망이다.",
+          "quote": "양사는 적정 재고 수준 확보 전까지는 해당 전략을 지속할 것으로 전망되는 만큼, 고부가가치차종의 판매 호조세는 내비게이션SW 호실적 근거로 작용할 것이라 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 완성차 재고 → 고부가가치 차종 중심 판매전략 지속 → 고부가가치 차종 판매 호조 지속",
+      "conditions_risks": [
+        {
+          "text": "적정 완성차 재고 수준을 확보할 때까지 전략이 지속된다.",
+          "quote": "양사는 적정 재고 수준 확보 전까지는 해당 전략을 지속할 것으로 전망되는 만큼, 고부가가치차종의 판매 호조세는 내비게이션SW 호실적 근거로 작용할 것이라 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속할 것으로 전망되는 만큼",
+      "quote": "양사는 적정 재고 수준 확보 전까지는 해당 전략을 지속할 것으로 전망되는 만큼, 고부가가치차종의 판매 호조세는 내비게이션SW 호실적 근거로 작용할 것이라 판단한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

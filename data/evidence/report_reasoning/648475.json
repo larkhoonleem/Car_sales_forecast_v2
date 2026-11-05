@@ -1,0 +1,150 @@
+{
+  "report_idx": "648475",
+  "company": "Kia",
+  "date": "2026-04-16",
+  "brokerage": "iM증권",
+  "title": "기아(000270) 믿음에보답하는텔룰라이드",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648475",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:06+00:00",
+  "input_chars": {
+    "raw": 6557,
+    "cleaned": 777,
+    "sent": 777
+  },
+  "usage": {
+    "completion_tokens": 2173,
+    "prompt_tokens": 2637,
+    "total_tokens": 4810,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 682,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 593,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 10,
+    "verified": 10
+  },
+  "volume_stance": "mixed",
+  "summary": "26.1Q 글로벌 도매는 소폭 증가하지만 미국 도매는 감소하는 가운데, 텔룰라이드 HEV 출시 효과와 EV2의 유럽 B세그먼트 공략으로 HEV·EV 판매 확대를 전망한다.",
+  "chains": [
+    {
+      "claim": "텔룰라이드 HEV 판매가 26.03에 3,355대로 늘어나 전체 텔룰라이드 판매의 25%를 차지했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "26.03",
+      "region": "미국",
+      "segment": "텔룰라이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔룰라이드 2세대 판매가 26.02부터 본격화됐고 HEV 파워트레인이 출시됐다.",
+          "quote": "■26.02부터텔룰라이드2세대판매가본격적으로시작됨. 26.03 텔룰라이드HEV 판매량은3,355대를기록했고, 이는텔룰라이드전체판매량의25% 수준.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "텔룰라이드가 이미 Mid-Size SUV 시장 경쟁력을 입증했다.",
+          "quote": "이미Mid-Size SUV 시장경쟁력을입증한차종이고, 이에 HEV PT 출시효과가더해지고있다고판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "Mid-Size SUV 시장에서 입증된 경쟁력 → HEV 파워트레인 출시 효과 추가 → 텔룰라이드 HEV 판매 및 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단",
+      "quote": "26.03 텔룰라이드HEV 판매량은3,355대를기록했고, 이는텔룰라이드전체판매량의25% 수준. 이미Mid-Size SUV 시장경쟁력을입증한차종이고, 이에 HEV PT 출시효과가더해지고있다고판단.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV2 판매 본격화로 유럽 B세그먼트 EV 시장 공략이 강화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "26.04부터",
+      "region": "유럽",
+      "segment": "EV2·B세그먼트 EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV2가 26.04부터 본격적으로 판매되고 있다.",
+          "quote": "■26.04부터본격적으로판매되고있는EV2를통해B 세그먼트시장공략에박차를가할전망.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "서유럽 EV 수요에서 A~C세그먼트 비중이 24년 48%에서 26년 58%까지 상승한다.",
+          "quote": "실제로서유럽기준EV 수요중A~C 세그먼트비중은24년기준48% 수준에서26년58%까지증가.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "주요국 전기차 구매보조금 지원 대상이 저소득층에 집중돼 있다.",
+          "quote": "아울러주요국가의전기차구매보조금지원대상이저소득층에집중되어있어기아의유럽EV 풀라인업경쟁력은더욱부각될것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV2 본격 판매 + 소형 EV 수요 비중 상승 + 저소득층 중심 구매보조금 → 기아 EV 풀라인업 경쟁력 부각 → 유럽 B세그먼트 시장 공략 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "■26.04부터본격적으로판매되고있는EV2를통해B 세그먼트시장공략에박차를가할전망. 실제로서유럽기준EV 수요중A~C 세그먼트비중은24년기준48% 수준에서26년58%까지증가.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "26.1Q",
+      "units": 77.9,
+      "unit_label": "만대",
+      "yoy_pct": 0.8,
+      "is_forecast": true,
+      "quote": "26.1Q 글로벌도매판매 77.9만대(+0.8% YoY), 미국도매판매20.2만대(-1.9% YoY), 전체HEV 믹스19.2%, EV 도매판매 8.8만대(+56.6% YoY)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 도매",
+      "period": "26.1Q",
+      "units": 20.2,
+      "unit_label": "만대",
+      "yoy_pct": -1.9,
+      "is_forecast": true,
+      "quote": "26.1Q 글로벌도매판매 77.9만대(+0.8% YoY), 미국도매판매20.2만대(-1.9% YoY), 전체HEV 믹스19.2%, EV 도매판매 8.8만대(+56.6% YoY)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 도매",
+      "period": "26.1Q",
+      "units": 8.8,
+      "unit_label": "만대",
+      "yoy_pct": 56.6,
+      "is_forecast": true,
+      "quote": "26.1Q 글로벌도매판매 77.9만대(+0.8% YoY), 미국도매판매20.2만대(-1.9% YoY), 전체HEV 믹스19.2%, EV 도매판매 8.8만대(+56.6% YoY)",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

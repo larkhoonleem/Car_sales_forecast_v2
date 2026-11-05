@@ -1,0 +1,301 @@
+{
+  "report_idx": "t1-07f0c0e26003",
+  "company": "미국 시장",
+  "date": "2024-03-28",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Lift Slightly in Q1 Despite Affordability Challenges, According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/gnwcq-2024-3-28-new-vehicle-sales-expected-to-lift-slightly-in-q1-despite-affordability-challenges-according-to-edmunds",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:12+00:00",
+  "input_chars": {
+    "raw": 3224,
+    "cleaned": 3224,
+    "sent": 3224
+  },
+  "usage": {
+    "completion_tokens": 4637,
+    "prompt_tokens": 3146,
+    "total_tokens": 7783,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2203,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1110,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 2024년 1분기 신차 판매는 전년 대비 6.0% 증가하지만 전분기 대비 3.1% 감소할 전망이며, 고금리와 월 납입금 부담이 판매 회복을 제한하는 가운데 혼다·토요타의 점유율 상승과 노후 재고 할인 확대가 예상된다.",
+  "chains": [
+    {
+      "claim": "재고가 뚜렷하게 회복됐음에도 고금리와 감당가능성 문제로 1분기 신차 판매는 가능한 수준보다 강하지 못했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 1분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신차 재고가 뚜렷하게 회복됐지만 판매는 그에 비해 더 강하지 못했다.",
+          "quote": "“New car sales continued in the right direction in Q1, but given the notable rebound in new vehicle inventory, they arguably could have been a bit stronger,” said Jessica Caldwell, Edmunds’ head of insights.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "매우 높은 금리로 감당가능성이 핵심 문제가 됐고 소비자는 월 납입금에 집중했다.",
+          "quote": "“In this era of sky-high interest rates, affordability is the name of the game, and consumers are laser-focused on monthly payments.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고금리 → 월 납입금 부담과 감당가능성 중시 → 재고 회복에도 신차 수요 제약 → 1분기 판매가 잠재 수준을 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "arguably could have been a bit stronger",
+      "quote": "“New car sales continued in the right direction in Q1, but given the notable rebound in new vehicle inventory, they arguably could have been a bit stronger,” said Jessica Caldwell, Edmunds’ head of insights.",
+      "quote_verified": true
+    },
+    {
+      "claim": "토요타는 소비자 선호와 빠른 재고 회전으로 1분기 시장점유율이 크게 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2024년 1분기",
+      "region": "미국",
+      "segment": "토요타",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "토요타가 구매 후보 상위권에 올랐고 차량 판매 속도도 업계 평균보다 빨랐다.",
+          "quote": "Edmunds analysts note that Honda and Toyota are two of the automakers rising to the top of car shoppers’ lists in the current market, with the largest expected lifts in market share (see table below) and the fastest-selling vehicles in Q1.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "토요타의 재고 회전일은 27일로 업계 평균 50일보다 짧았다.",
+          "quote": "According to Edmunds data, days to turn (DTT)* for Honda and Toyota dropped to 22 days and 27 days, respectively, compared to the industry average of 50 days.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "구매 후보 상위권 진입 → 업계 평균보다 빠른 판매 → 토요타 시장점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "expected lifts",
+      "quote": "Edmunds analysts note that Honda and Toyota are two of the automakers rising to the top of car shoppers’ lists in the current market, with the largest expected lifts in market share (see table below) and the fastest-selling vehicles in Q1.",
+      "quote_verified": true
+    },
+    {
+      "claim": "혼다는 소비자 선호와 빠른 재고 회전으로 1분기 시장점유율이 크게 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2024년 1분기",
+      "region": "미국",
+      "segment": "혼다",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "혼다가 구매 후보 상위권에 올랐고 차량 판매 속도도 업계 평균보다 빨랐다.",
+          "quote": "Edmunds analysts note that Honda and Toyota are two of the automakers rising to the top of car shoppers’ lists in the current market, with the largest expected lifts in market share (see table below) and the fastest-selling vehicles in Q1.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "혼다의 재고 회전일은 22일로 업계 평균 50일보다 짧았다.",
+          "quote": "According to Edmunds data, days to turn (DTT)* for Honda and Toyota dropped to 22 days and 27 days, respectively, compared to the industry average of 50 days.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "구매 후보 상위권 진입 → 업계 평균보다 빠른 판매 → 혼다 시장점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "expected lifts",
+      "quote": "Edmunds analysts note that Honda and Toyota are two of the automakers rising to the top of car shoppers’ lists in the current market, with the largest expected lifts in market share (see table below) and the fastest-selling vehicles in Q1.",
+      "quote_verified": true
+    },
+    {
+      "claim": "이전 연식 차량의 과잉 재고가 노후 재고와 할인 확대로 이어지고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 3월",
+      "region": "미국",
+      "segment": "이전 연식 차량",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "딜러 재고에 이전 연식 차량이 과도하게 쌓였다.",
+          "quote": "According to Edmunds experts, a glut of prior model year vehicles is sitting on dealership lots:",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "2024년 3월 판매 차량의 13%가 2023년형이었다.",
+          "quote": "In March 2024, 13% of vehicles sold were 2023 model year, which represents the highest proportion of prior model year vehicles sold that Edmunds has on record since March 2020, when 2019 model year vehicles made up 16% of new car sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "이전 연식 차량 과잉 → 재고 노후화 → 할인 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "“We’ve officially come full circle: It’s time for car shoppers to dust off their old, pre-pandemic playbooks because automakers are falling back into familiar traps of aging inventory and prevalent discounting,” said Ivan Drury, Edmunds’ director of insights.",
+      "quote_verified": true
+    },
+    {
+      "claim": "노후 제품과 높은 가격대를 가진 브랜드에 할인 혜택이 더 집중될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "노후 제품·고가격 브랜드",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 내에서 잘나가는 업체보다 노후 제품과 높은 가격대를 가진 업체에서 할인 혜택을 찾기 쉽다.",
+          "quote": "Savings won’t be discovered easily from those automakers thriving in this environment but rather from the ones with the most outdated products and generally higher price points.”",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "노후 제품과 높은 가격대 → 판매를 위한 할인 필요성 확대 → 해당 브랜드에 할인 혜택 집중",
+      "conditions_risks": [
+        {
+          "text": "시장 환경에서 선전하는 업체에서는 할인 혜택을 찾기 어렵다.",
+          "quote": "Savings won’t be discovered easily from those automakers thriving in this environment but rather from the ones with the most outdated products and generally higher price points.”",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "won’t be discovered easily",
+      "quote": "Savings won’t be discovered easily from those automakers thriving in this environment but rather from the ones with the most outdated products and generally higher price points.”",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 GM 신차 판매",
+      "period": "2024년 1분기",
+      "units": 598971,
+      "unit_label": "대",
+      "yoy_pct": -0.7,
+      "is_forecast": true,
+      "quote": "GM\t598,971\t603,395\t625,498\t-0.7%\t-4.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 토요타 신차 판매",
+      "period": "2024년 1분기",
+      "units": 570485,
+      "unit_label": "대",
+      "yoy_pct": 21.1,
+      "is_forecast": true,
+      "quote": "Toyota\t570,485\t471,132\t631,680\t21.1%\t-9.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 포드 신차 판매",
+      "period": "2024년 1분기",
+      "units": 506818,
+      "unit_label": "대",
+      "yoy_pct": 6.5,
+      "is_forecast": true,
+      "quote": "Ford\t506,818\t475,906\t487,847\t6.5%\t3.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 현대차·기아 신차 판매",
+      "period": "2024년 1분기",
+      "units": 377131,
+      "unit_label": "대",
+      "yoy_pct": -1.4,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t377,131\t382,359\t402,339\t-1.4%\t-6.3%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 스텔란티스 신차 판매",
+      "period": "2024년 1분기",
+      "units": 338333,
+      "unit_label": "대",
+      "yoy_pct": -8.6,
+      "is_forecast": true,
+      "quote": "Stellantis\t338,333\t370,157\t345,806\t-8.6%\t-2.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 혼다 신차 판매",
+      "period": "2024년 1분기",
+      "units": 336320,
+      "unit_label": "대",
+      "yoy_pct": 18.2,
+      "is_forecast": true,
+      "quote": "Honda\t336,320\t284,509\t337,511\t18.2%\t-0.4%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 닛산 신차 판매",
+      "period": "2024년 1분기",
+      "units": 247647,
+      "unit_label": "대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "Nissan\t247,647\t235,818\t201,756\t5.0%\t22.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 폭스바겐·아우디 신차 판매",
+      "period": "2024년 1분기",
+      "units": 122837,
+      "unit_label": "대",
+      "yoy_pct": 4.9,
+      "is_forecast": true,
+      "quote": "VW/Audi\t122,837\t117,057\t157,469\t4.9%\t-22.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2024년 1분기",
+      "units": 3772894,
+      "unit_label": "대",
+      "yoy_pct": 6.0,
+      "is_forecast": true,
+      "quote": "Industry\t3,772,894\t3,557,846\t3,894,650\t6.0%\t-3.1%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

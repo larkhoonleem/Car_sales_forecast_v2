@@ -1,0 +1,133 @@
+{
+  "report_idx": "648471",
+  "company": "Hyundai",
+  "date": "2026-04-16",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 쉬어가는 1분기",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648471",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:03+00:00",
+  "input_chars": {
+    "raw": 13196,
+    "cleaned": 1246,
+    "sent": 1246
+  },
+  "usage": {
+    "completion_tokens": 2009,
+    "prompt_tokens": 2915,
+    "total_tokens": 4924,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 660,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 871,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 2
+  },
+  "volume_stance": "mixed",
+  "summary": "중국 제외 판매량은 2026년 소폭 감소 후 2027년 완만하게 회복하며, 2분기부터 팰리세이드 HEV 판매 본격화가 시장점유율 개선을 이끌 전망이다.",
+  "chains": [
+    {
+      "claim": "팰리세이드 HEV 판매 본격화로 시장점유율이 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2분기부터",
+      "region": "미명시",
+      "segment": "팰리세이드 HEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "2분기부터 팰리세이드 HEV 판매가 본격화될 전망",
+          "quote": "1분기 펠리세이드 HEV 판매량은 1만대(+14.2% QoQ) 기록, 2분기부터는 HEV 판매본격화로 인한 이익 및 M/S 개선이 나타날 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팰리세이드 HEV 판매 본격화 → HEV 판매 확대 → 시장점유율 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "나타날 전망이다",
+      "quote": "1분기 펠리세이드 HEV 판매량은 1만대(+14.2% QoQ) 기록, 2분기부터는 HEV 판매본격화로 인한 이익 및 M/S 개선이 나타날 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2026E",
+      "units": 4040,
+      "unit_label": "천대",
+      "yoy_pct": -0.3,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,040  4,071  971  1,035  1,006  1,042  948  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2027E",
+      "units": 4071,
+      "unit_label": "천대",
+      "yoy_pct": 0.7,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,040  4,071  971  1,035  1,006  1,042  948  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "1Q26E",
+      "units": 948,
+      "unit_label": "천대",
+      "yoy_pct": -2.3,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,040  4,071  971  1,035  1,006  1,042  948  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2Q26E",
+      "units": 1037,
+      "unit_label": "천대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,040  4,071  971  1,035  1,006  1,042  948  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q26E",
+      "units": 1011,
+      "unit_label": "천대",
+      "yoy_pct": 0.5,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,040  4,071  971  1,035  1,006  1,042  948  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q26E",
+      "units": 1044,
+      "unit_label": "천대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,040  4,071  971  1,035  1,006  1,042  948  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,211 @@
+{
+  "report_idx": "t1-b1df578e386f",
+  "company": "미국 시장",
+  "date": "2024-05-29",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: May U.S. auto sales to progress mildly",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-may-us-auto-sales-to-progress-mildly-302158070.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:21+00:00",
+  "input_chars": {
+    "raw": 3160,
+    "cleaned": 3160,
+    "sent": 3160
+  },
+  "usage": {
+    "completion_tokens": 2772,
+    "prompt_tokens": 2804,
+    "total_tokens": 5576,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1320,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 768,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "5월 미국 신차 판매는 전년·전월 대비 증가하겠지만 높은 가격과 금리로 판매 속도는 정체되고 하반기 하방 위험이 커지는 반면, 신차 출시로 BEV 비중은 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "높은 차량 가격과 금리로 미국 자동차 판매 속도의 모멘텀이 제한됐다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "최근 3개 분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 차량 가격과 고금리가 소비자의 구매 여력을 압박했다.",
+          "quote": "Given the auto consumer affordability headwinds of vehicle prices remaining high, mixed with high interest rates, there's been limited momentum in regard to the pace of auto sales levels over the past three quarters",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 차량 가격·고금리 → 소비자 구매 여력 악화 → 자동차 판매 속도의 모멘텀 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "there's been limited momentum",
+      "quote": "Given the auto consumer affordability headwinds of vehicle prices remaining high, mixed with high interest rates, there's been limited momentum in regard to the pace of auto sales levels over the past three quarters",
+      "quote_verified": true
+    },
+    {
+      "claim": "제약된 소비자가 월별 판매를 제한해 2024년 남은 기간 판매량의 하방 위험이 커지고 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 남은 기간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "인센티브와 재고 증가에도 소비자 제약이 월별 판매 수준을 좌우하고 있다.",
+          "quote": "a potentially constrained consumer continues to dictate monthly sales levels, with downside risks to rest of year sales volumes beginning to emerge.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 구매 여력 제약 → 월별 판매 수준 제한 → 연말까지 판매량 하방 위험 확대",
+      "conditions_risks": [
+        {
+          "text": "인센티브와 재고가 확대되고 있으나 구매 여력 문제를 충분히 상쇄하지 못할 수 있다.",
+          "quote": "While incentives and inventory levels, two potential forces to combat some of the new vehicle affordability concerns, have continued to develop over the same time frame",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "downside risks to rest of year sales volumes beginning to emerge",
+      "quote": "a potentially constrained consumer continues to dictate monthly sales levels, with downside risks to rest of year sales volumes beginning to emerge.",
+      "quote_verified": true
+    },
+    {
+      "claim": "자동차 생산 지속으로 2024년 남은 기간 재고와 인센티브가 계속 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 남은 기간",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "경차량 생산량이 계속 유지되고 있다.",
+          "quote": "Light vehicle production volume continues to churn, hinting at sustained growth for inventories and incentives moving through the rest of 2024",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경차량 생산 지속 → 차량 공급 누적 → 재고와 인센티브 증가",
+      "conditions_risks": [
+        {
+          "text": "재고 증가 속도는 둔화되고 있다.",
+          "quote": "although like sales, growth levels for inventories are settling also.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "hinting at sustained growth",
+      "quote": "Light vehicle production volume continues to churn, hinting at sustained growth for inventories and incentives moving through the rest of 2024, although like sales, growth levels for inventories are settling also.",
+      "quote_verified": true
+    },
+    {
+      "claim": "예정된 신형 전기차 출시를 바탕으로 BEV 판매 비중이 향후 수개 기간 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "향후 수개 기간 및 2024년 하반기",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "쉐보레 이쿼녹스 EV, 혼다 프롤로그, 피아트 500e와 이후 지프 왜고니어 S·폭스바겐 ID. Buzz 출시가 예정돼 있다.",
+          "quote": "pending the roll outs of vehicles such as the Chevrolet Equinox EV, Honda Prologue and Fiat 500e, all scheduled for roll outs over the next few months",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "다수의 신형 BEV 출시 → 소비자 선택지 확대 → BEV 판매 비중 상승",
+      "conditions_risks": [
+        {
+          "text": "BEV 비중 상승은 예정된 신차 출시를 전제로 한다.",
+          "quote": "BEV share is expected to advance over the next several periods though, pending the roll outs of vehicles",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is expected to advance",
+      "quote": "BEV share is expected to advance over the next several periods though, pending the roll outs of vehicles such as the Chevrolet Equinox EV, Honda Prologue and Fiat 500e",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경차량 판매",
+      "period": "2024년 5월",
+      "units": 1402000,
+      "unit_label": "대(NSA)",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects new U.S. light vehicle sales volume in May 2024 to reach 1.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경차량 판매 SAAR",
+      "period": "2024년 5월",
+      "units": 15.6,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The estimated May sales total would translate to a sales pace of 15.6 million units (seasonally adjusted annual rate: SAAR).",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 라이트트럭 판매 SAAR",
+      "period": "2024년 5월",
+      "units": 12.6,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.6\t12.7\t12.3",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 판매 SAAR",
+      "period": "2024년 5월",
+      "units": 3,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.0\t3.0\t3.2",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

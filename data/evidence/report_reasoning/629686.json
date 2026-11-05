@@ -1,0 +1,206 @@
+{
+  "report_idx": "629686",
+  "company": "Hyundai",
+  "date": "2024-04-08",
+  "brokerage": "하이투자증권",
+  "title": "현대차(005380) 투싼의 저력! 하이브리드로 밀고 간다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629686",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:27:39+00:00",
+  "input_chars": {
+    "raw": 14977,
+    "cleaned": 2030,
+    "sent": 2030
+  },
+  "usage": {
+    "completion_tokens": 2579,
+    "prompt_tokens": 3379,
+    "total_tokens": 5958,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1335,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "1분기 전체 도매는 공장 공사와 조업일수 감소로 줄었지만 HEV 판매는 증가했으며, 향후 제네시스 HEV가 확정되면 2026년 HEV 중심의 믹스 개선이 가능하다고 본다.",
+  "chains": [
+    {
+      "claim": "1분기 도매 판매가 전년 동기 대비 1.7% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 1분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "설날 연휴로 1~2월 조업일수가 감소했다.",
+          "quote": "1월과 2월에는 설날 연휴로 인한 조업일수 감소",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "아산공장 전기차 설비 공사와 울산 3공장 라인 효율화 공사로 소나타·그랜저 물량에 차질이 발생했다.",
+          "quote": "아산 공장 전기차 설비 공사/울산 3공장 라인 효율화 공사로 인한 소나타, 그랜저의 물량 차질이 있었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "설날 연휴 및 공장 설비·라인 공사 → 조업일수 감소와 소나타·그랜저 물량 차질 → 1분기 도매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "물량 차질이 있었다",
+      "quote": "1분기 도매 판매 대수는 100.1만 대(YoY -1.7%)으로, 1월과 2월에는 설날 연휴로 인한 조업일수 감소, 아산 공장 전기차 설비 공사/울산 3공장 라인 효율화 공사로 인한 소나타, 그랜저의 물량 차질이 있었다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 정부 보조금을 반영한 1분기 실제 인센티브는 2,400달러 수준으로 낮아진다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 1분기",
+      "region": "미국",
+      "segment": "상업용 EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 정부가 상업용 전기차에 보조금을 제공한다.",
+          "quote": "다만 상업용 전기차에 대한 미국 정부의 보조금을 감안했을 때, 실제 인센티브는 $2,400 수준일 것으로 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 상업용 전기차 보조금 → 명목 인센티브 부담 상쇄 → 실제 인센티브 2,400달러 수준",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상된다",
+      "quote": "다만 상업용 전기차에 대한 미국 정부의 보조금을 감안했을 때, 실제 인센티브는 $2,400 수준일 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 추가로 플랫폼 판매 물량이 늘어난다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "ICE와 플랫폼을 공유하는 파생형 HEV가 추가된다.",
+          "quote": "대부분의 HEV는 파생 플랫폼으로 ICE와 플랫폼을 공유 → 물량이 많아지면서 고정비 부담 절감",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "HEV 추가가 플랫폼 물량 증가로 이어진다.",
+          "quote": "- HEV가 추가되면서 물량↑ICE의 플랫폼 고정비 분배",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "ICE 공유 플랫폼에 HEV 추가 → 판매 가능한 파워트레인 확대 → 플랫폼 전체 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "물량↑",
+      "quote": "대부분의 HEV는 파생 플랫폼으로 ICE와 플랫폼을 공유 → 물량이 많아지면서 고정비 부담 절감",
+      "quote_verified": true
+    },
+    {
+      "claim": "제네시스 HEV가 확정되면 2026년 HEV 중심의 본격적인 믹스 개선이 가능하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "제네시스 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "제네시스 하이브리드 확정이 HEV 중심 믹스 개선의 계기가 된다.",
+          "quote": "제네시스 하이브리드가 확정된다면 2026년 다시 한 번 하이브리드 중심의본격 믹스 개선이 가능할 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "Lexus의 HEV 비중 33.8%를 근거로 제네시스 HEV 수요가 높다고 판단한다.",
+          "quote": "특히 Lexus의 하이브리드 비중은 33.8% 임을 감안했을 때 제네시스의 하이브리드에 대한 수요도 높다는 판단이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제네시스 HEV 확정 및 높은 잠재 수요 → 제네시스 내 HEV 판매 확대 → 2026년 HEV 중심 믹스 개선",
+      "conditions_risks": [
+        {
+          "text": "제네시스 하이브리드의 확정이 전제다.",
+          "quote": "제네시스 하이브리드가 확정된다면 2026년 다시 한 번 하이브리드 중심의본격 믹스 개선이 가능할 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 전망이다",
+      "quote": "제네시스 하이브리드가 확정된다면 2026년 다시 한 번 하이브리드 중심의본격 믹스 개선이 가능할 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2024년 1분기",
+      "units": 100.1,
+      "unit_label": "만대",
+      "yoy_pct": -1.7,
+      "is_forecast": false,
+      "quote": "1분기 도매 판매 대수는 100.1만 대(YoY -1.7%)으로",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2024년 1분기",
+      "units": 11.7,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "1분기 판매 대수는 11.7만 대로 전년동기 대비 1.6만 대를 더 많이 판매했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매 목표",
+      "period": "2024년",
+      "units": 48,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "올해 현대차의 하이브리드 판매 목표는 48만 대",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

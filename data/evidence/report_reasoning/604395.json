@@ -1,0 +1,157 @@
+{
+  "report_idx": "604395",
+  "company": "Kia",
+  "date": "2022-01-27",
+  "brokerage": "하이투자증권",
+  "title": "기아(000270)묵직한 ASP 상승 트렌드의 지속",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=604395",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:19:49+00:00",
+  "input_chars": {
+    "raw": 8984,
+    "cleaned": 1329,
+    "sent": 1329
+  },
+  "usage": {
+    "completion_tokens": 2496,
+    "prompt_tokens": 2874,
+    "total_tokens": 5370,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1283,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 830,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "mixed",
+  "summary": "차량용 반도체 쇼티지와 가용재고 부족으로 4Q21 글로벌 도매판매가 감소했으나, 아중동은 유가 상승에 따른 수요 회복으로 판매가 증가했다.",
+  "chains": [
+    {
+      "claim": "4Q21 글로벌 도매판매가 전년 동기 대비 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지 지속으로 가용재고가 부족했다.",
+          "quote": "차량용 반도체 쇼티지 지속에 따른 가용재고 부족현상으로 4Q21 글로벌 도매판매는 중국 포함 64.8 만 대(YoY -12.8%), 중국 제외 61.1 만 대(YoY -10.1%)를 기록했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 지속 → 가용재고 부족 → 글로벌 도매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "차량용 반도체 쇼티지 지속에 따른 가용재고 부족현상으로 4Q21 글로벌 도매판매는 중국 포함 64.8 만 대(YoY -12.8%), 중국 제외 61.1 만 대(YoY -10.1%)를 기록했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q21 아중동 도매판매가 전년 동기 대비 26.1% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "아중동",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "유가 상승으로 아중동 수요가 회복세에 접어들었다.",
+          "quote": "유가 상승으로 수요 회복세에 접어든 아중동권역(YoY +26.1%)을 제외하면 모든 권역에서 도매판매량이 역성장했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유가 상승 → 아중동 수요 회복 → 도매판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "수요 회복세에 접어든",
+      "quote": "유가 상승으로 수요 회복세에 접어든 아중동권역(YoY +26.1%)을 제외하면 모든 권역에서 도매판매량이 역성장했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q21 아중동을 제외한 모든 권역의 도매판매량이 역성장했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "아중동 제외 전 권역",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지 지속에 따라 가용재고가 부족했다.",
+          "quote": "차량용 반도체 쇼티지 지속에 따른 가용재고 부족현상으로 4Q21 글로벌 도매판매는 중국 포함 64.8 만 대(YoY -12.8%), 중국 제외 61.1 만 대(YoY -10.1%)를 기록했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "수요가 회복된 아중동을 제외한 모든 권역에서 도매판매가 역성장했다.",
+          "quote": "유가 상승으로 수요 회복세에 접어든 아중동권역(YoY +26.1%)을 제외하면 모든 권역에서 도매판매량이 역성장했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 지속 → 가용재고 부족 → 아중동 제외 전 권역 도매판매 역성장",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "유가 상승으로 수요 회복세에 접어든 아중동권역(YoY +26.1%)을 제외하면 모든 권역에서 도매판매량이 역성장했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도공장은 가동률을 극대화하지 못했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "작년 하반기",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지 장기화로 3교대 가동 여건이 마련되지 못했다.",
+          "quote": "인도공장은 작년 하반기 중 3 교대 전환을 준비한 바 있었으나 차량용 반도체쇼티지 장기화로 인해 가동률을 극대화할 수 있는 여건이 마련되지 못했었다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 장기화 → 3교대 전환 및 최대 가동 여건 미확보 → 인도공장 가동률 극대화 실패",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "여건이 마련되지 못했었다",
+      "quote": "인도공장은 작년 하반기 중 3 교대 전환을 준비한 바 있었으나 차량용 반도체쇼티지 장기화로 인해 가동률을 극대화할 수 있는 여건이 마련되지 못했었다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

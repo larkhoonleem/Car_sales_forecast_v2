@@ -1,0 +1,296 @@
+{
+  "report_idx": "634376",
+  "company": "Hyundai",
+  "date": "2024-08-29",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) 2024 CEO Investor Day: EV 캐즘 극복, SDV, 그리고 주주환원",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=634376",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:05+00:00",
+  "input_chars": {
+    "raw": 7784,
+    "cleaned": 4526,
+    "sent": 4526
+  },
+  "usage": {
+    "completion_tokens": 3379,
+    "prompt_tokens": 4716,
+    "total_tokens": 8095,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1121,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2672,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 23,
+    "verified": 23
+  },
+  "volume_stance": "mixed",
+  "summary": "전기차 수요 둔화로 2027년까지 EV 목표는 축소했지만, HEV 라인업·혼류생산과 EREV를 확대해 판매를 보완하고 2030년 EV 200만대 목표는 유지한다.",
+  "chains": [
+    {
+      "claim": "2028년 글로벌 HEV 판매를 133만대로 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2028년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전기차 수요 감소 시기에 대응하기 위해 HEV 물량을 확대한다.",
+          "quote": "I. 전기차 수요 감소 시기(Chasm)를 HEV 확대(물량 40%↑)와 EREV(Extended Range EV) 전개를 통해 극복",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "HEV 시스템을 1종에서 3종으로 확대해 여러 차급을 커버한다.",
+          "quote": "II) 신규 도입 및 여러 차급 커버리지 확대(Full 라인업 구축) 위한 1종(1.6터보)에서 3종(1.2/1.6/2.5터보)으로 확대.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2028년 HEV 판매 목표는 기존 계획보다 약 40% 늘어난 133만대다.",
+          "quote": "- ’28년 기준 HEV 133만대(’23년 계획 대비 약 40% 증대) 판매 추진    * ’24년 HEV 물량 계획은 51만대 수준",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 수요 감소 → HEV 차급 커버리지 확대 → HEV 판매 물량 약 40% 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 추진",
+      "quote": "[그림3] 현대차 HEV 확대 전개 - ’28 년 HEV 133 만대(기존 계획 대비 약 40% 확대)",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 등 지역의 HEV 수요에 맞춰 전동화 공장을 HEV 혼류 생산 라인으로 전환한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "북미 등",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 등 지역별 HEV 수요를 고려한다.",
+          "quote": "- 북미 등 지역별 HEV 수요 고려하여 전동화 라인(HMGMA 등)의 혼류 생산 라인 전환",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 등 지역별 HEV 수요 → 전동화 라인의 혼류 생산 전환 → HEV 생산 대응력 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전환",
+      "quote": "- 북미 등 지역별 HEV 수요 고려하여 전동화 라인(HMGMA 등)의 혼류 생산 라인 전환",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미에서 D-seg SUV EREV를 8만대 이상 판매한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "EREV·D-seg SUV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 성장 둔화기에 EREV가 ICE와 EV 사이의 전환 브릿지 역할을 한다.",
+          "quote": "주행 응답성 및 친환경성 동시 만족 가능한 EREV 전개. EV 성장세 둔화 시기 ICE-EV 전환 브릿지 역할 기대",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "북미 D-seg SUV EREV 판매 목표는 8만대 이상이다.",
+          "quote": "- 북미/중국시장 중심으로 EREV 전개: (북미) D-seg SUV 8만대 이상, (중국) 경제형 C-seg 3만대 이상 판매 목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 성장세 둔화 → ICE-EV 전환용 EREV 전개 → 북미 D-seg SUV 8만대 이상 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "역할 기대",
+      "quote": "- 북미/중국시장 중심으로 EREV 전개: (북미) D-seg SUV 8만대 이상, (중국) 경제형 C-seg 3만대 이상 판매 목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국에서 경제형 C-seg EREV를 3만대 이상 판매한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "중국",
+      "segment": "EREV·경제형 C-seg",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 성장 둔화기에 EREV가 ICE와 EV 사이의 전환 브릿지 역할을 한다.",
+          "quote": "주행 응답성 및 친환경성 동시 만족 가능한 EREV 전개. EV 성장세 둔화 시기 ICE-EV 전환 브릿지 역할 기대",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "중국 경제형 C-seg EREV 판매 목표는 3만대 이상이다.",
+          "quote": "- 북미/중국시장 중심으로 EREV 전개: (북미) D-seg SUV 8만대 이상, (중국) 경제형 C-seg 3만대 이상 판매 목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 성장세 둔화 → ICE-EV 전환용 EREV 전개 → 중국 경제형 C-seg 3만대 이상 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "역할 기대",
+      "quote": "- 북미/중국시장 중심으로 EREV 전개: (북미) D-seg SUV 8만대 이상, (중국) 경제형 C-seg 3만대 이상 판매 목표",
+      "quote_verified": true
+    },
+    {
+      "claim": "2027년까지의 EV 판매 목표를 기존 목표보다 축소했다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2027년까지",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전기차 수요가 둔화되는 캐즘 구간이다.",
+          "quote": "1) EV 수요 감소 시기(EV Chasm) 대응: HEV 확대와 EREV 전개",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "2027년까지 EV 판매 목표를 기존 대비 축소했다.",
+          "quote": "- 2027년까지의 EV 판매 목표는 기존 목표 대비 축소되었으나, 2030년 물량 목표는 기존 글로벌 200만대 계획 유지",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 수요 감소 시기 → 단기 전기차 성장 기대 조정 → 2027년까지 EV 판매 목표 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "축소되었으나",
+      "quote": "- 2027년까지의 EV 판매 목표는 기존 목표 대비 축소되었으나, 2030년 물량 목표는 기존 글로벌 200만대 계획 유지",
+      "quote_verified": true
+    },
+    {
+      "claim": "2030년 글로벌 EV 판매 목표 200만대를 유지한다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2030년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "장기 전동화 투자와 판매 계획을 유지해 전동화 전환을 일관되게 추진한다.",
+          "quote": "장기적으로는 2030년 EV 판매 물량 계획 및 전동화 투자 계획을 유지함으로써 기존 전동화 전환에 대한 일관된 추진 방향을 공고히 한 점도 긍정적",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "2030년 EV 물량 목표는 기존 글로벌 200만대 계획을 유지한다.",
+          "quote": "- 2027년까지의 EV 판매 목표는 기존 목표 대비 축소되었으나, 2030년 물량 목표는 기존 글로벌 200만대 계획 유지",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "장기 전동화 투자 계획 유지 → 전동화 전환의 일관성 유지 → 2030년 EV 200만대 목표 유지",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획 유지",
+      "quote": "- 2027년까지의 EV 판매 목표는 기존 목표 대비 축소되었으나, 2030년 물량 목표는 기존 글로벌 200만대 계획 유지",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2024년",
+      "units": 510000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "* ’24년 HEV 물량 계획은 51만대 수준",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2028년",
+      "units": 1330000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- ’28년 기준 HEV 133만대(’23년 계획 대비 약 40% 증대) 판매 추진",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 D-seg SUV EREV 판매",
+      "period": "미명시",
+      "units": 80000,
+      "unit_label": "대 이상",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- 북미/중국시장 중심으로 EREV 전개: (북미) D-seg SUV 8만대 이상, (중국) 경제형 C-seg 3만대 이상 판매 목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 경제형 C-seg EREV 판매",
+      "period": "미명시",
+      "units": 30000,
+      "unit_label": "대 이상",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- 북미/중국시장 중심으로 EREV 전개: (북미) D-seg SUV 8만대 이상, (중국) 경제형 C-seg 3만대 이상 판매 목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 2000000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- 2027년까지의 EV 판매 목표는 기존 목표 대비 축소되었으나, 2030년 물량 목표는 기존 글로벌 200만대 계획 유지",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

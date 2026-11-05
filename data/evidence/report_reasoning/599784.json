@@ -1,0 +1,235 @@
+{
+  "report_idx": "599784",
+  "company": "Hyundai",
+  "date": "2021-10-27",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380)조용한 실적 · 아직은 조용한 비전",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599784",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:17+00:00",
+  "input_chars": {
+    "raw": 12947,
+    "cleaned": 1131,
+    "sent": 1131
+  },
+  "usage": {
+    "completion_tokens": 3688,
+    "prompt_tokens": 2798,
+    "total_tokens": 6486,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1709,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 754,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 17,
+    "verified": 17
+  },
+  "volume_stance": "up",
+  "summary": "3분기에는 반도체 부족으로 생산과 판매가 감소했지만, 후공정 업체 정상화에 따른 반도체 공급 회복으로 4Q21부터 판매와 가동률이 점진적으로 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "반도체 부족에 따른 생산 차질로 분기 판매량이 전년동기 대비 5% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족으로 생산 차질 발생",
+          "quote": "반도체 부족에 따른 생산 차질로 판매량이 -5% 감소했으나, 재고 부족에 따른 인센티브 축소로 ASP는 +11% 상승했다,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 생산 차질 → 판매량 5% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소했으나",
+      "quote": "반도체 부족에 따른 생산 차질로 판매량이 -5% 감소했으나, 재고 부족에 따른 인센티브 축소로 ASP는 +11% 상승했다,",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족으로 인센티브가 축소됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "3Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "차량 재고 부족",
+          "quote": "반도체 부족에 따른 생산 차질로 판매량이 -5% 감소했으나, 재고 부족에 따른 인센티브 축소로 ASP는 +11% 상승했다,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 차질에 따른 재고 부족 → 판매 인센티브 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "축소로",
+      "quote": "반도체 부족에 따른 생산 차질로 판매량이 -5% 감소했으나, 재고 부족에 따른 인센티브 축소로 ASP는 +11% 상승했다,",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족과 인센티브 축소로 ASP가 11% 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "pricing",
+      "horizon": "3Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고 부족에 따라 인센티브 축소",
+          "quote": "반도체 부족에 따른 생산 차질로 판매량이 -5% 감소했으나, 재고 부족에 따른 인센티브 축소로 ASP는 +11% 상승했다,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 → 인센티브 축소 → ASP 11% 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승했다",
+      "quote": "반도체 부족에 따른 생산 차질로 판매량이 -5% 감소했으나, 재고 부족에 따른 인센티브 축소로 ASP는 +11% 상승했다,",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q21 판매는 108만대로 전분기보다 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q21",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "현대차가 4Q21 판매 목표 108만대 제시",
+          "quote": "현대차는 4Q21 분기 판매 목표 108만대를 제시했다. 전년동기 대비 -5% 낮은 수준이나, 1Q21 (100만대)  2Q21 (103만대)  3Q21 (89만대) 대비 회복을 가리킨다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "후공정 업체들의 생산 정상화로 반도체 공급이 점진적으로 회복",
+          "quote": "반도체 공급 문제의 완연한 회복은 2022년이 될 예정이나, 전공정에 이어 후공정 업체들의 생산 정상화가 진행되고 있어 MoM 가동률 개선이 이어질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "후공정 업체 생산 정상화 → 반도체 공급 회복 → 가동률 개선 → 4Q21 판매 108만대로 전분기 대비 회복",
+      "conditions_risks": [
+        {
+          "text": "반도체 공급 문제의 완연한 회복은 2022년으로 예상",
+          "quote": "반도체 공급 문제의 완연한 회복은 2022년이 될 예정이나, 전공정에 이어 후공정 업체들의 생산 정상화가 진행되고 있어 MoM 가동률 개선이 이어질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이어질 전망이다",
+      "quote": "현대차는 4Q21 분기 판매 목표 108만대를 제시했다. 전년동기 대비 -5% 낮은 수준이나, 1Q21 (100만대)  2Q21 (103만대)  3Q21 (89만대) 대비 회복을 가리킨다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q21부터 차량 생산 가동률이 점진적으로 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4Q21 이후",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "C19로 차질을 겪은 반도체 후공정 업체들의 생산 정상화 진행",
+          "quote": "C19 영향에 의한 후공정 업체들의 생산 차질로 반도체 공급 차질이 당초 예상보다장기화됐으나, 4Q21을 기점으로 점진적 가동률 정상화가 이루어질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 후공정 업체 생산 정상화 → 반도체 공급 차질 완화 → 차량 가동률의 점진적 정상화",
+      "conditions_risks": [
+        {
+          "text": "C19 영향으로 반도체 공급 차질이 당초 예상보다 장기화",
+          "quote": "C19 영향에 의한 후공정 업체들의 생산 차질로 반도체 공급 차질이 당초 예상보다장기화됐으나, 4Q21을 기점으로 점진적 가동률 정상화가 이루어질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이루어질 전망이다",
+      "quote": "C19 영향에 의한 후공정 업체들의 생산 차질로 반도체 공급 차질이 당초 예상보다장기화됐으나, 4Q21을 기점으로 점진적 가동률 정상화가 이루어질 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "4Q21",
+      "units": 108,
+      "unit_label": "만대",
+      "yoy_pct": -5,
+      "is_forecast": true,
+      "quote": "현대차는 4Q21 분기 판매 목표 108만대를 제시했다. 전년동기 대비 -5% 낮은 수준이나, 1Q21 (100만대)  2Q21 (103만대)  3Q21 (89만대) 대비 회복을 가리킨다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "4Q21E",
+      "units": 1048.2,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  858.3  703.8  976.8  1,145.1  988.2  967.5  866.4  1,048.2  3,684.0  3,885.4  4,160.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "2021E",
+      "units": 3885.4,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  858.3  703.8  976.8  1,145.1  988.2  967.5  866.4  1,048.2  3,684.0  3,885.4  4,160.0",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매볼륨",
+      "period": "2022E",
+      "units": 4160,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매볼륨  858.3  703.8  976.8  1,145.1  988.2  967.5  866.4  1,048.2  3,684.0  3,885.4  4,160.0",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

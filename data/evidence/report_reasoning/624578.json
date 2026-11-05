@@ -1,0 +1,144 @@
+{
+  "report_idx": "624578",
+  "company": "Hyundai",
+  "date": "2023-10-27",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 2023 년 이후에 대한 우려 여전",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=624578",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:36+00:00",
+  "input_chars": {
+    "raw": 16378,
+    "cleaned": 1467,
+    "sent": 1467
+  },
+  "usage": {
+    "completion_tokens": 2539,
+    "prompt_tokens": 2979,
+    "total_tokens": 5518,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1428,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 935,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "down",
+  "summary": "대기수요 소진과 경쟁 심화로 인센티브가 상승하는 가운데, BEV 침투 확대 대비 낮은 BEV 점유율로 현대차의 판매 성장률이 시장을 하회할 것으로 우려한다.",
+  "chains": [
+    {
+      "claim": "미국 대당 인센티브가 큰 폭으로 상승했고 상승세가 이어지고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "3Q23",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "대기수요 소진으로 업체 간 경쟁이 심화됐다.",
+          "quote": "그러나 이제 대기 수요는 소진됐고, 업체 간 경쟁 심화가 인센티브 상승을 이끌고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "3Q23 미국 월평균 대당 인센티브는 2,343달러로 전년동기 대비 435%, 전분기 대비 50% 상승했다.",
+          "quote": "현대차의 3Q23 월평균 대당 인센티브 지급액 (미국 기준) $2,343으로 전년동기 $438 대비 +435%, 전분기 $1,560 대비 +50% 상승했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대기수요 소진 → 업체 간 경쟁 심화 → 인센티브 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "상승을 이끌고 있다",
+      "quote": "그러나 이제 대기 수요는 소진됐고, 업체 간 경쟁 심화가 인센티브 상승을 이끌고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "현대차의 전세계 소매 판매 성장률이 시장 성장률을 하회했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q23",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "현대차의 3Q23 소매 판매 성장률은 1.8%로 시장 성장률 8.1%에 미치지 못했다.",
+          "quote": "현대차의 전세계 판매 성장률 (소매)은 1Q23 +3.6%, 2Q23 +8.1%, 3Q23 +1.8%로 전체 시장의 판매 성장률 1Q23 +4.2%, 2Q23 +18.5%, 3Q23 +8.1%에 미치지 못하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "BEV 침투율 확대 국면에서 현대차의 낮은 BEV 시장 점유율이 시장 대비 낮은 판매 성장으로 이어졌다.",
+          "quote": "율 확장 기조 속 낮은 BEV 시장 점유율로 시장 수요 대비 낮은 판매 성장 기록 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 침투율 확대 → 현대차의 낮은 BEV 시장 점유율 노출 → 시장 수요 대비 낮은 판매 성장",
+      "conditions_risks": [
+        {
+          "text": "판매 경쟁력 회복을 위해 경쟁력 있는 Smart BEV 출시 계획의 구체화가 필요하다.",
+          "quote": "이제 경쟁력 있는 Smart BEV 출시 계획에 대한 구체화가 필요하다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "미치지 못하고 있다",
+      "quote": "현대차의 전세계 판매 성장률 (소매)은 1Q23 +3.6%, 2Q23 +8.1%, 3Q23 +1.8%로 전체 시장의 판매 성장률 1Q23 +4.2%, 2Q23 +18.5%, 3Q23 +8.1%에 미치지 못하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 자동차 시장의 판매 믹스가 BEV 쪽으로 더 기울 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "BEV가 더 낮은 가격과 더 편리한 주행기능을 제시할 것으로 예상된다.",
+          "quote": "시장의 무게 추는 더 낮은 가격과 더 편리한 주행기능을 제시할 BEV로 더욱 기울 것이며, 이제 경쟁력 있는 Smart BEV 출시 계획에 대한 구체화가 필요하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV의 더 낮은 가격과 편리한 주행기능 → BEV 선호 확대 → 시장 판매 믹스의 BEV 전환",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "더욱 기울 것이며",
+      "quote": "시장의 무게 추는 더 낮은 가격과 더 편리한 주행기능을 제시할 BEV로 더욱 기울 것이며, 이제 경쟁력 있는 Smart BEV 출시 계획에 대한 구체화가 필요하다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

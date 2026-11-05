@@ -1,0 +1,406 @@
+{
+  "report_idx": "t1-414bd9998e14",
+  "company": "미국 시장",
+  "date": "2021-12-16",
+  "brokerage": "S&P Global Mobility",
+  "title": "Auto Demand Levels Remain Depressed on Chip Famine Alongside Race Between Vaccine & Variants; 2022 Light Vehicle Demand Set to Post 82.4 Million (+3.7%)—as Supply Chain Shortages Limit Market Recovery, According to IHS Markit",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-12-16-auto-demand-levels-remain-depressed-on-chip-famine-alongside-race-between-vaccine-and-variants-2022-light-vehicle-demand-set-to-post-824-million-37as-supply-chain-shortages-limit-market-recovery-according-to-ihs-markit",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:15+00:00",
+  "input_chars": {
+    "raw": 7159,
+    "cleaned": 7159,
+    "sent": 7159
+  },
+  "usage": {
+    "completion_tokens": 5886,
+    "prompt_tokens": 3693,
+    "total_tokens": 9579,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1793,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1657,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 35,
+    "verified": 35
+  },
+  "volume_stance": "mixed",
+  "summary": "2022년 글로벌 자동차 판매는 완만히 증가하겠지만 반도체·공급망 제약과 코로나19 변이가 회복을 제한하며, 생산 정상화에 따른 본격적인 개선은 2023년에 예상된다.",
+  "chains": [
+    {
+      "claim": "2022년 글로벌 신차 판매 회복은 반도체 공급망 차질로 제한될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "글로벌",
+      "segment": "경자동차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "반도체 공급망이 계속 어려움을 겪어 수요가 억제될 전망이다.",
+          "quote": "IHS Markit projects the industry will finish out 2021 with nearly 79.4 million light vehicles sold, and industry demand levels will continue to be restrained next year as the semiconductor supply chain remains challenged.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급망 차질 → 차량 공급 제약 → 글로벌 신차 수요 회복 제한",
+      "conditions_risks": [
+        {
+          "text": "반도체 부족과 광범위한 공급망 차질이 2023년까지 지속될 수 있다.",
+          "quote": "Semiconductor shortages, and wider supply chain disruptions expected to linger until 2023",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to be restrained",
+      "quote": "IHS Markit projects the industry will finish out 2021 with nearly 79.4 million light vehicles sold, and industry demand levels will continue to be restrained next year as the semiconductor supply chain remains challenged.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 대부분 지역의 수요 회복은 백신의 지속적인 가용성과 오미크론의 충격 여부에 좌우될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "글로벌",
+      "segment": "대부분 지역의 경자동차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "효과적인 백신의 지속적 가용성은 회복을 뒷받침하지만 오미크론의 중대한 충격은 회복을 저해할 수 있다.",
+          "quote": "Tentative demand recovery will continue across most regions, assuming the ongoing availability of effective vaccines and apart from any major impacts from the Omicron variant.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "백신과 변이의 경쟁을 포함한 팬데믹 전개가 2022년 자동차 수요 주기의 핵심 동인이다.",
+          "quote": "The path of the pandemic remains an important driver of the 2022 auto demand cycle, especially the “race” between vaccine and variants.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "백신 보급과 변이 확산의 경로 → 소비·시장 활동 여건 변화 → 자동차 수요 회복 속도 결정",
+      "conditions_risks": [
+        {
+          "text": "효과적인 백신이 계속 제공되고 오미크론이 중대한 충격을 주지 않아야 한다.",
+          "quote": "Tentative demand recovery will continue across most regions, assuming the ongoing availability of effective vaccines and apart from any major impacts from the Omicron variant.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "Tentative demand recovery",
+      "quote": "Tentative demand recovery will continue across most regions, assuming the ongoing availability of effective vaccines and apart from any major impacts from the Omicron variant.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 차량 생산은 재고를 압박하고 기존 주문의 인도를 지연시킬 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "경자동차 재고",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "침체된 생산 수준이 리드타임을 늘리고 고갈된 재고를 압박한다.",
+          "quote": "Depressed vehicle output levels are expected to impact vehicle lead times for some time, pressuring depleted inventories and delaying fulfillment of prevailing order levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 부진 → 리드타임 장기화 → 재고 압박 및 주문 이행 지연",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to impact",
+      "quote": "Depressed vehicle output levels are expected to impact vehicle lead times for some time, pressuring depleted inventories and delaying fulfillment of prevailing order levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 신차 판매는 코로나19 우려와 공급망 문제로 의미 있는 개선이 어려울 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "유럽",
+      "segment": "신차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "확대되는 바이러스 우려와 지속되는 공급망 문제가 유럽 시장을 압박한다.",
+          "quote": "The European auto industry looks set for a bleak mid-winter as widening virus concerns combine with ongoing supply chain woes, with concerns for German-based production.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "소비자들이 두 번째 코로나19 겨울에 지출을 억제하면서 신차 판매 개선이 제한될 수 있다.",
+          "quote": "“European car consumers are expected to hunker down for a second winter of COVID-19, but the new year might struggle to deliver meaningful improvement to new car sales levels,” said Couchman.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "코로나19 우려와 공급망 차질 → 소비 위축 및 차량 공급 제약 → 유럽 신차 판매 개선 제한",
+      "conditions_risks": [
+        {
+          "text": "독일 기반 생산에 대한 우려가 존재한다.",
+          "quote": "The European auto industry looks set for a bleak mid-winter as widening virus concerns combine with ongoing supply chain woes, with concerns for German-based production.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "might struggle",
+      "quote": "“European car consumers are expected to hunker down for a second winter of COVID-19, but the new year might struggle to deliver meaningful improvement to new car sales levels,” said Couchman.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 자동차 수요는 낮은 재고 때문에 2022년 상반기에 크게 회복되기 어렵고 하반기에 판매 속도가 빨라질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2022",
+      "region": "미국",
+      "segment": "경자동차 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "현재 재고 여건이 상반기의 상당한 수요 회복을 어렵게 한다.",
+          "quote": "Given current inventory conditions, it's difficult to project significant demand recovery in the first half of 2022.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "판매 속도는 2022년 하반기에 빨라질 것으로 예상된다.",
+          "quote": "\"For 2022, the pace of sales is expected to quicken in the second half of the year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고 → 상반기 판매 가능 물량 제약 → 상반기 회복 제한 및 하반기 중심의 판매 개선",
+      "conditions_risks": [
+        {
+          "text": "전망은 현재 재고 여건을 전제로 한다.",
+          "quote": "Given current inventory conditions, it's difficult to project significant demand recovery in the first half of 2022.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to quicken",
+      "quote": "Given current inventory conditions, it's difficult to project significant demand recovery in the first half of 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 중국 본토 자동차 판매는 공급망 부족으로 시장 성장이 차단되면서 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021",
+      "region": "중국",
+      "segment": "중국 본토 경자동차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급망 부족이 시장 성장을 차단해 판매가 전년 대비 1% 감소한다.",
+          "quote": "In Mainland China—for 2021, IHS Markit analysts foresee the market down by 1% y/y, to 23.4 million units, as supply chain shortages choke off market growth.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 부족 → 차량 공급 및 시장 성장 제한 → 중국 본토 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "foresee",
+      "quote": "In Mainland China—for 2021, IHS Markit analysts foresee the market down by 1% y/y, to 23.4 million units, as supply chain shortages choke off market growth.",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 경자동차 생산은 반도체 공급능력 제약으로 2022년까지 느리게 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2022",
+      "region": "글로벌",
+      "segment": "경자동차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "자동차용 반도체의 가용성이 적어도 2023년까지 생산 전망을 좌우한다.",
+          "quote": "The outlook will continue to be characterized by the availability of automotive-grade chips, at least until 2023.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "반도체 공급망의 생산능력 제약이 생산 전망에 가장 큰 영향을 미친다.",
+          "quote": "Overall, while manufacturing operations in most regions are expected to improve, capacity constraints within the semiconductor supply chain remain the single most influential feature of the forecast.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급능력 제약과 자동차용 칩 부족 → 완성차 생산 차질 → 글로벌 생산 회복 지연",
+      "conditions_risks": [
+        {
+          "text": "칩 공급이 개선되면 물류, 인력 및 핵심 원자재 부족이 새로운 회복 위험으로 부각될 수 있다.",
+          "quote": "Threats elsewhere within the supply chain could become more apparent as chip supplies improve, notably, logistics, worker related issues, and key raw materials shortages,” said Mark Fulthorpe",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expected to recover slowly",
+      "quote": "Production expected to recover slowly through 2022",
+      "quote_verified": true
+    },
+    {
+      "claim": "공급망 정상화는 2023년 글로벌 경자동차 생산 증가를 뒷받침할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "경자동차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "보다 정상화된 공급망이 2023년 생산량 9,060만 대를 지원한다.",
+          "quote": "A more normalized supply chain is forecast to support vehicle output levels of 90.6 million units for 2023, a further 10% y/y increase, and comfortably above pre-pandemic output levels of 2019.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 정상화 → 부품 조달 및 생산 제약 완화 → 글로벌 차량 생산 증가",
+      "conditions_risks": [
+        {
+          "text": "공급망이 더 정상화되어야 한다.",
+          "quote": "A more normalized supply chain is forecast to support vehicle output levels of 90.6 million units for 2023, a further 10% y/y increase, and comfortably above pre-pandemic output levels of 2019.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is forecast to support",
+      "quote": "A more normalized supply chain is forecast to support vehicle output levels of 90.6 million units for 2023, a further 10% y/y increase, and comfortably above pre-pandemic output levels of 2019.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 경자동차 판매",
+      "period": "2021",
+      "units": 79.4,
+      "unit_label": "백만 대",
+      "yoy_pct": 2.9,
+      "is_forecast": true,
+      "quote": "IHS Markit projects the industry will finish out 2021 with nearly 79.4 million light vehicles sold, and industry demand levels will continue to be restrained next year as the semiconductor supply chain remains challenged.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경자동차 판매",
+      "period": "2022",
+      "units": 82.4,
+      "unit_label": "백만 대",
+      "yoy_pct": 3.7,
+      "is_forecast": true,
+      "quote": "IHS Markit (NYSE: INFO), a world leader in information, analytics and solutions, forecasts new light vehicle sales of nearly 82.4 million globally in 2022, up 3.7%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서유럽·중부유럽 자동차 판매",
+      "period": "2021",
+      "units": 13.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "The 2021 Western and Central European demand forecast foresees 13.9 million units, just scraping into growth territory, up 0.2% y/y.",
+      "quote_verified": true
+    },
+    {
+      "scope": "서유럽·중부유럽 자동차 판매",
+      "period": "2022",
+      "units": 15.0,
+      "unit_label": "백만 대",
+      "yoy_pct": 7.8,
+      "is_forecast": true,
+      "quote": "2022 demand is set at 15.0m units (+7.8%), according to IHS Markit.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경자동차 판매",
+      "period": "2021",
+      "units": 15.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Looking at 2022, US sales volumes are expected to reach nearly 15.5 million units, up an estimated 2.6% from the projected 2021 level of approximately 15.1 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경자동차 판매",
+      "period": "2022",
+      "units": 15.5,
+      "unit_label": "백만 대",
+      "yoy_pct": 2.6,
+      "is_forecast": true,
+      "quote": "Looking at 2022, US sales volumes are expected to reach nearly 15.5 million units, up an estimated 2.6% from the projected 2021 level of approximately 15.1 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 자동차 판매",
+      "period": "2021",
+      "units": 23.4,
+      "unit_label": "백만 대",
+      "yoy_pct": -1.0,
+      "is_forecast": true,
+      "quote": "In Mainland China—for 2021, IHS Markit analysts foresee the market down by 1% y/y, to 23.4 million units, as supply chain shortages choke off market growth.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 자동차 판매",
+      "period": "2022",
+      "units": 24.2,
+      "unit_label": "백만 대",
+      "yoy_pct": 3.3,
+      "is_forecast": true,
+      "quote": "Near-term risks are balanced, and 2022 is currently set at 24.2 million (+3.3% y/y), with more meaningful recovery expected for 2023—back above pre-crisis levels to 26.9 million, up by 11.3% y/y.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 자동차 판매",
+      "period": "2023",
+      "units": 26.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 11.3,
+      "is_forecast": true,
+      "quote": "Near-term risks are balanced, and 2022 is currently set at 24.2 million (+3.3% y/y), with more meaningful recovery expected for 2023—back above pre-crisis levels to 26.9 million, up by 11.3% y/y.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

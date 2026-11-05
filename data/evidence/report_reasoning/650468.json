@@ -1,0 +1,270 @@
+{
+  "report_idx": "650468",
+  "company": "Hyundai",
+  "date": "2026-07-06",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) 둔화에서 회복, 기대에서 현실화",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:11:15+00:00",
+  "input_chars": {
+    "raw": 16620,
+    "cleaned": 1545,
+    "sent": 1545
+  },
+  "usage": {
+    "completion_tokens": 3063,
+    "prompt_tokens": 3064,
+    "total_tokens": 6127,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 370,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1020,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q26 판매는 글로벌 수요 둔화와 협력사 화재발 공급 차질로 기존 전망을 하회했으나, 하반기에는 신차 출시와 유럽 현지생산으로 판매 회복이 기대되며 연간 가이던스 달성은 도전적으로 판단한다.",
+  "chains": [
+    {
+      "claim": "2Q26 글로벌 판매량이 전년 동기 대비 감소하고 기존 전망치를 1.1만대 하회했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 시장 수요 둔화",
+          "quote": "글로벌 시장 수요 둔화 영향과 지난 3월 협력사 화재 영향으로인한 공급 차질에 기인.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "지난 3월 협력사 화재에 따른 공급 차질",
+          "quote": "글로벌 시장 수요 둔화 영향과 지난 3월 협력사 화재 영향으로인한 공급 차질에 기인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 시장 수요 둔화 및 협력사 화재 → 수요 약화와 공급 차질 → 2Q26 판매량 감소 및 기존 전망치 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기인",
+      "quote": "2Q26 판매량은 가마감 기준 99.0만대(-7.1% 이하 YoY)로 기존 전망치 대비 1.1만대 하회. 글로벌 시장 수요 둔화 영향과 지난 3월 협력사 화재 영향으로인한 공급 차질에 기인.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3Q 신차 출시를 기점으로 미국과 유럽의 판매 물량이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "미국/유럽",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "3Q 신차 출시",
+          "quote": "신차가 출시되는 3Q를 기점으로 미국/유럽 등 주력시장에서의 물량 확대 및 치니환경차 비중 확대를 통한 믹스 개선으로 매출/이익 회복세 기대되나, 초도양산에서 본격적인 출하/판매까지 기간을 고려하면 올해 글로벌 판매 가이던스 달성은 도전적인 상황.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3Q 신차 출시 → 미국·유럽 주력시장 출하 및 판매 확대 → 하반기 판매 물량 회복",
+      "conditions_risks": [
+        {
+          "text": "초도양산부터 본격적인 출하·판매까지 시간이 필요하다.",
+          "quote": "초도양산에서 본격적인 출하/판매까지 기간을 고려하면 올해 글로벌 판매 가이던스 달성은 도전적인 상황.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "회복세 기대",
+      "quote": "신차가 출시되는 3Q를 기점으로 미국/유럽 등 주력시장에서의 물량 확대 및 치니환경차 비중 확대를 통한 믹스 개선으로 매출/이익 회복세 기대되나",
+      "quote_verified": true
+    },
+    {
+      "claim": "친환경차 비중 확대를 통해 하반기 차종 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "미국/유럽",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "3Q 신차 출시와 친환경차 비중 확대",
+          "quote": "신차가 출시되는 3Q를 기점으로 미국/유럽 등 주력시장에서의 물량 확대 및 치니환경차 비중 확대를 통한 믹스 개선으로 매출/이익 회복세 기대되나",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "3Q 신차 출시 → 친환경차 판매 비중 확대 → 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "신차가 출시되는 3Q를 기점으로 미국/유럽 등 주력시장에서의 물량 확대 및 치니환경차 비중 확대를 통한 믹스 개선으로 매출/이익 회복세 기대되나",
+      "quote_verified": true
+    },
+    {
+      "claim": "아반떼와 투싼 완전변경 모델 출시로 판매 물량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "아반떼·투싼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아반떼와 투싼 FMC 출시",
+          "quote": "아반떼, 투싼 FMC 출시 통한 물량 증가와 유럽아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통한 유럽 판매 실적 만회 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아반떼·투싼 FMC 출시 → 신차 효과 → 판매 물량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "아반떼, 투싼 FMC 출시 통한 물량 증가와 유럽아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통한 유럽 판매 실적 만회 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉3 현지 생산·판매로 유럽 EV 판매 실적을 만회할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "유럽",
+      "segment": "EV·아이오닉3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽 아이오닉3 현지 생산 및 판매",
+          "quote": "아반떼, 투싼 FMC 출시 통한 물량 증가와 유럽아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통한 유럽 판매 실적 만회 기대.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "유럽 경제형 EV 수요 대응",
+          "quote": "아반떼, 투싼 FMC 출시 통한 물량 증가와 유럽아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통한 유럽 판매 실적 만회 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉3 유럽 현지 생산·판매 → 경제형 EV 수요 대응 → 유럽 EV 판매 실적 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "만회 기대",
+      "quote": "아반떼, 투싼 FMC 출시 통한 물량 증가와 유럽아이오닉3 현지 생산/판매로 경제형 EV 수요 대응 통한 유럽 판매 실적 만회 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "초도양산 이후 실제 출하·판매까지 걸리는 기간 때문에 2026년 글로벌 판매 가이던스 달성이 어렵다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "초도양산에서 본격적인 출하·판매까지 시차 발생",
+          "quote": "초도양산에서 본격적인 출하/판매까지 기간을 고려하면 올해 글로벌 판매 가이던스 달성은 도전적인 상황.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "초도양산 이후 출하·판매까지 시차 → 하반기 신차 판매 기여 제한 → 연간 글로벌 판매 가이던스 달성 부담",
+      "conditions_risks": [
+        {
+          "text": "상반기 누적 판매량이 196.6만대에 그쳐 하반기 신차 효과와 물량 차질 회복 정도가 중요하다.",
+          "quote": "상반기 누적 판매량은 196.6만대로 하반기 신차 효과와 상반기 물량 차질을 얼마나 회복할 수 있는가가 중요.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "도전적인 상황",
+      "quote": "초도양산에서 본격적인 출하/판매까지 기간을 고려하면 올해 글로벌 판매 가이던스 달성은 도전적인 상황.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "2Q26",
+      "units": 990000,
+      "unit_label": "대",
+      "yoy_pct": -7.1,
+      "is_forecast": false,
+      "quote": "2Q26 판매량은 가마감 기준 99.0만대(-7.1% 이하 YoY)로 기존 전망치 대비 1.1만대 하회.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차(xEV) 판매",
+      "period": "2Q26",
+      "units": 269000,
+      "unit_label": "대",
+      "yoy_pct": 2.7,
+      "is_forecast": false,
+      "quote": "2Q 친환경차(xEV) 판매는 전년 동기 대비 증가세 지속했으나, HEV 판매 증가세 다소 둔화(+11.9%)되었고 PHEV/BEV 감소세 심화로 2Q 판매량은 26.9만대 기록(+2.7%).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 누적 판매",
+      "period": "1H26",
+      "units": 1966000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "상반기 누적 판매량은 196.6만대로 하반기 신차 효과와 상반기 물량 차질을 얼마나 회복할 수 있는가가 중요.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 가이던스",
+      "period": "2026년",
+      "units": 4158000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "올해 동사가 제시한 연간 가이던스는 판매량 415.8만대, 연결기준 매출액 1~2% 성장 및 OPM 6.3~7.3%이나",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

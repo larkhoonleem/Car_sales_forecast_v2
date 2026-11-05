@@ -1,0 +1,299 @@
+{
+  "report_idx": "t1-271e4ac69fe6",
+  "company": "미국 시장",
+  "date": "2023-04-25",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility: Progress of US auto sales remains unsteady",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-progress-of-us-auto-sales-remains-unsteady-301807297.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:40:50+00:00",
+  "input_chars": {
+    "raw": 3109,
+    "cleaned": 3109,
+    "sent": 3109
+  },
+  "usage": {
+    "completion_tokens": 3574,
+    "prompt_tokens": 2754,
+    "total_tokens": 6328,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1074,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 718,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 24,
+    "verified": 24
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 판매는 2023년 4월 전년 대비 증가하지만 최근 수준에 머물 전망이며, 생산·재고·인센티브 개선과 구매여력·신뢰 악화가 상쇄되는 가운데 BEV 판매는 신차 출시로 늘되 점유율 변동성은 커질 수 있다.",
+  "chains": [
+    {
+      "claim": "2023년 4월 미국 신차 수요는 최근 수준에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 4월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산·재고·인센티브는 완만하게 개선되고 있다.",
+          "quote": "mildly advancing production, inventory and incentives on one hand",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "구매여력 우려가 커지고 소비자 신뢰가 불확실하다.",
+          "quote": "rising affordability concerns and uncertain consumer confidence levels on the other",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산·재고·인센티브 개선과 구매여력·소비자 신뢰 악화가 상쇄 → 4월 수요가 최근 수준에 머묾",
+      "conditions_risks": [
+        {
+          "text": "상반된 시장 신호가 지속되는 환경이다.",
+          "quote": "the mixed signals of mildly advancing production, inventory and incentives on one hand, and rising affordability concerns and uncertain consumer confidence levels on the other",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expected",
+      "quote": "expected demand in April falls under the 'no news is good news' category.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 판매는 향후 월별로 변동할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "향후",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "전반적인 경제가 불안정하다.",
+          "quote": "the unsteadiness apparent in the overall economy",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전반적인 경제 불안정 → 자동차 수요의 월별 변동성 확대",
+      "conditions_risks": [
+        {
+          "text": "경제 전반의 불안정성이 판매에 계속 영향을 미칠 수 있다.",
+          "quote": "Auto sales will remain subject to the unsteadiness apparent in the overall economy, with the likelihood of month-to-month volatility ahead.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "with the likelihood of",
+      "quote": "Auto sales will remain subject to the unsteadiness apparent in the overall economy, with the likelihood of month-to-month volatility ahead.",
+      "quote_verified": true
+    },
+    {
+      "claim": "향후 몇 달간 미국 신차 판매량은 현재 추세에서 크게 달라지지 않을 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "향후 몇 달",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 차량 가격, 불확실한 경제, 금리 상승과 신용 긴축이 구매여력을 제약한다.",
+          "quote": "continued high prices, uncertain economic conditions, rising interest rates and tighter credit conditions",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "수요 제약의 중심이 재고 부족에서 소비자 구매여력 문제로 이동할 수 있다.",
+          "quote": "demand-level constraints may shift from being inventory-driven to more consumer-facing vehicle affordability challenges",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 가격·경제 불확실성·금리 상승·신용 긴축 → 차량 구매여력 악화 → 수요 제약 지속 → 판매량이 현재 추세에 머묾",
+      "conditions_risks": [
+        {
+          "text": "수요 제약이 재고 중심에서 소비자 구매여력 중심으로 전환될 수 있다.",
+          "quote": "demand-level constraints may shift from being inventory-driven to more consumer-facing vehicle affordability challenges",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "do not expect",
+      "quote": "S&P Global Mobility analysts do not expect sales volumes over the next several months to dynamically change from the current trend.",
+      "quote_verified": true
+    },
+    {
+      "claim": "소비자 구매여력 제약으로 신차 재고가 증가할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "향후 몇 달",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 가격, 경제 불확실성, 금리 상승과 신용 긴축이 수요를 제약한다.",
+          "quote": "continued high prices, uncertain economic conditions, rising interest rates and tighter credit conditions",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 가격·경제 불확실성·금리 상승·신용 긴축 → 구매여력 약화와 수요 제약 → 신차 재고 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could lead to",
+      "quote": "That could lead to increasing inventories providing some sustained downward pressure on new vehicle pricing.",
+      "quote_verified": true
+    },
+    {
+      "claim": "향후 몇 달간 미국 BEV 판매 점유율의 월별 변동성이 커질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "향후 몇 달",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "미국 연방 EV 인센티브의 적격 요건이 시행된다.",
+          "quote": "the implementation of the US federal EV incentive eligibility",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "테슬라가 가격을 계속 조정하고 있다.",
+          "quote": "ongoing price adjustments from Tesla",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "에너지부가 전기차 e-MPG 등급을 하향 재산정했다.",
+          "quote": "the Department of Energy's downward restating of e-MPG ratings for electric vehicles",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 인센티브 적격 요건 시행·테슬라 가격 조정·e-MPG 등급 하향 재산정 → BEV 수요 및 구성 변화 → 월별 BEV 점유율 변동성 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "could translate into",
+      "quote": "could translate into monthly BEV share becoming a bit more volatile in the upcoming months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 및 부분변경 BEV 출시가 2023년 중 BEV 판매 증가를 촉진할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신규 및 부분변경 BEV가 지속적으로 출시된다.",
+          "quote": "a sustained churn of new and refreshed BEVs",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규·부분변경 BEV의 지속 출시 → 제품 선택지와 신차 효과 확대 → BEV 판매 촉진",
+      "conditions_risks": [
+        {
+          "text": "가격 변화와 함께 신차 출시가 판매에 영향을 미친다.",
+          "quote": "Beyond the pricing developments, a sustained churn of new and refreshed BEVs will continue to promote BEV sales as the year progresses.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to",
+      "quote": "Beyond the pricing developments, a sustained churn of new and refreshed BEVs will continue to promote BEV sales as the year progresses.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 경량차 판매",
+      "period": "2023년 4월",
+      "units": 1290000,
+      "unit_label": "대",
+      "yoy_pct": 4,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility estimates new light vehicle sales volume in April 2023 to reach 1.29 million units, up approximately 4% from April 2022",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 경량차 SAAR",
+      "period": "2023년 4월",
+      "units": 15.2,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This volume would translate to an estimated sales pace of 15.2 million units SAAR (seasonally adjusted annual rate)",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경트럭 SAAR",
+      "period": "2023년 4월",
+      "units": 12.1,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Light Truck\tIn millions, SAAR\t12.1\t11.8\t11.4",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 승용차 SAAR",
+      "period": "2023년 4월",
+      "units": 3.1,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Passenger Car\tIn millions, SAAR\t3.1\t3.0\t2.9",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

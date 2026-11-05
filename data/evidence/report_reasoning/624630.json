@@ -1,0 +1,56 @@
+{
+  "report_idx": "624630",
+  "company": "Hyundai",
+  "date": "2023-10-27",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 웬만해선 실적을 막을 수 없다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=624630",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:25:45+00:00",
+  "input_chars": {
+    "raw": 14745,
+    "cleaned": 1354,
+    "sent": 1354
+  },
+  "usage": {
+    "completion_tokens": 1689,
+    "prompt_tokens": 3021,
+    "total_tokens": 4710,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1469,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 977,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 1,
+    "verified": 1
+  },
+  "volume_stance": "up",
+  "summary": "4Q23 연결 물량을 104만대(YoY +6.2%)로 전망했으나, 판매량 증가의 원인은 명시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "연결 물량",
+      "period": "4Q23",
+      "units": 104,
+      "unit_label": "만대",
+      "yoy_pct": 6.2,
+      "is_forecast": true,
+      "quote": "4Q23 1) 물량(연결 물량 104만대/YoY +6.2%/QoQ +7.9%), 2) 싼타페 모먼템(국내백오더 6만대 이상), 3) 글로벌 재고 1.4개월, 4) 원재료비 하락 영향 감안 시, 4Q23 매출 43조/OP 3.7조 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

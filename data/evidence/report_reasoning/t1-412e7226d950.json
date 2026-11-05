@@ -1,0 +1,647 @@
+{
+  "report_idx": "t1-412e7226d950",
+  "company": "미국 시장",
+  "date": "2026-03-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "JD Power-GlobalData U.S. Automotive Forecast for March 2026",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2026-3-26-jd-power-globaldata-us-automotive-forecast-for-march-2026",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:47:11+00:00",
+  "input_chars": {
+    "raw": 12741,
+    "cleaned": 12741,
+    "sent": 12741
+  },
+  "usage": {
+    "completion_tokens": 8148,
+    "prompt_tokens": 5123,
+    "total_tokens": 13271,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1381,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3087,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 50,
+    "verified": 50
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 3월 판매는 전월보다 개선되지만 전년의 관세 선구매와 EV 세액공제 종료 영향으로 전년 대비 감소하며, 글로벌 연간 판매는 인도 등 개발도상국의 성장에 힘입어 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "미국 3월 전체 신차 판매의 전년 대비 감소는 2025년 3월 관세 우려에 따른 선구매로 비교 기준이 비정상적으로 높았기 때문이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세로 인한 가격 급등을 예상한 소비자들이 2025년 3월 구매를 앞당겨 전년 판매가 부풀려졌다.",
+          "quote": "March 2025 sales were inflated by consumers who rushed to showrooms in anticipation of a big increase in vehicle prices due to tariffs.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세에 따른 가격 상승 예상 → 2025년 3월 구매 선행 → 높은 전년 비교 기준 → 2026년 3월 전체 판매 전년 대비 11.4% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "expected to reach",
+      "quote": "However, comparison to March of last year presents a far less positive picture, with total sales down 11.4%, and retail sales down 13.3%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 3월 소매 신차 판매는 전년의 관세 선구매로 높아진 비교 기준 때문에 전년 대비 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "2025년 3월 관세발 가격 상승을 우려한 소비자의 전시장 방문이 소매 판매 비교 기준을 높였다.",
+          "quote": "March 2025 sales were inflated by consumers who rushed to showrooms in anticipation of a big increase in vehicle prices due to tariffs.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세발 가격 상승 우려 → 소비자 선구매 → 전년 소매 판매 급증 → 2026년 3월 소매 판매 전년 대비 13.3% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "projected to reach",
+      "quote": "New-vehicle retail sales for March 2026 are projected to reach 1,120,601, a 13.3% decrease from March 2025 and a 14.3% increase from February 2026.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일이 전년보다 하루 적어 비조정 기준 미국 3월 전체 및 소매 판매 감소율이 더 크게 나타난다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장·소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2026년 3월 판매일은 25일로 전년보다 하루 적다.",
+          "quote": "March 2026 has 25 selling days, one fewer than March 2025.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 하루 감소 → 비조정 판매 기회 감소 → 전체 판매 14.8%, 소매 판매 16.6% 감소로 집계",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "Reporting the same numbers without adjusting for the number of selling days translates to a decrease of 14.8% from March 2025.",
+      "quote_verified": true
+    },
+    {
+      "claim": "주력 인기 차종 한 종의 이례적으로 낮은 공급이 미국 3월 신차 판매의 추가 상승을 제한했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "업계 베스트셀링 차량 중 한 종의 가용성이 이례적으로 낮았다.",
+          "quote": "In fact, March results would have been even stronger were it not for unusually low availability of one of the industry’s best-selling vehicles.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "베스트셀링 차종 공급 부족 → 구매 가능한 차량 감소 → 3월 판매의 추가 상승 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "would have been even stronger",
+      "quote": "In fact, March results would have been even stronger were it not for unusually low availability of one of the industry’s best-selling vehicles.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 신차 가격과 월 납입액으로 인한 구매 부담이 미국 신차 판매 확대를 제한한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "평균 소매 거래가격은 2.5% 상승한 45,859달러로 예상된다.",
+          "quote": "Average retail transaction prices are expected to rise 2.5% to $45,859 from a year ago.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "평균 월 금융 납입액은 전년보다 38달러 높은 805달러에 달한다.",
+          "quote": "Higher average prices are translating to higher monthly payments, with the average monthly finance payment reaching $805, up $38 from a year ago and the highest ever for the month of March.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "평균 가격 상승 → 월 금융 납입액 상승 → 구매 여력 악화 → 더 높은 신차 판매를 제약",
+      "conditions_risks": [
+        {
+          "text": "금리 하락과 높은 중고차 가치가 구매 부담을 일부 완화한다.",
+          "quote": "Easing interest rates and strong used-vehicle values are providing some relief to buyers facing elevated monthly payments.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "remains the primary barrier",
+      "quote": "While demand remains strong, new vehicle affordability remains the primary barrier to higher vehicle sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연방 EV 세액공제 폐지는 가격을 높여 미국 EV 수요와 판매 비중을 낮추는 역풍으로 작용한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "연방 EV 세액공제가 폐지되어 EV 관심 소비자가 더 높은 가격에 직면한다.",
+          "quote": "Furthermore, the elimination of Federal Electric Vehicle credits is a headwind that the industry has had to overcome as consumers interested in an EV face higher prices.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 세액공제 폐지 → 소비자 실구매가격 상승 → EV 수요 약화 → EV 판매 비중 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is a headwind",
+      "quote": "Electric vehicles (EV) are expected to account for 6.9% of sales, down 1.9 percentage points, while Plug-in hybrid vehicles (PHEV) are on pace to make up 1.4% of sales, down 1.0 percentage points from March 2025.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 판매 감소가 차종별 할인 구성 차이를 통해 업계 평균 인센티브 변화를 크게 좌우한다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "inventory_incentive",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "EV·비EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV 판매 감소가 평균 할인 변화에 큰 영향을 미친다.",
+          "quote": "However, the changes in average discounts are heavily influenced by the decline in EV sales.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "EV 할인은 940달러 감소하고 비EV 할인은 353달러 증가할 전망이다.",
+          "quote": "Discounts on EVs are expected to average $11,258 in March, down $940 compared with March 2025. Meanwhile, discounts on non-EVs are projected at $3,030, an increase of $353 from last year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV 판매 감소 → 판매 믹스 및 차종별 할인 가중치 변화 → 업계 평균 인센티브 변화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "heavily influenced",
+      "quote": "However, the changes in average discounts are heavily influenced by the decline in EV sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "비EV의 높은 이익률이 제조사의 할인 여력을 높여 비EV 인센티브를 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2026년 3월",
+      "region": "미국",
+      "segment": "비EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "비EV의 이익률이 EV보다 높아 제조사가 비EV 구매 인센티브를 제공할 여지가 크다.",
+          "quote": "The increased availability of discounts on non-EVs was expected, as manufacturers have greater latitude to incentivize the purchase of non-EVs due the higher profit margins they earn on those vehicles relative to EVs.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "비EV의 상대적으로 높은 이익률 → 제조사 할인 여력 확대 → 비EV 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was expected",
+      "quote": "The increased availability of discounts on non-EVs was expected, as manufacturers have greater latitude to incentivize the purchase of non-EVs due the higher profit margins they earn on those vehicles relative to EVs.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 관세발 선구매는 3~4월 판매를 늘린 뒤 후속 월 판매를 억누르는 반작용을 일으켰다.",
+      "causal_type": "result_explanation",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세발 전시장 방문으로 약 17만3천대의 구매가 3~4월로 앞당겨졌다.",
+          "quote": "The first was the tariff-driven rush to showrooms in March and April, when approximately 173,000 additional purchases were pulled forward, followed by a payback period that weighed on subsequent months.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 우려 → 약 17만3천대 구매 선행 → 3~4월 판매 증가 → 이후 수요 공백으로 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "weighed on",
+      "quote": "The first was the tariff-driven rush to showrooms in March and April, when approximately 173,000 additional purchases were pulled forward, followed by a payback period that weighed on subsequent months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연방 EV 세액공제 만료 전 선구매가 2025년 늦여름 EV 판매를 일시적으로 높인 뒤 가을 판매를 억눌렀다.",
+      "causal_type": "result_explanation",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2025년 늦여름~가을",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "9월 30일 연방 EV 세액공제 만료를 앞두고 EV 구매가 선행됐다.",
+          "quote": "The second was the EV pull-ahead ahead of the Sept. 30 expiration of federal EV tax credits, which temporarily inflated EV demand in late summer before shifting to a payback dynamic that persisted into the fall.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연방 EV 세액공제 만료 임박 → EV 구매 선행 → 늦여름 EV 수요 급증 → 가을 반작용으로 판매 약화",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "temporarily inflated",
+      "quote": "The second was the EV pull-ahead ahead of the Sept. 30 expiration of federal EV tax credits, which temporarily inflated EV demand in late summer before shifting to a payback dynamic that persisted into the fall.",
+      "quote_verified": true
+    },
+    {
+      "claim": "팬데믹 당시 신차 생산 감소로 최근 연식 중고차 공급이 계속 낮게 유지된다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "중고차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "팬데믹 기간 신차 생산량이 감소했다.",
+          "quote": "This reflects the continued low supply of recent model-year used vehicles due to lower new-vehicle production during the pandemic.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팬데믹 기간 신차 생산 감소 → 이후 중고차 유입 물량 감소 → 최근 연식 중고차 공급 부족",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "reflects",
+      "quote": "This reflects the continued low supply of recent model-year used vehicles due to lower new-vehicle production during the pandemic.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 큰 폭 판매 감소가 2월 글로벌 경량차 판매의 전년 대비 감소를 주도했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 2월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 시장이 특히 큰 폭으로 위축됐다.",
+          "quote": "Most major markets saw declines, but a particularly notable contraction in China meant that the global industry was unlikely to match year-ago levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 급감 → 글로벌 판매 합계 감소 → 전년 수준 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was unlikely to match",
+      "quote": "February global light-vehicle sales are estimated to have decreased 1.9% year over year to 6.6 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전동화차 보조금 접근 제한과 EV·PHEV 과세가 중국 2월 판매를 감소시켰다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 2월",
+      "region": "중국",
+      "segment": "중국 전체 시장·전동화차",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "정부가 전동화차 보조금 접근을 강화해 일부 저가 모델이 대상에서 제외됐다.",
+          "quote": "Sales in China decreased around 13.4% year over year in February, as the effects of the government’s move to tighten access to subsidies for electrified vehicles were apparent, with some lower-cost models now ineligible for the scheme.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "EV와 PHEV에 5% 세금이 부과됐다.",
+          "quote": "In addition, there is now a 5% tax imposed on EVs and plug-in hybrids, likely further cooling demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "보조금 자격 축소 및 5% 과세 → 전동화차 구매 비용 상승 → 수요 냉각 → 중국 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "likely further cooling demand",
+      "quote": "Sales in China decreased around 13.4% year over year in February, as the effects of the government’s move to tighten access to subsidies for electrified vehicles were apparent, with some lower-cost models now ineligible for the scheme.",
+      "quote_verified": true
+    },
+    {
+      "claim": "실업률 상승과 부진한 경기 전망이 독일의 2월 판매를 압박했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 2월",
+      "region": "독일",
+      "segment": "독일 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "독일 시장은 실업률 상승과 부진한 경제 전망의 영향을 받았다.",
+          "quote": "Meanwhile, European countries also saw declines in February, with the key German market impacted by rising unemployment and a sluggish economic outlook.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "실업률 상승 및 경기 전망 부진 → 자동차 수요 약화 → 독일 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "impacted by",
+      "quote": "Meanwhile, European countries also saw declines in February, with the key German market impacted by rising unemployment and a sluggish economic outlook.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 높은 전년 판매 기준이 3월 글로벌 판매 감소의 주요 원인이 될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년 3월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국의 전년 판매가 견조해 높은 기저를 형성했다.",
+          "quote": "Once again, China is likely to be a major contributor to the year over year loss, with last year’s robust sales now providing a high base effect, something which could be a feature of 2026.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국의 높은 전년 판매 → 높은 비교 기준 → 중국의 전년 대비 감소 기여 → 글로벌 판매 5.5% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is likely to be",
+      "quote": "March sales are expected to decrease 5.5% from March 2025.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 9월 시행된 세금 인하가 인도의 2026년 3월 판매 성장을 지속적으로 뒷받침할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년 3월",
+      "region": "인도",
+      "segment": "인도 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "2025년 9월 시행된 세금 인하가 전년 대비 판매 증가를 계속 유발한다.",
+          "quote": "On the other hand, India is likely to see strong growth in March, as tax reductions implemented in September 2025 continue to generate year over year gains.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "세금 인하 → 차량 구매 부담 완화 → 수요 증가 → 인도 3월 판매 강한 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is likely to see",
+      "quote": "On the other hand, India is likely to see strong growth in March, as tax reductions implemented in September 2025 continue to generate year over year gains.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연초 판매 모멘텀 약화로 중국 연간 판매 전망이 약 30만대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "중국",
+      "segment": "중국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "연초 중국 시장의 모멘텀이 예상보다 약했다.",
+          "quote": "Our Chinese sales outlook has been revised down by around 300k units on the back of weaker momentum in the new year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "연초 판매 모멘텀 약화 → 기존 전망 대비 수요 기대 하향 → 중국 판매 전망 약 30만대 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has been revised down",
+      "quote": "Our Chinese sales outlook has been revised down by around 300k units on the back of weaker momentum in the new year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 등 개발도상국의 성장이 2026년 글로벌 경량차 판매 확대에 크게 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "글로벌 경량차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국은 일부 성장하고 인도 등 개발도상국이 글로벌 판매 확대에 크게 기여한다.",
+          "quote": "Although China should still see some growth in 2026, developing markets such as India will also contribute significantly to the global expansion in light-vehicle sales this year, while most mature markets are expected to see a flat outcome or only modest gains.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국의 일부 성장 및 인도 등 개발도상국의 강한 성장 → 성숙시장 정체 상쇄 → 글로벌 판매 1.9% 증가",
+      "conditions_risks": [
+        {
+          "text": "대부분의 성숙시장은 보합 또는 소폭 증가에 그칠 전망이다.",
+          "quote": "Although China should still see some growth in 2026, developing markets such as India will also contribute significantly to the global expansion in light-vehicle sales this year, while most mature markets are expected to see a flat outcome or only modest gains.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will also contribute significantly",
+      "quote": "Our forecast for total global sales in 2026 stands at 93.5 million units, up 1.9% year over year.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2026년 3월",
+      "units": 1372877,
+      "unit_label": "대",
+      "yoy_pct": -11.4,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for March 2026, including retail and non-retail transactions, are projected to reach 1,372,877, a 11.4% decrease year-over-year, and a 11.9% increase from February 2026",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2026년 3월",
+      "units": 16,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 16.0 million units, down 2.1 million units from March 2025, and up 470,306 units from February 2026.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2026년 1분기",
+      "units": 3655500,
+      "unit_label": "대",
+      "yoy_pct": -7.4,
+      "is_forecast": true,
+      "quote": "New vehicle total sales for Q1 2026 are projected to reach 3,655,500 units, a 7.4% decrease from Q1 2025 when adjusting for the number of selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매",
+      "period": "2026년 3월",
+      "units": 1120601,
+      "unit_label": "대",
+      "yoy_pct": -13.3,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for March 2026 are projected to reach 1,120,601, a 13.3% decrease from March 2025 and a 14.3% increase from February 2026.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 SAAR",
+      "period": "2026년 3월",
+      "units": 13.1,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for retail new-vehicle sales is expected to be 13.1 million units, down 2.1 million units from March 2025 and up 391,242 units from February 2026.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2026년 3월",
+      "units": 252276,
+      "unit_label": "대",
+      "yoy_pct": -2,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 252,276 units in March, down 2.0% from March 2025.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2026년 3월",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -5.5,
+      "is_forecast": true,
+      "quote": "March sales are expected to decrease 5.5% from March 2025.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2026년 3월",
+      "units": 89.3,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The global selling rate is expected to reach 89.3 million units in March, up slightly from a rate of 89.2 million units in March 2025.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전체 판매",
+      "period": "2026년",
+      "units": 93.5,
+      "unit_label": "백만대",
+      "yoy_pct": 1.9,
+      "is_forecast": true,
+      "quote": "Our forecast for total global sales in 2026 stands at 93.5 million units, up 1.9% year over year.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

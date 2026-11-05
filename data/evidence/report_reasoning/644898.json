@@ -1,0 +1,485 @@
+{
+  "report_idx": "644898",
+  "company": "Kia",
+  "date": "2025-11-25",
+  "brokerage": "iM증권",
+  "title": "기아(000270) 인도와 유럽이 힘을 내준다면 그 다음은 PBV",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644898",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:00+00:00",
+  "input_chars": {
+    "raw": 19981,
+    "cleaned": 7587,
+    "sent": 7587
+  },
+  "usage": {
+    "completion_tokens": 5481,
+    "prompt_tokens": 6505,
+    "total_tokens": 11986,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 996,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 4461,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 41,
+    "verified": 40
+  },
+  "volume_stance": "up",
+  "summary": "미국 텔룰라이드 HEV, 유럽 EV 신차, 인도 GST 인하와 현지생산 EV, PBV 라인업 확대를 바탕으로 판매량과 고부가 차종 믹스가 개선될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "미국에서 신형 텔룰라이드 판매가 대폭 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "텔룰라이드",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "수출 물량과 현지 생산을 확대해 신형 텔룰라이드 판매를 늘릴 계획",
+          "quote": "기아는 수출 물량 및 현지 생산확대를 통해 2026년 신형 텔룰라이드 판매를 대폭 늘리겠다는 계획이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2026년부터 텔룰라이드에 HEV 파워트레인 제공",
+          "quote": "이와 반면 기아 텔룰라이드는 당장 2026년부터 HEV PT를 제공할 예정이며,",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "대부분의 경쟁 모델은 HEV 파워트레인 제공이 어렵거나 늦음",
+          "quote": "Honda는 Pilot HEV를 빨라도 2027년에출시할 수 있을 전망이고, 기타 업체의 경우 HEV 출시 자체가 힘들 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수출 물량 및 현지 생산 확대·HEV 파워트레인 제공 → 경쟁 모델 대비 상품 경쟁력 및 공급 확대 → 텔룰라이드 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대폭 늘리겠다는 계획이다",
+      "quote": "기아는 수출 물량 및 현지 생산확대를 통해 2026년 신형 텔룰라이드 판매를 대폭 늘리겠다는 계획이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 텔룰라이드가 미국 HEV·SUV 믹스를 개선할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년부터",
+      "region": "미국",
+      "segment": "HEV·SUV·텔룰라이드",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2세대 텔룰라이드 본격 판매와 HEV 파워트레인 도입",
+          "quote": "2026년부터 2세대텔룰라이드가 본격적으로 판매될 것이고, 이에 따른 추가 믹스 개선이 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2세대 텔룰라이드 본격 판매 및 HEV 도입 → HEV·SUV 판매 비중 상승 → 미국 차종 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "2026년부터 2세대텔룰라이드가 본격적으로 판매될 것이고, 이에 따른 추가 믹스 개선이 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "쏘렌토 HEV의 미국 판매 성장세가 둔화되고 점유율이 하락하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "market_share",
+      "horizon": "2025년 5월 이후",
+      "region": "미국",
+      "segment": "쏘렌토 HEV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "전년 동기의 높은 판매 기저",
+          "quote": "전년 동기 워낙 높은판매대수를 보여준 영향도 있겠으나, 분명 경쟁 차종 판매 확대에 따른 점유율감소 현상이 조금씩 나타나고 있는 것으로 판단된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "경쟁 차종 판매 확대",
+          "quote": "전년 동기 워낙 높은판매대수를 보여준 영향도 있겠으나, 분명 경쟁 차종 판매 확대에 따른 점유율감소 현상이 조금씩 나타나고 있는 것으로 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 전년 기저 및 경쟁 차종 판매 확대 → 쏘렌토 HEV 성장 둔화 → 점유율 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판단된다",
+      "quote": "다만 올해 5월 들어 쏘렌토 HEV의 성장성이 조금씩 주춤하고 있다. 전년 동기 워낙 높은판매대수를 보여준 영향도 있겠으나, 분명 경쟁 차종 판매 확대에 따른 점유율감소 현상이 조금씩 나타나고 있는 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 소매 판매가 전년 동기 대비 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 10월 누적",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 OEM과의 경쟁 심화",
+          "quote": "2025년 10월 누적 기준 기아 유럽 소매 판매량은 43.7만대를 기록하며전년 동기 대비 -3.9% 감소했고, 이는 중국 OEM과의 경쟁 심화에 따른 여파로보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 OEM과의 경쟁 심화 → 기아 판매 압박 → 유럽 소매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "여파로보인다",
+      "quote": "2025년 10월 누적 기준 기아 유럽 소매 판매량은 43.7만대를 기록하며전년 동기 대비 -3.9% 감소했고, 이는 중국 OEM과의 경쟁 심화에 따른 여파로보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매의 역성장세가 점차 둔화되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2H25부터",
+      "region": "유럽",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "기아 친환경차 판매 성장",
+          "quote": "다만 2H25부터 역성장세가 점차 둔화되고 있는 모습인데, 이는 기아친환경차의 성장세에 기인한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "친환경차 성장세를 BEV가 주도",
+          "quote": "기아의 친환경차 구성은 HEV 43%, PHEV 12% BEV 45% 등으로 이루어져 있고, 최근 성장세는 BEV가 주도하고 있는 중이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 중심 친환경차 성장 → 전체 유럽 판매 감소폭 축소 → 역성장세 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기인한다",
+      "quote": "다만 2H25부터 역성장세가 점차 둔화되고 있는 모습인데, 이는 기아친환경차의 성장세에 기인한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV2·EV4 중심 신차 사이클로 유럽 BEV 판매 경쟁력과 물량을 확대할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "유럽",
+      "segment": "BEV·EV2·EV4",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV2와 EV4 등 볼륨 모델 중심의 신차 사이클",
+          "quote": "기아는 EV2, EV4 등 볼륨 모델 중심의 2026년 유럽 신차 사이클로 이를 대응할 수 있을 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "유럽 BEV 수요 반등과 비중 상승",
+          "quote": "유럽 전기차수요는 조금씩 반등하는 모습을 보여주고 있고, BYD 등 주요 업체들은 현지 생산물량 확대를 통해 시장 진출을 본격화하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2027년까지 EV2 10만대, EV4 8만대 현지 생산 체제 구축 계획",
+          "quote": "기아는 2027년까지 EV2 10만대, EV4 8만대 현지 생산 체제 (슬로바키아 공장)를 갖출 계획이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 BEV 수요 반등 → EV2·EV4 출시와 현지 생산 체제 구축 → BEV 수요 대응 및 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "중국 업체의 유럽 시장 진출과 경쟁 심화",
+          "quote": "현재 유럽 BEV 시장은 중국 업체와의 경쟁 심화가 관찰되고 있는 상황이지만, 기아는 EV2, EV4 등 볼륨 모델 중심의 2026년 유럽 신차 사이클로 이를 대응할 수 있을 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "대응할 수 있을 전망이다",
+      "quote": "현재 유럽 BEV 시장은 중국 업체와의 경쟁 심화가 관찰되고 있는 상황이지만, 기아는 EV2, EV4 등 볼륨 모델 중심의 2026년 유럽 신차 사이클로 이를 대응할 수 있을 전망이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 EV·ICE·HEV 신차 출시가 인센티브를 낮출 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "EV·ICE·HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV와 ICE·HEV 신차 출시 예정",
+          "quote": "기아 유럽 인센티브는경쟁 심화에 따라 상당히 높아진 상황인데, 이와 같은 EV에 더해 ICE, HEV 신차출시 또한 예정되어 있어 이를 통한 동사 인센티브 절감 효과도 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV·ICE·HEV 신차 출시 → 제품 경쟁력 강화 → 유럽 인센티브 절감",
+      "conditions_risks": [
+        {
+          "text": "경쟁 심화로 유럽 인센티브가 상당히 높아진 상태",
+          "quote": "기아 유럽 인센티브는경쟁 심화에 따라 상당히 높아진 상황인데, 이와 같은 EV에 더해 ICE, HEV 신차출시 또한 예정되어 있어 이를 통한 동사 인센티브 절감 효과도 기대된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대된다",
+      "quote": "기아 유럽 인센티브는경쟁 심화에 따라 상당히 높아진 상황인데, 이와 같은 EV에 더해 ICE, HEV 신차출시 또한 예정되어 있어 이를 통한 동사 인센티브 절감 효과도 기대된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 판매가 전년 대비 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 10월 누적",
+      "region": "인도",
+      "segment": "전체·Syros·Carens Clavis·Sonet",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "Syros와 Carens Clavis 신차 출시",
+          "quote": "이는 Syros, Carens Clavis 등의신차 출시에 따른 영향도 있겠지만, Sonet 등 기존 기아 인도 전략 차종의 판매호조 또한 관찰되는 등 인도에서 GST 인하 효과가 조금씩 나타나고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "GST 인하 효과와 기존 전략 차종 판매 호조",
+          "quote": "이는 Syros, Carens Clavis 등의신차 출시에 따른 영향도 있겠지만, Sonet 등 기존 기아 인도 전략 차종의 판매호조 또한 관찰되는 등 인도에서 GST 인하 효과가 조금씩 나타나고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시·기존 전략 차종 호조·GST 인하 → 차량 구매 및 판매 회복 → 인도 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "효과가 조금씩 나타나고 있다",
+      "quote": "다만 기아는 2025년 10월 누적 기준 인도 판매량 22.4만대를 기록하며 전년 대비 11.2% 증가했다. 이는 Syros, Carens Clavis 등의신차 출시에 따른 영향도 있겠지만, Sonet 등 기존 기아 인도 전략 차종의 판매호조 또한 관찰되는 등 인도에서 GST 인하 효과가 조금씩 나타나고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 인도 자동차 판매 업황이 본격 반등할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "승용차 GST가 28% 수준에서 18%로 인하",
+          "quote": "2025년 9월 22일부로 승용차 GST가 18%로 인하되었고, 연초부터 GST 인하에 대한 기대감이 높아소비자들이 GST 인하 후로 차량 구매를 미뤄온 탓에 인도 자동차 업황은 썩않았던 것이 사실이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "주요 인도 OEM 판매가 2025년 10월부터 증가세 전환",
+          "quote": "실제로 주요 인도 OEM들의 판매 실적 또한 2025년 10월을 기점으로 증가세에들어선 사실을 찾아볼 수 있는 등 이는 2026년이 본격적인 업황 반등의 해임을유추해볼 수 있는 근거이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GST 인하 전 구매 이연 → GST 인하 시행 및 이연 수요 유입 → 주요 OEM 판매 증가 → 2026년 업황 반등",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "유추해볼 수 있는 근거이다",
+      "quote": "실제로 주요 인도 OEM들의 판매 실적 또한 2025년 10월을 기점으로 증가세에들어선 사실을 찾아볼 수 있는 등 이는 2026년이 본격적인 업황 반등의 해임을유추해볼 수 있는 근거이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Syros EV가 기아의 초기 인도 전기차 시장점유율 확보에 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "2026년",
+      "region": "인도",
+      "segment": "EV·Syros EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "볼륨 모델 Syros의 EV 출시",
+          "quote": "또한 2026년 출시가 예정된 전통적인 볼륨 모델 Syros의 EV 차량은 초기 인도 전기차 시장 M/S 확보에 큰 힘이 될 것으로 판단한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "수입 전기차에 100%가 넘는 관세가 부과돼 현지 생산 업체 중심 경쟁 예상",
+          "quote": "인도정부는 수입 전기차에 대해 100%를 상회하는 수입 관세를 부여하고 있기때문에, 전기차 시장은 내연기관과 마찬가지로 현지 생산 설비가 있는 소수업체간의 경쟁 구도가 나타날 것이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "Syros EV를 현지 생산해 제품 경쟁력 확보",
+          "quote": "Syros의 EV 또한 현지 생산을 통해 제품 경쟁력을 확보해 나갈 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 수입관세 → 현지 생산 업체 중심의 경쟁 구도 → 현지 생산 Syros EV의 경쟁력 확보 → 초기 EV 시장점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "큰 힘이 될 것으로 판단한다",
+      "quote": "또한 2026년 출시가 예정된 전통적인 볼륨 모델 Syros의 EV 차량은 초기 인도 전기차 시장 M/S 확보에 큰 힘이 될 것으로 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "PBV 판매가 2026년 5만대에서 2030년 25만대로 확대되고 전체 도매 믹스의 5.9%를 차지할 목표다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년~2030년",
+      "region": "글로벌",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "PV5 파생 모델과 PV7·PV9를 순차 출시",
+          "quote": "이후 2026년부터 오픈베드, 카고 컴팩트 등 PV5 파생 모델 출시를 예정하고 있으며, 더 나아가 PV7, PV9 상위 트림 차량 또한 순차적으로 공개될 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "PBV 판매 목표는 2026년 5만대, 2028년 22만대, 2030년 25만대",
+          "quote": "기아는 PBV 판매 가이던스를 2026년 5만대, 2028년 22만대, 2030년 25만대를 목표하고있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PV5 파생 모델 및 PV7·PV9 순차 출시 → PBV 제품군 확대 → 글로벌 PBV 판매 증가 및 도매 믹스 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표하고있다",
+      "quote": "기아는 PBV 판매 가이던스를 2026년 5만대, 2028년 22만대, 2030년 25만대를 목표하고있다. 이에 따르면 2030년 기아 전체 도매 판매 중 5.9%가 PBV로 구성되는것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "Flexible Body System과 상위 모델 추가로 PBV의 다목적·상용차 판매 범위가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "PBV·PV5·PV7·PV9",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "후면부 모듈화로 PV5를 최대 16개 차종으로 확대 가능",
+          "quote": "실제로기아 PV5의 경우 세부 차종이 모두 전면부와 후면부 1열 구조를 공유하고, 다양한 후면부를 모듈화해 총 16개 차종까지 확대 가능한 플랫폼이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "PV7과 PV9 추가 시 제공 차종 범위 확대",
+          "quote": "출시가 예정된 PV7, PV9가 추가된다면 그 범위는 더커질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차체 모듈화 → 다양한 사양과 다품종 생산 가능 → PV7·PV9까지 제품 범위 확대 → 다목적·상용차 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "더커질 전망이다",
+      "quote": "출시가 예정된 PV7, PV9가 추가된다면 그 범위는 더커질 전망이다. 이를 통해 PBV는 현재 기아가 판매중인 카니발, 봉고를 아우르는통한 다목적 차량 판매 확대에 나설 것",
+      "quote_verified": false
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 PBV 판매",
+      "period": "2026년",
+      "units": 5,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 PBV 판매 가이던스를 2026년 5만대, 2028년 22만대, 2030년 25만대를 목표하고있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PBV 판매",
+      "period": "2028년",
+      "units": 22,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 PBV 판매 가이던스를 2026년 5만대, 2028년 22만대, 2030년 25만대를 목표하고있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PBV 판매",
+      "period": "2030년",
+      "units": 25,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "기아는 PBV 판매 가이던스를 2026년 5만대, 2028년 22만대, 2030년 25만대를 목표하고있다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

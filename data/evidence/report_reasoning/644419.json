@@ -1,0 +1,233 @@
+{
+  "report_idx": "644419",
+  "company": "Kia",
+  "date": "2025-11-03",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [3Q25 Review] 관세 15%와 신차 확대로 ’26년 실적 우상향",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644419",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:33:41+00:00",
+  "input_chars": {
+    "raw": 12821,
+    "cleaned": 1304,
+    "sent": 1304
+  },
+  "usage": {
+    "completion_tokens": 3206,
+    "prompt_tokens": 2914,
+    "total_tokens": 6120,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 963,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 870,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "up",
+  "summary": "’26년 신차 확대와 미국 HEV 현지 생산, 유럽 BEV 라인업 확충을 통해 판매량·점유율·친환경차 믹스가 개선될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "신차 효과로 시장 점유율이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "’26년",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "’26년에도 신차 출시 확대",
+          "quote": "또한, ’26년에도 신차 출시가 확대됨에 따라, 신차 효과를 통한 시장 점유율확대와 인센티브 완화로 수익성이 회복하는 흐름이 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시 확대 → 신차 효과 → 시장 점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "또한, ’26년에도 신차 출시가 확대됨에 따라, 신차 효과를 통한 시장 점유율확대와 인센티브 완화로 수익성이 회복하는 흐름이 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차 효과로 인센티브 부담이 완화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "’26년",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "’26년에도 신차 출시 확대",
+          "quote": "또한, ’26년에도 신차 출시가 확대됨에 따라, 신차 효과를 통한 시장 점유율확대와 인센티브 완화로 수익성이 회복하는 흐름이 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시 확대 → 신차 효과 → 인센티브 완화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "또한, ’26년에도 신차 출시가 확대됨에 따라, 신차 효과를 통한 시장 점유율확대와 인센티브 완화로 수익성이 회복하는 흐름이 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 강한 HEV 수요에 대응해 현지 생산이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "’26년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 HEV 수요가 강함",
+          "quote": "미국의 경우 수요가강한 HEV 중심의 현지 생산 확대(텔루라이드, 스포티지 등)를 통해 미국판매량 증가와 관세 영향 최소화 통한 수익성 확대를 동시에 추구.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV 수요 강세 → 텔루라이드·스포티지 등 HEV 중심 현지 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대",
+      "quote": "미국의 경우 수요가강한 HEV 중심의 현지 생산 확대(텔루라이드, 스포티지 등)를 통해 미국판매량 증가와 관세 영향 최소화 통한 수익성 확대를 동시에 추구.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 중심 현지 생산 확대로 미국 판매량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "’26년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국에서 HEV 수요가 강함",
+          "quote": "미국의 경우 수요가강한 HEV 중심의 현지 생산 확대(텔루라이드, 스포티지 등)를 통해 미국판매량 증가와 관세 영향 최소화 통한 수익성 확대를 동시에 추구.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "텔루라이드·스포티지 등 현지 생산 확대",
+          "quote": "미국의 경우 수요가강한 HEV 중심의 현지 생산 확대(텔루라이드, 스포티지 등)를 통해 미국판매량 증가와 관세 영향 최소화 통한 수익성 확대를 동시에 추구.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "강한 HEV 수요 → HEV 중심 현지 생산 확대 → 미국 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "동시에 추구",
+      "quote": "미국의 경우 수요가강한 HEV 중심의 현지 생산 확대(텔루라이드, 스포티지 등)를 통해 미국판매량 증가와 관세 영향 최소화 통한 수익성 확대를 동시에 추구.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 BEV 중심 시장 점유율이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "’26년",
+      "region": "유럽",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "슬로박 공장의 전동화 전환에 따른 단산 영향 종료",
+          "quote": "또한, 유럽의 경우도 슬로박 공장의 전동화 전환으로 인한 단산 영향이 마무리되고, 올해 하반기 출시된 EV4, EV5의 판매 본격화와 ’26년 상반기 EV2 출시로 BEV 풀라인업을 구축하며 BEV 중심 M/S 확대가 예상.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EV4·EV5 판매 본격화와 ’26년 상반기 EV2 출시",
+          "quote": "또한, 유럽의 경우도 슬로박 공장의 전동화 전환으로 인한 단산 영향이 마무리되고, 올해 하반기 출시된 EV4, EV5의 판매 본격화와 ’26년 상반기 EV2 출시로 BEV 풀라인업을 구축하며 BEV 중심 M/S 확대가 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "슬로박 공장 단산 영향 종료·EV4 및 EV5 판매 본격화·EV2 출시 → BEV 풀라인업 구축 → 유럽 BEV 시장 점유율 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "예상",
+      "quote": "또한, 유럽의 경우도 슬로박 공장의 전동화 전환으로 인한 단산 영향이 마무리되고, 올해 하반기 출시된 EV4, EV5의 판매 본격화와 ’26년 상반기 EV2 출시로 BEV 풀라인업을 구축하며 BEV 중심 M/S 확대가 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "친환경차 중심 신차 판매 확대로 제품 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "’26년",
+      "region": "글로벌",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "친환경차 중심 신차 판매 확대",
+          "quote": "금번 15% 타결에 따른 ’26년 관세 부담 경감으로 영업이익 개선 기대되고, 친환경차 중심 신차 판매 확대를 통한 점유율 확대 및 제품 믹스 개선기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 중심 신차 판매 확대 → 친환경차 판매 비중 상승 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "개선기대",
+      "quote": "금번 15% 타결에 따른 ’26년 관세 부담 경감으로 영업이익 개선 기대되고, 친환경차 중심 신차 판매 확대를 통한 점유율 확대 및 제품 믹스 개선기대.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "3Q25",
+      "units": 78.5,
+      "unit_label": "만대",
+      "yoy_pct": 2.8,
+      "is_forecast": false,
+      "quote": "글로벌 도매 기준 3Q 판매량 78.5만대(+2.8%) 기록하며 유의미한성장 지속했고, 글로벌 ASP도 믹스 개선 등을 통해 38.6백만원으로 전년 동기대비 2.3백만원(+6.3%) 상승.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

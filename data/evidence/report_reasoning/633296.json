@@ -1,0 +1,550 @@
+{
+  "report_idx": "633296",
+  "company": "Kia",
+  "date": "2024-07-29",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 밸런스 게임 : 펀더멘털 vs 기대감",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=633296",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:12+00:00",
+  "input_chars": {
+    "raw": 22118,
+    "cleaned": 3098,
+    "sent": 3098
+  },
+  "usage": {
+    "completion_tokens": 7009,
+    "prompt_tokens": 3958,
+    "total_tokens": 10967,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1772,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1914,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 42,
+    "verified": 42
+  },
+  "volume_stance": "mixed",
+  "summary": "북미 ICE·HEV와 SUV 판매는 견조하지만 단기 개선 속도는 둔화될 수 있으며, 2H24 인도·유럽 신차 및 재고 개선과 2025년 생산능력 확충이 판매 회복을 이끌 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q24 북미 판매는 ICE·HEV 중심으로 호조를 보였다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q24",
+      "region": "북미",
+      "segment": "ICE/HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "ICE·HEV 중심의 북미 판매 호조가 전체 실적을 견인했다.",
+          "quote": "ICE/HEV 중심 북미 판매 호조가 전체 실적 견인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 ICE·HEV 판매 호조 → 북미 판매 증가 → 전체 실적 견인",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "ICE/HEV 중심 북미 판매 호조가 전체 실적 견인.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2H24 인도 판매는 신차 모멘텀과 가용재고 개선으로 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2H24",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "인도 신차 모멘텀이 재개된다.",
+          "quote": "2) 인도/유럽 신차 모멘텀/가용재고 개선에 따른 회복 예상",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "가용재고가 개선된다.",
+          "quote": "2) 인도/유럽 신차 모멘텀/가용재고 개선에 따른 회복 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 모멘텀 재개·가용재고 개선 → 판매 가능한 물량과 수요 확대 → 인도 판매 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복 예상",
+      "quote": "2) 인도/유럽 신차 모멘텀/가용재고 개선에 따른 회복 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "2H24 유럽 판매는 신차 모멘텀과 가용재고 개선으로 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2H24",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽 신차 모멘텀이 재개된다.",
+          "quote": "2) 인도/유럽 신차 모멘텀/가용재고 개선에 따른 회복 예상",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "가용재고가 개선된다.",
+          "quote": "2) 인도/유럽 신차 모멘텀/가용재고 개선에 따른 회복 예상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 모멘텀 재개·가용재고 개선 → 판매 가능한 물량과 수요 확대 → 유럽 판매 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "회복 예상",
+      "quote": "2) 인도/유럽 신차 모멘텀/가용재고 개선에 따른 회복 예상",
+      "quote_verified": true
+    },
+    {
+      "claim": "소비자 선호에 힘입어 차종·트림·전동화 중심의 믹스 개선이 중장기적으로 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "중장기",
+      "region": "글로벌",
+      "segment": "차종/트림/전동화",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "최근 소비자 선호가 믹스 개선 방향을 지지한다.",
+          "quote": "최근 소비자의 선호도 봤을 때, 믹스 개선의 방향서은 중장기로도 지속 유효",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "차종·트림 및 전동화·디지털화 관련 믹스 개선이 지속되고 있다.",
+          "quote": "최근 차종&트림 및 전동화/Digitalization 관련 믹스 개선 지속",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 선호 → 차종·트림·전동화 차량 수요 확대 → 고부가 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 유효",
+      "quote": "최근 소비자의 선호도 봤을 때, 믹스 개선의 방향서은 중장기로도 지속 유효",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국과 SUV 중심의 판매 호조는 중장기 지속되나 2H24~2025년 단기 개선 속도는 둔화될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2H24~2025년",
+      "region": "미국",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 성장세와 SUV 중심 호조가 이어지고 있다.",
+          "quote": "미국 성장세 및 SUV 중심 호조 등 흐름은 중장기 지속되 것이나, 2H24~2025년단기 개선 속도 둔화될 가능성 또한 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 성장세·SUV 선호 → SUV 판매 호조 지속 → 다만 단기 개선 속도 둔화 가능",
+      "conditions_risks": [
+        {
+          "text": "2H24~2025년 단기 개선 속도가 둔화될 수 있다.",
+          "quote": "미국 성장세 및 SUV 중심 호조 등 흐름은 중장기 지속되 것이나, 2H24~2025년단기 개선 속도 둔화될 가능성 또한 있음",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "둔화될 가능성 또한 있음",
+      "quote": "미국 성장세 및 SUV 중심 호조 등 흐름은 중장기 지속되 것이나, 2H24~2025년단기 개선 속도 둔화될 가능성 또한 있음",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 내 점유율은 판매 물량 증가와 브랜드력 강화로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "최근",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "판매 물량 증가와 브랜드력 강화가 미국 점유율 상승에 기여했다.",
+          "quote": "최근 미국 내 점유율 상승은 Q 증가와 + 브랜드력 강화에 기인",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매 물량 증가·브랜드력 강화 → 미국 시장 내 판매 경쟁력 제고 → 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기인",
+      "quote": "최근 미국 내 점유율 상승은 Q 증가와 + 브랜드력 강화에 기인",
+      "quote_verified": true
+    },
+    {
+      "claim": "기타 지역 판매 물량 증가로 기아 판매에서 미국이 차지하는 비중은 낮아질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "지역별 판매 비중",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "기타 지역 물량이 증가한다.",
+          "quote": "기타 지역 물량 증가에 따라 기아 내 미국 비중은 낮아질 수 있음",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기타 지역 판매 물량 증가 → 글로벌 판매의 지역 구성이 다변화 → 미국 판매 비중 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "낮아질 수 있음",
+      "quote": "기타 지역 물량 증가에 따라 기아 내 미국 비중은 낮아질 수 있음",
+      "quote_verified": true
+    },
+    {
+      "claim": "전기차 캐즘과 ICE·BEV 혼류 생산에 따른 실익 문제로 공격적인 BEV 물량 확대 정책을 사용하지 않고 있다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "현재",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장별 전기차 캐즘 등 환경을 고려하고 있다.",
+          "quote": "각 시장별로 전기차 캐즘 비롯한 여러 환경 고려해 최적의 전략 고민 중",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "ICE·BEV 혼류 생산 구조에서 BEV 확대의 실익을 검토하고 있다.",
+          "quote": "기아의 경우, ICE-BEV 혼류 생산 중. 이에 BEV 확대 통한 실익에 대한 고민 필요",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 캐즘·혼류 생산 구조 → BEV 확대의 실익 불확실 → 공격적인 BEV 물량 정책 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "고민 필요",
+      "quote": "기아의 경우, ICE-BEV 혼류 생산 중. 이에 BEV 확대 통한 실익에 대한 고민 필요",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서는 IRA를 고려해 BEV 현금 인센티브를 적극적으로 지급하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "현재",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA를 감안해 현금 인센티브를 지급한다.",
+          "quote": "미국에서는 IRA 감안하여 적극적으로 현금 인센티브 지급하고 있다고 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 환경 고려 → BEV 가격 경쟁력 보완 → 현금 인센티브 적극 지급",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단",
+      "quote": "미국에서는 IRA 감안하여 적극적으로 현금 인센티브 지급하고 있다고 판단",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 조지아 공장 가동으로 IRA 보조금을 받으면 미국 BEV 인센티브가 낮아질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "조지아 공장 가동 후 IRA 보조금 수령이 가능해진다.",
+          "quote": "2025년 조지아 공장 가동으로 IRA 보조금 받을 경우 BEV 인센은 낮아질 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "조지아 공장 가동 → IRA 보조금 수령 → 자체 BEV 인센티브 부담 축소",
+      "conditions_risks": [
+        {
+          "text": "IRA 보조금을 받을 경우에 인센티브가 낮아진다.",
+          "quote": "2025년 조지아 공장 가동으로 IRA 보조금 받을 경우 BEV 인센은 낮아질 것",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "받을 경우",
+      "quote": "2025년 조지아 공장 가동으로 IRA 보조금 받을 경우 BEV 인센은 낮아질 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV3 출시를 통해 전기차 시장 내 입지를 적극적으로 확대할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3를 출시하고 가격 포지셔닝을 강화한다.",
+          "quote": "다만, EV3 출시하면서 가격 포지셔닝부터 시장 내 적극적인 입지 취해나갈 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3 출시·가격 포지셔닝 → 전기차 시장 경쟁력 강화 → 시장 내 입지 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "취해나갈 것",
+      "quote": "다만, EV3 출시하면서 가격 포지셔닝부터 시장 내 적극적인 입지 취해나갈 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "신규 화성 EV 플랜트 가동으로 2025년 국내 EV 생산능력이 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "신규 화성 EV 플랜트가 생산능력 증가의 핵심이다.",
+          "quote": "신규 화성EV플랜트, 메타플랜트(50만대중 기아가 20만대 수준)가 핵심",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신규 화성 EV 플랜트 → EV 생산설비 확대 → 국내 EV 생산능력 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "핵심",
+      "quote": "신규 화성EV플랜트, 메타플랜트(50만대중 기아가 20만대 수준)가 핵심",
+      "quote_verified": true
+    },
+    {
+      "claim": "메타플랜트 가동으로 2025년 미국 내 기아 생산능력이 약 20만대 늘어날 기반이 마련된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "메타플랜트 50만대 중 기아 몫은 약 20만대다.",
+          "quote": "신규 화성EV플랜트, 메타플랜트(50만대중 기아가 20만대 수준)가 핵심",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "메타플랜트 가동 → 기아 생산능력 약 20만대 확보 → 미국 현지 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "핵심",
+      "quote": "신규 화성EV플랜트, 메타플랜트(50만대중 기아가 20만대 수준)가 핵심",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 신차 투입에 맞춰 인도 생산능력의 추가 증설을 준비한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년",
+      "region": "인도",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 인도 신차 투입이 예정돼 있다.",
+          "quote": "인도 현재 30~35만대 => 2025년 신차 투입에 따라 추가 증설 준비 예정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년 신차 투입 → 추가 생산 물량 필요 → 인도 생산능력 증설",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "준비 예정",
+      "quote": "인도 현재 30~35만대 => 2025년 신차 투입에 따라 추가 증설 준비 예정",
+      "quote_verified": true
+    },
+    {
+      "claim": "전기차 캐즘이 이미 진행된 상황이어서 BEV 판매의 추가 하락이나 부진 폭은 제한적일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "현재 전기차 캐즘 상황이 반영돼 추가 하락 여력이 제한적이다.",
+          "quote": "그럼에도, 장기 BEV 방향성은 유효할 것. 또, 현재 캐즘 상황 감안 시 추가 하락/ 부진폭도 제한적일 것으로 판단",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "현재 전기차 캐즘 진행 → 추가적인 수요 악화 여력 축소 → BEV 판매 추가 하락 폭 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "제한적일 것으로 판단",
+      "quote": "그럼에도, 장기 BEV 방향성은 유효할 것. 또, 현재 캐즘 상황 감안 시 추가 하락/ 부진폭도 제한적일 것으로 판단",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2Q24",
+      "units": 79.5,
+      "unit_label": "만대",
+      "yoy_pct": -2,
+      "is_forecast": false,
+      "quote": "2Q24 도매판매는 79.5만대(-2%)",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 도매",
+      "period": "2Q24",
+      "units": 13.8,
+      "unit_label": "만대",
+      "yoy_pct": -8,
+      "is_forecast": false,
+      "quote": "주요 지역별로는 국내 13.8만대(-8%), 북미 27.8만대(+6%), 유럽 14.6만대(-12.5%), 인도 6.1만대(-15%), 중남미 3.9만대 (+7%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 도매",
+      "period": "2Q24",
+      "units": 27.8,
+      "unit_label": "만대",
+      "yoy_pct": 6,
+      "is_forecast": false,
+      "quote": "주요 지역별로는 국내 13.8만대(-8%), 북미 27.8만대(+6%), 유럽 14.6만대(-12.5%), 인도 6.1만대(-15%), 중남미 3.9만대 (+7%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 도매",
+      "period": "2Q24",
+      "units": 14.6,
+      "unit_label": "만대",
+      "yoy_pct": -12.5,
+      "is_forecast": false,
+      "quote": "주요 지역별로는 국내 13.8만대(-8%), 북미 27.8만대(+6%), 유럽 14.6만대(-12.5%), 인도 6.1만대(-15%), 중남미 3.9만대 (+7%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 도매",
+      "period": "2Q24",
+      "units": 6.1,
+      "unit_label": "만대",
+      "yoy_pct": -15,
+      "is_forecast": false,
+      "quote": "주요 지역별로는 국내 13.8만대(-8%), 북미 27.8만대(+6%), 유럽 14.6만대(-12.5%), 인도 6.1만대(-15%), 중남미 3.9만대 (+7%) 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중남미 도매",
+      "period": "2Q24",
+      "units": 3.9,
+      "unit_label": "만대",
+      "yoy_pct": 7,
+      "is_forecast": false,
+      "quote": "주요 지역별로는 국내 13.8만대(-8%), 북미 27.8만대(+6%), 유럽 14.6만대(-12.5%), 인도 6.1만대(-15%), 중남미 3.9만대 (+7%) 기록.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

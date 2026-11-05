@@ -1,0 +1,99 @@
+{
+  "report_idx": "651089",
+  "company": "Kia",
+  "date": "2026-07-27",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 2Q26 방어력 입증  3Q26 공격력 공개",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651089",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:37:08+00:00",
+  "input_chars": {
+    "raw": 11380,
+    "cleaned": 1327,
+    "sent": 1327
+  },
+  "usage": {
+    "completion_tokens": 1383,
+    "prompt_tokens": 2878,
+    "total_tokens": 4261,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 837,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 834,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 4,
+    "verified": 4
+  },
+  "volume_stance": "up",
+  "summary": "가격 경쟁력이 높은 BEV 라인업 출시가 생산 가동률을 지지했으나, 경쟁 심화로 인센티브 지급은 확대됐다.",
+  "chains": [
+    {
+      "claim": "경쟁 심화로 인센티브 지급액이 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "경쟁 심화",
+          "quote": "그러나 경쟁 심화에 따른 인센티브 지급액 (할인) 확대가 수익성 훼손 (매출 성장보다낮은 영업이익 성장률)을 야기 중이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경쟁 심화 → 할인 필요성 증가 → 인센티브 지급액 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "야기 중이다",
+      "quote": "그러나 경쟁 심화에 따른 인센티브 지급액 (할인) 확대가 수익성 훼손 (매출 성장보다낮은 영업이익 성장률)을 야기 중이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "가격 경쟁력이 높은 BEV 라인업 출시로 생산 가동률의 견조한 흐름이 이어졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "가격 경쟁력이 뛰어난 BEV 라인업 EV2~5 출시",
+          "quote": "가격 경쟁력이 뛰어난 BEV 라인업 (EV2~5) 출시를 통해 생산 가동률부터 영업현금흐름까지 단단한 흐름을 이어가고 있는 방어력은 입증됐다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격 경쟁력이 뛰어난 BEV 라인업 출시 → 생산 가동 확대 → 생산 가동률의 견조한 흐름 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "단단한 흐름을 이어가고 있는",
+      "quote": "가격 경쟁력이 뛰어난 BEV 라인업 (EV2~5) 출시를 통해 생산 가동률부터 영업현금흐름까지 단단한 흐름을 이어가고 있는 방어력은 입증됐다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

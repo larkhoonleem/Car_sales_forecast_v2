@@ -1,0 +1,745 @@
+{
+  "report_idx": "t1-cf30c7afedce",
+  "company": "미국 시장",
+  "date": "2025-06-25",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData Automotive Forecast June 2025",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:46:10+00:00",
+  "input_chars": {
+    "raw": 13819,
+    "cleaned": 13819,
+    "sent": 13819
+  },
+  "usage": {
+    "completion_tokens": 9474,
+    "prompt_tokens": 5336,
+    "total_tokens": 14810,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2049,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3300,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 62,
+    "verified": 62
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 6월 판매는 관세 전 구매 당김의 반작용과 할인 축소로 억제되지만, 연간 글로벌 판매는 전년보다 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "관세 회피를 위해 3~4월에 앞당겨진 구매의 반작용으로 미국 6월 판매가 실제 수요 수준보다 낮아진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "3~4월 관세발 가격 인상 전에 구매하려는 수요로 약 17만3천 대가 추가 판매됐다.",
+          "quote": "In those months, approximately 173,000 extra vehicles were sold as buyers pulled purchases forward in anticipation of future tariff-driven price hikes.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세발 가격 인상 우려 → 3~4월 구매 선행 → 이후 수요 공백 → 6월 판매 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has now become",
+      "quote": "That pull-ahead effect has now become a payback effect, deflating June sales below the actual level of vehicle demand.",
+      "quote_verified": true
+    },
+    {
+      "claim": "딜러 소프트웨어 장애로 2024년 6월 미국 소매 판매가 약 8만5천 대 감소해 2025년 6월 전년 대비 실적이 실제보다 양호해 보인다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "대규모 딜러 소프트웨어 장애가 다수 딜러의 판매 능력을 제한했다.",
+          "quote": "The first is that year-over-year comparisons are affected by a large dealer software outage event that limited many dealers’ ability to sell vehicles in June 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "딜러 소프트웨어 장애 → 거래 처리 능력 제한 → 2024년 6월 소매 판매 약 8만5천 대 감소 → 2025년 전년 대비 증가율 과대 표시",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "meaning that",
+      "quote": "This event reduced retail sales by approximately 85,000 vehicles, meaning that year-over-year sales results appear considerably more favorable than they actually are.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일이 전년보다 이틀 적어 미국 6월 총판매는 판매일 미조정 기준으로 5.4% 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2025년 6월 판매일은 24일로 전년보다 이틀 적다.",
+          "quote": "June 2025 has 24 selling days, two fewer than June 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일 감소 → 차량 판매 기회 감소 → 미조정 총판매 전년 대비 5.4% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 5.4% from 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 비용 압력에 따른 할인 축소로 가격 부담이 큰 소비자들이 구매를 미루면서 미국 판매가 억제된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "미국",
+      "segment": "가격 민감 소비자",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "MSRP 대비 인센티브가 2025년 1월 6.1%에서 6월 5%로 하락했다.",
+          "quote": "Specifically, incentive spending expressed as a percentage of MSRP has declined from 6.1% in January 2025 to just 5% in June.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "관세가 제조사 비용 압력을 높여 할인 축소를 유발했다.",
+          "quote": "This reflects the cost-pressure tariffs are creating for manufacturers, but it is also causing some shoppers looking for affordable vehicles to remain on the sidelines.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 비용 압력 → 제조사 할인 축소 → 차량 구매 부담 증가 → 가격 민감 소비자의 구매 보류 → 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is also causing",
+      "quote": "This reflects the cost-pressure tariffs are creating for manufacturers, but it is also causing some shoppers looking for affordable vehicles to remain on the sidelines.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세로 인한 제조사 비용 압력이 미국 신차 인센티브율을 낮춘다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 1~6월",
+      "region": "미국",
+      "segment": "신차 인센티브",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "관세가 제조사의 차량당 비용을 높인다.",
+          "quote": "On average, current tariffs raise manufacturers’ costs about $4,275 per vehicle, though the amounts vary widely depending on production and sourcing locations.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 → 제조사 비용 상승 → 할인 여력 축소 → MSRP 대비 인센티브율 하락",
+      "conditions_risks": [
+        {
+          "text": "비용 상승 폭은 생산 및 조달 지역에 따라 크게 다르다.",
+          "quote": "On average, current tariffs raise manufacturers’ costs about $4,275 per vehicle, though the amounts vary widely depending on production and sourcing locations.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "reflects",
+      "quote": "This reflects the cost-pressure tariffs are creating for manufacturers",
+      "quote_verified": true
+    },
+    {
+      "claim": "제조사들이 수익성이 낮은 플릿보다 소매 고객을 우선하면서 미국 6월 플릿 판매가 12.7% 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제조사들이 상대적으로 수익성이 낮은 플릿 채널보다 소매 구매자를 우선한다.",
+          "quote": "Fleet sales are projected to decline 12.7% from a year ago, as manufacturers continue to prioritize retail buyers over the historically less profitable fleet channel.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제조사 판매 배분의 소매 우선 → 플릿 공급·판매 축소 → 플릿 판매 12.7% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected",
+      "quote": "Fleet sales are projected to decline 12.7% from a year ago, as manufacturers continue to prioritize retail buyers over the historically less profitable fleet channel.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세발 가격 인상 우려로 구매가 앞당겨지면서 2025년 3~4월 미국 판매가 약 17만3천 대 늘었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3~4월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "소비자들이 향후 관세발 가격 인상을 예상했다.",
+          "quote": "The second factor is payback from the tariff-related rush to showrooms in March and April of this year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "향후 관세발 가격 인상 예상 → 구매 시점 선행 → 3~4월 약 17만3천 대 추가 판매",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "approximately",
+      "quote": "In those months, approximately 173,000 extra vehicles were sold as buyers pulled purchases forward in anticipation of future tariff-driven price hikes.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 6월 소프트웨어 장애 이후 딜러의 거래 처리 능력이 회복되면서 2024년 7월 판매가 부풀려졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 7월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "2024년 6월 딜러 소프트웨어 장애로 처리되지 못한 거래가 7월로 이월됐다.",
+          "quote": "The dealer software outages that depressed sales in June 2024 resulted in inflated July 2024 sales as dealers recovered their ability to process transactions.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "6월 소프트웨어 장애 → 거래 처리 지연 → 7월 처리 능력 회복 → 7월 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "resulted in",
+      "quote": "The dealer software outages that depressed sales in June 2024 resulted in inflated July 2024 sales as dealers recovered their ability to process transactions.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 관련 구매 당김의 반작용이 7월에는 약해져 미국 판매에 대한 하방 압력이 완화된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 7월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "6월 판매를 억제했던 구매 당김의 반작용이 7월에 점차 약해진다.",
+          "quote": "Meanwhile, the payback effect from the tariff-related rush to showrooms that affected June 2025 sales will taper in July",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "구매 선행의 반작용 약화 → 수요 공백 축소 → 7월 판매 하방 압력 완화",
+      "conditions_risks": [
+        {
+          "text": "7월 실적은 제조사의 가격 및 인센티브 결정에 크게 좌우된다.",
+          "quote": "July results will be heavily influenced by manufacturers' pricing and incentive decisions.",
+          "quote_verified": true
+        },
+        {
+          "text": "가격 및 인센티브 결정은 불확실한 관세 전망과 연계된다.",
+          "quote": "Those decisions are intrinsically linked to expectations on tariffs, which remain uncertain.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "will taper",
+      "quote": "Meanwhile, the payback effect from the tariff-related rush to showrooms that affected June 2025 sales will taper in July",
+      "quote_verified": true
+    },
+    {
+      "claim": "친숙성, 빠른 연료비 회수와 차종 확대가 미국 하이브리드 소매 점유율을 사상 최고인 14.1%로 높인다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년 6월",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "하이브리드는 소비자에게 익숙하고 일부 모델은 2년 이내 연료비 절감으로 추가 비용을 회수할 수 있다.",
+          "quote": "Hybrids benefit from decades of familiarity, making them an easy purchase by shoppers. Dealers also highlight their value, with some models offering fuel savings that are recouped in less than two years.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "미국 하이브리드 선택지가 2년 전 6개 브랜드 30개 모델에서 10개 브랜드 39개 모델로 늘었다.",
+          "quote": "U.S. shoppers can choose from 39 models across 10 nameplates, compared with 30 models from only six brands two years ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 친숙성·연료비 절감 가치·라인업 확대 → 구매 매력과 선택지 증가 → 하이브리드 소매 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are behind the gains",
+      "quote": "Hybrids are making waves again, setting a monthly record for June with a retail share of 14.1%, up 3.8 percentage points from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "노후차 폐차 인센티브 연장과 신에너지차 세제 혜택이 2025년 5월 중국 판매 증가를 지원했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 5월",
+      "region": "중국",
+      "segment": "중국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 정부가 폐차 인센티브를 2025년 말까지 연장하고 신에너지차 세제 혜택을 유지했다.",
+          "quote": "In China, the fact that the government has extended its scrappage incentives through the end of 2025 helped sales, as did continued tax breaks on new energy vehicles.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "폐차 인센티브 연장·신에너지차 세제 혜택 → 구매 유인 강화 → 중국 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "helped sales",
+      "quote": "In China, the fact that the government has extended its scrappage incentives through the end of 2025 helped sales, as did continued tax breaks on new energy vehicles.",
+      "quote_verified": true
+    },
+    {
+      "claim": "전년보다 많은 판매일이 2025년 5월 북미 판매 증가를 만들었으며, 판매일 조정 기준으로는 감소했을 것이다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 5월",
+      "region": "북미",
+      "segment": "북미 전체 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2024년 5월보다 판매일이 많았다.",
+          "quote": "Meanwhile, North America’s gains were largely fueled by favorable calendar effects, with additional selling days compared with May 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "추가 판매일 → 거래 기회 증가 → 북미 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "판매일 조정 기준으로는 전년 대비 판매가 감소했을 것이다.",
+          "quote": "On a selling-day-adjusted basis, sales would have declined year over year.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "were largely fueled",
+      "quote": "Meanwhile, North America’s gains were largely fueled by favorable calendar effects, with additional selling days compared with May 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수입차 시장 개방, 인플레이션 하락과 세금 인하로 2025년 5월 남미 판매가 급증했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 5월",
+      "region": "남미",
+      "segment": "남미 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "아르헨티나가 수입차 시장을 자유화하고 세금을 낮췄다.",
+          "quote": "In South America, the liberalization of the Argentine market to imported vehicles, combined with falling inflation and reduced taxes, caused sales to surge.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "인플레이션이 하락했다.",
+          "quote": "In South America, the liberalization of the Argentine market to imported vehicles, combined with falling inflation and reduced taxes, caused sales to surge.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수입차 시장 개방·인플레이션 하락·세금 인하 → 공급 선택 및 구매 여건 개선 → 판매 급증",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "caused sales to surge",
+      "quote": "In South America, the liberalization of the Argentine market to imported vehicles, combined with falling inflation and reduced taxes, caused sales to surge.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미와 서유럽의 약세로 글로벌 6월 판매가 전년 대비 1.2% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미는 관세 회피 구매의 반작용과 제조사 인센티브 축소로 둔화될 가능성이 높다.",
+          "quote": "North America is likely to see a slowdown in sales, as the pull-forward effect of consumers bringing forward purchases to avoid tariffs turns into a payback effect",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "서유럽은 약한 소비심리와 부진한 경제로 판매 감소가 예상된다.",
+          "quote": "Western Europe is also expected to see year-over-year declines in sales, as weak consumer confidence and a stuttering economy take a toll.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미의 구매 당김 반작용·인센티브 축소와 서유럽 경기 부진 → 주요 지역 판매 약세 → 글로벌 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected",
+      "quote": "June sales are expected to decrease 1.2% from June 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 회피 구매의 반작용과 제조사 인센티브 축소로 북미 6월 판매가 둔화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "북미",
+      "segment": "북미 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "관세 회피를 위한 구매 선행이 반작용으로 전환된다.",
+          "quote": "the pull-forward effect of consumers bringing forward purchases to avoid tariffs turns into a payback effect",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "제조사들이 MSRP를 유지하면서 비용 절감을 위해 인센티브를 낮춘다.",
+          "quote": "manufacturers lower incentives as a means of reducing costs while keeping MSRPs unchanged in many cases.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 회피 구매 선행 → 이후 수요 공백 + 인센티브 축소 → 북미 판매 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is likely to see",
+      "quote": "North America is likely to see a slowdown in sales, as the pull-forward effect of consumers bringing forward purchases to avoid tariffs turns into a payback effect",
+      "quote_verified": true
+    },
+    {
+      "claim": "약한 소비자 신뢰와 부진한 경제로 서유럽 6월 판매가 전년 대비 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "서유럽",
+      "segment": "서유럽 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "소비자 신뢰가 약하고 경제가 부진하다.",
+          "quote": "Western Europe is also expected to see year-over-year declines in sales, as weak consumer confidence and a stuttering economy take a toll.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소비자 신뢰 약화·경제 부진 → 구매 수요 위축 → 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is also expected",
+      "quote": "Western Europe is also expected to see year-over-year declines in sales, as weak consumer confidence and a stuttering economy take a toll.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제조사의 차량 공급 확대로 주문 적체를 해소하면서 일본 6월 판매가 강세를 보일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 6월",
+      "region": "일본",
+      "segment": "일본 전체 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "제조사들이 주문 적체를 충족하기 위해 차량 공급을 늘린다.",
+          "quote": "Japan is expected to deliver a strong result, as manufacturers increase vehicle supply to meet a backlog in orders.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 공급 증가 → 주문 적체 충족 → 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected",
+      "quote": "Japan is expected to deliver a strong result, as manufacturers increase vehicle supply to meet a backlog in orders.",
+      "quote_verified": true
+    },
+    {
+      "claim": "가격 상승으로 여러 지역의 차량 판매가 둔화될 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "여러 지역 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "미국과 각국의 무역 협상 결과와 타결 시점에 큰 불확실성이 남아 있다.",
+          "quote": "With trade negotiations ongoing between the United States and various countries, there remains a great deal of uncertainty over what the result will be",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "가격이 상승하고 있다.",
+          "quote": "In the meantime, several regions are likely to see sales slow amid rising prices.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가격 상승 → 차량 구매 부담 증가 → 여러 지역 판매 둔화",
+      "conditions_risks": [
+        {
+          "text": "무역 협상의 결과와 협상 타결 속도가 불확실하다.",
+          "quote": "there remains a great deal of uncertainty over what the result will be, and how quickly we will start to see deals being made.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "are likely",
+      "quote": "In the meantime, several regions are likely to see sales slow amid rising prices.",
+      "quote_verified": true
+    },
+    {
+      "claim": "팬데믹 기간의 낮은 신차 생산과 리스 만기 감소로 최근 연식 중고차 공급이 줄었다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "중고차 재고",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "팬데믹 기간 신차 생산이 감소했다.",
+          "quote": "reduced supply of recent model-year used vehicles—due to lower new-vehicle production during the pandemic—fewer lease maturities",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "리스 만기 차량이 감소했다.",
+          "quote": "fewer lease maturities",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팬데믹 기간 신차 생산 감소·리스 만기 감소 → 중고차 유입 축소 → 최근 연식 중고차 공급 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "due to",
+      "quote": "This reflects the combination of reduced supply of recent model-year used vehicles—due to lower new-vehicle production during the pandemic—fewer lease maturities and manufacturers moderating discounts.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 6월",
+      "units": 1247900,
+      "unit_label": "대",
+      "yoy_pct": 2.5,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for June 2025, including retail and non-retail transactions, are projected to reach 1,247,900, a 2.5% increase from June 2024",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2025년 6월",
+      "units": 15.0,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.0 million units, up 0.2 million units from June 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 상반기",
+      "units": 7766800,
+      "unit_label": "대",
+      "yoy_pct": 0.4,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for the first half of 2025 are projected to reach 7,766,800 units, an increase of 0.4% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2025년 2분기",
+      "units": 4184000,
+      "unit_label": "대",
+      "yoy_pct": 2.5,
+      "is_forecast": true,
+      "quote": "Q2 2025 sales are projected to reach 4,184,000 units, a 2.5% increase from Q2 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 6월",
+      "units": 1016800,
+      "unit_label": "대",
+      "yoy_pct": 6.7,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for June 2025 are projected to reach 1,016,800, a 6.7% increase from June 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2025년 6월",
+      "units": 12.4,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR 12.4 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 상반기",
+      "units": 6674800,
+      "unit_label": "대",
+      "yoy_pct": 7.5,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for the first half of 2025 are projected to reach 6,674,800 units, an increase of 7.5% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2025년 2분기",
+      "units": 3447500,
+      "unit_label": "대",
+      "yoy_pct": 4.9,
+      "is_forecast": true,
+      "quote": "Q2 2025 sales are projected to reach 3,447,500 units, a 4.9% increase from Q2 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2025년 6월",
+      "units": 231081,
+      "unit_label": "대",
+      "yoy_pct": -12.7,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 231,081 units in June, down 12.7% from June 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2025년 6월",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -1.2,
+      "is_forecast": true,
+      "quote": "June sales are expected to decrease 1.2% from June 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2025년 6월",
+      "units": 89.8,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The global selling rate is projected to reach 89.8 million units, up from a rate of 89.4 million units in June 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2025년",
+      "units": 89.7,
+      "unit_label": "백만 대",
+      "yoy_pct": 1.1,
+      "is_forecast": true,
+      "quote": "Our 2025 global sales forecast stands at 89.7 million units, up 1.1% on 2024 volumes.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

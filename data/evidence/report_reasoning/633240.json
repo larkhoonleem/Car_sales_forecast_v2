@@ -1,0 +1,126 @@
+{
+  "report_idx": "633240",
+  "company": "Hyundai",
+  "date": "2024-07-26",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 숫자를 보자. 이벤트도 남아 있다.",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=633240",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:31+00:00",
+  "input_chars": {
+    "raw": 12138,
+    "cleaned": 1077,
+    "sent": 1077
+  },
+  "usage": {
+    "completion_tokens": 2183,
+    "prompt_tokens": 2729,
+    "total_tokens": 4912,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1379,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 685,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "mixed",
+  "summary": "2Q24 판매는 북미와 HEV가 증가한 반면 국내와 EV가 감소했으며, 국내는 설비 전환 이슈, 친환경차 믹스는 HEV 선호·EV 수요 둔화의 영향을 받았다.",
+  "chains": [
+    {
+      "claim": "1Q 설비 전환 이슈가 있었던 국내 판매는 2Q24 전분기 대비 16% 증가했지만 전년 동기 대비 10% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "mixed",
+      "metric": "sales_volume",
+      "horizon": "2Q24",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "1Q 설비 전환 이슈",
+          "quote": "1Q\n\n설비 전환 이슈가 있었던 국내 판매는 qoq +16% 증가했으나 yoy -10% 감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "1Q 설비 전환 이슈 → 국내 판매 흐름 영향 → 2Q24 qoq +16%, yoy -10%",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "1Q\n\n설비 전환 이슈가 있었던 국내 판매는 qoq +16% 증가했으나 yoy -10% 감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 도매 판매가 증가하며 친환경차 내 비중이 확대됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "친환경차 수요가 HEV로 이동",
+          "quote": "인센티브 상승이 이어지며 매출에 부정적 영향을 미치고 있으나 친환경차\n\n내 수요 변화(HEV↑, EV↓)가 동사 수익성에는 긍정적 효과를 주고 있는 것으로 파악.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 내 HEV 수요 증가 → HEV 도매 판매 증가 → 친환경차 내 HEV 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악",
+      "quote": "친환경차 판매(도매)\n\n는 전년동기와 유사한 수치를 기록했으나 EV 판매는 감소하며 비중 역시 축소된 반면 HEV\n\n판매는 증가하며 비중 확대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 도매 판매가 감소하며 친환경차 내 비중도 축소됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2Q24",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "친환경차 수요가 EV에서 약화",
+          "quote": "인센티브 상승이 이어지며 매출에 부정적 영향을 미치고 있으나 친환경차\n\n내 수요 변화(HEV↑, EV↓)가 동사 수익성에는 긍정적 효과를 주고 있는 것으로 파악.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차 내 EV 수요 감소 → EV 도매 판매 감소 → 친환경차 내 EV 비중 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악",
+      "quote": "친환경차 판매(도매)\n\n는 전년동기와 유사한 수치를 기록했으나 EV 판매는 감소하며 비중 역시 축소된 반면 HEV\n\n판매는 증가하며 비중 확대.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,94 @@
+{
+  "report_idx": "648728",
+  "company": "Hyundai",
+  "date": "2026-04-24",
+  "brokerage": "LS증권",
+  "title": "현대차(005380) 1분기 저점으로 반등 기대",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:10:56+00:00",
+  "input_chars": {
+    "raw": 14254,
+    "cleaned": 1306,
+    "sent": 1306
+  },
+  "usage": {
+    "completion_tokens": 1262,
+    "prompt_tokens": 2947,
+    "total_tokens": 4209,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 358,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 903,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 5,
+    "verified": 0
+  },
+  "volume_stance": "mixed",
+  "summary": "중국 제외 판매량은 2026년 0.3% 감소 후 2027년 0.7% 증가할 전망이나, 판매량 변화의 원인은 명시되지 않았다.",
+  "chains": [],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2026E",
+      "units": 4041,
+      "unit_label": "천대",
+      "yoy_pct": -0.3,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,041  4,071  971  1,035  1,006  1,042  949  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2027E",
+      "units": 4071,
+      "unit_label": "천대",
+      "yoy_pct": 0.7,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,041  4,071  971  1,035  1,006  1,042  949  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "2Q26E",
+      "units": 1037,
+      "unit_label": "천대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,041  4,071  971  1,035  1,006  1,042  949  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "3Q26E",
+      "units": 1011,
+      "unit_label": "천대",
+      "yoy_pct": 0.5,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,041  4,071  971  1,035  1,006  1,042  949  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 판매량",
+      "period": "4Q26E",
+      "units": 1044,
+      "unit_label": "천대",
+      "yoy_pct": 0.2,
+      "is_forecast": true,
+      "quote": "판매량  4,054  4,041  4,071  971  1,035  1,006  1,042  949  1,037  1,011  1,044\n\nyoy  1.0%  -0.3%  0.7%  1.3%  1.3%  1.6%  0.0%  -2.3%  0.2%  0.5%  0.2%",
+      "quote_verified": false
+    }
+  ],
+  "dropped_chains": []
+}

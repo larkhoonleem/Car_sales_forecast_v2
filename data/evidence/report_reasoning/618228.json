@@ -1,0 +1,158 @@
+{
+  "report_idx": "618228",
+  "company": "Hyundai",
+  "date": "2023-01-27",
+  "brokerage": "메리츠증권",
+  "title": "현대차(005380) 사막의 오아시스",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=618228",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:34+00:00",
+  "input_chars": {
+    "raw": 17896,
+    "cleaned": 1262,
+    "sent": 1262
+  },
+  "usage": {
+    "completion_tokens": 1463,
+    "prompt_tokens": 2870,
+    "total_tokens": 4333,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 417,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 826,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "down",
+  "summary": "1Q23에는 수출 물량 증대가 예상되지만, 금리 인상과 구매력 저하로 2Q23부터 신차 수요가 둔화되고 산업 재고와 인센티브가 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "주요 시장의 소비 둔화로 자동차 재고가 상승하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q23",
+      "region": "주요 시장",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주요 시장의 소비가 둔화하고 있다.",
+          "quote": "주요 시장 소비 둔화로 재고상승 진행 중이지만, 아직은 적정 재고 이하다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 시장 소비 둔화 → 판매 소진 속도 저하 → 재고 상승",
+      "conditions_risks": [
+        {
+          "text": "재고는 아직 적정 수준보다 낮다.",
+          "quote": "주요 시장 소비 둔화로 재고상승 진행 중이지만, 아직은 적정 재고 이하다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "진행 중",
+      "quote": "주요 시장 소비 둔화로 재고상승 진행 중이지만, 아직은 적정 재고 이하다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "금리 인상과 구매력 저하로 2Q23부터 신차 수요가 둔화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q23부터",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "금리 인상과 소비자 구매력 저하",
+          "quote": "금리 인상과 구매력 저하로 인한 신차 수요 둔화는 오는 2Q23부터 산업 재고를 과잉으로 몰아세울 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상 및 구매력 저하 → 신차 구매 여력 약화 → 신차 수요 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "몰아세울 것이다",
+      "quote": "금리 인상과 구매력 저하로 인한 신차 수요 둔화는 오는 2Q23부터 산업 재고를 과잉으로 몰아세울 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차 수요 둔화로 2Q23부터 산업 재고가 과잉 상태에 이를 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2Q23부터",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "금리 인상과 구매력 저하에 따른 신차 수요 둔화",
+          "quote": "금리 인상과 구매력 저하로 인한 신차 수요 둔화는 오는 2Q23부터 산업 재고를 과잉으로 몰아세울 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "금리 인상 및 구매력 저하 → 신차 수요 둔화 → 판매 소진 부진 → 산업 재고 과잉",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "몰아세울 것이다",
+      "quote": "금리 인상과 구매력 저하로 인한 신차 수요 둔화는 오는 2Q23부터 산업 재고를 과잉으로 몰아세울 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "산업 재고 과잉으로 인센티브가 가파르게 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2Q23부터",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "신차 수요 둔화에 따른 산업 재고 과잉",
+          "quote": "금리 인상과 구매력 저하로 인한 신차 수요 둔화는 오는 2Q23부터 산업 재고를 과잉으로 몰아세울 것이다. 이는 인센티브의 가파른 상승 근거다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 수요 둔화 → 산업 재고 과잉 → 재고 소진을 위한 인센티브 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가파른 상승 근거다",
+      "quote": "금리 인상과 구매력 저하로 인한 신차 수요 둔화는 오는 2Q23부터 산업 재고를 과잉으로 몰아세울 것이다. 이는 인센티브의 가파른 상승 근거다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,208 @@
+{
+  "report_idx": "617768",
+  "company": "Hyundai",
+  "date": "2023-01-11",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 4Q22Preview: 미국 시장에서의 구조적 성장이 동력",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=617768",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:23:23+00:00",
+  "input_chars": {
+    "raw": 15230,
+    "cleaned": 1131,
+    "sent": 1131
+  },
+  "usage": {
+    "completion_tokens": 3630,
+    "prompt_tokens": 2786,
+    "total_tokens": 6416,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2012,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 742,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "4분기 도매 판매는 생산 차질 지속으로 기대를 하회했지만, 2023년에는 미국 경쟁사의 재고·대기수요 소진과 일본차의 전기차 공백, 국내 신차 효과로 점유율 상승이 이어질 전망이다.",
+  "chains": [
+    {
+      "claim": "4분기 도매 판매 증가율이 3%에 그쳐 기대치를 다소 하회했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "4 분기",
+      "region": "중국 제외 연결",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 수급 차질 완화에도 생산 차질 영향이 지속됐다.",
+          "quote": "반도체 수급 차질해소로 생산 정상화를 기대하였으나 생산 차질 영향이 지속되고 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 차질 지속 → 차량 공급 제약 → 도매 판매 증가가 전분기 대비 3%에 그쳐 기대 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대치를 다소 하회함",
+      "quote": "4 분기 도매 판매는 전분기 대비 3% 증가에 그쳐 기대치를 다소 하회함. 반도체 수급 차질해소로 생산 정상화를 기대하였으나 생산 차질 영향이 지속되고 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신형 그랜저 출시로 국내 판매가 전분기 대비 18.2% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4 분기",
+      "region": "국내",
+      "segment": "신형 그랜저",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 그랜저가 출시됐다.",
+          "quote": "단, 신형 그랜저 출시로 국내 시장 판매는 전분기 대비 18.2% 증가하였고 제네시스 판매는 30% 증가함.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 그랜저 출시 → 신차 효과 → 국내 시장 판매 18.2% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가하였고",
+      "quote": "단, 신형 그랜저 출시로 국내 시장 판매는 전분기 대비 18.2% 증가하였고 제네시스 판매는 30% 증가함.",
+      "quote_verified": true
+    },
+    {
+      "claim": "일본차의 전기차 공백으로 현대차의 미국 시장 점유율 상승세가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "23 년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "일본차의 공백을 한국산 자동차가 채우고 있으며 일본 브랜드의 경쟁력 있는 전기차 출시가 지연되고 있다.",
+          "quote": "1)미국 시장에서 일본차의 공백을 한국산 자동차가 채워가고 있음. 일본 브랜드의 경쟁력 있는 전기차출시 전까지 현대차의 점유율 상승세 지속될 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "일본 브랜드의 경쟁력 있는 전기차 공백 → 한국산 자동차가 수요 대체 → 현대차 미국 점유율 상승 지속",
+      "conditions_risks": [
+        {
+          "text": "일본 브랜드가 경쟁력 있는 전기차를 출시하기 전까지의 전망이다.",
+          "quote": "일본 브랜드의 경쟁력 있는 전기차출시 전까지 현대차의 점유율 상승세 지속될 전망.",
+          "quote_verified": true
+        },
+        {
+          "text": "경기 침체 위험에도 경쟁력이 유지될 것으로 전망했다.",
+          "quote": "경기 침체 리스크에도 불구하고 23 년에도 현대차의 경쟁력 유지될 것으로 전망됨.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 전망",
+      "quote": "1)미국 시장에서 일본차의 공백을 한국산 자동차가 채워가고 있음. 일본 브랜드의 경쟁력 있는 전기차출시 전까지 현대차의 점유율 상승세 지속될 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "경쟁사보다 낮은 재고를 바탕으로 현대차의 미국 시장 점유율 상승이 2023년에도 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "23 년",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국·럭셔리 브랜드의 재고가 빠르게 상승하고 있다.",
+          "quote": "2)미국 브랜드/럭셔리 브랜드의 미국 시장내 재고가 빠르게 상승하고 있음.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "경쟁사의 대기수요는 빠르게 소진되는 반면 현대차 재고는 업계 평균 이하다.",
+          "quote": "경쟁사의 대기 수요 빠르게 소진되고 있는 반면에 현대차는업계 평균 수준 이하의 재고 보유하고 있어 23 년에도 점유율 상승 지속될 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경쟁사 재고 상승·대기수요 소진과 현대차의 낮은 재고 → 상대적 수급 경쟁력 유지 → 미국 점유율 상승 지속",
+      "conditions_risks": [
+        {
+          "text": "경기 침체 위험에도 경쟁력이 유지될 것으로 전망했다.",
+          "quote": "경기 침체 리스크에도 불구하고 23 년에도 현대차의 경쟁력 유지될 것으로 전망됨.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속될 것",
+      "quote": "2)미국 브랜드/럭셔리 브랜드의 미국 시장내 재고가 빠르게 상승하고 있음. 경쟁사의 대기 수요 빠르게 소진되고 있는 반면에 현대차는업계 평균 수준 이하의 재고 보유하고 있어 23 년에도 점유율 상승 지속될 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "그랜저·코나·산타페 신차 효과로 국내 시장 지배력이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "23 년",
+      "region": "국내",
+      "segment": "신형 그랜저·코나·산타페",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신형 그랜저, 코나, 산타페가 연이어 출시된다.",
+          "quote": "3)신형 그랜저, 코나, 산타페로 이어지는 신차 효과로 내수 시장 지배력 확대되어 대외 변수에 대한 완충 작용 해줄 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "그랜저·코나·산타페 신차 출시 → 신차 효과 → 내수 시장 지배력 확대",
+      "conditions_risks": [
+        {
+          "text": "내수 시장 지배력 확대가 대외 변수의 영향을 완충할 것으로 예상했다.",
+          "quote": "3)신형 그랜저, 코나, 산타페로 이어지는 신차 효과로 내수 시장 지배력 확대되어 대외 변수에 대한 완충 작용 해줄 것.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "완충 작용 해줄 것",
+      "quote": "3)신형 그랜저, 코나, 산타페로 이어지는 신차 효과로 내수 시장 지배력 확대되어 대외 변수에 대한 완충 작용 해줄 것.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

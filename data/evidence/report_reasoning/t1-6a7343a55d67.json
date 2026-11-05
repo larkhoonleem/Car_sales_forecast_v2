@@ -1,0 +1,386 @@
+{
+  "report_idx": "t1-6a7343a55d67",
+  "company": "미국 시장",
+  "date": "2021-11-24",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive U.S. Automotive Forecast November 2021",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-11-24-jd-power-and-lmc-automotive-us-automotive-forecast-november-2021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:39:05+00:00",
+  "input_chars": {
+    "raw": 8753,
+    "cleaned": 8753,
+    "sent": 8753
+  },
+  "usage": {
+    "completion_tokens": 5444,
+    "prompt_tokens": 4069,
+    "total_tokens": 9513,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2640,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2033,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 30,
+    "verified": 30
+  },
+  "volume_stance": "mixed",
+  "summary": "미국의 2021년 11월 및 연말 신차 판매는 재고·출하 부족으로 제약되지만, 글로벌 2022년 판매 전망은 반도체 부족 완화 조짐으로 상향됐다.",
+  "chains": [
+    {
+      "claim": "11월 미국 신차 판매는 가용 재고 부족으로 제약된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 11월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "가용 재고 부족이 신차 판매를 제한한다.",
+          "quote": "For November—as has been the case since August—new-vehicle sales are being constrained by available inventory.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "재고 부족으로 통상적인 블랙프라이데이 판매 급증을 뒷받침하기 어렵다.",
+          "quote": "The lack of vehicles in inventory this month is particularly significant as the typical Black Friday sales surge will be difficult to support.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "가용 재고 부족 → 딜러가 판매할 차량 부족 → 11월 신차 판매 및 블랙프라이데이 판매 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are being constrained",
+      "quote": "For November—as has been the case since August—new-vehicle sales are being constrained by available inventory.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연말 미국 소매 판매는 딜러점으로 출하되는 차량 수에 의해 제한된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 연말",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "공장·항구에서 딜러점으로 운송되는 차량 수가 소매 판매를 좌우한다.",
+          "quote": "Looking forward to closing out 2021, retail sales again will be dictated by the number of vehicles shipped from plants and ports to dealerships.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "출하량이 유의미하게 증가하지 않을 징후가 있다.",
+          "quote": "However, indications are that shipments will not rise materially.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "출하량의 유의미한 증가 부재 → 딜러 가용 물량 제한 → 연말 소매 판매 제약",
+      "conditions_risks": [
+        {
+          "text": "출하량이 유의미하게 증가하지 않는다는 징후",
+          "quote": "However, indications are that shipments will not rise materially.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "indications are that",
+      "quote": "Looking forward to closing out 2021, retail sales again will be dictated by the number of vehicles shipped from plants and ports to dealerships.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 미국 신차 판매는 정상적인 생산·공급 수준에서 가능한 잠재 판매량에 크게 못 미친다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "생산과 공급이 과거 정상 수준보다 낮아 판매 잠재력이 실현되지 못한다.",
+          "quote": "However, 2021 sales will not come close to the sales volume potential that could have been realized if production and supply were at historical levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산·공급의 역사적 정상 수준 미달 → 판매 가능한 차량 부족 → 잠재 판매량 미실현",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will not come close",
+      "quote": "However, 2021 sales will not come close to the sales volume potential that could have been realized if production and supply were at historical levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "11월 영업일이 전년보다 하루 많아 미국 소매 판매의 비조정 전년 대비 감소율이 완화된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년 11월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2021년 11월 영업일이 전년보다 하루 많아 비조정 감소율은 8.8%가 된다.",
+          "quote": "November 2021 has one more selling day than November 2020. Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 8.8% from 2020.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년 대비 영업일 1일 증가 → 판매 기회 증가 → 비조정 소매 판매 감소율 완화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "November 2021 has one more selling day than November 2020. Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 8.8% from 2020.",
+      "quote_verified": true
+    },
+    {
+      "claim": "11월 영업일이 전년보다 하루 많아 미국 전체 신차 판매의 비조정 전년 대비 감소율이 완화된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년 11월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "영업일 수를 조정하지 않은 전체 판매 감소율은 11.1%다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 11.1% from 2020.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년 대비 영업일 1일 증가 → 판매 기회 증가 → 비조정 전체 판매 감소율 완화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 11.1% from 2020.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 10월 글로벌 경차 판매량은 공급 부족과 지역별 시장 부진으로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 10월",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "공급 부족이 지속되고 지역별 시장 흐름도 엇갈렸다.",
+          "quote": "Global volume declined 16% year over year, as markets remain mixed and the supply shortages continue to plague the industry.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급 부족 지속·지역별 시장 혼조 → 판매 가능한 차량 및 시장 판매 제약 → 글로벌 판매량 16% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "declined",
+      "quote": "Global volume declined 16% year over year, as markets remain mixed and the supply shortages continue to plague the industry.",
+      "quote_verified": true
+    },
+    {
+      "claim": "수주간 중단됐던 공장이 재가동돼도 차량 생산은 정상 수준에 못 미친다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "차량 생산",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "수주간 가동이 중단됐던 공장들이 재가동 중이다.",
+          "quote": "Even as plants restart after being down for several weeks, they are not running near normal levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수주간 공장 가동 중단 → 재가동 이후에도 정상 가동률 회복 지연 → 생산량 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "not running near normal levels",
+      "quote": "Even as plants restart after being down for several weeks, they are not running near normal levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "최근 중국 판매 실적은 2021년 말 중국 시장 전망에 상방 가능성을 제공한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2021년 말",
+      "region": "중국",
+      "segment": "중국 자동차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "최근 중국 시장 실적이 예상보다 양호하다.",
+          "quote": "The recent performance in China suggests that there may be some upside potential in the world’s largest market as the year closes.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "최근 중국 시장의 양호한 실적 → 연말 판매 기대 개선 → 중국 판매 전망의 상방 가능성",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "there may be some upside potential",
+      "quote": "The recent performance in China suggests that there may be some upside potential in the world’s largest market as the year closes.",
+      "quote_verified": true
+    },
+    {
+      "claim": "반도체 부족이 안정화되는 조짐으로 2022년 글로벌 판매 전망이 40만 대 상향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족이 안정화되는 조짐이 나타났다.",
+          "quote": "With the chip shortage appearing to level off, we have increased the 2022 forecast by 400,000 units to 85.2 million.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 안정화 조짐 → 생산·공급 회복 기대 → 2022년 글로벌 판매 전망 40만 대 상향",
+      "conditions_risks": [
+        {
+          "text": "반도체 부족이 안정화된다는 조짐",
+          "quote": "With the chip shortage appearing to level off, we have increased the 2022 forecast by 400,000 units to 85.2 million.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "appearing to level off",
+      "quote": "With the chip shortage appearing to level off, we have increased the 2022 forecast by 400,000 units to 85.2 million.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매 판매",
+      "period": "2021년 11월",
+      "units": 933699,
+      "unit_label": "대",
+      "yoy_pct": -12.6,
+      "is_forecast": true,
+      "quote": "Retail Sales\t933,699 units\t927,129 units\t1,023,374 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2021년 11월",
+      "units": 1061904,
+      "unit_label": "대",
+      "yoy_pct": -14.8,
+      "is_forecast": true,
+      "quote": "Total Sales\t1,061,904 units\t1,051,442 units\t1,194,788 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2021년 11월",
+      "units": 11.5,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t11.5 million units\t11.5 million units\t13.0 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 SAAR",
+      "period": "2021년 11월",
+      "units": 13.6,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 13.6 million units, down 2.2 million units from 2020.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2021년 11월",
+      "units": 128000,
+      "unit_label": "대",
+      "yoy_pct": -28.3,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 128,000 units in November, down 28.3% from November 2020 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매 SAAR",
+      "period": "2021년 11월",
+      "units": 77.2,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": -14,
+      "is_forecast": true,
+      "quote": "The selling rate is projected to increase marginally to 77.2 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2021년",
+      "units": 80,
+      "unit_label": "백만 대",
+      "yoy_pct": -4,
+      "is_forecast": true,
+      "quote": "The outlook for 2021 has been quite fluid but the forecast this month remains at the 80-million-unit level—with a 200,000-unit improvement—representing a decline of 4% from 2020.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2022년",
+      "units": 85.2,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "With the chip shortage appearing to level off, we have increased the 2022 forecast by 400,000 units to 85.2 million.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

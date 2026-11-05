@@ -1,0 +1,262 @@
+{
+  "report_idx": "635328",
+  "company": "Hyundai",
+  "date": "2024-10-07",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 3Q24 Preview: 다시 찾아온 저가 매수의 기회",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635328",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:24+00:00",
+  "input_chars": {
+    "raw": 13816,
+    "cleaned": 2109,
+    "sent": 2109
+  },
+  "usage": {
+    "completion_tokens": 4103,
+    "prompt_tokens": 3481,
+    "total_tokens": 7584,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2048,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1437,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "mixed",
+  "summary": "3분기 전체 도매 판매는 계절적 비수기와 내수·유럽 수요 부진으로 감소했지만, 북미 싼타페 하이브리드의 인기와 HEV 비중 상승이 믹스를 개선했다.",
+  "chains": [
+    {
+      "claim": "3분기 글로벌 도매 판매가 전년 동기 대비 3.2% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "계절적 비수기와 내수·유럽 수요 부진이 도매 판매 감소에 영향을 미쳤다.",
+          "quote": "3분기 도매 판대 대수는 101만 대(YoY -3.2%)로 계절적 비수기와 내수, 유럽 수요 부진의 영향이 컸다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "계절적 비수기 및 내수·유럽 수요 부진 → 판매 수요 약화 → 글로벌 도매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 컸다",
+      "quote": "3분기 도매 판대 대수는 101만 대(YoY -3.2%)로 계절적 비수기와 내수, 유럽 수요 부진의 영향이 컸다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 인센티브 상승세가 주춤했다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 출시 전 구형 재고를 밀어내던 상황이 마무리됐다.",
+          "quote": "신차 출시를 앞두고 구형 재고를 밀어내던 상황이 마무리되면서, 인센티브의 상승세는 주춤했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시 전 구형 재고 밀어내기 마무리 → 재고 소진 목적의 판촉 필요성 완화 → 인센티브 상승세 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주춤했다",
+      "quote": "신차 출시를 앞두고 구형 재고를 밀어내던 상황이 마무리되면서, 인센티브의 상승세는 주춤했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 판매 비중 상승이 전체 판매 믹스를 개선했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "3분기",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "북미 판매 비중이 전년 동기 대비 3.3%p 상승했다.",
+          "quote": "여기에 북미 비중 상승(YoY +3.3%p)과 하이브리드 비중 상승(YoY +4.1%p)이 믹스 개선을 이끌고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 판매 비중 상승 → 북미 중심의 지역별 판매 구성 확대 → 전체 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌고 있다",
+      "quote": "여기에 북미 비중 상승(YoY +3.3%p)과 하이브리드 비중 상승(YoY +4.1%p)이 믹스 개선을 이끌고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하이브리드 판매 비중 상승이 전체 판매 믹스를 개선했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "3분기",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "하이브리드 비중이 전년 동기 대비 4.1%p 상승했다.",
+          "quote": "여기에 북미 비중 상승(YoY +3.3%p)과 하이브리드 비중 상승(YoY +4.1%p)이 믹스 개선을 이끌고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하이브리드 판매 비중 상승 → HEV 중심의 차종 구성 확대 → 전체 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이끌고 있다",
+      "quote": "여기에 북미 비중 상승(YoY +3.3%p)과 하이브리드 비중 상승(YoY +4.1%p)이 믹스 개선을 이끌고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 싼타페 MX5 하이브리드 판매가 전년 동기 대비 168.4% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "올해",
+      "region": "북미",
+      "segment": "싼타페 MX5 하이브리드",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "북미에 출시된 싼타페 MX5의 인기가 두드러졌다.",
+          "quote": "특히 올해 북미 권역에 출시된 싼타페 MX5(하이브리드 YoY +168.4%)의 인기가두드러졌다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 싼타페 MX5 출시 → 신차 인기 확대 → 싼타페 하이브리드 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "인기가두드러졌다",
+      "quote": "특히 올해 북미 권역에 출시된 싼타페 MX5(하이브리드 YoY +168.4%)의 인기가두드러졌다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "조지아 공장이 전기차 전용 생산에서 하이브리드 혼류 생산 체제로 변경된다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "mix",
+      "horizon": "4분기부터",
+      "region": "미국",
+      "segment": "EV·HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "전기차 수요 둔화로 조지아 공장의 생산 레이아웃이 변경됐다.",
+          "quote": "해당 공장은 전기차 수요 둔화로 인해 전기차 전용 공장에서 하이브리드 혼류 생산으로 레이아웃이 변경되면서, 초기 공장 가동의 고정비(감가상각비+인건비) 부담에 대한 대응이 가능할 것으로 판단된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "연산 30만 대 규모의 조지아 공장이 4분기부터 가동을 시작한다.",
+          "quote": "4분기부터는 현대차그룹 조지아 공장(HMGMA, 연간 30만 대)이 가동되기 시작한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 수요 둔화 → 전기차 전용 공장 계획 수정 → 하이브리드 혼류 생산으로 생산 믹스 변경",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능할 것으로 판단된다",
+      "quote": "해당 공장은 전기차 수요 둔화로 인해 전기차 전용 공장에서 하이브리드 혼류 생산으로 레이아웃이 변경되면서, 초기 공장 가동의 고정비(감가상각비+인건비) 부담에 대한 대응이 가능할 것으로 판단된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "3Q24",
+      "units": 101.2,
+      "unit_label": "만 대",
+      "yoy_pct": -3.2,
+      "is_forecast": false,
+      "quote": "현대차 3분기 도매 판매 대수 101.2만 대(YoY -3.2%) 그림2.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매",
+      "period": "3Q24",
+      "units": 6.2,
+      "unit_label": "만 대",
+      "yoy_pct": -24.4,
+      "is_forecast": false,
+      "quote": "현대차 3분기 전기차 판매 대수 6.2만 대(YoY -24.4%, 비중그림5.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 하이브리드 판매",
+      "period": "3Q24",
+      "units": 12.8,
+      "unit_label": "만 대",
+      "yoy_pct": 42.7,
+      "is_forecast": false,
+      "quote": "현대차 3분기 하이브리드 판매 대수 12.8만 대(YoY +42.7%, 그림6.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2024년 7월",
+      "units": 33.3,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "현대차 월별 도매 판매 대수: 7월 33.3만 대→8월 33.4만그림1.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2024년 8월",
+      "units": 33.4,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "현대차 월별 도매 판매 대수: 7월 33.3만 대→8월 33.4만그림1.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,245 @@
+{
+  "report_idx": "611222",
+  "company": "Kia",
+  "date": "2022-07-11",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 2Q22Preview: 주가는 빠졌지만 실적은 사상 최고치를 향해",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611222",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:50+00:00",
+  "input_chars": {
+    "raw": 14014,
+    "cleaned": 943,
+    "sent": 943
+  },
+  "usage": {
+    "completion_tokens": 3315,
+    "prompt_tokens": 2680,
+    "total_tokens": 5995,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1315,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 636,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "up",
+  "summary": "반도체 수급 차질 해소와 높은 대기 수요로 단기 판매 볼륨이 증가하고, EV6 신차 효과와 친환경차 경쟁력으로 EV 믹스 및 장기 점유율이 상승할 것으로 본다.",
+  "chains": [
+    {
+      "claim": "글로벌 SUV 판매 비중이 전분기 대비 3.6%p 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "글로벌 전 지역에서 SUV 판매 비중이 상승했다.",
+          "quote": "글로벌 전 지역에서 SUV 판매 비중 상승 흐름이나타남에 따라 글로벌 SUV 판매 비중은 전분기 대비 3.6%p 상승함",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 전 지역의 SUV 판매 비중 상승 → 글로벌 SUV 판매 비중 3.6%p 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "나타남에 따라",
+      "quote": "글로벌 전 지역에서 SUV 판매 비중 상승 흐름이나타남에 따라 글로벌 SUV 판매 비중은 전분기 대비 3.6%p 상승함",
+      "quote_verified": true
+    },
+    {
+      "claim": "글로벌 EV 판매 비중이 전년 동기 2.8%에서 6.0%로 두 배 이상 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV6 신차 효과가 발생했다.",
+          "quote": "EV6 신차 효과로 글로벌 EV 판매 비중은 전년동기 2.8%에서 6.0%로 2 배 이상 증가.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV6 신차 효과 → 글로벌 EV 판매 확대 → EV 판매 비중이 2.8%에서 6.0%로 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가",
+      "quote": "EV6 신차 효과로 글로벌 EV 판매 비중은 전년동기 2.8%에서 6.0%로 2 배 이상 증가.",
+      "quote_verified": true
+    },
+    {
+      "claim": "친환경차 경쟁력을 바탕으로 장기 점유율이 상승할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "장기",
+      "region": "글로벌",
+      "segment": "친환경차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "친환경차가 글로벌 신차 시장의 메인스트림으로 자리 잡고 있고 기아의 경쟁력이 높다.",
+          "quote": "글로벌 신차 시장의 메인스트림으로 자리를 잡고 있는 친환경차 경쟁력 높아 장기 점유율상승 흐름을 기대할 수 있을 것.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "친환경차의 시장 주류화와 높은 경쟁력 → 친환경차 판매 경쟁력 강화 → 장기 점유율 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대할 수 있을 것",
+      "quote": "글로벌 신차 시장의 메인스트림으로 자리를 잡고 있는 친환경차 경쟁력 높아 장기 점유율상승 흐름을 기대할 수 있을 것.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 재고와 높은 대기 수요, 반도체 수급 차질 해소로 단기 판매 볼륨이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기 단기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고가 낮고 대기 수요가 높다.",
+          "quote": "금리 인상에 따른 하반기 경기 둔화 리스크 대두되고 있지만낮은 재고와 높은 대기 수요, 반도체 수급 차질 해소에 따른 볼륨 증가로 단기적인 실적 리스크는 제한적인 상황.",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "반도체 수급 차질이 해소되고 있다.",
+          "quote": "금리 인상에 따른 하반기 경기 둔화 리스크 대두되고 있지만낮은 재고와 높은 대기 수요, 반도체 수급 차질 해소에 따른 볼륨 증가로 단기적인 실적 리스크는 제한적인 상황.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고와 높은 대기 수요 + 반도체 수급 차질 해소 → 공급 및 판매 여력 회복 → 판매 볼륨 증가",
+      "conditions_risks": [
+        {
+          "text": "금리 인상에 따른 하반기 경기 둔화 위험이 대두되고 있다.",
+          "quote": "금리 인상에 따른 하반기 경기 둔화 리스크 대두되고 있지만낮은 재고와 높은 대기 수요, 반도체 수급 차질 해소에 따른 볼륨 증가로 단기적인 실적 리스크는 제한적인 상황.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "단기적인 실적 리스크는 제한적인 상황",
+      "quote": "금리 인상에 따른 하반기 경기 둔화 리스크 대두되고 있지만낮은 재고와 높은 대기 수요, 반도체 수급 차질 해소에 따른 볼륨 증가로 단기적인 실적 리스크는 제한적인 상황.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "중국 제외 연결 도매",
+      "period": "2Q22",
+      "units": 71.6,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "2 분기 연결 도매 판매(ex 중국)는 전분기 대비 9.2% 증가한 71.6 만대를 기록하였으며",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 SUV 판매",
+      "period": "2Q22",
+      "units": 47.5,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "SUV 판매 : 글로벌 47.5 만대(비중 63.5%), 미국 12.5 만대(비중 69.1%), 내수 7.7 만대(비중55.1%), 유럽 10.2 만대(비중 69.2%).",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 SUV 판매",
+      "period": "2Q22",
+      "units": 12.5,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "SUV 판매 : 글로벌 47.5 만대(비중 63.5%), 미국 12.5 만대(비중 69.1%), 내수 7.7 만대(비중55.1%), 유럽 10.2 만대(비중 69.2%).",
+      "quote_verified": true
+    },
+    {
+      "scope": "내수 SUV 판매",
+      "period": "2Q22",
+      "units": 7.7,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "SUV 판매 : 글로벌 47.5 만대(비중 63.5%), 미국 12.5 만대(비중 69.1%), 내수 7.7 만대(비중55.1%), 유럽 10.2 만대(비중 69.2%).",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 SUV 판매",
+      "period": "2Q22",
+      "units": 10.2,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "SUV 판매 : 글로벌 47.5 만대(비중 63.5%), 미국 12.5 만대(비중 69.1%), 내수 7.7 만대(비중55.1%), 유럽 10.2 만대(비중 69.2%).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2Q22",
+      "units": 4.4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "친환경차 판매 : EV 4.4 만대, PHEV 2.1 만대, HEV 6.7 만대(친환경차 비중 18.3%, EV 비중 6.0%, 중국 판매 제외 비중).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 PHEV 판매",
+      "period": "2Q22",
+      "units": 2.1,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "친환경차 판매 : EV 4.4 만대, PHEV 2.1 만대, HEV 6.7 만대(친환경차 비중 18.3%, EV 비중 6.0%, 중국 판매 제외 비중).",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2Q22",
+      "units": 6.7,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "친환경차 판매 : EV 4.4 만대, PHEV 2.1 만대, HEV 6.7 만대(친환경차 비중 18.3%, EV 비중 6.0%, 중국 판매 제외 비중).",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,273 @@
+{
+  "report_idx": "t1-5796b37541bf",
+  "company": "미국 시장",
+  "date": "2024-06-27",
+  "brokerage": "Edmunds",
+  "title": "New Vehicle Sales Expected to Remain Flat in Q2 Despite Ongoing Affordability Hurdles and a Challenging June,  According to Edmunds",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/gnwcq-2024-6-27-new-vehicle-sales-expected-to-remain-flat-in-q2-despite-ongoing-affordability-hurdles-and-a-challenging-june-according-to-edmunds",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:34+00:00",
+  "input_chars": {
+    "raw": 3439,
+    "cleaned": 3439,
+    "sent": 3439
+  },
+  "usage": {
+    "completion_tokens": 3210,
+    "prompt_tokens": 3160,
+    "total_tokens": 6370,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1103,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1124,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "flat",
+  "summary": "미국 신차 판매는 재고 정상화와 여름 인센티브가 고금리 부담을 상쇄해 2024년 2분기에 전년 수준을 유지하되, CDK 사이버 공격으로 6월 하반기 판매 일부가 3분기로 이연될 전망이다.",
+  "chains": [
+    {
+      "claim": "재고 개선과 여름 인센티브 재개가 2024년 2분기 미국 신차 판매를 전년 대비 소폭 늘린다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 2분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 수준이 개선되고 여름철 인센티브가 재개돼 2분기 판매를 뒷받침한다.",
+          "quote": "Despite elevated interest rates, new vehicle sales looked ready to pack some punch in Q2 thanks to healthier inventory levels and the revival of summertime incentives.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2분기 판매 전망은 411만2,804대로 전년 동기 대비 0.1% 증가다.",
+          "quote": "The car shopping experts from Edmunds forecast that 4,112,804 new cars and trucks will be sold in the U.S. in the second quarter of 2024, which will be a 0.1% increase from the second quarter of 2023 and a 8.5% increase compared to the first quarter of 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 수준 개선·여름 인센티브 재개 → 차량 구매 여건 개선 → 2분기 신차 판매 소폭 증가",
+      "conditions_risks": [
+        {
+          "text": "높은 금리가 판매의 제약 요인으로 지속된다.",
+          "quote": "Despite elevated interest rates, new vehicle sales looked ready to pack some punch in Q2 thanks to healthier inventory levels and the revival of summertime incentives.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecast; looked ready",
+      "quote": "The car shopping experts from Edmunds forecast that 4,112,804 new cars and trucks will be sold in the U.S. in the second quarter of 2024, which will be a 0.1% increase from the second quarter of 2023 and a 8.5% increase compared to the first quarter of 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "높은 금리와 차량 구매 부담이 2024년 2분기 미국 신차 판매의 상승을 제한한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 2분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 금리가 지속적인 구매 부담으로 작용한다.",
+          "quote": "Despite elevated interest rates, new vehicle sales looked ready to pack some punch in Q2 thanks to healthier inventory levels and the revival of summertime incentives.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 금리 → 차량 금융·구매 부담 지속 → 신차 판매 증가 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "Despite elevated interest rates",
+      "quote": "New Vehicle Sales Expected to Remain Flat in Q2 Despite Ongoing Affordability Hurdles and a Challenging June, According to Edmunds",
+      "quote_verified": true
+    },
+    {
+      "claim": "CDK 사이버 공격이 2024년 6월 하반기와 2분기 말 미국 신차 판매를 방해한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월 하반기·2분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "CDK 사이버 공격이 판매가 집중되는 6월 하반기의 딜러 영업을 방해한다.",
+          "quote": "But the CDK cyberattacks have thrown a monkey wrench into sales during the second half of June, affecting what is arguably one of the most lucrative and busiest times of the month and quarter for dealerships,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "CDK 사이버 공격 → 딜러의 월말·분기말 판매 활동 차질 → 6월 하반기 및 2분기 판매 감소",
+      "conditions_risks": [
+        {
+          "text": "공격의 영향은 딜러별로 다르다.",
+          "quote": "Although the impact of these attacks will be different from dealer to dealer, this event is another speed bump on the automotive industry’s long road to recovery.",
+          "quote_verified": true
+        },
+        {
+          "text": "피해 딜러의 우회 절차가 영업 연속성을 보완한다.",
+          "quote": "And in a testament to the resilience of dealerships, affected stores have actively been creating work-arounds much like they did at the start of the pandemic to ensure continuity.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "have thrown a monkey wrench into sales",
+      "quote": "But the CDK cyberattacks have thrown a monkey wrench into sales during the second half of June, affecting what is arguably one of the most lucrative and busiest times of the month and quarter for dealerships,",
+      "quote_verified": true
+    },
+    {
+      "claim": "CDK 사이버 공격으로 지연된 판매는 대부분 소멸하지 않고 2024년 3분기로 이연된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 3분기",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "사이버 공격으로 6월 판매 시점이 미뤄지지만 판매 자체는 크게 소멸하지 않을 전망이다.",
+          "quote": "The good news is — unlike other black swan events that the industry has contended with in the past — sales shouldn’t be lost or severely deferred, but rather pushed into the third quarter.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "CDK 사이버 공격 → 6월 거래 처리 지연 → 판매 소멸보다 3분기 이연 → 3분기 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "판매가 소멸하거나 장기간 지연되지 않는다는 전제다.",
+          "quote": "The good news is — unlike other black swan events that the industry has contended with in the past — sales shouldn’t be lost or severely deferred, but rather pushed into the third quarter.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "shouldn’t be lost or severely deferred, but rather pushed",
+      "quote": "The good news is — unlike other black swan events that the industry has contended with in the past — sales shouldn’t be lost or severely deferred, but rather pushed into the third quarter.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 시장",
+      "period": "2024년 2분기",
+      "units": 4112804,
+      "unit_label": "대",
+      "yoy_pct": 0.1,
+      "is_forecast": true,
+      "quote": "Industry\t4,112,804\t4,110,471\t3,790,405\t0.1%\t8.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "GM 미국 판매",
+      "period": "2024년 2분기",
+      "units": 712734,
+      "unit_label": "대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "GM\t712,734\t692,176\t595,599\t3.0%\t19.7%",
+      "quote_verified": true
+    },
+    {
+      "scope": "토요타 미국 판매",
+      "period": "2024년 2분기",
+      "units": 637732,
+      "unit_label": "대",
+      "yoy_pct": 12.1,
+      "is_forecast": true,
+      "quote": "Toyota\t637,732\t568,965\t565,516\t12.1%\t12.8%",
+      "quote_verified": true
+    },
+    {
+      "scope": "포드 미국 판매",
+      "period": "2024년 2분기",
+      "units": 549602,
+      "unit_label": "대",
+      "yoy_pct": 3.4,
+      "is_forecast": true,
+      "quote": "Ford\t549,602\t531,662\t508,092\t3.4%\t8.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차·기아 미국 판매",
+      "period": "2024년 2분기",
+      "units": 452695,
+      "unit_label": "대",
+      "yoy_pct": 3.2,
+      "is_forecast": true,
+      "quote": "Hyundai/Kia\t452,695\t438,536\t379,714\t3.2%\t19.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "혼다 미국 판매",
+      "period": "2024년 2분기",
+      "units": 367715,
+      "unit_label": "대",
+      "yoy_pct": 6.0,
+      "is_forecast": true,
+      "quote": "Honda\t367,715\t347,026\t333,825\t6.0%\t10.2%",
+      "quote_verified": true
+    },
+    {
+      "scope": "스텔란티스 미국 판매",
+      "period": "2024년 2분기",
+      "units": 346025,
+      "unit_label": "대",
+      "yoy_pct": -20.8,
+      "is_forecast": true,
+      "quote": "Stellantis\t346,025\t437,001\t334,241\t-20.8%\t3.5%",
+      "quote_verified": true
+    },
+    {
+      "scope": "닛산 미국 판매",
+      "period": "2024년 2분기",
+      "units": 235390,
+      "unit_label": "대",
+      "yoy_pct": -3.7,
+      "is_forecast": true,
+      "quote": "Nissan\t235,390\t244,353\t252,735\t-3.7%\t-6.9%",
+      "quote_verified": true
+    },
+    {
+      "scope": "폭스바겐·아우디 미국 판매",
+      "period": "2024년 2분기",
+      "units": 144840,
+      "unit_label": "대",
+      "yoy_pct": 7.2,
+      "is_forecast": true,
+      "quote": "VW/Audi\t144,840\t135,071\t138,625\t7.2%\t4.5%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

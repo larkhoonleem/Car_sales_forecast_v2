@@ -1,0 +1,337 @@
+{
+  "report_idx": "620995",
+  "company": "Kia",
+  "date": "2023-04-27",
+  "brokerage": "IBK투자증권",
+  "title": "기아(000270) 1Q23 영업이익률 12.1%",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-10-31T06:08:32+00:00",
+  "input_chars": {
+    "raw": 11466,
+    "cleaned": 1682,
+    "sent": 1682
+  },
+  "usage": {
+    "completion_tokens": 3607,
+    "prompt_tokens": 3196,
+    "total_tokens": 6803,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 996,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1152,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 26,
+    "verified": 26
+  },
+  "volume_stance": "up",
+  "summary": "2023~2024년 소매·도매판매 증가를 전망하며, IRA 대응을 위한 북미 EV 생산 전환과 중국 EV5 현지생산, IRA 세부내용 확정에 따른 EV 리스판매 확대가 핵심 요인이다.",
+  "chains": [
+    {
+      "claim": "하반기 인센티브가 확대될 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경기 침체 가능성",
+          "quote": "하반기 경기 침체에 따른 인센티브 확대 가능성이 있어",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기 침체 → 판매 여건 악화 → 인센티브 확대 가능성",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능성이 있어",
+      "quote": "하반기 경기 침체에 따른 인센티브 확대 가능성이 있어 가이던스는 판매상황을 보고 3 분기 정도에 조정할지를 결정할 것으로 보이지만",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미에서 EV 생산능력을 확대하고 기존 공장의 EV 전환을 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년",
+      "region": "북미",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 대응을 위해 북미 전기차 신공장 가동과 기존 공장의 EV 공장 전환을 계획",
+          "quote": "IRA 대응과 관련하여 2025년 본격 생산에 들어가는 현대차그룹의 북미 전기차 신공장(HMGMA) 이외 기존 공장의 EV 공장 전환 계획도 가지고 있는 것으로 밝히고 있",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 대응 → 북미 전기차 신공장 가동 및 기존 공장 EV 전환 → 북미 EV 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획도 가지고 있는",
+      "quote": "IRA 대응과 관련하여 2025년 본격 생산에 들어가는 현대차그룹의 북미 전기차 신공장(HMGMA) 이외 기존 공장의 EV 공장 전환 계획도 가지고 있는 것으로 밝히고 있",
+      "quote_verified": true
+    },
+    {
+      "claim": "멕시코 공장의 EV 생산 전환을 추진한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "멕시코",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "북미 전체 생산 전략과 연계한 멕시코 공장 전환 계획",
+          "quote": "북미 전체 생산 전략과 연계해서 멕시코공장도 전환계획이 있으며,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 전체 생산 전략 → 멕시코 공장 전환 → 북미권 EV 생산기반 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전환계획이 있으며",
+      "quote": "북미 전체 생산 전략과 연계해서 멕시코공장도 전환계획이 있으며, 재진입을 선언한중국공장도 연말 EV5를 출시하는데 점차적으로 전기차 판매비중 만큼 현지 생산하겠다는 전략을 가지고 있는 것으로 파악된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국에서 EV5 출시 후 전기차 판매비중에 맞춰 현지 EV 생산을 확대한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "연말 이후 점차적",
+      "region": "중국",
+      "segment": "EV·EV5",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "연말 중국 공장에서 EV5 출시",
+          "quote": "재진입을 선언한중국공장도 연말 EV5를 출시하는데 점차적으로 전기차 판매비중 만큼 현지 생산하겠다는 전략을 가지고 있는 것으로 파악된다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "전기차 판매비중만큼 현지 생산하는 전략",
+          "quote": "점차적으로 전기차 판매비중 만큼 현지 생산하겠다는 전략을 가지고 있는 것으로 파악된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 EV5 출시 → 전기차 판매비중 확대에 대응 → 판매비중만큼 현지 EV 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전략을 가지고 있는 것으로 파악된다",
+      "quote": "재진입을 선언한중국공장도 연말 EV5를 출시하는데 점차적으로 전기차 판매비중 만큼 현지 생산하겠다는 전략을 가지고 있는 것으로 파악된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 리스판매 비중이 1분기 9%에서 4월 25% 이상으로 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2023년 4월",
+      "region": "북미",
+      "segment": "EV 리스판매",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "IRA 세부 내용 확정",
+          "quote": "IRA 세부 내용이 확정되기 전 1분기는리스 판매 비중은 9% 수준이었고 내용이 확정된 4월부터는 리스 비중을 25% 이상 가져가고 있는 것으로 파악된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 세부 내용 확정 → 리스판매를 활용한 정책 대응 → EV 리스 비중 25% 이상으로 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "파악된다",
+      "quote": "IRA 세부 내용이 확정되기 전 1분기는리스 판매 비중은 9% 수준이었고 내용이 확정된 4월부터는 리스 비중을 25% 이상 가져가고 있는 것으로 파악된다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2Q23E",
+      "units": 787,
+      "unit_label": "천대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  735  787  771  771  2,894  3,059  3,149",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "3Q23E",
+      "units": 771,
+      "unit_label": "천대",
+      "yoy_pct": 5.3,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  735  787  771  771  2,894  3,059  3,149",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q23E",
+      "units": 771,
+      "unit_label": "천대",
+      "yoy_pct": 8.0,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  735  787  771  771  2,894  3,059  3,149",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2023E",
+      "units": 3059,
+      "unit_label": "천대",
+      "yoy_pct": 5.7,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  735  787  771  771  2,894  3,059  3,149",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2024E",
+      "units": 3149,
+      "unit_label": "천대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "소매판매  698  749  733  714  735  787  771  771  2,894  3,059  3,149",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2Q23E",
+      "units": 836,
+      "unit_label": "천대",
+      "yoy_pct": 14.0,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  836  796  744  2,902  3,144  3,235",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "3Q23E",
+      "units": 796,
+      "unit_label": "천대",
+      "yoy_pct": 5.8,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  836  796  744  2,902  3,144  3,235",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q23E",
+      "units": 744,
+      "unit_label": "천대",
+      "yoy_pct": 1.9,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  836  796  744  2,902  3,144  3,235",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023E",
+      "units": 3144,
+      "unit_label": "천대",
+      "yoy_pct": 8.4,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  836  796  744  2,902  3,144  3,235",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2024E",
+      "units": 3235,
+      "unit_label": "천대",
+      "yoy_pct": 2.9,
+      "is_forecast": true,
+      "quote": "도매판매  686  734  752  730  768  836  796  744  2,902  3,144  3,235",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2Q23E",
+      "units": 810,
+      "unit_label": "천대",
+      "yoy_pct": 12.9,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  810  771  716  2,813  3,048  3,131",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "3Q23E",
+      "units": 771,
+      "unit_label": "천대",
+      "yoy_pct": 5.8,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  810  771  716  2,813  3,048  3,131",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q23E",
+      "units": 716,
+      "unit_label": "천대",
+      "yoy_pct": 0.9,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  810  771  716  2,813  3,048  3,131",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2023E",
+      "units": 3048,
+      "unit_label": "천대",
+      "yoy_pct": 8.3,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  810  771  716  2,813  3,048  3,131",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2024E",
+      "units": 3131,
+      "unit_label": "천대",
+      "yoy_pct": 2.7,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  657  717  729  710  750  810  771  716  2,813  3,048  3,131",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

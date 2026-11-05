@@ -1,0 +1,542 @@
+{
+  "report_idx": "t1-61a65583febc",
+  "company": "미국 시장",
+  "date": "2024-06-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast for June 2024",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2024-6-26-jd-power-globaldata-us-automotive-forecast-for-june-2024",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:43:49+00:00",
+  "input_chars": {
+    "raw": 11192,
+    "cleaned": 11192,
+    "sent": 11192
+  },
+  "usage": {
+    "completion_tokens": 6087,
+    "prompt_tokens": 4807,
+    "total_tokens": 10894,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2001,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2771,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 45,
+    "verified": 45
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 6월 판매는 딜러 소프트웨어 장애로 감소하지만 지연된 거래가 7월에 대부분 회복될 전망이며, 글로벌 연간 전망은 수요 기대 약화로 하향 조정됐지만 전년 대비 성장은 유지된다.",
+  "chains": [
+    {
+      "claim": "미국 6월 신차 총판매가 전년 대비 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "딜러 소프트웨어 시스템 장애로 6월에 이뤄질 거래 상당수가 7월로 지연된다.",
+          "quote": "Because of the disruption to dealer software systems, June sales will not be reflective of actual consumer demand for new vehicles.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "장애 전 6월 총판매 전망은 141만 대였으나 장애 반영 후 127만~133만 대로 낮아졌다.",
+          "quote": "Prior to the disruption, the total sales forecast was tracking at 1.41 million units, so the effect of the disruption is significant.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "딜러 소프트웨어 장애 → 거래 처리 차질 및 6월 판매의 7월 이연 → 6월 총판매 감소",
+      "conditions_risks": [
+        {
+          "text": "대부분 딜러의 시스템이 월말까지 정상화된다는 전제다.",
+          "quote": "While considerable uncertainty exists around when these systems will return to normal—under the assumption that they return to normal by month end for most dealers—June total sales are projected to be between 1.33 and 1.27 million units, a 2.6% to 7.2% decrease, respectively, from June 2023.",
+          "quote_verified": true
+        },
+        {
+          "text": "정확한 장애 해소 시점과 딜러의 대체 거래 수단에 따라 판매 결과 범위가 크게 달라질 수 있다.",
+          "quote": "However, it should be noted that a significant range of sales outcomes are possible due to the uncertainty about exactly when system outages will be resolved and what countermeasures dealers put in place to transact sales through the close.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected",
+      "quote": "Instead, a significant number of sales that would have occurred in June are now likely to occur in July.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 7월 판매는 6월에 지연된 거래의 대부분을 회복하며 월초부터 강세를 보일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 7월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "딜러 소프트웨어 시스템 정상화 후 6월의 미실현 판매가 7월에 회복될 것으로 예상된다.",
+          "quote": "Looking forward to July, we expect the dealer software system disruptions to be rectified and most of the lost June sales recovered within the month.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "연장된 독립기념일 연휴가 7월 초 판매를 뒷받침한다.",
+          "quote": "Also, a robust start to July is expected due to the extended July 4th holiday weekend.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시스템 장애 해소 → 6월 이연 거래 실행 → 7월 판매 회복; 연장된 연휴 → 구매 기회 확대 → 7월 초 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "딜러 소프트웨어 장애가 7월에 해소돼야 한다.",
+          "quote": "Looking forward to July, we expect the dealer software system disruptions to be rectified and most of the lost June sales recovered within the month.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "we expect",
+      "quote": "Sales will be delayed, but the majority will likely occur in July shortly after the situation is rectified and sales are being made despite system outages.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 증가로 소매 사전판매 비중이 낮아지고 차량의 딜러 보유기간이 길어진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "2024년 6월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고 증가로 소비자가 딜러 보유 차량을 직접 구매할 수 있게 된다.",
+          "quote": "Rising inventory means fewer vehicles are being pre-sold by retailers, with more shoppers able to buy directly off dealer lots.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 증가 → 즉시 구매 가능한 딜러 보유 차량 확대 → 사전판매 감소 및 판매 소요기간 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasts",
+      "quote": "This month, J.D. Power forecasts that 32.9% of vehicles will sell within 10 days of arriving at the dealership, down from a peak of 58% in March 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "리스 거래 비중이 전년 대비 상승한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 6월",
+      "region": "미국",
+      "segment": "리스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 상품의 가용성이 확대됐다.",
+          "quote": "One of the drivers of higher incentive spending from a year ago is the increased availability of lease deals, and leasing is growing accordingly.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 상품 가용성 확대 → 리스 이용 증가 → 소매판매 중 리스 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected",
+      "quote": "This month, leasing is expected to account for 22.7% of retail sales, up 2.7 percentage points from 20% in June 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "대당 제조사 인센티브는 전년 대비 증가하지만 전월과는 비슷한 수준이다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "inventory_incentive",
+      "horizon": "2024년 6월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "리스 상품 확대가 전년 대비 인센티브 지출 증가를 이끈다.",
+          "quote": "One of the drivers of higher incentive spending from a year ago is the increased availability of lease deals, and leasing is growing accordingly.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "현행 연식 차량에 대한 지출 증가가 인센티브가 높은 이전 연식 차량의 판매량 감소로 거의 상쇄된다.",
+          "quote": "Increased spending of current model year is nearly offset by lower volumes of prior model year vehicles with higher spending.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "리스 상품 확대 → 인센티브 지출 증가; 이전 연식 차량 판매 감소 → 높은 인센티브 적용 물량 축소 → 전월 대비 지출 증가 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected",
+      "quote": "Manufacturer discounts are expected to be similar to May (down $65 per unit) but have materially increased from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "5월 글로벌 판매 증가율이 기대에 못 미쳤다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국의 수요 약화가 글로벌 판매 증가 부진의 대부분을 설명한다.",
+          "quote": "Lower demand in China accounted for much of weaker global gain.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "일본과 한국의 판매 감소도 글로벌 실적 둔화에 기여했다.",
+          "quote": "Japan (-4.5%) and Korea (-7.3%) also contributed to the muted performance in May.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 수요 감소와 일본·한국 판매 위축 → 글로벌 판매 증가폭 축소 → 5월 실적이 기대 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "weaker than expectations",
+      "quote": "Sales volume in May increased just 0.7% to 7.2 million units, which is weaker than expectations going into the month.",
+      "quote_verified": true
+    },
+    {
+      "claim": "서유럽 5월 판매가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "서유럽",
+      "segment": "경량차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "지속적인 경제 역풍이 판매를 압박했다.",
+          "quote": "Europe was mixed with a contraction of 2.2% in Western Europe as persistent economic headwinds continued.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지속적인 경제 역풍 → 자동차 수요 압박 → 서유럽 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "as",
+      "quote": "Europe was mixed with a contraction of 2.2% in Western Europe as persistent economic headwinds continued.",
+      "quote_verified": true
+    },
+    {
+      "claim": "동유럽 5월 판매가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "동유럽",
+      "segment": "경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "러시아 시장의 강한 회복이 지속됐다.",
+          "quote": "Eastern Europe grew 13%, as robust recovery in Russia continues.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러시아 시장의 강한 회복 → 동유럽 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "as",
+      "quote": "Eastern Europe grew 13%, as robust recovery in Russia continues.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 5월 판매가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "북미",
+      "segment": "경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 시장의 강세가 북미 판매 증가를 주도했다.",
+          "quote": "North America posted a 6% increase, driven by the US market strength.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 시장 강세 → 북미 전체 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "driven by",
+      "quote": "North America posted a 6% increase, driven by the US market strength.",
+      "quote_verified": true
+    },
+    {
+      "claim": "6월 글로벌 경량차 판매량이 전년 대비 약 1% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 판매가 약 6%, 한국 판매가 16% 감소할 전망이다.",
+          "quote": "Volume is projected to decline nearly 1% year over year, fueled by a nearly 6% pullback in China and a 16% decline in Korea.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·한국 판매 급감 → 글로벌 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is projected",
+      "quote": "Volume is projected to decline nearly 1% year over year, fueled by a nearly 6% pullback in China and a 16% decline in Korea.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 글로벌 경량차 판매 전망이 20만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "수요 기대가 소폭 약화됐다.",
+          "quote": "The slight pullback in demand expectations has trimmed the outlook for 2024 by 200,000 units to 88.9 million units, a 2.5% increase from 2023.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수요 기대 약화 → 연간 판매 전망 20만 대 하향 → 2024년 전망 8,890만 대",
+      "conditions_risks": [
+        {
+          "text": "전체 위험은 균형을 이루며 글로벌 자동차 시장은 안정적인 것으로 평가된다.",
+          "quote": "Overall, risks remain balanced, and the global auto market is stable.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has trimmed",
+      "quote": "The slight pullback in demand expectations has trimmed the outlook for 2024 by 200,000 units to 88.9 million units, a 2.5% increase from 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 보상판매 보조금은 정부가 기대한 판매 수요 증가를 만들지 못하고 있다.",
+      "causal_type": "miss_attribution",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "중국",
+      "segment": "경량차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 정부의 보상판매 보조금이 기대한 수요 부양 효과를 내지 못했다.",
+          "quote": "China’s trade-in subsidy does not appear to be providing a boost to demand as the government expected.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "보상판매 보조금 시행 → 기대했던 수요 자극 미발생 → 판매 부양 효과 부재",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "does not appear",
+      "quote": "China’s trade-in subsidy does not appear to be providing a boost to demand as the government expected.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 추가 금리 인하는 판매를 재점화해 전망의 상방 요인이 될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "유럽",
+      "segment": "경량차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "유럽중앙은행이 6월 금리를 인하했고 추가 인하가 예상된다.",
+          "quote": "However, the European Central Bank did cut rates in June, and more are expected, which could provide some upside if sales are reignited.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "ECB 금리 인하 → 금융 여건 개선 → 자동차 판매 재점화 → 판매 전망 상방",
+      "conditions_risks": [
+        {
+          "text": "금리 인하가 실제로 판매를 재점화해야 상방 효과가 발생한다.",
+          "quote": "However, the European Central Bank did cut rates in June, and more are expected, which could provide some upside if sales are reignited.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "low",
+      "hedge_wording": "could provide some upside",
+      "quote": "However, the European Central Bank did cut rates in June, and more are expected, which could provide some upside if sales are reignited.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2024년 6월",
+      "units": 1305206,
+      "unit_label": "대",
+      "yoy_pct": -4.9,
+      "is_forecast": true,
+      "quote": "Total Sales\t1,305,206units (4.9% lower than June 2023)2\t1,437,895 units\t1,372,785 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2024년 6월",
+      "units": 1041436,
+      "unit_label": "대",
+      "yoy_pct": -5.4,
+      "is_forecast": true,
+      "quote": "Retail Sales\t1,041,436 units (5.4% lower than June 2023)2\t1,175,307 units\t1,100,461 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매 SAAR",
+      "period": "2024년 6월",
+      "units": 15.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR\t15.1 million units\t16.0 million units\t16.1 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2024년 6월",
+      "units": 12.2,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t12.2 million units\t13.2 million units\t13.1 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 총판매",
+      "period": "2024년 상반기",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for the first half of 2024 are projected to finish between 7,794,500 units and 7,857,700 units, a 0.4% to 1.2% increase from the first half of 2023 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2024년 상반기",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for the first six months 2024 are projected to reach between 6,273,900 and 6,337,000 units, a 0.6% to 1.6% increase from the first six months of 2023 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2024년 6월",
+      "units": 263770,
+      "unit_label": "대",
+      "yoy_pct": -3.1,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 263,770 units in June, down 3.1% from June 2023.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매율",
+      "period": "2024년 6월",
+      "units": 90,
+      "unit_label": "백만 대 이상",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Some additional challenges have emerged in June, but the selling rate is still expected to pass the 90-million-unit level, though slightly weaker than the 92-million-unit rate a year ago.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2024년 6월",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -1,
+      "is_forecast": true,
+      "quote": "Volume is projected to decline nearly 1% year over year, fueled by a nearly 6% pullback in China and a 16% decline in Korea.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2024년",
+      "units": 88.9,
+      "unit_label": "백만 대",
+      "yoy_pct": 2.5,
+      "is_forecast": true,
+      "quote": "The slight pullback in demand expectations has trimmed the outlook for 2024 by 200,000 units to 88.9 million units, a 2.5% increase from 2023.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

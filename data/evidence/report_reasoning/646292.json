@@ -1,0 +1,209 @@
+{
+  "report_idx": "646292",
+  "company": "Hyundai",
+  "date": "2026-01-30",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) Robotics Shock >> Earning Shock",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646292",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:55+00:00",
+  "input_chars": {
+    "raw": 14193,
+    "cleaned": 1389,
+    "sent": 1389
+  },
+  "usage": {
+    "completion_tokens": 3120,
+    "prompt_tokens": 2956,
+    "total_tokens": 6076,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1611,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 912,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 14,
+    "verified": 14
+  },
+  "volume_stance": "up",
+  "summary": "2026년 글로벌 도매 판매는 416만대로 소폭 증가할 전망이며, 북미 팰리세이드 HEV와 인도 베뉴의 판매 확대가 기대되지만 글로벌 수요 저성장과 기존 차종 판매 정체가 제약 요인이다.",
+  "chains": [
+    {
+      "claim": "북미 시장의 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q25",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주요 시장의 경쟁 심화",
+          "quote": "북미/유럽 등 주요 시장에서의 경쟁 심화로인센티브가 증가하면서 이익 감소의 주 영향 요인으로 작용.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 시장 경쟁 심화 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "북미/유럽 등 주요 시장에서의 경쟁 심화로인센티브가 증가하면서 이익 감소의 주 영향 요인으로 작용.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 시장의 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q25",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주요 시장의 경쟁 심화",
+          "quote": "북미/유럽 등 주요 시장에서의 경쟁 심화로인센티브가 증가하면서 이익 감소의 주 영향 요인으로 작용.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 시장 경쟁 심화 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "북미/유럽 등 주요 시장에서의 경쟁 심화로인센티브가 증가하면서 이익 감소의 주 영향 요인으로 작용.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 글로벌 주요 시장의 인센티브 부담이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 수요 저성장 지속에 따른 주요 시장 경쟁 심화",
+          "quote": "반면, 글로벌 수요 저성장 지속에 따른 주요시장 내 경쟁 심화로 인센티브 부담은 지속될 가능성 상존하므로, ’26년증익에 대한 보수적 접근 필요.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 수요 저성장 지속 → 주요 시장 경쟁 심화 → 인센티브 부담 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "지속될 가능성 상존",
+      "quote": "반면, 글로벌 수요 저성장 지속에 따른 주요시장 내 경쟁 심화로 인센티브 부담은 지속될 가능성 상존하므로, ’26년증익에 대한 보수적 접근 필요.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 팰리세이드 HEV 판매가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "북미",
+      "segment": "팰리세이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 효과와 최근 판매 확대",
+          "quote": "안정적 판매 증가와 인센티브 부담을 해소할수 있는 신차 효과의 경우 올해 북미 팰리세이드 HEV와 인도 베뉴 등 최근판매 확대 중인 차종의 지역별 판매 확대가 기대되나 기존 차종 판매 정체를얼마나 만회할 수 있는지가 관건.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 효과 및 최근 판매 확대 → 북미 지역 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "기존 차종 판매 정체를 얼마나 만회할지가 관건",
+          "quote": "기존 차종 판매 정체를얼마나 만회할 수 있는지가 관건.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 확대가 기대되나",
+      "quote": "안정적 판매 증가와 인센티브 부담을 해소할수 있는 신차 효과의 경우 올해 북미 팰리세이드 HEV와 인도 베뉴 등 최근판매 확대 중인 차종의 지역별 판매 확대가 기대되나 기존 차종 판매 정체를얼마나 만회할 수 있는지가 관건.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 베뉴 판매가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "인도",
+      "segment": "베뉴",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 효과와 최근 판매 확대",
+          "quote": "안정적 판매 증가와 인센티브 부담을 해소할수 있는 신차 효과의 경우 올해 북미 팰리세이드 HEV와 인도 베뉴 등 최근판매 확대 중인 차종의 지역별 판매 확대가 기대되나 기존 차종 판매 정체를얼마나 만회할 수 있는지가 관건.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 효과 및 최근 판매 확대 → 인도 지역 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "기존 차종 판매 정체를 얼마나 만회할지가 관건",
+          "quote": "기존 차종 판매 정체를얼마나 만회할 수 있는지가 관건.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 확대가 기대되나",
+      "quote": "안정적 판매 증가와 인센티브 부담을 해소할수 있는 신차 효과의 경우 올해 북미 팰리세이드 HEV와 인도 베뉴 등 최근판매 확대 중인 차종의 지역별 판매 확대가 기대되나 기존 차종 판매 정체를얼마나 만회할 수 있는지가 관건.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q25",
+      "units": 103.3,
+      "unit_label": "만대",
+      "yoy_pct": -3.1,
+      "is_forecast": false,
+      "quote": "4Q 매출액은 글로벌 도매 판매 물량 감소(103.3만대 -3.1% 이하 YoY)에도 불구하고 분기 단위 역대 최대 매출인 46.8조원(+0.5%)을 기록.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2026년",
+      "units": 416,
+      "unit_label": "만대",
+      "yoy_pct": 0.5,
+      "is_forecast": true,
+      "quote": "동사는 이번 ’26년 사업계획을 통해 도매 판매 416만대(+0.5%), 매출액성장률 1~2%, 그리고 OPM 6.2%~7.3% 목표 제시.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,202 @@
+{
+  "report_idx": "650565",
+  "company": "Kia",
+  "date": "2026-07-08",
+  "brokerage": "LS증권",
+  "title": "기아(000270) 하반기 기대해주세요",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:46+00:00",
+  "input_chars": {
+    "raw": 12193,
+    "cleaned": 1108,
+    "sent": 1108
+  },
+  "usage": {
+    "completion_tokens": 3526,
+    "prompt_tokens": 2812,
+    "total_tokens": 6338,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 768,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "up",
+  "summary": "EV3·EV5 신차 효과와 전기차 보조금 확대, 텔루라이드 2세대 판매 본격화에 힘입어 EV 판매와 HEV 믹스가 개선되며 판매량 전망치도 상향됐다.",
+  "chains": [
+    {
+      "claim": "국내 EV 판매량이 전년 동기 대비 123% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "국내",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3·EV5 등 신차 효과",
+          "quote": "생산 차질에도 불구하고, 기아의 경우 EV3/EV5 등 신차 효과와 국내 전기차 보조금 확대로 EV 국내 판매량은 전년 동기 대비 123% 증가했고 유럽 역시 EV 판매량이 1.5만대증가했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "국내 전기차 보조금 확대",
+          "quote": "생산 차질에도 불구하고, 기아의 경우 EV3/EV5 등 신차 효과와 국내 전기차 보조금 확대로 EV 국내 판매량은 전년 동기 대비 123% 증가했고 유럽 역시 EV 판매량이 1.5만대증가했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV5 신차 효과 및 국내 전기차 보조금 확대 → 국내 EV 수요 확대 → 국내 EV 판매량 123% 증가",
+      "conditions_risks": [
+        {
+          "text": "생산 차질이 있었음",
+          "quote": "생산 차질에도 불구하고, 기아의 경우 EV3/EV5 등 신차 효과와 국내 전기차 보조금 확대로 EV 국내 판매량은 전년 동기 대비 123% 증가했고 유럽 역시 EV 판매량이 1.5만대증가했다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가했고",
+      "quote": "생산 차질에도 불구하고, 기아의 경우 EV3/EV5 등 신차 효과와 국내 전기차 보조금 확대로 EV 국내 판매량은 전년 동기 대비 123% 증가했고 유럽 역시 EV 판매량이 1.5만대증가했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV 판매량이 1.5만대 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "EV3·EV5 등 신차 효과",
+          "quote": "생산 차질에도 불구하고, 기아의 경우 EV3/EV5 등 신차 효과와 국내 전기차 보조금 확대로 EV 국내 판매량은 전년 동기 대비 123% 증가했고 유럽 역시 EV 판매량이 1.5만대증가했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV5 등 신차 효과 → 유럽 EV 판매 확대 → EV 판매량 1.5만대 증가",
+      "conditions_risks": [
+        {
+          "text": "생산 차질이 있었음",
+          "quote": "생산 차질에도 불구하고, 기아의 경우 EV3/EV5 등 신차 효과와 국내 전기차 보조금 확대로 EV 국내 판매량은 전년 동기 대비 123% 증가했고 유럽 역시 EV 판매량이 1.5만대증가했다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "증가했다",
+      "quote": "생산 차질에도 불구하고, 기아의 경우 EV3/EV5 등 신차 효과와 국내 전기차 보조금 확대로 EV 국내 판매량은 전년 동기 대비 123% 증가했고 유럽 역시 EV 판매량이 1.5만대증가했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 텔루라이드의 HEV 중심 믹스 개선이 점차 강화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "텔루라이드 HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2분기 텔루라이드 3.7만대 중 HEV 2.0만대 판매",
+          "quote": "미국 내 2분기 텔루라이드 판매량 3.7만대 중 HEV 판매는 2.0만대로, 2세대 판매 본격화로 믹스 개선은점차 강해질 것이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "텔루라이드 2세대 판매 본격화",
+          "quote": "미국 내 2분기 텔루라이드 판매량 3.7만대 중 HEV 판매는 2.0만대로, 2세대 판매 본격화로 믹스 개선은점차 강해질 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 2세대 판매 본격화 → HEV 판매 비중 확대 → 믹스 개선 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "강해질 것이다",
+      "quote": "미국 내 2분기 텔루라이드 판매량 3.7만대 중 HEV 판매는 2.0만대로, 2세대 판매 본격화로 믹스 개선은점차 강해질 것이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "판매량",
+      "period": "2026E",
+      "units": 3133,
+      "unit_label": "천대",
+      "yoy_pct": 2.9,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,133  3,165  745  794  764  741  761  830  779  763\n\n%yoy  1.1%  2.9%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.5%  2.0%  3.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매량",
+      "period": "2027E",
+      "units": 3165,
+      "unit_label": "천대",
+      "yoy_pct": 1.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,133  3,165  745  794  764  741  761  830  779  763\n\n%yoy  1.1%  2.9%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.5%  2.0%  3.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매량",
+      "period": "2Q26E",
+      "units": 830,
+      "unit_label": "천대",
+      "yoy_pct": 4.5,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,133  3,165  745  794  764  741  761  830  779  763\n\n%yoy  1.1%  2.9%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.5%  2.0%  3.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매량",
+      "period": "3Q26E",
+      "units": 779,
+      "unit_label": "천대",
+      "yoy_pct": 2.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,133  3,165  745  794  764  741  761  830  779  763\n\n%yoy  1.1%  2.9%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.5%  2.0%  3.0%",
+      "quote_verified": true
+    },
+    {
+      "scope": "판매량",
+      "period": "4Q26E",
+      "units": 763,
+      "unit_label": "천대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "판매량(천대)  3,044  3,133  3,165  745  794  764  741  761  830  779  763\n\n%yoy  1.1%  2.9%  1.0%  0.5%  2.3%  2.6%  -1.1%  2.2%  4.5%  2.0%  3.0%",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

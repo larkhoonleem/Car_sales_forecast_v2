@@ -1,0 +1,416 @@
+{
+  "report_idx": "t1-b0467c500ea0",
+  "company": "미국 시장",
+  "date": "2021-06-25",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive U.S. Automotive Forecast for June 2021",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-6-25-jd-power-and-lmc-automotive-us-automotive-forecast-for-june-2021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:38+00:00",
+  "input_chars": {
+    "raw": 12797,
+    "cleaned": 12797,
+    "sent": 12797
+  },
+  "usage": {
+    "completion_tokens": 6157,
+    "prompt_tokens": 5181,
+    "total_tokens": 11338,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2435,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3145,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 32,
+    "verified": 32
+  },
+  "volume_stance": "mixed",
+  "summary": "미국 신차 소매판매는 전년 대비 증가하지만 재고 부족과 생산 제약이 판매 속도를 낮추고 있으며, 글로벌 판매 전망도 재고 부족·봉쇄에 따른 회복 지연으로 하향 조정됐다.",
+  "chains": [
+    {
+      "claim": "판매일수 미조정 기준 2021년 6월 미국 신차 소매판매는 2019년보다 3.5% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2019년 6월보다 판매일이 하루 적어 미조정 판매량 비교가 감소로 전환된다.",
+          "quote": "June 2021 has the same number of selling days as June 2020 and one fewer selling day than 2019. Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 3.5% from 2019.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2019년보다 판매일 하루 감소 → 판매 기회 감소 → 미조정 소매판매량 3.5% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to a decrease",
+      "quote": "June 2021 has the same number of selling days as June 2020 and one fewer selling day than 2019. Comparing the same sales volume without adjusting for the number of selling days translates to a decrease of 3.5% from 2019.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 6월 미국 전체 신차판매는 비소매·플릿 판매 감소로 2019년보다 8.3% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "수익성이 상대적으로 낮은 비소매·플릿 판매가 감소한다.",
+          "quote": "Total new-vehicle sales for June 2021, including retail and non-retail transactions, are projected to reach 1,329,900 units, a 19.5% increase from June 2020 but an 8.3% decrease from June 2019 due to the decline of less-profitable non-retail/fleet sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "비소매·플릿 판매 감소 → 전체 신차판매량 감소 → 2019년 대비 8.3% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to reach",
+      "quote": "Total new-vehicle sales for June 2021, including retail and non-retail transactions, are projected to reach 1,329,900 units, a 19.5% increase from June 2020 but an 8.3% decrease from June 2019 due to the decline of less-profitable non-retail/fleet sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "딜러 재고 부족으로 2021년 6월 미국 소매판매 속도가 4월과 5월보다 둔화할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "미국",
+      "segment": "신차 소매",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "딜러 보유 차량 감소로 구매자가 원하는 신차를 찾기 어려워졌다.",
+          "quote": "While the strong results in June will cap an extraordinary first half of the year, the effect of fewer vehicles in inventory at dealerships is finally starting to have a material effect on aggregate industry sales volumes, as eager buyers struggle to find their desired new vehicle.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "소매판매 SAAR가 4월 1,700만 대와 5월 1,500만 대에서 6월 1,360만 대로 낮아진다.",
+          "quote": "This is evidenced by the annualized retail sales pace in June 2021 trending toward 13.6 million, down from 17.0 million in April 2021, and 15.0 million in May of 2021.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "딜러 재고 감소 → 구매자가 원하는 차량을 찾기 어려움 → 판매 가능한 물량 제한 → 소매판매 속도 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is finally starting to have a material effect",
+      "quote": "It is important to recognize that the June retail sales pace is still extremely strong and consistent with 2019 levels, but too few vehicles in inventory is preventing the industry sustaining the phenomenal sales pace seen in recent months.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제조사의 생산 배분 축소로 2021년 6월 미국 비소매 판매가 2019년보다 약 40% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 6월",
+      "region": "미국",
+      "segment": "비소매·플릿",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "소매판매의 수익성이 높아 제조사가 대형 플릿 등 비소매 구매자에게 배분하는 생산 비중을 줄이고 있다.",
+          "quote": "A consequence of this is that manufacturers are allocating a smaller portion of their production to non-retail buyers such as large fleet companies, which are typically less profitable that retail sales.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "비소매 판매는 플릿 수요가 강함에도 2019년 6월보다 약 40% 감소할 전망이다.",
+          "quote": "Sales to non-retail channels are forecasted to fall nearly 40% compared with June 2019, despite strong demand from many fleet buyers.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "소매판매의 상대적 수익성 우위 → 생산 물량을 소매에 우선 배분 → 비소매·플릿 공급 축소 → 비소매 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are forecasted to fall",
+      "quote": "Sales to non-retail channels are forecasted to fall nearly 40% compared with June 2019, despite strong demand from many fleet buyers.",
+      "quote_verified": true
+    },
+    {
+      "claim": "역사적으로 낮은 재고와 생산을 초과하는 수요로 2021년 7월 미국 전체 판매 속도가 공급 제약을 받을 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 7월",
+      "region": "미국",
+      "segment": "미국 전체 신차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "재고가 역사적 저점이고 딜러 재고 회전이 매우 빠르며 수요가 생산을 초과한다.",
+          "quote": "Looking forward to July, with inventory levels at historical lows, dealers turning inventory on lots at a breakneck pace, and demand continuing to exceed production, the overall industry sales pace may continue to be supply constrained.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "역사적으로 낮은 재고·수요의 생산 초과 → 판매 가능한 차량 부족 → 전체 산업 판매 속도 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "may continue to be supply constrained",
+      "quote": "Looking forward to July, with inventory levels at historical lows, dealers turning inventory on lots at a breakneck pace, and demand continuing to exceed production, the overall industry sales pace may continue to be supply constrained.",
+      "quote_verified": true
+    },
+    {
+      "claim": "코로나19 관련 제한과 반도체 위기가 2021년 5월 글로벌 경차 판매 회복 수준을 억제했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 5월",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "코로나19 관련 제한과 반도체 위기가 동시에 판매 회복을 제약했다.",
+          "quote": "But the combination of various COVID-19-related restrictions and the semiconductor crisis is holding back the level of recovery.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "코로나19 관련 제한·반도체 위기 → 시장 재개 및 차량 공급 제약 → 글로벌 경차 판매 회복 억제",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is holding back",
+      "quote": "But the combination of various COVID-19-related restrictions and the semiconductor crisis is holding back the level of recovery.",
+      "quote_verified": true
+    },
+    {
+      "claim": "재고 부족이 2021년 5월 중국과 미국의 경차 판매에 부정적 영향을 주기 시작했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 5월",
+      "region": "미국·중국",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "중국과 미국에서 재고 부족의 초기 영향이 나타났다.",
+          "quote": "China and the United States saw some initial effect from a lack of inventory in May.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 → 판매 가능한 차량 감소 → 중국·미국 경차 판매 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "saw some initial effect",
+      "quote": "China and the United States saw some initial effect from a lack of inventory in May.",
+      "quote_verified": true
+    },
+    {
+      "claim": "느린 시장 재개로 2021년 5월 유럽 경차 판매가 기대에 미치지 못했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 5월",
+      "region": "유럽",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "시장 재개 속도가 느려 유럽 판매가 부진했다.",
+          "quote": "Light-vehicle sales in Europe were disappointing because of slow market reopenings.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "느린 시장 재개 → 판매 활동 정상화 지연 → 유럽 경차 판매 기대 하회",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "were disappointing",
+      "quote": "Light-vehicle sales in Europe were disappointing because of slow market reopenings.",
+      "quote_verified": true
+    },
+    {
+      "claim": "회복 시점 지연으로 2021년 글로벌 경차 판매 전망이 15만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "경차 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "재고 부족과 일부 시장의 재개를 방해하는 봉쇄 제한으로 회복 속도가 둔화했다.",
+          "quote": "While the pace of the recovery is slowing because of inventory shortages or lockdown restrictions affecting the reopening of certain markets, we do expect the second half of the year to see a return to a stronger selling pace.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "회복이 뒤로 밀리면서 연간 전망이 15만 대 낮아진 8,740만 대로 조정됐다.",
+          "quote": "As we push out the recovery slightly, the outlook for 2021 has slipped as well. Our 2021 forecast for global light-vehicle sales has been trimmed by 150,000 to 87.4 million units, an increase of 12% from 2020.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족·봉쇄 제한 → 시장 재개와 판매 회복 지연 → 2021년 글로벌 판매 전망 15만 대 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has been trimmed",
+      "quote": "As we push out the recovery slightly, the outlook for 2021 has slipped as well. Our 2021 forecast for global light-vehicle sales has been trimmed by 150,000 to 87.4 million units, an increase of 12% from 2020.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2021년 6월",
+      "units": 1133900,
+      "unit_label": "대",
+      "yoy_pct": 12.4,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles this month are expected to reach 1,133,900 units, a 12.4% increase compared with June 2020, and a 0.3% increase compared with June 2019 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2021년 2분기",
+      "units": 3857500,
+      "unit_label": "대",
+      "yoy_pct": 44.2,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales in Q2 2021 are projected to reach 3,857,500 units, a 44.2% increase from Q2 2020 and a 10.7% increase from Q2 2019 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매",
+      "period": "2021년 상반기",
+      "units": 7110600,
+      "unit_label": "대",
+      "yoy_pct": 36.0,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for the first half 2021 are projected to reach 7,110,600 units, a 36.0% increase from the first six months of 2020 and a 10.8% increase from the first half of 2019 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차판매",
+      "period": "2021년 6월",
+      "units": 1329900,
+      "unit_label": "대",
+      "yoy_pct": 19.5,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for June 2021, including retail and non-retail transactions, are projected to reach 1,329,900 units, a 19.5% increase from June 2020 but an 8.3% decrease from June 2019 due to the decline of less-profitable non-retail/fleet sales.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차판매",
+      "period": "2021년 2분기",
+      "units": 4458300,
+      "unit_label": "대",
+      "yoy_pct": 51.6,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales in Q2 2021 are projected to reach 4,458,300 units, a 51.6% increase from Q2 2020 and a 1.0% increase from Q1 2019 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차판매",
+      "period": "2021년 상반기",
+      "units": 8350300,
+      "unit_label": "대",
+      "yoy_pct": 32.0,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for the first half of 2021 are projected to reach 8,350,300 units, a 32.0% increase from the first half of 2020 and a 0.7% increase from the first half of 2019 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매판매 SAAR",
+      "period": "2021년 6월",
+      "units": 13.6,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "This is evidenced by the annualized retail sales pace in June 2021 trending toward 13.6 million, down from 17.0 million in April 2021, and 15.0 million in May of 2021.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차판매 SAAR",
+      "period": "2021년 6월",
+      "units": 15.8,
+      "unit_label": "백만 대(SAAR)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 15.8 million units, up 2.6 million units from 2020 but down 1.4 million units from 2019.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2021년 6월",
+      "units": 196000,
+      "unit_label": "대",
+      "yoy_pct": 89.0,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 196,000 units in June, up 89% from June 2020 and down 39% from June 2019 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매율",
+      "period": "2021년 6월",
+      "units": 84.7,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Global demand in June is expected to remain subdued but the selling rate is expected to improve slightly to 84.7 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2021년",
+      "units": 87.4,
+      "unit_label": "백만 대",
+      "yoy_pct": 12.0,
+      "is_forecast": true,
+      "quote": "Our 2021 forecast for global light-vehicle sales has been trimmed by 150,000 to 87.4 million units, an increase of 12% from 2020.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

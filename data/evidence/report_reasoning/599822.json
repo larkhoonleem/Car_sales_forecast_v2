@@ -1,0 +1,218 @@
+{
+  "report_idx": "599822",
+  "company": "Hyundai",
+  "date": "2021-10-27",
+  "brokerage": "카카오페이증권",
+  "title": "현대차(005380)3Q21 리뷰: 낮아진 기대치 부합. 생산 증가 예정",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=599822",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:17:38+00:00",
+  "input_chars": {
+    "raw": 11565,
+    "cleaned": 1491,
+    "sent": 1491
+  },
+  "usage": {
+    "completion_tokens": 2780,
+    "prompt_tokens": 3122,
+    "total_tokens": 5902,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1078,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "코로나19와 반도체 공급난으로 2021년 판매목표는 하향됐지만, 공급난 완화에 따라 4분기 판매가 반등하고 2022년 제네시스 판매도 증가할 전망이다.",
+  "chains": [
+    {
+      "claim": "2021년 판매목표가 416만대에서 400만대로 하향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "코로나 및 반도체 공급난",
+          "quote": "판매목표는 코로나 및 반도체 공급난으로기존 416만대에서 400만대로 하향한 반면, 매출액 성장률은 RV/ 제네시스 판매확대로 기존 +14~15%에서 +17~18%로 상향했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "코로나 및 반도체 공급난 → 차량 공급·판매 제약 → 연간 판매목표 416만대에서 400만대로 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "하향",
+      "quote": "판매목표는 코로나 및 반도체 공급난으로기존 416만대에서 400만대로 하향한 반면, 매출액 성장률은 RV/ 제네시스 판매확대로 기존 +14~15%에서 +17~18%로 상향했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 판매는 3분기 대비 15~20% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급난이 완화 중",
+          "quote": "반도체 공급난은완화 중으로 정상화까지는 시일이 걸리지만, 4분기 판매는 3분기 대비 15~20%의증가를 예상했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급난 완화 → 생산·공급 여건 개선 → 4분기 판매가 전분기 대비 15~20% 증가",
+      "conditions_risks": [
+        {
+          "text": "반도체 공급의 완전한 정상화까지는 시일이 필요하다.",
+          "quote": "반도체 공급난은완화 중으로 정상화까지는 시일이 걸리지만, 4분기 판매는 3분기 대비 15~20%의증가를 예상했다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상했다",
+      "quote": "반도체 공급난은완화 중으로 정상화까지는 시일이 걸리지만, 4분기 판매는 3분기 대비 15~20%의증가를 예상했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 판매는 전분기 대비 증가할 것으로 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 공급난 완화",
+          "quote": "4분기 판매도 반도체 공급난 완화로 전 분기 대비 증가가 예상된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 공급난 완화 → 차량 생산·공급 회복 → 4분기 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상된다",
+      "quote": "4분기 판매도 반도체 공급난 완화로 전 분기 대비 증가가 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "3분기 제네시스와 SUV 판매 비중이 전년 동기보다 상승했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "3Q21",
+      "region": "국내·미국",
+      "segment": "RV·제네시스",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "내수와 미국 등 주요시장에서 RV·제네시스 등 고부가가치 차종 위주로 판매",
+          "quote": "매출액 증가가 예상 대비 컸었는데, 내수/미국 등 주요시장 중심으로 RV/제네시스 등 고부가가치 차종 위주의 판매가 긍정적이었다(제네시스/SUV비중이 3Q20 3.2%/45.5%에서 3Q21 5.1%/47.1%로 상승).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내수·미국에서 RV·제네시스 위주 판매 → 고부가가치 차종 판매 확대 → 제네시스·SUV 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "긍정적이었다",
+      "quote": "매출액 증가가 예상 대비 컸었는데, 내수/미국 등 주요시장 중심으로 RV/제네시스 등 고부가가치 차종 위주의 판매가 긍정적이었다(제네시스/SUV비중이 3Q20 3.2%/45.5%에서 3Q21 5.1%/47.1%로 상승).",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매대수",
+      "period": "3Q21F",
+      "units": 1022,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  878  759  1,016  1,127  1,025  1,100  1,022  1,113  4,456  4,426  3,781  4,260  4,441",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매대수",
+      "period": "4Q21F",
+      "units": 1113,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  878  759  1,016  1,127  1,025  1,100  1,022  1,113  4,456  4,426  3,781  4,260  4,441",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매대수",
+      "period": "2021F",
+      "units": 4260,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  878  759  1,016  1,127  1,025  1,100  1,022  1,113  4,456  4,426  3,781  4,260  4,441",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매대수",
+      "period": "2022F",
+      "units": 4441,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매대수  878  759  1,016  1,127  1,025  1,100  1,022  1,113  4,456  4,426  3,781  4,260  4,441",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 연간 판매목표",
+      "period": "2021년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "판매목표는 코로나 및 반도체 공급난으로기존 416만대에서 400만대로 하향한 반면, 매출액 성장률은 RV/ 제네시스 판매확대로 기존 +14~15%에서 +17~18%로 상향했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "제네시스 판매",
+      "period": "2022년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 10,
+      "is_forecast": true,
+      "quote": "2022년 제네시스 판매는 올해 대비 10% 증가를 전망했다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

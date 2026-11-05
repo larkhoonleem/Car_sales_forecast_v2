@@ -1,0 +1,317 @@
+{
+  "report_idx": "650470",
+  "company": "Kia",
+  "date": "2026-07-06",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) 신차 경쟁력 입증, 이제는 가치 재조명",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650470",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:36:41+00:00",
+  "input_chars": {
+    "raw": 14778,
+    "cleaned": 1585,
+    "sent": 1585
+  },
+  "usage": {
+    "completion_tokens": 3696,
+    "prompt_tokens": 3064,
+    "total_tokens": 6760,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1267,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1020,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 22,
+    "verified": 22
+  },
+  "volume_stance": "up",
+  "summary": "2Q26 판매량은 BEV 중심 친환경차 판매 호조로 기존 전망을 상회했으며, 하반기에는 북미·유럽 신차 안착과 현지 생산 확대를 바탕으로 친환경차 물량 및 믹스 개선이 이어질 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q26 전체 판매량이 기존 전망치를 2.2만대 상회했다.",
+      "causal_type": "miss_attribution",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "BEV 판매량이 11만대로 86.8% 증가하며 판매 증가를 견인",
+          "quote": "HEV 증가세(+39.3%)도 견조했으나 특히 BEV 판매량이 11만대를 기록(+86.8%)하면서 판매 증가를 견인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 판매량 급증 → 전체 판매 증가 견인 → 2Q26 판매량이 기존 전망치 상회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가마감 기준",
+      "quote": "2Q26 판매량은 가마감 기준 85.0만대(-7.1% 이하 YoY)로 기존 전망치 대비 2.2만대 상회.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q26 친환경차 판매 비중이 32.4%로 급증했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2Q26",
+      "region": "글로벌",
+      "segment": "xEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "xEV 판매량이 27.1만대로 46.6% 증가",
+          "quote": "2Q 친환경차(xEV) 판매는 27.1만대(+46.6%)로 전체 판매량에서 차지하는 비중이 32.4%(+9.9%)로 급증했고,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "xEV 판매량 46.6% 증가 → 전체 판매 내 친환경차 비중 9.9%p 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "급증했고",
+      "quote": "2Q 친환경차(xEV) 판매는 27.1만대(+46.6%)로 전체 판매량에서 차지하는 비중이 32.4%(+9.9%)로 급증했고,",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 텔루라이드 HEV가 향후 판매 물량과 친환경차 믹스 개선에 기여할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "향후",
+      "region": "북미",
+      "segment": "텔루라이드 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2Q 텔루라이드 판매 3.7만대 중 HEV가 2.0만대 기록",
+          "quote": "북미 텔루라이드 2Q 판매량 3.7만대 중 HEV 판매가 2.0만대로 향후 물량 및 믹스 개선에 기여 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드 HEV 판매 확대 → HEV 물량 증가 → 북미 판매 물량 및 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기여 예상",
+      "quote": "북미 텔루라이드 2Q 판매량 3.7만대 중 HEV 판매가 2.0만대로 향후 물량 및 믹스 개선에 기여 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미 스포티지 HEV 생산이 하반기에 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "하반기",
+      "region": "북미",
+      "segment": "스포티지 HEV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "HMGMA에서 6월 500대 양산 시작",
+          "quote": "또한, 스포티지 HEV도 HMGMA 양산(6월 500대) 시작되며 하반기 ramp-up 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HMGMA 양산 개시 → 생산량 ramp-up → 하반기 스포티지 HEV 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "또한, 스포티지 HEV도 HMGMA 양산(6월 500대) 시작되며 하반기 ramp-up 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 EV2의 현지 생산 및 판매로 시장 안착이 확인됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q26",
+      "region": "유럽",
+      "segment": "EV2",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "슬로바키아에서 EV2 1.2만대를 생산하고 유럽에서 8.2천대를 판매",
+          "quote": "유럽은 2Q 슬로박 EV2 1.2만대 생산 및 유럽 현지 8.2천대 판매 기록하며 현지 시장 안착 확인.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV2 유럽 현지 생산 및 판매 → 신차의 권역 내 판매 기반 형성 → 현지 시장 안착",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "안착 확인",
+      "quote": "유럽은 2Q 슬로박 EV2 1.2만대 생산 및 유럽 현지 8.2천대 판매 기록하며 현지 시장 안착 확인.",
+      "quote_verified": true
+    },
+    {
+      "claim": "상반기 출시 신차의 권역별 안착으로 하반기 차종 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "신차·친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "상반기 출시 신차의 권역별 시장 연착륙 확인",
+          "quote": "상반기 출시된 신차의 권역별 시장 연착륙 확인에 따라 하반기 믹스개선 효과 확대되며 매출/이익 성장 흐름에 기여할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상반기 신차 출시 → 권역별 시장 연착륙 → 하반기 믹스 개선 효과 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기여할 전망",
+      "quote": "상반기 출시된 신차의 권역별 시장 연착륙 확인에 따라 하반기 믹스개선 효과 확대되며 매출/이익 성장 흐름에 기여할 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV3·EV5 등 경제형 EV의 물량 증가로 하반기 판매 흐름이 상반기보다 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "경제형 EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "EV3 1.4만대, EV5 7천대 등 경제형 EV 물량 증가 지속",
+          "quote": "그 외 EV3(1.4만대), EV5(7천대) 등경제형 EV 물량 증가 지속으로 상반기 판매 흐름은 하반기 더욱 확대 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "EV3·EV5 등 경제형 EV 물량 증가 지속 → EV 판매 기반 확대 → 하반기 판매 흐름 강화",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "더욱 확대 예상",
+      "quote": "그 외 EV3(1.4만대), EV5(7천대) 등경제형 EV 물량 증가 지속으로 상반기 판매 흐름은 하반기 더욱 확대 예상.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전체 판매",
+      "period": "2Q26",
+      "units": 850000,
+      "unit_label": "대",
+      "yoy_pct": -7.1,
+      "is_forecast": false,
+      "quote": "2Q26 판매량은 가마감 기준 85.0만대(-7.1% 이하 YoY)로 기존 전망치 대비 2.2만대 상회.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 xEV 판매",
+      "period": "2Q26",
+      "units": 271000,
+      "unit_label": "대",
+      "yoy_pct": 46.6,
+      "is_forecast": false,
+      "quote": "2Q 친환경차(xEV) 판매는 27.1만대(+46.6%)로 전체 판매량에서 차지하는 비중이 32.4%(+9.9%)로 급증했고,",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 판매",
+      "period": "2Q26",
+      "units": 110000,
+      "unit_label": "대",
+      "yoy_pct": 86.8,
+      "is_forecast": false,
+      "quote": "HEV 증가세(+39.3%)도 견조했으나 특히 BEV 판매량이 11만대를 기록(+86.8%)하면서 판매 증가를 견인.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 텔루라이드 판매",
+      "period": "2Q26",
+      "units": 37000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "북미 텔루라이드 2Q 판매량 3.7만대 중 HEV 판매가 2.0만대로 향후 물량 및 믹스 개선에 기여 예상.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 텔루라이드 HEV 판매",
+      "period": "2Q26",
+      "units": 20000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "북미 텔루라이드 2Q 판매량 3.7만대 중 HEV 판매가 2.0만대로 향후 물량 및 믹스 개선에 기여 예상.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV2 판매",
+      "period": "2Q26",
+      "units": 8200,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "유럽은 2Q 슬로박 EV2 1.2만대 생산 및 유럽 현지 8.2천대 판매 기록하며 현지 시장 안착 확인.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV3 판매",
+      "period": "상반기",
+      "units": 14000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "그 외 EV3(1.4만대), EV5(7천대) 등경제형 EV 물량 증가 지속으로 상반기 판매 흐름은 하반기 더욱 확대 예상.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV5 판매",
+      "period": "상반기",
+      "units": 7000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "그 외 EV3(1.4만대), EV5(7천대) 등경제형 EV 물량 증가 지속으로 상반기 판매 흐름은 하반기 더욱 확대 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

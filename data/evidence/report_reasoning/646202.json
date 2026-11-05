@@ -1,0 +1,141 @@
+{
+  "report_idx": "646202",
+  "company": "Kia",
+  "date": "2026-01-29",
+  "brokerage": "유안타증권",
+  "title": "기아(000270) Laggard-play의 가능성을 찾는 것이 중요",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646202",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:30+00:00",
+  "input_chars": {
+    "raw": 9844,
+    "cleaned": 985,
+    "sent": 985
+  },
+  "usage": {
+    "completion_tokens": 1863,
+    "prompt_tokens": 2694,
+    "total_tokens": 4557,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 696,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 650,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "up",
+  "summary": "기아는 2026년 유럽 EV2와 인도 신형 셀토스 출시를 통해 양 지역 판매를 확대하며 글로벌 도매판매 335만 대를 목표로 한다.",
+  "chains": [
+    {
+      "claim": "2026년 글로벌 도매판매 목표는 전년 대비 6.8% 증가한 335만 대다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "FY26F",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "유럽에서 1Q26F B세그먼트 전기차 EV2를 출시해 판매량을 확대한다.",
+          "quote": "유럽은 1Q26F B세그먼트 전기차 EV2를 출시하며 판매량을 확대할 것이나, 전사 이익\n률 관점에서는 희석 요인이 될 수 있음.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "인도에서 1Q26F 신형 셀토스를 출시해 판매량을 늘릴 것으로 예상한다.",
+          "quote": "인도의 1Q26F 셀토스 신차 출시는 판매량과 이익\n기여도 관점에서 FY25 대비 인도시장의 기여도를 늘릴 것이라 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 EV2 및 인도 신형 셀토스 출시 → 유럽·인도 판매 확대 → 글로벌 도매판매 335만 대 목표에 기여",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매목표",
+      "quote": "도매판매 기준 FY26F 판매목표 335만 대 (+6.8% yoy)에 기여하는 주요 권역은 유럽과 인\n도.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매량은 B세그먼트 전기차 EV2 출시로 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q26F",
+      "region": "유럽",
+      "segment": "EV2",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "1Q26F B세그먼트 전기차 EV2 출시",
+          "quote": "유럽은 1Q26F B세그먼트 전기차 EV2를 출시하며 판매량을 확대할 것이나, 전사 이익\n률 관점에서는 희석 요인이 될 수 있음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "B세그먼트 전기차 EV2 출시 → 유럽 판매량 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대할 것이나",
+      "quote": "유럽은 1Q26F B세그먼트 전기차 EV2를 출시하며 판매량을 확대할 것이나, 전사 이익\n률 관점에서는 희석 요인이 될 수 있음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도 판매량과 시장 기여도는 신형 셀토스 출시로 FY25 대비 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "FY26F",
+      "region": "인도",
+      "segment": "셀토스",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "1Q26F 신형 셀토스 출시",
+          "quote": "인도의 1Q26F 셀토스 신차 출시는 판매량과 이익\n기여도 관점에서 FY25 대비 인도시장의 기여도를 늘릴 것이라 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신형 셀토스 출시 → 판매량 증가 → FY25 대비 인도시장 기여도 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "늘릴 것이라 예상",
+      "quote": "인도의 1Q26F 셀토스 신차 출시는 판매량과 이익\n기여도 관점에서 FY25 대비 인도시장의 기여도를 늘릴 것이라 예상.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "FY26F",
+      "units": 3350000,
+      "unit_label": "대",
+      "yoy_pct": 6.8,
+      "is_forecast": true,
+      "quote": "도매판매 기준 FY26F 판매목표 335만 대 (+6.8% yoy)에 기여하는 주요 권역은 유럽과 인\n도.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

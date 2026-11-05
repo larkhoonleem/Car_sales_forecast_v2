@@ -1,0 +1,431 @@
+{
+  "report_idx": "607329",
+  "company": "Kia",
+  "date": "2022-04-06",
+  "brokerage": "하이투자증권",
+  "title": "기아(000270) 수익성보다는 안정성에 초점을",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=607329",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:20:50+00:00",
+  "input_chars": {
+    "raw": 9648,
+    "cleaned": 1545,
+    "sent": 1545
+  },
+  "usage": {
+    "completion_tokens": 6304,
+    "prompt_tokens": 2980,
+    "total_tokens": 9284,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2433,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 936,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 32,
+    "verified": 32
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q22에는 수출 우선 생산으로 내수 판매가 감소한 반면 해외 백오더 소화가 시작됐고, 향후 인도 3교대·EV6 증설·반도체 수급 완화로 생산량은 늘지만 저수익 차종 확대로 믹스는 약화될 전망이다.",
+  "chains": [
+    {
+      "claim": "누적된 백오더가 1Q22 판매 볼륨 증대효과로 전환되기 시작했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "누적된 백오더가 판매 물량으로 전환되기 시작했다.",
+          "quote": "1Q22 Preview: 누적된 백오더가 볼륨 증대효과로 돌아오기 시작",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "누적 백오더 → 대기 수요 출고 → 판매 볼륨 증대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "돌아오기 시작",
+      "quote": "1Q22 Preview: 누적된 백오더가 볼륨 증대효과로 돌아오기 시작",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q22 내수 도매판매가 전년 동기 대비 6.5% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "1Q22",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "국내 생산 물량을 수출 위주로 배분했다.",
+          "quote": "1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%), 수익성방어보다는 해외 백오더를 소화하며 글로벌 가동률 상승에 초점을 맞춘 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 생산 물량의 수출 우선 배분 → 내수 공급 감소 → 내수 도매판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단한다",
+      "quote": "1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%), 수익성방어보다는 해외 백오더를 소화하며 글로벌 가동률 상승에 초점을 맞춘 것으로 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "1Q22 해외 도매판매가 전년 동기 대비 0.7% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q22",
+      "region": "해외",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "국내 생산 물량을 수출 위주로 배분해 해외 백오더를 소화했다.",
+          "quote": "1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%), 수익성방어보다는 해외 백오더를 소화하며 글로벌 가동률 상승에 초점을 맞춘 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수출 우선 생산 및 해외 백오더 소화 → 해외 공급 확대 → 해외 도매판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단한다",
+      "quote": "1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%), 수익성방어보다는 해외 백오더를 소화하며 글로벌 가동률 상승에 초점을 맞춘 것으로 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 백오더가 약 47만 대까지 누적됐다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "1Q22",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "1Q22 국내 생산 물량을 수출 위주로 운영했다.",
+          "quote": "현재 동사의 국내 백오더는 약 47 만 대까지 누적되어 있는 상황이다. 1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%),",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 생산 물량의 수출 우선 배분 → 국내 주문 출고 지연 → 국내 백오더 누적",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "누적되어 있는 상황이다",
+      "quote": "현재 동사의 국내 백오더는 약 47 만 대까지 누적되어 있는 상황이다. 1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%),",
+      "quote_verified": true
+    },
+    {
+      "claim": "3월 국내 생산 차질 2.6만 대 중 0.7만 대가 중국발 부품 수급 문제로 발생했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2022년 3월",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "중국발 와이어링 하네스 수급 차질이 발생했다.",
+          "quote": "또한 3 월 국내 생산 차질 2.6 만대중 0.7 만 대는 중국발 와이어링 하네스 수급 차질로 인해발생했으나 이는 4 월부터 빠르게 해소될 수 있을 것으로 보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국발 와이어링 하네스 수급 차질 → 부품 투입 제한 → 국내 생산 차질",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "발생했으나",
+      "quote": "또한 3 월 국내 생산 차질 2.6 만대중 0.7 만 대는 중국발 와이어링 하네스 수급 차질로 인해발생했으나 이는 4 월부터 빠르게 해소될 수 있을 것으로 보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국발 와이어링 하네스 수급에 따른 국내 생산 차질이 4월부터 빠르게 해소될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년 4월부터",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "와이어링 하네스 수급 차질이 4월부터 빠르게 해소될 것으로 예상됐다.",
+          "quote": "또한 3 월 국내 생산 차질 2.6 만대중 0.7 만 대는 중국발 와이어링 하네스 수급 차질로 인해발생했으나 이는 4 월부터 빠르게 해소될 수 있을 것으로 보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "와이어링 하네스 수급 차질 해소 → 부품 투입 정상화 → 국내 생산 차질 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "해소될 수 있을 것으로 보인다",
+      "quote": "또한 3 월 국내 생산 차질 2.6 만대중 0.7 만 대는 중국발 와이어링 하네스 수급 차질로 인해발생했으나 이는 4 월부터 빠르게 해소될 수 있을 것으로 보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "인도공장의 3교대 전환으로 가동률과 생산량을 최대한 높일 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년 3월부터",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "인도공장이 3월부터 3교대 생산체제로 전환했다.",
+          "quote": "‘21 년부터 추진해왔던 동사 인도공장의 3 교대 생산체제 전환이 3 월부터 이루어졌다. 차량용반도체 수급 현황에 따라서 간헐적으로 3 교대 생산체제 유지가 어려울 수 있겠으나 최대한인도공장의 가동률을 끌어올릴 것으로 보인다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도공장 3교대 전환 → 설비 운영시간 확대 → 가동률 및 생산량 상승",
+      "conditions_risks": [
+        {
+          "text": "차량용 반도체 수급에 따라 간헐적으로 3교대 유지가 어려울 수 있다.",
+          "quote": "차량용반도체 수급 현황에 따라서 간헐적으로 3 교대 생산체제 유지가 어려울 수 있겠으나 최대한인도공장의 가동률을 끌어올릴 것으로 보인다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "끌어올릴 것으로 보인다",
+      "quote": "‘21 년부터 추진해왔던 동사 인도공장의 3 교대 생산체제 전환이 3 월부터 이루어졌다. 차량용반도체 수급 현황에 따라서 간헐적으로 3 교대 생산체제 유지가 어려울 수 있겠으나 최대한인도공장의 가동률을 끌어올릴 것으로 보인다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 인도 도매판매 24.3만 대를 계획했다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2022년 인도 산업수요를 340만 대로 예측했다.",
+          "quote": "동사는 ‘22 년 인도시장 산업수요 예측치를 340 만 대로 설정하며 24.3 만 대(YoY +34%) 도매판매 계획을 제시한 바 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "인도시장 산업수요 340만 대 전망 → 판매 확대 계획 수립 → 도매판매 24.3만 대 계획",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획을 제시한 바 있다",
+      "quote": "동사는 ‘22 년 인도시장 산업수요 예측치를 340 만 대로 설정하며 24.3 만 대(YoY +34%) 도매판매 계획을 제시한 바 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV6 판매 호조로 하반기 국내 EV6 생산라인이 증설될 예정이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년 하반기",
+      "region": "국내",
+      "segment": "EV6",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주요 해외 시장에서 EV6 판매가 호조를 보였다.",
+          "quote": "EV6 판매 호조세에 힘입어 하반기 중 국내에 EV6 생산라인 증설이 계획되어있으며 올해 EV6 판매 사업계획은 총 8 만 대다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주요 해외 시장의 EV6 판매 호조 → 추가 공급 필요성 확대 → 국내 EV6 생산라인 증설",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획되어있으며",
+      "quote": "EV6 판매 호조세에 힘입어 하반기 중 국내에 EV6 생산라인 증설이 계획되어있으며 올해 EV6 판매 사업계획은 총 8 만 대다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량용 반도체 쇼티지가 완화되면 저수익 차종 생산량이 늘어 차종 믹스가 약화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "저수익 차종",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "차량용 반도체 쇼티지 완화 시 저수익 차종까지 생산 확대가 가능해진다.",
+          "quote": "차량용 반도체쇼티지가 완화된다면 자연스럽게 저수익 차종까지 생산량이 늘어나며 Mix 는 약세로 돌아서게된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량용 반도체 쇼티지 완화 → 저수익 차종 생산량 증가 → 고수익 차종 중심 믹스 약화",
+      "conditions_risks": [
+        {
+          "text": "차량용 반도체 쇼티지가 완화돼야 한다.",
+          "quote": "차량용 반도체쇼티지가 완화된다면 자연스럽게 저수익 차종까지 생산량이 늘어나며 Mix 는 약세로 돌아서게된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "완화된다면",
+      "quote": "차량용 반도체쇼티지가 완화된다면 자연스럽게 저수익 차종까지 생산량이 늘어나며 Mix 는 약세로 돌아서게된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산체제 변화를 통해 3분기 생산 정상화를 추진할 것으로 판단된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2022년 3분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "3분기 생산 정상화를 위한 체제 변화가 일부 암시됐다.",
+          "quote": "따라서 3 분기 생산 정상화를 위한 체제 변화를 일부 암시하기 시작했다고 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "수익성보다 안정성을 중시하는 생산체제 변화 → 저수익 차종까지 생산 확대 → 3분기 생산 정상화 추진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판단한다",
+      "quote": "따라서 3 분기 생산 정상화를 위한 체제 변화를 일부 암시하기 시작했다고 판단한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매판매",
+      "period": "1Q22",
+      "units": 685000,
+      "unit_label": "대",
+      "yoy_pct": -0.7,
+      "is_forecast": false,
+      "quote": "1Q22 글로벌 도매판매는 68.5 만 대(YoY -0.7%)의 호실적을기록했으며 특히 3 월에는 중국을 제외한 대부분의 권역에서 시장점유율이 확대되었다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "국내 도매판매",
+      "period": "1Q22",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -6.5,
+      "is_forecast": false,
+      "quote": "1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%),",
+      "quote_verified": true
+    },
+    {
+      "scope": "해외 도매판매",
+      "period": "1Q22",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 0.7,
+      "is_forecast": false,
+      "quote": "1Q22 국내 생산 물량을수출 위주로 대응했기 때문인데(1Q22 도매판매 내수 YoY -6.5%, 해외 YoY +0.7%),",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도시장 산업수요",
+      "period": "2022년",
+      "units": 3400000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "동사는 ‘22 년 인도시장 산업수요 예측치를 340 만 대로 설정하며 24.3 만 대(YoY +34%) 도매판매 계획을 제시한 바 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 도매판매",
+      "period": "2022년",
+      "units": 243000,
+      "unit_label": "대",
+      "yoy_pct": 34,
+      "is_forecast": true,
+      "quote": "동사는 ‘22 년 인도시장 산업수요 예측치를 340 만 대로 설정하며 24.3 만 대(YoY +34%) 도매판매 계획을 제시한 바 있다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "EV6 글로벌 판매",
+      "period": "2022년",
+      "units": 80000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "EV6 판매 호조세에 힘입어 하반기 중 국내에 EV6 생산라인 증설이 계획되어있으며 올해 EV6 판매 사업계획은 총 8 만 대다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 EV6 소매판매",
+      "period": "2022년 3월",
+      "units": 3156,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "또한 3 월 소매판매량 기준으로 EV6 가 주요 해외 시장에서 현대차 아이오닉5 를 앞서 나가기시작했다(미국: 아이오닉5 2,160 대 / EV6 3,156 대, 서유럽: 아이오닉5 2,798 대 / EV6 2,938 대).",
+      "quote_verified": true
+    },
+    {
+      "scope": "서유럽 EV6 소매판매",
+      "period": "2022년 3월",
+      "units": 2938,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "또한 3 월 소매판매량 기준으로 EV6 가 주요 해외 시장에서 현대차 아이오닉5 를 앞서 나가기시작했다(미국: 아이오닉5 2,160 대 / EV6 3,156 대, 서유럽: 아이오닉5 2,798 대 / EV6 2,938 대).",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

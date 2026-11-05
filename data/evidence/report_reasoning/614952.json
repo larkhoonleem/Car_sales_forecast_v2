@@ -1,0 +1,149 @@
+{
+  "report_idx": "614952",
+  "company": "Hyundai",
+  "date": "2022-10-25",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 그럼에도 불구하고, 2023년 PER 5.2배",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=614952",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:36+00:00",
+  "input_chars": {
+    "raw": 21548,
+    "cleaned": 1796,
+    "sent": 1796
+  },
+  "usage": {
+    "completion_tokens": 2360,
+    "prompt_tokens": 3216,
+    "total_tokens": 5576,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1538,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1172,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 9,
+    "verified": 9
+  },
+  "volume_stance": "up",
+  "summary": "아이오닉6의 유럽·북미 판매 지역 확대를 통해 판매 성장세를 이어가며, 2023년 전기차 판매 22만대와 아이오닉6 6만대를 목표로 한다.",
+  "chains": [
+    {
+      "claim": "유럽에서 아이오닉6 판매 성장세가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "올해",
+      "region": "유럽",
+      "segment": "아이오닉6",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉6의 유럽 판매 지역 확대",
+          "quote": "- 올해 유럽/내년 북미 지역으로 판매 확대 => 판매 성장세 지속해나갈 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽으로 판매 지역 확대 → 아이오닉6 판매 성장세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속해나갈 것",
+      "quote": "- 올해 유럽/내년 북미 지역으로 판매 확대 => 판매 성장세 지속해나갈 것",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미에서 아이오닉6 판매 성장세가 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "내년",
+      "region": "북미",
+      "segment": "아이오닉6",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉6의 북미 판매 지역 확대",
+          "quote": "- 올해 유럽/내년 북미 지역으로 판매 확대 => 판매 성장세 지속해나갈 것",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미로 판매 지역 확대 → 아이오닉6 판매 성장세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속해나갈 것",
+      "quote": "- 올해 유럽/내년 북미 지역으로 판매 확대 => 판매 성장세 지속해나갈 것",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전기차",
+      "period": "2030년",
+      "units": 117,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- 현대차 2030년 전기차 판매목표 117만대 중 미국 비중 28%",
+      "quote_verified": true
+    },
+    {
+      "scope": "아이오닉6",
+      "period": "2022년",
+      "units": 1.5,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- 디자인/상품성 통해 고객 기대감 충족하며 사전계약 1날 3.7만대 달성. 2022년 판매목표 1.5만대 vs 3Q말 2,660대 판매 달성",
+      "quote_verified": true
+    },
+    {
+      "scope": "아이오닉6",
+      "period": "3Q말",
+      "units": 2660,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "- 디자인/상품성 통해 고객 기대감 충족하며 사전계약 1날 3.7만대 달성. 2022년 판매목표 1.5만대 vs 3Q말 2,660대 판매 달성",
+      "quote_verified": true
+    },
+    {
+      "scope": "전기차",
+      "period": "2023년",
+      "units": 22,
+      "unit_label": "만대",
+      "yoy_pct": 40,
+      "is_forecast": true,
+      "quote": "- 2023년 전기차 판매목표 22만대 대비 40% 성장 목표. 아이오닉6 6만대 판매목표",
+      "quote_verified": true
+    },
+    {
+      "scope": "아이오닉6",
+      "period": "2023년",
+      "units": 6,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "- 2023년 전기차 판매목표 22만대 대비 40% 성장 목표. 아이오닉6 6만대 판매목표",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

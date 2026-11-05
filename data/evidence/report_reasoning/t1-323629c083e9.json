@@ -1,0 +1,333 @@
+{
+  "report_idx": "t1-323629c083e9",
+  "company": "미국 시장",
+  "date": "2021-10-27",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power and LMC Automotive U.S. Automotive Forecast for October 2021",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2021-10-27-jd-power-and-lmc-automotive-us-automotive-forecast-for-october-2021",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:38:55+00:00",
+  "input_chars": {
+    "raw": 9622,
+    "cleaned": 9622,
+    "sent": 9622
+  },
+  "usage": {
+    "completion_tokens": 4865,
+    "prompt_tokens": 4339,
+    "total_tokens": 9204,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1729,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2303,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 26,
+    "verified": 26
+  },
+  "volume_stance": "down",
+  "summary": "차량·반도체 공급 제약과 생산·유통 차질이 미국 및 글로벌 판매를 억제하며, 제조 정상화 지연으로 2021~2022년 글로벌 판매 전망도 하향 조정됐다.",
+  "chains": [
+    {
+      "claim": "10월 미국 신차 판매가 딜러에 공급되는 차량 수 부족으로 제약받았다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 10월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "딜러에 매월 인도되는 차량 수가 신차 판매를 제한했다.",
+          "quote": "October results demonstrate that new-vehicle sales are still being constrained by how many vehicles are delivered to dealerships each month.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "딜러 인도 물량 부족 → 판매 가능한 신차 부족 → 신차 판매 제약",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are still being constrained",
+      "quote": "October results demonstrate that new-vehicle sales are still being constrained by how many vehicles are delivered to dealerships each month.",
+      "quote_verified": true
+    },
+    {
+      "claim": "11월 미국 전체 신차 판매량도 낮은 수준을 이어갈 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 11월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "조달·생산·유통 제약이 판매 속도를 계속 제한한다.",
+          "quote": "Looking forward to November, the overall industry sales pace will continue to be constrained by procurement, production and distribution.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "공장과 항구에서 딜러로 가는 출하량이 크게 늘지 않을 것으로 보인다.",
+          "quote": "Put simply, November sales will be determined by the number of vehicles shipped from plants and ports to dealerships, but all indications are that shipments will not rise materially.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "조달·생산·유통 차질 → 딜러 출하량 정체 → 11월 판매량 감소",
+      "conditions_risks": [
+        {
+          "text": "출하량이 유의미하게 증가하지 않는다는 전제다.",
+          "quote": "Put simply, November sales will be determined by the number of vehicles shipped from plants and ports to dealerships, but all indications are that shipments will not rise materially.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will likely be",
+      "quote": "This means November will likely be another be another month of lower sales volumes offset by record prices and profitability.",
+      "quote_verified": true
+    },
+    {
+      "claim": "9월 글로벌 자동차 판매량과 판매 속도가 반도체 중심의 공급망 제약으로 하락했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 9월",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족을 중심으로 한 공급망 제약이 글로벌 자동차 산업을 심각하게 제한했다.",
+          "quote": "This is a further sign that supply chain constraints—mainly due to the lack of semiconductors—continues to cripple the global industry.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족 → 공급망 제약 → 차량 공급 감소 → 글로벌 판매량 및 판매 속도 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "continues to cripple",
+      "quote": "The global selling rate in September fell to 72.6 million units, the lowest level since May 2020 and more than 7,000,000 units from August 2020. Volume was down 20% from September 2020.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미·유럽·중국 판매량이 재고 부족으로 동반 하락했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 9월",
+      "region": "북미·유럽·중국",
+      "segment": "자동차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미·유럽·중국에서 유사한 재고 부족이 발생했다.",
+          "quote": "North America (-23%), Europe (-24%) and China (-17%) are seeing similar inventory shortages and experienced a synchronized volume decline.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 부족 → 판매 가능 차량 감소 → 북미·유럽·중국 판매량 동반 하락",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are seeing",
+      "quote": "North America (-23%), Europe (-24%) and China (-17%) are seeing similar inventory shortages and experienced a synchronized volume decline.",
+      "quote_verified": true
+    },
+    {
+      "claim": "10월 글로벌 판매량은 전년 대비 19% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년 10월",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "반도체 부족을 주원인으로 하는 공급망 제약이 지속되고 있다.",
+          "quote": "This is a further sign that supply chain constraints—mainly due to the lack of semiconductors—continues to cripple the global industry.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "반도체 부족과 공급망 제약 지속 → 차량 공급 제한 → 10월 글로벌 판매량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is expected to be similar",
+      "quote": "The outlook for October 2021 is expected to be similar and volume is projected to be down 19% from October 2020 with a selling rate of 74.5 million units, 17 million units lower than the selling rate a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2021년 글로벌 판매 전망이 추가로 40만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2021년",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "회복 중단이 4분기까지 이어지고 제조업이 여러 난관에 직면했다.",
+          "quote": "Given that the pause in the recovery will extend through the fourth quarter and given the number of challenges manufacturing faces, we expect the industry will continue to struggle in its quest to return to normal.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "회복 중단 장기화와 제조 난관 → 정상 생산·공급 복귀 지연 → 2021년 글로벌 판매 전망 하향",
+      "conditions_risks": [
+        {
+          "text": "회복 중단이 4분기까지 이어질 것으로 예상된다.",
+          "quote": "Given that the pause in the recovery will extend through the fourth quarter and given the number of challenges manufacturing faces, we expect the industry will continue to struggle in its quest to return to normal.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "we have trimmed",
+      "quote": "After the significant cut to our near-term outlook last month, we have trimmed 2021 by an additional 400,000 to 80.2 million units—which cuts the increase from 2020 to just 3%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2022년 글로벌 판매 전망이 50만 대 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2022년",
+      "region": "글로벌",
+      "segment": "글로벌 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "제조업의 난관과 생산 재개·중단이 2022년까지 지속될 전망이다.",
+          "quote": "While some OEMs have signaled a restart to manufacturing in November, the industry should expect to see starts and stops well into 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 재개와 중단 반복 → 공급 정상화 지연 → 2022년 글로벌 판매 전망 하향",
+      "conditions_risks": [
+        {
+          "text": "생산의 재개와 중단이 2022년 상당 기간 이어질 수 있다.",
+          "quote": "While some OEMs have signaled a restart to manufacturing in November, the industry should expect to see starts and stops well into 2022.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should expect",
+      "quote": "We have also cut 2022 to 84.8 million units, a reduction of 500,000 units.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 신차 소매",
+      "period": "2021년 10월",
+      "units": 943531,
+      "unit_label": "대",
+      "yoy_pct": -17.4,
+      "is_forecast": true,
+      "quote": "Retail Sales\t943,531 units (-17.4% lower than October 2020; -15.4% lower than October 2019)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 전체",
+      "period": "2021년 10월",
+      "units": 1085507,
+      "unit_label": "대",
+      "yoy_pct": -17.2,
+      "is_forecast": true,
+      "quote": "Total Sales\t1,085,507 units (-17.2% lower than September 2020; -18.8% lower than September 2019)2",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 소매 SAAR",
+      "period": "2021년 10월",
+      "units": 11.7,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t11.7 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 신차 전체 SAAR",
+      "period": "2021년 10월",
+      "units": 13.5,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 13.5 million units, down 2.9 million units from 2020 and down 3.3 million units from 2019.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿",
+      "period": "2021년 10월",
+      "units": 142000,
+      "unit_label": "대",
+      "yoy_pct": -15.2,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 142,000 units in October, down 15.2% from October 2020 and down 35.8% from October 2019 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 속도",
+      "period": "2021년 10월",
+      "units": 74.5,
+      "unit_label": "백만 대(연율)",
+      "yoy_pct": -19,
+      "is_forecast": true,
+      "quote": "The outlook for October 2021 is expected to be similar and volume is projected to be down 19% from October 2020 with a selling rate of 74.5 million units, 17 million units lower than the selling rate a year ago.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2021년",
+      "units": 80.2,
+      "unit_label": "백만 대",
+      "yoy_pct": 3,
+      "is_forecast": true,
+      "quote": "After the significant cut to our near-term outlook last month, we have trimmed 2021 by an additional 400,000 to 80.2 million units—which cuts the increase from 2020 to just 3%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2022년",
+      "units": 84.8,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "We have also cut 2022 to 84.8 million units, a reduction of 500,000 units.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

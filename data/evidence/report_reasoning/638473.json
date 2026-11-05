@@ -1,0 +1,119 @@
+{
+  "report_idx": "638473",
+  "company": "Hyundai",
+  "date": "2025-01-24",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 현대차를 사야하는 이유 : 팰리세이드, GM, BuyOn!",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638473",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:03+00:00",
+  "input_chars": {
+    "raw": 23627,
+    "cleaned": 1750,
+    "sent": 1750
+  },
+  "usage": {
+    "completion_tokens": 2137,
+    "prompt_tokens": 3231,
+    "total_tokens": 5368,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1375,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1187,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "up",
+  "summary": "2025년 판매는 417만대(+0.8%)로 소폭 증가하고, 2Q25부터 팰리세이드 완전변경 효과로 국내와 미국 판매가 본격화될 전망이다.",
+  "chains": [
+    {
+      "claim": "2Q25부터 국내 팰리세이드 판매가 본격화된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q25",
+      "region": "국내",
+      "segment": "팰리세이드",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 팰리세이드 완전변경(FMC) 효과가 예상된다.",
+          "quote": "1) 2025년 국내/북미 팰리 FMC 효과, 2) 강달러-트럼프 관세 우려 상쇄 가능성 감안 시, 추가 하향 우려는제한적이라 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팰리세이드 FMC → 신차 효과 → 국내 판매 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 본격화",
+      "quote": "그 이유는 1) 1Q25 GM 협력 가시화에 따른 트럼프 리스크 완화, 2) 2Q25 팰리 국내/미국 판매 본격화, 3) HEV 모멘텀 지속될 가능성 높기 때문.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2Q25부터 미국 팰리세이드 판매가 본격화된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2Q25",
+      "region": "미국",
+      "segment": "팰리세이드",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 북미 팰리세이드 완전변경(FMC) 효과가 예상된다.",
+          "quote": "1) 2025년 국내/북미 팰리 FMC 효과, 2) 강달러-트럼프 관세 우려 상쇄 가능성 감안 시, 추가 하향 우려는제한적이라 판단.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "팰리세이드 FMC → 신차 효과 → 미국 판매 본격화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "판매 본격화",
+      "quote": "그 이유는 1) 1Q25 GM 협력 가시화에 따른 트럼프 리스크 완화, 2) 2Q25 팰리 국내/미국 판매 본격화, 3) HEV 모멘텀 지속될 가능성 높기 때문.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 연결 도매",
+      "period": "4Q24",
+      "units": 104.2,
+      "unit_label": "만대",
+      "yoy_pct": 2.2,
+      "is_forecast": false,
+      "quote": "4Q 연결 도매 물량 효과(104.2만대/+2.2%) 및 ASP&환효과로 외형 견조.",
+      "quote_verified": true
+    },
+    {
+      "scope": "현대차 판매",
+      "period": "2025",
+      "units": 417,
+      "unit_label": "만대",
+      "yoy_pct": 0.8,
+      "is_forecast": true,
+      "quote": "현대차는 2025년 가이던스 매출 181~182조원(+3~4%), OP 12.6~14.6조(OPM 7~8%), 판매 417만대(+0.8%) 제시.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,290 @@
+{
+  "report_idx": "638552",
+  "company": "Kia",
+  "date": "2025-01-31",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [4Q24 Review] 물량 확대가 중요한 ’25년",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638552",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:31:28+00:00",
+  "input_chars": {
+    "raw": 13086,
+    "cleaned": 1378,
+    "sent": 1378
+  },
+  "usage": {
+    "completion_tokens": 3623,
+    "prompt_tokens": 2964,
+    "total_tokens": 6587,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1024,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 920,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "up",
+  "summary": "2025년 신차를 통한 신규 시장 수요 확대를 바탕으로 글로벌 도매판매를 321.6만대까지 늘리는 것이 핵심이며, 경쟁 심화에 따른 인센티브 증가는 부담이다.",
+  "chains": [
+    {
+      "claim": "북미 판매 확대가 4Q24 글로벌 도매판매의 전년 대비 증가 전환에 기여했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 판매 물량이 전년 대비 7.3% 확대됐다.",
+          "quote": "3Q까지 전년 대비하회했던 글로벌 도매 판매 물량을 북미/아중동 권역 확대(+7.3%/+43.3%) 및 HEV 물량 확대(+31.7%)를 통해 4Q에 만회(77.0만대, +5.0% YoY)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 권역 판매 확대 → 글로벌 도매판매 물량 만회 → 4Q24 도매판매 77.0만대, 전년 대비 5.0% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회",
+      "quote": "3Q까지 전년 대비하회했던 글로벌 도매 판매 물량을 북미/아중동 권역 확대(+7.3%/+43.3%) 및 HEV 물량 확대(+31.7%)를 통해 4Q에 만회(77.0만대, +5.0% YoY)",
+      "quote_verified": true
+    },
+    {
+      "claim": "아중동 판매 확대가 4Q24 글로벌 도매판매의 전년 대비 증가 전환에 기여했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "아중동",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "아중동 판매 물량이 전년 대비 43.3% 확대됐다.",
+          "quote": "3Q까지 전년 대비하회했던 글로벌 도매 판매 물량을 북미/아중동 권역 확대(+7.3%/+43.3%) 및 HEV 물량 확대(+31.7%)를 통해 4Q에 만회(77.0만대, +5.0% YoY)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아중동 권역 판매 확대 → 글로벌 도매판매 물량 만회 → 4Q24 도매판매 77.0만대, 전년 대비 5.0% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회",
+      "quote": "3Q까지 전년 대비하회했던 글로벌 도매 판매 물량을 북미/아중동 권역 확대(+7.3%/+43.3%) 및 HEV 물량 확대(+31.7%)를 통해 4Q에 만회(77.0만대, +5.0% YoY)",
+      "quote_verified": true
+    },
+    {
+      "claim": "HEV 판매 확대가 4Q24 글로벌 도매판매 물량 회복을 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "HEV 판매 물량이 전년 대비 31.7% 확대됐다.",
+          "quote": "3Q까지 전년 대비하회했던 글로벌 도매 판매 물량을 북미/아중동 권역 확대(+7.3%/+43.3%) 및 HEV 물량 확대(+31.7%)를 통해 4Q에 만회(77.0만대, +5.0% YoY)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 물량 확대 → 글로벌 도매판매 물량 만회 → 4Q24 도매판매 77.0만대, 전년 대비 5.0% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회",
+      "quote": "3Q까지 전년 대비하회했던 글로벌 도매 판매 물량을 북미/아중동 권역 확대(+7.3%/+43.3%) 및 HEV 물량 확대(+31.7%)를 통해 4Q에 만회(77.0만대, +5.0% YoY)",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 경쟁 심화로 판매 촉진 목적의 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q24",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 경쟁 심화가 판매 촉진 목적의 인센티브 증가를 유발했다.",
+          "quote": "미국/유럽 경쟁 심화에 따른 판매 촉진목적의 인센티브 증가(+4,900억원), 비철금속 등 원재료 상승에 따른 재료비증가(+1,400억원) 등 영향이 있었고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 경쟁 심화 → 판매 촉진 필요 확대 → 인센티브 4,900억원 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가",
+      "quote": "미국/유럽 경쟁 심화에 따른 판매 촉진목적의 인센티브 증가(+4,900억원), 비철금속 등 원재료 상승에 따른 재료비증가(+1,400억원) 등 영향이 있었고",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽의 경쟁 심화로 판매 촉진 목적의 인센티브가 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q24",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 경쟁 심화가 판매 촉진 목적의 인센티브 증가를 유발했다.",
+          "quote": "미국/유럽 경쟁 심화에 따른 판매 촉진목적의 인센티브 증가(+4,900억원), 비철금속 등 원재료 상승에 따른 재료비증가(+1,400억원) 등 영향이 있었고",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 경쟁 심화 → 판매 촉진 필요 확대 → 인센티브 4,900억원 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가",
+      "quote": "미국/유럽 경쟁 심화에 따른 판매 촉진목적의 인센티브 증가(+4,900억원), 비철금속 등 원재료 상승에 따른 재료비증가(+1,400억원) 등 영향이 있었고",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 인센티브 증가 규모는 약 2조원으로 예상된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2024년 인센티브가 전년 대비 1.7조원 증가한 흐름을 고려했다.",
+          "quote": "동사는 산업 평균 대비 여전히 낮은 인센티브 수준 유지중이나, ’24년 인센티브가 전년 동기 대비 1.7조원 증가한 점 고려 시 ’25년도 2조원 수준 증가가 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2024년 인센티브 1.7조원 증가 → 인센티브 상승 흐름 지속 고려 → 2025년 약 2조원 증가 예상",
+      "conditions_risks": [
+        {
+          "text": "기아의 인센티브 수준은 산업 평균 대비 여전히 낮다.",
+          "quote": "동사는 산업 평균 대비 여전히 낮은 인센티브 수준 유지중이나, ’24년 인센티브가 전년 동기 대비 1.7조원 증가한 점 고려 시 ’25년도 2조원 수준 증가가 예상.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "예상",
+      "quote": "동사는 산업 평균 대비 여전히 낮은 인센티브 수준 유지중이나, ’24년 인센티브가 전년 동기 대비 1.7조원 증가한 점 고려 시 ’25년도 2조원 수준 증가가 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 신차가 판매 물량 증대를 견인할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 신차 출시를 통해 판매 물량이 증가할 것으로 기대된다.",
+          "quote": "대미 수출 관세, 경쟁 심화에 따른 인센티브 증가 우려 속에서 ’25년 신차통한 물량 증대는 동사의 실적 둔화 영향을 환기시킬 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2025년 신차 출시 → 판매 가능한 제품군 확대 → 판매 물량 증대",
+      "conditions_risks": [
+        {
+          "text": "대미 수출 관세와 경쟁 심화에 따른 인센티브 증가가 우려된다.",
+          "quote": "대미 수출 관세, 경쟁 심화에 따른 인센티브 증가 우려 속에서 ’25년 신차통한 물량 증대는 동사의 실적 둔화 영향을 환기시킬 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "기대",
+      "quote": "대미 수출 관세, 경쟁 심화에 따른 인센티브 증가 우려 속에서 ’25년 신차통한 물량 증대는 동사의 실적 둔화 영향을 환기시킬 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "시로스·타스만·PBV가 신규 시장 수요 확대의 기회로 작용할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "신규 시장",
+      "segment": "시로스·타스만·PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "시로스·타스만·PBV가 신규 시장의 수요 기반을 넓힐 것으로 전망된다.",
+          "quote": "시로스, 타스만, PBV 등은 동사의 신규 시장 수요 확장의 기회로 작용 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시로스·타스만·PBV 출시 → 신규 시장 수요 확장 → 판매 물량 확대 기회",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망",
+      "quote": "시로스, 타스만, PBV 등은 동사의 신규 시장 수요 확장의 기회로 작용 전망.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "4Q24",
+      "units": 77.0,
+      "unit_label": "만대",
+      "yoy_pct": 5.0,
+      "is_forecast": false,
+      "quote": "3Q까지 전년 대비하회했던 글로벌 도매 판매 물량을 북미/아중동 권역 확대(+7.3%/+43.3%) 및 HEV 물량 확대(+31.7%)를 통해 4Q에 만회(77.0만대, +5.0% YoY)",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "2025년",
+      "units": 321.6,
+      "unit_label": "만대",
+      "yoy_pct": 4.1,
+      "is_forecast": true,
+      "quote": "동사는 ’25년 도매판매 321.6만대(+4.1%), 매출액 112.5조원(+4.7%)을목표로 제시했으며, 따라서 ASP 증가 효과는 보수적(+0.7%) 제시.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

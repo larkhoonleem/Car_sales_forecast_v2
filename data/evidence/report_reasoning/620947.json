@@ -1,0 +1,316 @@
+{
+  "report_idx": "620947",
+  "company": "Hyundai",
+  "date": "2023-04-26",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380) 1분기 영업이익률 9.5%",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=620947",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:24:51+00:00",
+  "input_chars": {
+    "raw": 13023,
+    "cleaned": 2058,
+    "sent": 2058
+  },
+  "usage": {
+    "completion_tokens": 4973,
+    "prompt_tokens": 3464,
+    "total_tokens": 8437,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1174,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1420,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 25,
+    "verified": 10
+  },
+  "volume_stance": "up",
+  "summary": "낮은 재고를 배경으로 생산 확대를 통한 판매 증가가 예상되며, 북미에서는 배터리 현지 생산과 플릿 비중 확대로 IRA에 대응할 전망이다.",
+  "chains": [
+    {
+      "claim": "북미 전기차 생산에 필요한 배터리 공급 대응력이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2025년부터",
+      "region": "북미",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "현대차그룹과 SK온이 35GWh, 약 30만대 분량의 북미 배터리 합작법인 생산을 2025년부터 시작할 예정이다.",
+          "quote": "배터리 합작법인 생산은 2025년부터 진행할 예정이고 캐파는 35GWh(약 30만대 분량)로 알려졌다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 배터리 합작법인 생산 시작 → 35GWh 배터리 현지 공급능력 확보 → 북미 공장 전기차 생산 물량에 충분히 대응",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "충분히 대응이 가능할 것으로 예상된다",
+      "quote": "2025년에 본격 생산하는 현대차그룹 북미 전기차 신공장(HMGMA) 과 알라바마공장, 조지아공장에서 생산하는 전기차 공급은 충분히 대응이 가능할 것으로 예상된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "북미에서 IRA 대응을 위해 보조금 혜택 차종과 전기차 플릿 비중이 확대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2026년 전",
+      "region": "북미",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "북미 생산 전기차의 IRA 보조금 혜택이 2026년경으로 예상돼 그전까지 혜택 차종과 전기차 플릿 비중을 늘리고 있다.",
+          "quote": "북미 생산 전기차 IRA(인플레이션 감축법) 보조금 혜택은 2026년정도를 예상하고 있어서 그 전에는 단계별로 혜택 차종을 늘려나가는 방법과 전기차플릿비중을 높이는 부분으로 대응하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "HCA 리스 비율이 5%에서 2023년 3월 35%까지 확대됐다.",
+          "quote": "HCA(현대캐피탈아메리카)에서 5%에 불과했던 리스비율을 이미 3월에 35%까지 확대한 것으로 밝히고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IRA 보조금 본격 수혜가 2026년경으로 예상 → 보조금 적용 전 대응 필요 → 혜택 차종 및 전기차 플릿·리스 비중 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상하고 있어서",
+      "quote": "북미 생산 전기차 IRA(인플레이션 감축법) 보조금 혜택은 2026년정도를 예상하고 있어서 그 전에는 단계별로 혜택 차종을 늘려나가는 방법과 전기차플릿비중을 높이는 부분으로 대응하고 있다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "낮은 재고를 바탕으로 생산을 늘려 2분기 판매를 확대할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2분기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "재고 수준이 여전히 낮아 생산 증가를 통한 판매 확대에 집중하고 있다.",
+          "quote": "여전히 재고수준이 낮아서 생산증가를 통한 판매 확대에 집중을 하고 있기 때문이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "낮은 재고 수준 → 생산 확대 여력 및 필요성 지속 → 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대된다",
+      "quote": "2분기에도 양호한 실적이 이어질 것으로 기대된다. 여전히 재고수준이 낮아서 생산증가를 통한 판매 확대에 집중을 하고 있기 때문이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기에는 인센티브가 확대될 가능성에 불확실성이 남아 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "경기침체와 재고 확충이 맞물리면서 하반기 인센티브 확대 가능성이 제기된다.",
+          "quote": "경기침체와 재고확충이 맞물리는 하반기 인센티브 확대에 대한 불확실성은 남아있지만 3분기는 전년동기 품질비용이라는 기저효과까지 있어서 미리부터 걱정할 필요는 없다는 판단이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기침체와 재고 확충 → 판매 촉진 필요성 증가 → 하반기 인센티브 확대 가능성",
+      "conditions_risks": [
+        {
+          "text": "인센티브 확대 여부에는 불확실성이 남아 있다.",
+          "quote": "경기침체와 재고확충이 맞물리는 하반기 인센티브 확대에 대한 불확실성은 남아있지만 3분기는 전년동기 품질비용이라는 기저효과까지 있어서 미리부터 걱정할 필요는 없다는 판단이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "불확실성은 남아있지만",
+      "quote": "경기침체와 재고확충이 맞물리는 하반기 인센티브 확대에 대한 불확실성은 남아있지만 3분기는 전년동기 품질비용이라는 기저효과까지 있어서 미리부터 걱정할 필요는 없다는 판단이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2Q23E",
+      "units": 1062,
+      "unit_label": "천대",
+      "yoy_pct": 7.8,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  952  985  1,002  1,023  987  1,062  1,091  1,087  3,962  4,280  4,423\n소매판매  -7.7  -11.2  -2.0  4.3  3.7  7.8  8.9  6.2  -4.4  8.0  3.3",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "3Q23E",
+      "units": 1091,
+      "unit_label": "천대",
+      "yoy_pct": 8.9,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  952  985  1,002  1,023  987  1,062  1,091  1,087  3,962  4,280  4,423\n소매판매  -7.7  -11.2  -2.0  4.3  3.7  7.8  8.9  6.2  -4.4  8.0  3.3",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "4Q23E",
+      "units": 1087,
+      "unit_label": "천대",
+      "yoy_pct": 6.2,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  952  985  1,002  1,023  987  1,062  1,091  1,087  3,962  4,280  4,423\n소매판매  -7.7  -11.2  -2.0  4.3  3.7  7.8  8.9  6.2  -4.4  8.0  3.3",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2023E",
+      "units": 4280,
+      "unit_label": "천대",
+      "yoy_pct": 8.0,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  952  985  1,002  1,023  987  1,062  1,091  1,087  3,962  4,280  4,423\n소매판매  -7.7  -11.2  -2.0  4.3  3.7  7.8  8.9  6.2  -4.4  8.0  3.3",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 소매판매",
+      "period": "2024E",
+      "units": 4423,
+      "unit_label": "천대",
+      "yoy_pct": 3.3,
+      "is_forecast": true,
+      "quote": "소매판매(천대)  952  985  1,002  1,023  987  1,062  1,091  1,087  3,962  4,280  4,423\n소매판매  -7.7  -11.2  -2.0  4.3  3.7  7.8  8.9  6.2  -4.4  8.0  3.3",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2Q23E",
+      "units": 1092,
+      "unit_label": "천대",
+      "yoy_pct": 11.9,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  903  976  1,025  1,033  1,022  1,092  1,077  1,086  3,943  4,278  4,532\n도매판매(천대)  -9.7  -5.3  14.0  7.5  13.2  11.9  5.1  5.2  1.3  8.5  5.9",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "3Q23E",
+      "units": 1077,
+      "unit_label": "천대",
+      "yoy_pct": 5.1,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  903  976  1,025  1,033  1,022  1,092  1,077  1,086  3,943  4,278  4,532\n도매판매(천대)  -9.7  -5.3  14.0  7.5  13.2  11.9  5.1  5.2  1.3  8.5  5.9",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q23E",
+      "units": 1086,
+      "unit_label": "천대",
+      "yoy_pct": 5.2,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  903  976  1,025  1,033  1,022  1,092  1,077  1,086  3,943  4,278  4,532\n도매판매(천대)  -9.7  -5.3  14.0  7.5  13.2  11.9  5.1  5.2  1.3  8.5  5.9",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2023E",
+      "units": 4278,
+      "unit_label": "천대",
+      "yoy_pct": 8.5,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  903  976  1,025  1,033  1,022  1,092  1,077  1,086  3,943  4,278  4,532\n도매판매(천대)  -9.7  -5.3  14.0  7.5  13.2  11.9  5.1  5.2  1.3  8.5  5.9",
+      "quote_verified": false
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2024E",
+      "units": 4532,
+      "unit_label": "천대",
+      "yoy_pct": 5.9,
+      "is_forecast": true,
+      "quote": "도매판매(천대)  903  976  1,025  1,033  1,022  1,092  1,077  1,086  3,943  4,278  4,532\n도매판매(천대)  -9.7  -5.3  14.0  7.5  13.2  11.9  5.1  5.2  1.3  8.5  5.9",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2Q23E",
+      "units": 1011,
+      "unit_label": "천대",
+      "yoy_pct": 7.7,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  845  939  942  959  962  1,011  998  1,007  3,689  3,978  4,217\n도매판매-중국제외(천대)  -6.7  0.3  13.1  11.2  13.8  7.7  5.9  5.0  4.2  7.8  6.0",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "3Q23E",
+      "units": 998,
+      "unit_label": "천대",
+      "yoy_pct": 5.9,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  845  939  942  959  962  1,011  998  1,007  3,689  3,978  4,217\n도매판매-중국제외(천대)  -6.7  0.3  13.1  11.2  13.8  7.7  5.9  5.0  4.2  7.8  6.0",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q23E",
+      "units": 1007,
+      "unit_label": "천대",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  845  939  942  959  962  1,011  998  1,007  3,689  3,978  4,217\n도매판매-중국제외(천대)  -6.7  0.3  13.1  11.2  13.8  7.7  5.9  5.0  4.2  7.8  6.0",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2023E",
+      "units": 3978,
+      "unit_label": "천대",
+      "yoy_pct": 7.8,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  845  939  942  959  962  1,011  998  1,007  3,689  3,978  4,217\n도매판매-중국제외(천대)  -6.7  0.3  13.1  11.2  13.8  7.7  5.9  5.0  4.2  7.8  6.0",
+      "quote_verified": false
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2024E",
+      "units": 4217,
+      "unit_label": "천대",
+      "yoy_pct": 6.0,
+      "is_forecast": true,
+      "quote": "도매판매-중국제외(천대)  845  939  942  959  962  1,011  998  1,007  3,689  3,978  4,217\n도매판매-중국제외(천대)  -6.7  0.3  13.1  11.2  13.8  7.7  5.9  5.0  4.2  7.8  6.0",
+      "quote_verified": false
+    }
+  ],
+  "dropped_chains": []
+}

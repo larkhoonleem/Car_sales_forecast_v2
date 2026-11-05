@@ -1,0 +1,72 @@
+{
+  "report_idx": "635940",
+  "company": "Kia",
+  "date": "2024-10-28",
+  "brokerage": "유진투자증권",
+  "title": "기아(000270) 3Q24 Review: 일회성 요인 감안하면 양호한 실적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635940",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:29:22+00:00",
+  "input_chars": {
+    "raw": 13816,
+    "cleaned": 762,
+    "sent": 762
+  },
+  "usage": {
+    "completion_tokens": 662,
+    "prompt_tokens": 2607,
+    "total_tokens": 3269,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 352,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 563,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 2,
+    "verified": 2
+  },
+  "volume_stance": "up",
+  "summary": "공격적인 신차 출시를 통해 2025년 판매 물량이 성장할 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "공격적인 신차 출시로 2025년 판매 물량이 성장할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "미명시",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "픽업트럭 타스만과 신형 EV를 포함한 공격적인 신차 출시",
+          "quote": "2025년 전망: 공격적인 신차 출시로 25년 물량 성장 이뤄낼 것. 고정비 감축 노력으로 제조/판관비 우위 지켜나갈전망이나 인센티브 상승으로 서로 상쇄돼 올해와 유사한 환경을 예상함. 픽업 트럭 타스만, 신형 EV가 기대 모델",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "픽업트럭 타스만·신형 EV 등 공격적인 신차 출시 → 신차 판매 확대 → 2025년 판매 물량 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "이뤄낼 것",
+      "quote": "2025년 전망: 공격적인 신차 출시로 25년 물량 성장 이뤄낼 것.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

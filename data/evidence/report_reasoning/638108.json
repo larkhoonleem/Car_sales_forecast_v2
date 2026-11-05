@@ -1,0 +1,291 @@
+{
+  "report_idx": "638108",
+  "company": "Kia",
+  "date": "2025-01-14",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) [4Q24 Preview] 주주환원으로 디스카운트 방어",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638108",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:30:56+00:00",
+  "input_chars": {
+    "raw": 12599,
+    "cleaned": 1525,
+    "sent": 1525
+  },
+  "usage": {
+    "completion_tokens": 3669,
+    "prompt_tokens": 3050,
+    "total_tokens": 6719,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1536,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1006,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 21,
+    "verified": 21
+  },
+  "volume_stance": "up",
+  "summary": "2025년 글로벌 판매는 북미 HEV 수요와 유럽 CO2 규제 대응을 위한 전동화 차종 확대에 힘입어 321.6만대로 증가하고, HEV·BEV 중심 믹스도 개선될 전망이다.",
+  "chains": [
+    {
+      "claim": "4Q24 xEV·SUV 중심의 고부가가치 제품 믹스가 강화됐다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q24",
+      "region": "글로벌",
+      "segment": "xEV·SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "xEV와 SUV 등 고부가가치 제품 중심으로 판매됐다.",
+          "quote": "고환율 및 xEV, SUV 등 고부가가치 제품 중심 판매에 따른 제품 Mix 효과가 매출 증가에 기여.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "xEV·SUV 등 고부가가치 제품 중심 판매 → 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기여",
+      "quote": "고환율 및 xEV, SUV 등 고부가가치 제품 중심 판매에 따른 제품 Mix 효과가 매출 증가에 기여.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q24 미국 HEV 판매 확대가 파워트레인 믹스를 개선했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q24",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "미국 HEV 판매가 2.2만대로 전분기 대비 31.2% 확대됐다.",
+          "quote": "특히, 3Q에 저조했던 미국 HEV 판매가 4Q에 확대(2.2만대, +31.2% QoQ)되며 PT 믹스 통한 ASP 개선에 긍정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 HEV 판매 확대 → 파워트레인 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "긍정적",
+      "quote": "특히, 3Q에 저조했던 미국 HEV 판매가 4Q에 확대(2.2만대, +31.2% QoQ)되며 PT 믹스 통한 ASP 개선에 긍정적.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4Q24 주력 시장의 인센티브가 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "4Q24",
+      "region": "주력 시장",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "주력 시장의 경쟁이 심화됐다.",
+          "quote": "주력 시장 경쟁 심화 및 연말 프로모션으로 인한 1)인센티브의 증가",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "연말 프로모션이 실시됐다.",
+          "quote": "주력 시장 경쟁 심화 및 연말 프로모션으로 인한 1)인센티브의 증가",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "주력 시장 경쟁 심화·연말 프로모션 → 인센티브 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "증가",
+      "quote": "주력 시장 경쟁 심화 및 연말 프로모션으로 인한 1)인센티브의 증가",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 글로벌 판매 목표는 321.6만대로 전년 대비 4.4% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 HEV 수요에 대응해 차종을 확대할 계획이다.",
+          "quote": "동사의 ’25년 글로벌 판매 목표는 321.6만대(+4.4%)로 북미 HEV 수요 및 유럽 CO2 규제 대응을 위한 차종을 확대할 계획.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "유럽 CO2 규제 대응을 위해 차종을 확대할 계획이다.",
+          "quote": "동사의 ’25년 글로벌 판매 목표는 321.6만대(+4.4%)로 북미 HEV 수요 및 유럽 CO2 규제 대응을 위한 차종을 확대할 계획.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 HEV 수요·유럽 CO2 규제 대응 → 관련 차종 확대 → 글로벌 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "목표",
+      "quote": "동사의 ’25년 글로벌 판매 목표는 321.6만대(+4.4%)로 북미 HEV 수요 및 유럽 CO2 규제 대응을 위한 차종을 확대할 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 북미 HEV 판매가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미의 HEV 수요에 대응해 관련 차종을 확대할 계획이다.",
+          "quote": "동사의 ’25년 글로벌 판매 목표는 321.6만대(+4.4%)로 북미 HEV 수요 및 유럽 CO2 규제 대응을 위한 차종을 확대할 계획.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "북미 HEV 수요 → 대응 차종 확대 → HEV 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "확대할 계획",
+      "quote": "동사의 ’25년 글로벌 판매 목표는 321.6만대(+4.4%)로 북미 HEV 수요 및 유럽 CO2 규제 대응을 위한 차종을 확대할 계획.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 HEV·BEV 판매 확대를 통해 전동화 제품 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "HEV·BEV",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HEV와 BEV 판매를 확대할 계획이다.",
+          "quote": "’25년에도 HEV/BEV 판매 확대를 통한 제품 믹스 개선으로 수익성 방어에 집중할 전망.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV·BEV 판매 확대 → 전동화 제품 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "전망",
+      "quote": "’25년에도 HEV/BEV 판매 확대를 통한 제품 믹스 개선으로 수익성 방어에 집중할 전망.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2025년 유럽 BEV 물량이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "유럽",
+      "segment": "BEV·EV3·EV4",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "유럽 CO2 배출량 기준이 110g/km에서 93.5g/km로 강화됐다.",
+          "quote": "특히, 유럽은 올해부터 CO2 배출량 기준이기존 110g/km에서 93.5g/km로 변경됨에 따라 BEV 물량 확대가 중요.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "EV3 물량 확대와 상반기 EV4 출시로 보급형 EV 라인업을 확대한다.",
+          "quote": "동사는 지난해 하반기 판매 시작한 EV3의 물량 확대와 상반기 출시 예정인 EV4 등 affordable EV 라인업 확대를 통해 유럽 환경 규제 대응에 집중할 방침.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 CO2 배출 기준 강화 → EV3 물량 확대·EV4 출시 및 보급형 EV 라인업 확대 → 유럽 BEV 물량 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "집중할 방침",
+      "quote": "특히, 유럽은 올해부터 CO2 배출량 기준이기존 110g/km에서 93.5g/km로 변경됨에 따라 BEV 물량 확대가 중요.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매",
+      "period": "4Q24",
+      "units": 76.6,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "4Q 글로벌 판매량은 76.6만대로 3Q 대비 소폭 증가(+0.6% QoQ)에 그쳤으나",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 HEV 판매",
+      "period": "4Q24",
+      "units": 2.2,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "특히, 3Q에 저조했던 미국 HEV 판매가 4Q에 확대(2.2만대, +31.2% QoQ)되며 PT 믹스 통한 ASP 개선에 긍정적.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매",
+      "period": "2024년",
+      "units": 308,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "동사는 ’24년 판매량이 ’23년과 거의 동일(308만대)했음에도 불구하고 고수익 차종 중심 믹스효과가 손익 개선에 기여.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매 목표",
+      "period": "2025년",
+      "units": 321.6,
+      "unit_label": "만대",
+      "yoy_pct": 4.4,
+      "is_forecast": true,
+      "quote": "동사의 ’25년 글로벌 판매 목표는 321.6만대(+4.4%)로 북미 HEV 수요 및 유럽 CO2 규제 대응을 위한 차종을 확대할 계획.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

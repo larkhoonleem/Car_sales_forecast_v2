@@ -1,0 +1,446 @@
+{
+  "report_idx": "t1-afc0abedb57d",
+  "company": "미국 시장",
+  "date": "2023-10-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData U.S. Automotive Forecast October 2023",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2023-10-26-jd-power-globaldata-us-automotive-forecast-october-2023",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:42:11+00:00",
+  "input_chars": {
+    "raw": 10342,
+    "cleaned": 10342,
+    "sent": 10342
+  },
+  "usage": {
+    "completion_tokens": 6150,
+    "prompt_tokens": 4463,
+    "total_tokens": 10613,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2750,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2427,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 36,
+    "verified": 36
+  },
+  "volume_stance": "up",
+  "summary": "미국 10월 신차 판매와 글로벌 판매는 증가할 전망이며, 중국·북미의 기대 이상 실적이 글로벌 전망 상향을 이끌었지만 판매일수 감소와 UAW 파업 장기화가 하방 요인이다.",
+  "chains": [
+    {
+      "claim": "판매일수가 전년보다 하루 적어 미국 전체 신차 판매의 비조정 전년 대비 증가율이 2.5%로 낮아진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 10월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2023년 10월 판매일수는 25일로 전년보다 하루 적다.",
+          "quote": "October 2023 has 25 selling days, one fewer than October 2022.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "판매일수 미조정 기준 전체 판매 증가율은 2.5%다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.5% from a year ago.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일수 1일 감소 → 차량 판매 기회 축소 → 비조정 전체 판매 증가율이 조정 기준보다 낮아짐",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to an increase",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.5% from a year ago.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일수가 전년보다 하루 적어 미국 소매 신차 판매의 비조정 전년 대비 증가율이 2.8%로 낮아진다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 10월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "2023년 10월 판매일수는 25일로 전년보다 하루 적다.",
+          "quote": "October 2023 has 25 selling days, one fewer than October 2022.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "판매일수 미조정 기준 소매 판매 증가율은 2.8%다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.8% from 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "판매일수 1일 감소 → 소매 판매 기회 축소 → 비조정 소매 판매 증가율이 조정 기준보다 낮아짐",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "translates to an increase",
+      "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 2.8% from 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 증가와 차량 배정 확대로 미국 플릿 판매가 전년 대비 4.9% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년 10월",
+      "region": "미국",
+      "segment": "플릿",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제조업체가 생산 증가분을 플릿 고객에게 더 많이 배정하고 있다.",
+          "quote": "Sales to fleet customers are still elevated as manufacturers leverage higher vehicle production to allocate more vehicles to those fleet customers.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "플릿 판매는 전년 대비 4.9% 증가할 전망이다.",
+          "quote": "Fleet sales are projected to increase 4.9% from October 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 증가 → 플릿 고객 배정 확대 → 플릿 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to increase",
+      "quote": "Fleet sales are projected to increase 4.9% from October 2022.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 작업 중단이 미국 10월 자동차 판매에 미친 영향은 제한적이었다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 10월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "9월 시작된 UAW 작업 중단의 10월 업계 판매 영향은 제한적이었다.",
+          "quote": "The UAW work stoppage, which commenced in September, has had a limited effect on October’s industry sales.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 작업 중단 → 생산·공급 차질 가능성 → 10월 판매에는 제한적 영향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "has had a limited effect",
+      "quote": "The UAW work stoppage, which commenced in September, has had a limited effect on October’s industry sales.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 작업 중단이 장기화되고 범위가 확대되면 미국 연말 판매가 차질을 빚을 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 연말까지",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업 기간 연장과 범위 확대가 연말 판매를 방해할 수 있다.",
+          "quote": "However, if the duration of the stoppage extends and scope escalates, it may disrupt sales results as we move into year-end.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 작업 중단 장기화·확대 → 생산 및 공급 차질 심화 → 연말 판매 감소 가능성",
+      "conditions_risks": [
+        {
+          "text": "작업 중단 기간이 연장되고 범위가 확대되는 경우다.",
+          "quote": "However, if the duration of the stoppage extends and scope escalates, it may disrupt sales results as we move into year-end.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "may disrupt",
+      "quote": "However, if the duration of the stoppage extends and scope escalates, it may disrupt sales results as we move into year-end.",
+      "quote_verified": true
+    },
+    {
+      "claim": "시장 여건 때문에 GM이 쉐보레 실버라도 EV와 GMC 시에라 EV 생산을 일부 연기한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "GM 쉐보레 실버라도 EV·GMC 시에라 EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 역학이 GM의 주요 전기 픽업 생산 일부 연기를 유도하고 있다.",
+          "quote": "For example, market dynamics are compelling GM to partially delay production of Chevrolet Silverado EV and GMC Sierra EV, while Ford has constrained production of F-150 Lightning.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시장 여건 변화 → GM의 생산계획 조정 → 전기 픽업 생산 일부 연기",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are compelling",
+      "quote": "For example, market dynamics are compelling GM to partially delay production of Chevrolet Silverado EV and GMC Sierra EV, while Ford has constrained production of F-150 Lightning.",
+      "quote_verified": true
+    },
+    {
+      "claim": "긴축적인 신용 여건과 경기 약화로 한국 자동차 판매가 4% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2023년 9월",
+      "region": "한국",
+      "segment": "경차량 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "신용 긴축과 경기 약화가 진행되면서 한국 판매가 4% 위축됐다.",
+          "quote": "Asia saw mixed results, with Japan growing 11%; China seeing stable growth of 7%; and South Korea contracting 4% as tighter credit and a weakening economy take hold.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신용 긴축·경기 약화 → 차량 구매 여건 및 수요 악화 → 판매 4% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "as tighter credit and a weakening economy take hold",
+      "quote": "Asia saw mixed results, with Japan growing 11%; China seeing stable growth of 7%; and South Korea contracting 4% as tighter credit and a weakening economy take hold.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국과 북미 판매가 기대를 웃돌아 2023년 글로벌 경차량 판매 전망이 상향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023년",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국과 북미가 기대 이상의 판매를 기록했다.",
+          "quote": "China and North America are still exceeding expectations, driving an upward revision to the 2023 forecast.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "2023년 글로벌 경차량 판매 전망은 8,860만 대다.",
+          "quote": "Global light-vehicle sales are now expected to finish at 88.6 million units, up 9% from 2022.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·북미 판매의 기대 상회 → 글로벌 실적 전망 개선 → 2023년 판매 전망 상향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "driving an upward revision",
+      "quote": "China and North America are still exceeding expectations, driving an upward revision to the 2023 forecast.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 파업은 현재까지 글로벌 판매에 거의 영향을 주지 않았다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "sales_volume",
+      "horizon": "2023년 10월 현재까지",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "UAW 파업의 판매 영향은 현재까지 미미했다.",
+          "quote": "Thus far, there has been little effect to sales from the UAW strike but the longer it continues—and if it expands—there may be a more pronounced influence which could carry into early 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업 → 생산·공급 차질 가능성 → 현재까지 글로벌 판매 영향은 미미",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "there has been little effect",
+      "quote": "Thus far, there has been little effect to sales from the UAW strike but the longer it continues—and if it expands—there may be a more pronounced influence which could carry into early 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "UAW 파업이 장기화·확대되면 글로벌 판매 영향이 커져 2024년 초까지 이어질 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 초까지",
+      "region": "글로벌",
+      "segment": "글로벌 경차량 시장",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업 장기화와 확대 시 판매 영향이 더 뚜렷해질 수 있다.",
+          "quote": "Thus far, there has been little effect to sales from the UAW strike but the longer it continues—and if it expands—there may be a more pronounced influence which could carry into early 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "UAW 파업 장기화·확대 → 생산·공급 차질 심화 → 글로벌 판매 영향 확대 및 2024년 초까지 지속 가능",
+      "conditions_risks": [
+        {
+          "text": "UAW 파업이 더 오래 지속되고 확대되는 경우다.",
+          "quote": "Thus far, there has been little effect to sales from the UAW strike but the longer it continues—and if it expands—there may be a more pronounced influence which could carry into early 2024.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "may be a more pronounced influence",
+      "quote": "Thus far, there has been little effect to sales from the UAW strike but the longer it continues—and if it expands—there may be a more pronounced influence which could carry into early 2024.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2023년 10월",
+      "units": 1201522,
+      "unit_label": "대",
+      "yoy_pct": 6.6,
+      "is_forecast": true,
+      "quote": "Total Sales\t1,201,522 units (6.6% higher than October 2022)2\t1,341,281 units\t1,172,038 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매",
+      "period": "2023년 10월",
+      "units": 1012828,
+      "unit_label": "대",
+      "yoy_pct": 6.9,
+      "is_forecast": true,
+      "quote": "Retail Sales\t1,012,828 units (6.9% higher than October 2022)2\t1,127,618 units\t984,980 units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매 SAAR",
+      "period": "2023년 10월",
+      "units": 15.5,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Total SAAR\t15.5 million units\t15.7 million units\t14.6 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매 SAAR",
+      "period": "2023년 10월",
+      "units": 13.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t13.1 million units\t13.6 million units\t12.2 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플릿 판매",
+      "period": "2023년 10월",
+      "units": 188694,
+      "unit_label": "대",
+      "yoy_pct": 4.9,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 188,694 units in October, up 4.9% from October 2022 on a selling day adjusted basis.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 누적 전체 신차 판매",
+      "period": "2023년 1~10월",
+      "units": 12.8,
+      "unit_label": "백만 대 초과",
+      "yoy_pct": 13.6,
+      "is_forecast": true,
+      "quote": "Year-to-date total sales through October are anticipated to surpass 12.8 million units, reflecting a 13.6% increase compared with the same period a year ago.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매",
+      "period": "2023년 10월",
+      "units": 7.5,
+      "unit_label": "백만 대",
+      "yoy_pct": 6,
+      "is_forecast": true,
+      "quote": "Volume is expected to be up 6% at 7.5 million units, with Europe expected to outperform other major markets.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매 SAAR",
+      "period": "2023년 10월",
+      "units": 91,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "October is projected to continue the current pace of strong global sales, with a 91 million-unit selling rate.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매",
+      "period": "2023년",
+      "units": 88.6,
+      "unit_label": "백만 대",
+      "yoy_pct": 9,
+      "is_forecast": true,
+      "quote": "Global light-vehicle sales are now expected to finish at 88.6 million units, up 9% from 2022.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차량 판매",
+      "period": "2024년",
+      "units": 92,
+      "unit_label": "백만 대",
+      "yoy_pct": 4,
+      "is_forecast": true,
+      "quote": "The outlook for 2024 has been increased slightly to 92 million units, a 4% increase from 2023, Volatility and risk remain elevated, given the number of variables that are currently affecting auto sales globally.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

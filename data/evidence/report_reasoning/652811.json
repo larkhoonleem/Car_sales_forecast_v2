@@ -1,0 +1,213 @@
+{
+  "report_idx": "652811",
+  "company": "Kia",
+  "date": "2026-10-08",
+  "brokerage": "한화투자증권",
+  "title": "기아(000270) 물량 확대는 증익으로 귀결",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652811",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:37:48+00:00",
+  "input_chars": {
+    "raw": 16183,
+    "cleaned": 1434,
+    "sent": 1434
+  },
+  "usage": {
+    "completion_tokens": 3644,
+    "prompt_tokens": 2977,
+    "total_tokens": 6621,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1727,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 933,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "up",
+  "summary": "북미에서는 높은 HEV 수요와 현지 생산·신차 출시가, 유럽에서는 강한 BEV 수요와 HEV 신차 확대가 물량 증가 및 친환경차 믹스 개선을 이끌 전망이다.",
+  "chains": [
+    {
+      "claim": "북미 현지 HEV 물량이 확대되고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "북미 현지의 높은 HEV 수요",
+          "quote": "수요가 높은 북미 현지에서 HEV 물량 확대 중",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "조지아 텔루라이드 HEV 2.8만대 및 HMGMA 스포티지 HEV 1.0만대 신규 생산",
+          "quote": "미국 조지아 텔루라이드 HEV 신규 생산(2.8만대) 및 HMGMA 스포티지HEV신규 생산(1.0만대)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 북미 HEV 수요 → 현지 신규 생산 → 북미 HEV 물량 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확대 중",
+      "quote": "미국 조지아 텔루라이드 HEV 신규 생산(2.8만대) 및 HMGMA 스포티지HEV신규 생산(1.0만대) 등 수요가 높은 북미 현지에서 HEV 물량 확대 중",
+      "quote_verified": true
+    },
+    {
+      "claim": "2027년 북미 HEV 신차 물량이 증가하고 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "4Q26~2027",
+      "region": "북미",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "텔루라이드·스포티지 HEV의 현지 생산·판매 확대와 셀토스 HEV 출시",
+          "quote": "4Q에도 텔루라이드 HEV와 스포티지 HEV의 현지 생산/판매 확대를 비롯하여 셀토스 HEV 출시로 ’27년 북미 중심 HEV 신차 물량 증가 및 믹스 개선 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "텔루라이드·스포티지 HEV 현지 생산·판매 확대 및 셀토스 HEV 출시 → HEV 신차 공급 확대 → 북미 HEV 물량 증가 및 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대",
+      "quote": "4Q에도 텔루라이드 HEV와 스포티지 HEV의 현지 생산/판매 확대를 비롯하여 셀토스 HEV 출시로 ’27년 북미 중심 HEV 신차 물량 증가 및 믹스 개선 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 BEV 물량 확대가 견조하게 이어졌다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "유럽",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽의 강한 BEV 수요 지속",
+          "quote": "유럽은 강한 BEV 수요가 지속되면서 중국 업체들의 공세 강화 중이나 동사의 물량 확대 또한 견조.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "EV3 2.9만대와 EV5 2.2만대로 유럽 BEV 수요에 대응",
+          "quote": "3Q EV3 2.9만대, EV5 2.2만대 등 유럽 BEV 수요 대응 전략 주효.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽의 강한 BEV 수요 → EV3·EV5를 통한 수요 대응 → 유럽 BEV 물량 확대",
+      "conditions_risks": [
+        {
+          "text": "중국 업체들의 유럽 BEV 공세 강화",
+          "quote": "유럽은 강한 BEV 수요가 지속되면서 중국 업체들의 공세 강화 중이나 동사의 물량 확대 또한 견조.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주효",
+      "quote": "3Q EV3 2.9만대, EV5 2.2만대 등 유럽 BEV 수요 대응 전략 주효.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2027년 유럽 친환경차 물량 확대 흐름이 지속될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2027",
+      "region": "유럽",
+      "segment": "HEV·친환경차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "K4·셀토스·쏘렌토 등 HEV 신차 중심의 친환경차 파워트레인 믹스 다양화",
+          "quote": "’27 년에는 K4/셀토스 및 쏘렌토 등 HEV 신차 중심의 친환경차 PT 믹스 다양화로 유럽 내 물량 확대 흐름 지속 전망",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 신차 출시 → 친환경차 파워트레인 믹스 다양화 → 유럽 물량 확대 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 전망",
+      "quote": "’27 년에는 K4/셀토스 및 쏘렌토 등 HEV 신차 중심의 친환경차 PT 믹스 다양화로 유럽 내 물량 확대 흐름 지속 전망",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "3Q26",
+      "units": 843000,
+      "unit_label": "대",
+      "yoy_pct": 7.6,
+      "is_forecast": false,
+      "quote": "3Q 판매량은 도매 기준 84.3만대(+7.6% 이하 YoY)로 전년 동기 대비 성장 폭을 확대했고",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 친환경차 판매",
+      "period": "3Q26",
+      "units": 298000,
+      "unit_label": "대",
+      "yoy_pct": 45.9,
+      "is_forecast": false,
+      "quote": "특히 친환경차 판매량 29.8만대(+45.9%)를 기록하며 이번 분기 매출 성장에 절대적으로 기여.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV3",
+      "period": "3Q26",
+      "units": 29000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "3Q EV3 2.9만대, EV5 2.2만대 등 유럽 BEV 수요 대응 전략 주효.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV5",
+      "period": "3Q26",
+      "units": 22000,
+      "unit_label": "대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "3Q EV3 2.9만대, EV5 2.2만대 등 유럽 BEV 수요 대응 전략 주효.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

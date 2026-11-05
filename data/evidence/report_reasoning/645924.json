@@ -1,0 +1,135 @@
+{
+  "report_idx": "645924",
+  "company": "Kia",
+  "date": "2026-01-22",
+  "brokerage": "iM증권",
+  "title": "기아(000270) 본업으로 힘을 길러 때를 기다린다",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=645924",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:34:07+00:00",
+  "input_chars": {
+    "raw": 10044,
+    "cleaned": 1706,
+    "sent": 1706
+  },
+  "usage": {
+    "completion_tokens": 2153,
+    "prompt_tokens": 3069,
+    "total_tokens": 5222,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1198,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1025,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 8,
+    "verified": 8
+  },
+  "volume_stance": "mixed",
+  "summary": "25.4Q 도매 판매는 유럽 부진으로 감소했으나 인도 성장으로 일부 만회했고, 2026년에는 HEV 텔룰라이드를 중심으로 미국 하이브리드 판매 확대를 전망한다.",
+  "chains": [
+    {
+      "claim": "25.4Q 도매 판매가 전년 동기 대비 1.1% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "25.4Q",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽 판매가 4.9% 감소해 전체 도매 판매를 끌어내렸고, 인도의 40.7% 성장이 이를 일부 만회했다.",
+          "quote": "기아 25.4Q 도매 판매 대수는 전년 동기 대비 1.1% 감소했으며, 유럽지역에서의 부진을 인도에서의 분전으로 일부 만회했다 (유럽 -4.9%. 인도 +40.7% YoY).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 판매 부진 → 글로벌 도매 판매 감소, 인도 판매 호조 → 감소 폭 일부 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소했으며",
+      "quote": "기아 25.4Q 도매 판매 대수는 전년 동기 대비 1.1% 감소했으며, 유럽지역에서의 부진을 인도에서의 분전으로 일부 만회했다 (유럽 -4.9%. 인도 +40.7% YoY).",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 미국 하이브리드 판매가 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "미국",
+      "segment": "HEV·텔룰라이드",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "HEV 텔룰라이드가 미국 하이브리드 판매 확대를 이끈다.",
+          "quote": "(1) 텔룰라이드를 중심으로 한 미국 하이브리드판매 확대,",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2026년 판매 성과를 견인할 HEV 텔룰라이드를 보유하고 있다.",
+          "quote": "또한 동사는 2026년에 보여줄 수있는 HEV 텔룰라이드라는 ‘킥’을 가지고 있다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV 텔룰라이드 투입·판매 성과 → 미국 하이브리드 판매 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판매 확대",
+      "quote": "(1) 텔룰라이드를 중심으로 한 미국 하이브리드판매 확대,",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "25.4Q",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -1.1,
+      "is_forecast": false,
+      "quote": "기아 25.4Q 도매 판매 대수는 전년 동기 대비 1.1% 감소했으며, 유럽지역에서의 부진을 인도에서의 분전으로 일부 만회했다 (유럽 -4.9%. 인도 +40.7% YoY).",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "25.4Q",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": -4.9,
+      "is_forecast": false,
+      "quote": "기아 25.4Q 도매 판매 대수는 전년 동기 대비 1.1% 감소했으며, 유럽지역에서의 부진을 인도에서의 분전으로 일부 만회했다 (유럽 -4.9%. 인도 +40.7% YoY).",
+      "quote_verified": true
+    },
+    {
+      "scope": "인도 판매",
+      "period": "25.4Q",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 40.7,
+      "is_forecast": false,
+      "quote": "기아 25.4Q 도매 판매 대수는 전년 동기 대비 1.1% 감소했으며, 유럽지역에서의 부진을 인도에서의 분전으로 일부 만회했다 (유럽 -4.9%. 인도 +40.7% YoY).",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,105 @@
+{
+  "report_idx": "615018",
+  "company": "Kia",
+  "date": "2022-10-26",
+  "brokerage": "메리츠증권",
+  "title": "기아(000270) 세 가지 우려",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=615018",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:22:52+00:00",
+  "input_chars": {
+    "raw": 14775,
+    "cleaned": 1413,
+    "sent": 1413
+  },
+  "usage": {
+    "completion_tokens": 1368,
+    "prompt_tokens": 2941,
+    "total_tokens": 4309,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 665,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 897,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 5,
+    "verified": 5
+  },
+  "volume_stance": "mixed",
+  "summary": "산업 재고의 상승 전환으로 인센티브 증가가 우려되지만, 2023년 산업 수요 개선과 기아 점유율 상승이 동반되면 재고·인센티브 정상화 우려를 완화할 수 있다고 본다.",
+  "chains": [
+    {
+      "claim": "산업 재고 상승 전환으로 업종 전반의 인센티브 증가 우려가 커졌다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미명시",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "16개월 만에 산업 재고가 상승 전환했다.",
+          "quote": "이는 16개월 만의 산업 재고 상승 전환이 확인된 뒤, 업종 전반의 인센티브 증가 우려가 확산됐기 때문이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산업 재고 상승 전환 → 재고 소진 필요성 확대 우려 → 업종 전반의 인센티브 증가 우려",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "우려가 확산됐기 때문이다",
+      "quote": "이는 16개월 만의 산업 재고 상승 전환이 확인된 뒤, 업종 전반의 인센티브 증가 우려가 확산됐기 때문이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 산업 수요 개선과 기아 점유율 상승이 동반되면 재고·인센티브 증가 우려가 완화될 수 있다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "2023년",
+      "region": "미명시",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2023년 산업 수요 개선과 기아 점유율 상승의 동반이 필요하다.",
+          "quote": "1. 2023년 산업 수요 개선  기아 점유율 상승 동반되며, 극단적으로 낮아진 현재의재고  인센티브가 반도체 공급 부족 이전 수준을 향해 증가된다는 우려 제거",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "산업 수요 개선·기아 점유율 상승 → 재고 부담 억제 → 재고·인센티브가 반도체 공급 부족 이전 수준으로 증가할 우려 완화",
+      "conditions_risks": [
+        {
+          "text": "산업 수요 개선과 기아 점유율 상승이 동반되어야 한다.",
+          "quote": "1. 2023년 산업 수요 개선  기아 점유율 상승 동반되며, 극단적으로 낮아진 현재의재고  인센티브가 반도체 공급 부족 이전 수준을 향해 증가된다는 우려 제거",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "우려 제거",
+      "quote": "1. 2023년 산업 수요 개선  기아 점유율 상승 동반되며, 극단적으로 낮아진 현재의재고  인센티브가 반도체 공급 부족 이전 수준을 향해 증가된다는 우려 제거",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

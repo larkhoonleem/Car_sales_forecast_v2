@@ -1,0 +1,157 @@
+{
+  "report_idx": "642756",
+  "company": "Hyundai",
+  "date": "2025-07-28",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 관세비용에도 불구하고 양호한 실적",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642756",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:55+00:00",
+  "input_chars": {
+    "raw": 12022,
+    "cleaned": 2922,
+    "sent": 2922
+  },
+  "usage": {
+    "completion_tokens": 2511,
+    "prompt_tokens": 3863,
+    "total_tokens": 6374,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1380,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1819,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 11,
+    "verified": 11
+  },
+  "volume_stance": "mixed",
+  "summary": "글로벌 판매량은 2025년 소폭 감소 후 2026년 회복을 전망하며, 미국에서는 관세율 하향과 시장 상황에 따른 탄력적 가격 대응을 통해 시장점유율 업사이드 및 방어를 기대한다.",
+  "chains": [
+    {
+      "claim": "관세율이 하향 조정되면 미국 시장점유율의 업사이드가 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "한국산 자동차의 대미 관세율이 12.5~15%로 낮아질 것으로 기대",
+          "quote": "일본이 대미 자동차 관세율을 12.5%로 낮췄기 때문에 한국도 현대차 그룹의 대미 투자 210 억불, 삼성전자 반도체 투자, 정부의 LNG 수입확대 등을 통해 12.5~15%의관세율을 기대한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "대미 자동차 관세율 하향 조정 → 미국시장 MS 업사이드",
+      "conditions_risks": [
+        {
+          "text": "한·미 양국의 관세 협상이 진행 중이어서 관세율을 특정하기 어려움",
+          "quote": "현재 관세 25%에서 하향 조정 기대감은 있지만, 양국 협상 진행 중으로 개별 기업이특정해서 설명하는 것은 어려움",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "업사이드 기대",
+      "quote": "관세율 하향 조정시 실적 및 미국시장 MS 업사이드 기대",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 시장점유율을 방어하는 수준으로 탄력적인 가격 전략을 시행할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "관세율 자체보다 경쟁사와 시장 환경, 고객가치를 검토해 가격을 탄력적으로 결정",
+          "quote": "관세율에 따라 결정 되는 것이 아닌 시장 상황을 모니터링하고 고객의 가치를 부합하는지를 검토 후 탄력적으로 대응할 예정",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "시장점유율 방어와 손익 유지를 함께 추구하는 미국시장 전략",
+          "quote": "MS 를 방어하는 선에서 손익을 최대한 유지하는 두가지를 방어 하는 전략으로 미국 시장에대응 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시장 상황 및 고객가치 모니터링 → 탄력적 가격 대응 → 미국 시장점유율 방어",
+      "conditions_risks": [
+        {
+          "text": "가격 인상 시기를 단정하기 어렵고 여러 시나리오를 검토 중",
+          "quote": "가격 인상 시기는 단정적으로 결정하기에는 어려움 - 여러가지 시나리오 별로 계획을 세우고 있는 중",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "탄력적으로 대응할 예정",
+      "quote": "관세율에 따라 결정 되는 것이 아닌 시장 상황을 모니터링하고 고객의 가치를 부합하는지를 검토 후 탄력적으로 대응할 예정",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25",
+      "units": 992,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,066  992  1,055  4,218  4,142  4,114  4,196",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25",
+      "units": 1055,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,066  992  1,055  4,218  4,142  4,114  4,196",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025",
+      "units": 4114,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,066  992  1,055  4,218  4,142  4,114  4,196",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2026",
+      "units": 4196,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,066  992  1,055  4,218  4,142  4,114  4,196",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

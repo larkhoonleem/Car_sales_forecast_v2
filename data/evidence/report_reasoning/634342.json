@@ -1,0 +1,217 @@
+{
+  "report_idx": "634342",
+  "company": "Hyundai",
+  "date": "2024-08-29",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 2024 CEO Investor Day: 킹대차 주주, 이 정도면 답이 됐으려나?",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=634342",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:50+00:00",
+  "input_chars": {
+    "raw": 5265,
+    "cleaned": 2900,
+    "sent": 2900
+  },
+  "usage": {
+    "completion_tokens": 2771,
+    "prompt_tokens": 3845,
+    "total_tokens": 6616,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 951,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1801,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "단기 EV 수요 둔화로 2027년 전기차 목표는 낮춘 반면, 고수익 하이브리드 확대와 북미·중국 EREV 출시로 친환경차 믹스를 보완하려는 전망이다.",
+  "chains": [
+    {
+      "claim": "2027년 전기차 판매 목표를 84만 대로 하향했다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2027년",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "단기적인 EV 수요 둔화를 우려했다.",
+          "quote": "단기적인 EV 수요 둔화에 대해서는 우려하고있으나, 고수익 차종인 하이브리드 판매를 늘려 투자와 장기적인 전기차 전환을 이어가고자 하는 의도로 해석된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "단기 EV 수요 둔화 우려 → 전기차 판매 목표 현실화 → 2027년 목표 84만 대로 25.9% 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "하향했지만",
+      "quote": "전기차 판매 목표는 27년 84만 대(23년 CID 대비 -25.9%)로 하향했지만, 30년 200만 대의 장기적인 목표는 그대로 유지했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2028년 하이브리드 판매 목표를 133만 대로 상향했다.",
+      "causal_type": "revision_reason",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2028년",
+      "region": "글로벌",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "단기 EV 수요 둔화에 대응해 고수익 하이브리드 판매를 늘리려 한다.",
+          "quote": "단기적인 EV 수요 둔화에 대해서는 우려하고있으나, 고수익 차종인 하이브리드 판매를 늘려 투자와 장기적인 전기차 전환을 이어가고자 하는 의도로 해석된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "단기 EV 수요 둔화 → 고수익 하이브리드 판매 확대 → 2028년 판매 목표 133만 대로 44% 상향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "의도로 해석된다",
+      "quote": "대신 하이브리드의 판매 목표를 28년 133만 대(23년 CID 대비 +44%)로 상향했다. 단기적인 EV 수요 둔화에 대해서는 우려하고있으나, 고수익 차종인 하이브리드 판매를 늘려 투자와 장기적인 전기차 전환을 이어가고자 하는 의도로 해석된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2027년 북미에서 D-SUV EREV 8만 대를 출시할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2027년",
+      "region": "북미",
+      "segment": "EREV D-SUV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "충전과 주행거리의 불편함이 EV 캐즘의 원인으로 지목됐다.",
+          "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2027년 북미 D-SUV EREV 8만 대 출시 계획을 제시했다.",
+          "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "충전·주행거리 불편 → EREV로 불편 개선 → 북미 D-SUV 8만 대 출시를 통해 EV 캐즘 대응",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대응하고자 한다",
+      "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2027년 중국에서 C-Seg EREV 3만 대를 출시할 계획이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2027년",
+      "region": "중국",
+      "segment": "EREV C-Seg",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "충전과 주행거리의 불편함이 EV 캐즘의 원인으로 지목됐다.",
+          "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2027년 중국 C-Seg EREV 3만 대 출시 계획을 제시했다.",
+          "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "충전·주행거리 불편 → EREV로 불편 개선 → 중국 C-Seg 3만 대 출시를 통해 EV 캐즘 대응",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대응하고자 한다",
+      "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전기차 판매",
+      "period": "2027년",
+      "units": 84,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "전기차 판매 목표는 27년 84만 대(23년 CID 대비 -25.9%)로 하향했지만, 30년 200만 대의 장기적인 목표는 그대로 유지했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 전기차 판매",
+      "period": "2030년",
+      "units": 200,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "전기차 판매 목표는 27년 84만 대(23년 CID 대비 -25.9%)로 하향했지만, 30년 200만 대의 장기적인 목표는 그대로 유지했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 하이브리드 판매",
+      "period": "2028년",
+      "units": 133,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "대신 하이브리드의 판매 목표를 28년 133만 대(23년 CID 대비 +44%)로 상향했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 D-SUV EREV",
+      "period": "2027년",
+      "units": 8,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 C-Seg EREV",
+      "period": "2027년",
+      "units": 3,
+      "unit_label": "만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "③ 게다가 충전과주행거리의 불편함을 개선해 줄 EREV를 2027년 출시(북미 D-SUV/8만대, 중국 C-Seg/3만대)하여, EV 캐즘에 대응하고자 한다.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

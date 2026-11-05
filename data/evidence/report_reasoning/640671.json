@@ -1,0 +1,257 @@
+{
+  "report_idx": "640671",
+  "company": "Hyundai",
+  "date": "2025-04-25",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 관세 영향은 온통 불확실",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=640671",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:20+00:00",
+  "input_chars": {
+    "raw": 11594,
+    "cleaned": 2602,
+    "sent": 2602
+  },
+  "usage": {
+    "completion_tokens": 4646,
+    "prompt_tokens": 3675,
+    "total_tokens": 8321,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2537,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1631,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 20,
+    "verified": 20
+  },
+  "volume_stance": "down",
+  "summary": "2025년 글로벌 판매량은 전년보다 감소할 것으로 전망하며, 미국 관세에 대응해 북미 재고를 비축하고 미국·멕시코 간 생산 배분과 인센티브 전략을 조정하고 있다.",
+  "chains": [
+    {
+      "claim": "관세 대응을 위한 선적 확대로 북미 완성차 재고가 3.1개월까지 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 3월 말",
+      "region": "북미",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "완성차·부품·철강·알루미늄에 관세가 포괄적으로 부과될 예정이다.",
+          "quote": "- 관세는 완성차와 부품, 철강, 알루미늄 포괄적으로 부과 예정",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "관세에 앞서 완성차와 부품 재고를 비축하기 위해 3월 말까지 선적을 최대화했다.",
+          "quote": "- 재고: 완성차 및 부품 재고 비축을 최대한 하기 위해 3 월 말까지 최대한 선적을 추진 - 완성차 기준 3.1 개월 북미에 보유 중. 부품은 그 이상",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 부과 예정 → 3월 말까지 완성차·부품 선적 확대 → 북미 완성차 재고 3.1개월 확보",
+      "conditions_risks": [
+        {
+          "text": "관세 변동성이 커 구체적인 금액 영향은 아직 산정하기 어렵다.",
+          "quote": "- 관세: 변동성이 심해 명확한 금액은 산정 어려움. 불확실성 해소 시 수치 공유 예정",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "- 재고: 완성차 및 부품 재고 비축을 최대한 하기 위해 3 월 말까지 최대한 선적을 추진 - 완성차 기준 3.1 개월 북미에 보유 중. 부품은 그 이상",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 대응으로 멕시코에서 생산하던 미국향 투싼 생산을 HMMA로 이전한다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국·멕시코",
+      "segment": "투싼",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "관세에 대응해 미국 현지 생산을 확대하는 생산 전략을 시행하고 있다.",
+          "quote": "- 생산 전략: 기아 멕시코 생산 중인 투싼으로 HMMA 로 이전, HMMA 에서 생산 중인캐나다향 물량을 멕시코에서 생산하는 방안 시행 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 대응 → 미국향 투싼의 생산 거점 현지화 → 멕시코 생산을 HMMA로 이전",
+      "conditions_risks": [
+        {
+          "text": "관세 영향의 구체적인 수치 산정은 어렵다.",
+          "quote": "- 관세: 변동성이 심해 명확한 금액은 산정 어려움. 불확실성 해소 시 수치 공유 예정",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시행 중",
+      "quote": "- 생산 전략: 기아 멕시코 생산 중인 투싼으로 HMMA 로 이전, HMMA 에서 생산 중인캐나다향 물량을 멕시코에서 생산하는 방안 시행 중",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 대응으로 HMMA의 캐나다향 생산 물량을 멕시코 생산으로 전환한다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "캐나다향(미국·멕시코 생산)",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "관세 대응 생산 전략으로 캐나다향 물량의 생산 거점을 미국에서 멕시코로 바꾸고 있다.",
+          "quote": "- 생산 전략: 기아 멕시코 생산 중인 투싼으로 HMMA 로 이전, HMMA 에서 생산 중인캐나다향 물량을 멕시코에서 생산하는 방안 시행 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 대응 → 북미 생산 배분 조정 → HMMA의 캐나다향 물량을 멕시코 생산으로 전환",
+      "conditions_risks": [
+        {
+          "text": "관세 영향의 구체적인 수치 산정은 어렵다.",
+          "quote": "- 관세: 변동성이 심해 명확한 금액은 산정 어려움. 불확실성 해소 시 수치 공유 예정",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "시행 중",
+      "quote": "- 생산 전략: 기아 멕시코 생산 중인 투싼으로 HMMA 로 이전, HMMA 에서 생산 중인캐나다향 물량을 멕시코에서 생산하는 방안 시행 중",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 시장점유율을 유지하면서 한국산 미국향 물량을 수익성 중심으로 다른 생산 거점에 이관하는 방안을 검토한다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "한국산 미국향 전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "관세 대응 과정에서 미국 시장점유율 유지를 전제로 미국향 물량의 생산 거점 변경을 검토한다.",
+          "quote": "- 한국산 미국향 물량도 미국 M/S 를 유지한다는 전제로 수익성 위주로 타 거점으로 이관가능한지 검토 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "관세 대응 및 수익성 고려 → 미국 시장점유율 유지 조건으로 생산 거점 재검토 → 한국산 미국향 물량의 타 거점 이관 가능성",
+      "conditions_risks": [
+        {
+          "text": "미국 시장점유율 유지가 생산 거점 이관의 전제다.",
+          "quote": "- 한국산 미국향 물량도 미국 M/S 를 유지한다는 전제로 수익성 위주로 타 거점으로 이관가능한지 검토 중",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "production_supply"
+      ],
+      "confidence": "low",
+      "hedge_wording": "검토 중",
+      "quote": "- 한국산 미국향 물량도 미국 M/S 를 유지한다는 전제로 수익성 위주로 타 거점으로 이관가능한지 검토 중",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 인센티브를 시장 수요와 경쟁사 상황에 따라 탄력적으로 조정한다.",
+      "causal_type": "forecast",
+      "direction": "mixed",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "시장 수요와 경쟁사 상황을 모니터링해 인센티브를 조정한다.",
+          "quote": "- 6 월 2 일까지 가격 동결. 인센티브도 시장수요와 경쟁사 상황 모니터링해서 탄력적으로대응",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "시장 수요·경쟁사 상황 변화 → 모니터링 → 인센티브 탄력 조정",
+      "conditions_risks": [
+        {
+          "text": "가격 및 인센티브 전략은 경쟁사 상황을 고려해 수립한다.",
+          "quote": "- 가격 및 인센티브: 경쟁사 상황을 고려하여 전략 수립 예정",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "탄력적으로대응",
+      "quote": "- 6 월 2 일까지 가격 동결. 인센티브도 시장수요와 경쟁사 상황 모니터링해서 탄력적으로대응",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q25",
+      "units": 1046,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,046  992  1,055  3,943  4,218  4,142  4,094",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q25",
+      "units": 992,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,046  992  1,055  3,943  4,218  4,142  4,094",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q25",
+      "units": 1055,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,046  992  1,055  3,943  4,218  4,142  4,094",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2025",
+      "units": 4094,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,007  1,057  1,012  1,066  1,001  1,046  992  1,055  3,943  4,218  4,142  4,094",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

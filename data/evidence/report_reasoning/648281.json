@@ -1,0 +1,350 @@
+{
+  "report_idx": "648281",
+  "company": "Kia",
+  "date": "2026-04-10",
+  "brokerage": "대신증권",
+  "title": "기아(000270) 2026년 CID 리뷰 : 시간이 해결해 줄 것 (+QnA 전체 요약)",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648281",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:48+00:00",
+  "input_chars": {
+    "raw": 23007,
+    "cleaned": 8154,
+    "sent": 8154
+  },
+  "usage": {
+    "completion_tokens": 3928,
+    "prompt_tokens": 6837,
+    "total_tokens": 10765,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1398,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 4793,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 28,
+    "verified": 28
+  },
+  "volume_stance": "mixed",
+  "summary": "2030년 전체 판매 가이던스는 기존 대비 소폭 낮췄지만 HEV 목표는 확대했으며, 유럽은 EV 신차와 PBV 순증 효과로 2026년 7% 성장을 전망했다.",
+  "chains": [
+    {
+      "claim": "중동 전쟁이 3개월 이내 종료되더라도 중동 판매 약 4만대 손실이 예상된다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "중동 사태 3개월 이내 종료 시",
+      "region": "중동",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "중동 사태로 약 4만대의 판매 손실이 예상된다.",
+          "quote": "중동 사태는 3개월 이내 종료 시 약 4만 대 판매 손실 예상.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중동 전쟁 발생 → 중동 지역 판매 차질 → 약 4만대 판매 손실",
+      "conditions_risks": [
+        {
+          "text": "중동 사태가 3개월 이내 종료되는 경우의 예상치다.",
+          "quote": "중동 사태는 3개월 이내 종료 시 약 4만 대 판매 손실 예상.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "예상",
+      "quote": "중동 사태는 3개월 이내 종료 시 약 4만 대 판매 손실 예상.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중동 판매 손실의 절반가량은 다른 지역으로 물량을 배분해 만회할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "중동 사태 3개월 이내 종료 시",
+      "region": "타지역",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "중동 판매 차질 물량을 타지역에 배분해 손실의 절반을 만회한다.",
+          "quote": "절반 정도는 타지역배분 통해 커버 가능",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중동 판매 차질 → 해당 물량의 타지역 배분 → 중동 판매 손실의 절반가량 상쇄",
+      "conditions_risks": [
+        {
+          "text": "중동 사태가 장기화되면 부담이 커질 수 있다.",
+          "quote": "3개월 이상 장기화 여부가 관건.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "커버 가능",
+      "quote": "중동 사태는 3개월 이내 종료 시 약 4만 대 판매 손실 예상. 절반 정도는 타지역배분 통해 커버 가능",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽 판매는 2024~2025년 Ceed 단종에 따른 일시적 공급 공백으로 부진했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024-25년",
+      "region": "유럽",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "유럽 공장의 EV2·EV4 전환을 위해 Ceed를 단종하면서 일시적 공백이 발생했다.",
+          "quote": "2024-25년 부진: 유럽 공장 EV2, 4 전환 위해 ceed 단종 영향 지속(일시적 공백)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 공장의 EV2·EV4 생산 전환 → Ceed 단종 및 일시적 제품 공백 → 유럽 판매 부진",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향 지속",
+      "quote": "2024-25년 부진: 유럽 공장 EV2, 4 전환 위해 ceed 단종 영향 지속(일시적 공백)",
+      "quote_verified": true
+    },
+    {
+      "claim": "기아의 유럽 판매는 2026년 EV 판매의 온기 반영과 EV2 출시로 턴어라운드할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "2025년 출시 EV의 판매가 온기로 반영되고 2026년 4월 EV2가 출시된다.",
+          "quote": "2025년 런칭한 EV 판매 온기 반영 => 2026.4월 EV2 런칭 통해 턴어라운드 가능",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "기존 EV 판매의 연간 온기 반영 및 EV2 출시 → EV 판매 확대 → 유럽 판매 턴어라운드",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "턴어라운드 가능",
+      "quote": "2025년 런칭한 EV 판매 온기 반영 => 2026.4월 EV2 런칭 통해 턴어라운드 가능",
+      "quote_verified": true
+    },
+    {
+      "claim": "PBV의 순증 판매를 반영하면 2026년 유럽 판매 7% 성장 목표를 충분히 달성할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "유럽",
+      "segment": "PBV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "PBV가 기존 판매를 대체하지 않는 순증 물량을 만든다.",
+          "quote": "기아 26년 유럽 +7% 성장 계획=> PBV 순증효과까지 감안하면, 충분히 달성 가능",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "PBV 판매의 순증 효과 → 유럽 전체 판매 물량 증가 → 2026년 7% 성장 목표 달성",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "충분히 달성 가능",
+      "quote": "기아 26년 유럽 +7% 성장 계획=> PBV 순증효과까지 감안하면, 충분히 달성 가능",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국·멕시코 생산능력 활용으로 북미 현지 공급 비중을 계획보다 높은 70~75%까지 확보할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미국 59만대와 멕시코 20만대의 생산능력을 활용할 수 있다.",
+          "quote": "미국 생산능력 59만대(조지아 35/서배너 24만대) + 멕시코 20만대 대응 가능",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "멕시코 공장을 활용해 현지 공급 비중을 70~75%로 높인다.",
+          "quote": "멕시코 공장 활용해서 현지 공급 70~75% (계획상 67%)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국·멕시코 생산능력 활용 → 북미 현지 생산·공급 확대 → 현지 공급 비중 70~75% 확보",
+      "conditions_risks": [
+        {
+          "text": "관세 대응을 위해 부품과 차종별 실익에 따라 현지 체인 활용 여부를 결정한다.",
+          "quote": "부품/차종별 실익에 따라 의사결정 필요. 기본적으로는 현지 체인 활용 계획",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대응 가능",
+      "quote": "미국 생산능력 59만대(조지아 35/서배너 24만대) + 멕시코 20만대 대응 가능 - 멕시코 공장 활용해서 현지 공급 70~75% (계획상 67%)",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 전체 판매",
+      "period": "2030년",
+      "units": 413,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전체 판매 413만대/EV 100만대/HEV 115만대 /ICE 198만대 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 EV 판매",
+      "period": "2030년",
+      "units": 100,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전체 판매 413만대/EV 100만대/HEV 115만대 /ICE 198만대 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 HEV 판매",
+      "period": "2030년",
+      "units": 115,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전체 판매 413만대/EV 100만대/HEV 115만대 /ICE 198만대 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 ICE 판매",
+      "period": "2030년",
+      "units": 198,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년 전체 판매 413만대/EV 100만대/HEV 115만대 /ICE 198만대 제시.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 판매",
+      "period": "2030년",
+      "units": 102,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "지역별로는 미국 102만대/유럽 75만대/신흥국 148만대 판매 계획하며, 미국/글로벌 점유율을 6% 이상 끌어올릴 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 판매",
+      "period": "2030년",
+      "units": 75,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "지역별로는 미국 102만대/유럽 75만대/신흥국 148만대 판매 계획하며, 미국/글로벌 점유율을 6% 이상 끌어올릴 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "신흥국 판매",
+      "period": "2030년",
+      "units": 148,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "지역별로는 미국 102만대/유럽 75만대/신흥국 148만대 판매 계획하며, 미국/글로벌 점유율을 6% 이상 끌어올릴 계획",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 전체 판매",
+      "period": "2026년",
+      "units": null,
+      "unit_label": "대",
+      "yoy_pct": 7,
+      "is_forecast": true,
+      "quote": "기아 26년 유럽 +7% 성장 계획=> PBV 순증효과까지 감안하면, 충분히 달성 가능",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 중장기 증가 물량",
+      "period": "2030년까지",
+      "units": 24,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년까지 중장기 증가 물량은 +24만대(14만대 PBV/10만대 EV)",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 PBV 증가 물량",
+      "period": "2030년까지",
+      "units": 14,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년까지 중장기 증가 물량은 +24만대(14만대 PBV/10만대 EV)",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 EV 증가 물량",
+      "period": "2030년까지",
+      "units": 10,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2030년까지 중장기 증가 물량은 +24만대(14만대 PBV/10만대 EV)",
+      "quote_verified": true
+    },
+    {
+      "scope": "중동 판매 손실",
+      "period": "중동 사태 3개월 이내 종료 시",
+      "units": -4,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "중동 사태는 3개월 이내 종료 시 약 4만 대 판매 손실 예상.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

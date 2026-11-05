@@ -1,0 +1,183 @@
+{
+  "report_idx": "648047",
+  "company": "Hyundai",
+  "date": "2026-04-03",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 실적은 양호, 성장 모멘텀은 점증 구간 진입",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648047",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:35:12+00:00",
+  "input_chars": {
+    "raw": 11334,
+    "cleaned": 1353,
+    "sent": 1353
+  },
+  "usage": {
+    "completion_tokens": 2544,
+    "prompt_tokens": 2975,
+    "total_tokens": 5519,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1214,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 931,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 12,
+    "verified": 12
+  },
+  "volume_stance": "mixed",
+  "summary": "1Q26 글로벌 판매량은 전년 대비 감소하고 2026년 연간 판매도 소폭 줄지만, 미국에서는 HEV와 대형 SUV 판매 호조로 판매 성장과 믹스 개선이 예상된다.",
+  "chains": [
+    {
+      "claim": "미국에서 HEV 판매 증가로 친환경 차량 중심의 성장이 지속된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q26",
+      "region": "미국",
+      "segment": "HEV·친환경차",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "현대차의 하이브리드 판매가 증가하고 있다.",
+          "quote": "미국 전기차 시장이 계속 냉각 중이지만, 현대차는 하이브리드 판매 증가로 친환경 차량 중심의성장을 지속하고 있는 것으로 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하이브리드 판매 증가 → 친환경 차량 중심의 성장 지속",
+      "conditions_risks": [
+        {
+          "text": "미국 전기차 시장은 계속 냉각 중이다.",
+          "quote": "미국 전기차 시장이 계속 냉각 중이지만, 현대차는 하이브리드 판매 증가로 친환경 차량 중심의성장을 지속하고 있는 것으로 판단된다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단된다",
+      "quote": "미국 전기차 시장이 계속 냉각 중이지만, 현대차는 하이브리드 판매 증가로 친환경 차량 중심의성장을 지속하고 있는 것으로 판단된다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 판매량은 HEV와 대형 SUV를 중심으로 1.2% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "1Q26",
+      "region": "미국",
+      "segment": "HEV·대형 SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "HEV와 대형 SUV 판매가 미국 판매 증가를 주도한다.",
+          "quote": "미국 판매량이 HEV 와 대형 SUV 중심으로증가(+1.2%)하고 있어 믹스 개선과 실적에도 긍정적이었을 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV·대형 SUV 판매 호조 → 미국 판매량 1.2% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단한다",
+      "quote": "미국 판매량이 HEV 와 대형 SUV 중심으로증가(+1.2%)하고 있어 믹스 개선과 실적에도 긍정적이었을 것으로 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국의 HEV와 대형 SUV 판매 증가로 차량 믹스가 개선된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "1Q26",
+      "region": "미국",
+      "segment": "HEV·대형 SUV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "미국 판매량이 HEV와 대형 SUV 중심으로 증가한다.",
+          "quote": "미국 판매량이 HEV 와 대형 SUV 중심으로증가(+1.2%)하고 있어 믹스 개선과 실적에도 긍정적이었을 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "HEV·대형 SUV 중심의 판매 증가 → 고부가 차종 비중 확대 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "판단한다",
+      "quote": "미국 판매량이 HEV 와 대형 SUV 중심으로증가(+1.2%)하고 있어 믹스 개선과 실적에도 긍정적이었을 것으로 판단한다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 판매량",
+      "period": "1Q26",
+      "units": 975,
+      "unit_label": "천대",
+      "yoy_pct": -2.6,
+      "is_forecast": true,
+      "quote": "글로벌 판매량은 97.5 만대(-2.6%YoY)로 다소 정체될것으로 예상되나, ASP(평균판매단가)는 25,030 달러(+4.7%)로 양호한 흐름을 이어가고 있는 것으로 추정한다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2Q26",
+      "units": 1071,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,001  1,066  1,038  1,022  975  1,071  1,043  1,027  4,218  4,142  4,127  4,117",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "3Q26",
+      "units": 1043,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,001  1,066  1,038  1,022  975  1,071  1,043  1,027  4,218  4,142  4,127  4,117",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "4Q26",
+      "units": 1027,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,001  1,066  1,038  1,022  975  1,071  1,043  1,027  4,218  4,142  4,127  4,117",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 판매량",
+      "period": "2026",
+      "units": 4117,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 판매량  1,001  1,066  1,038  1,022  975  1,071  1,043  1,027  4,218  4,142  4,127  4,117",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

@@ -1,0 +1,133 @@
+{
+  "report_idx": "611712",
+  "company": "Hyundai",
+  "date": "2022-07-22",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) [ 2Q22 Review] Q 까지 회복된다면",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=611712",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:21:56+00:00",
+  "input_chars": {
+    "raw": 6150,
+    "cleaned": 2249,
+    "sent": 2249
+  },
+  "usage": {
+    "completion_tokens": 1359,
+    "prompt_tokens": 3397,
+    "total_tokens": 4756,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 512,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1353,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 7,
+    "verified": 7
+  },
+  "volume_stance": "mixed",
+  "summary": "2분기에는 러·우 전쟁과 반도체 부족 등 대외 변수로 물량이 감소했으나, 하반기에는 차량용 반도체 수급 완화와 선진국 대기 수요를 바탕으로 판매량이 회복되고 BEV 생산·라인업 확대로 글로벌 전기차 점유율이 상승할 전망이다.",
+  "chains": [
+    {
+      "claim": "대외 변수 영향으로 2분기 판매 물량이 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2Q22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "러·우 전쟁과 반도체 부족, 금리 인상 등 대외 변수",
+          "quote": "대외 변수 영향(러·우 전쟁, 반도체 부족, 금리 인상)에 물량 감소(-1,818억원) 및 판관비 증가(-4,530억원)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "러·우 전쟁·반도체 부족·금리 인상 등 대외 변수 → 차량 공급·수요 제약 → 판매 물량 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "대외 변수 영향(러·우 전쟁, 반도체 부족, 금리 인상)에 물량 감소(-1,818억원) 및 판관비 증가(-4,530억원)",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 차량 판매량이 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2H22",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "IT 소비재 관련 반도체 수요 감소에 따른 차량용 반도체 수급 완화",
+          "quote": "차량용 반도체 수급 완화(IT 소비재 관련 반도체 수요↓)에 따라 ‘Q’ 증가(선진국 대기 수요 여전히 증가세)도 더해질 수 있어",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "선진국의 차량 대기 수요가 여전히 증가세",
+          "quote": "‘Q’ 증가(선진국 대기 수요 여전히 증가세)도 더해질 수 있어",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IT 소비재용 반도체 수요 감소 → 차량용 반도체 수급 완화 → 선진국 대기 수요 대응 확대 → 판매량 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "더해질 수 있어",
+      "quote": "차량용 반도체 수급 완화(IT 소비재 관련 반도체 수요↓)에 따라 ‘Q’ 증가(선진국 대기 수요 여전히 증가세)도 더해질 수 있어",
+      "quote_verified": true
+    },
+    {
+      "claim": "E-GMP 기반 BEV 생산 증가와 라인업 확대로 글로벌 전기차 시장점유율이 상승할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "market_share",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "E-GMP 기반 BEV 생산 증가와 전기차 라인업 확대",
+          "quote": "②E-GMP 기반 BEV 생산 증가와 라인업 확대 등을 통한 글로벌 전기차 M/S 상승",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "E-GMP 기반 BEV 생산 증가·라인업 확대 → 글로벌 전기차 판매 기반 확대 → 글로벌 전기차 M/S 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "기대",
+      "quote": "②E-GMP 기반 BEV 생산 증가와 라인업 확대 등을 통한 글로벌 전기차 M/S 상승 등으로 기업 가치 제고 기대되기 때문",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

@@ -1,0 +1,214 @@
+{
+  "report_idx": "632531",
+  "company": "Hyundai",
+  "date": "2024-07-02",
+  "brokerage": "SK증권",
+  "title": "현대차(005380) 현대차그룹 6 월 판매: 2 분기 양호한 실적 기대해도 됨",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=632531",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:28:12+00:00",
+  "input_chars": {
+    "raw": 4287,
+    "cleaned": 1236,
+    "sent": 1236
+  },
+  "usage": {
+    "completion_tokens": 2434,
+    "prompt_tokens": 2931,
+    "total_tokens": 5365,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 798,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 887,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 13,
+    "verified": 13
+  },
+  "volume_stance": "mixed",
+  "summary": "국내는 개별소비세 인하 종료 이후 판매 역성장이 지속되지만, 미국 EV는 신차 출시로 성장하고 유럽에서는 EV 수요가 HEV로 이동하는 등 지역·차종별 판매 흐름이 엇갈린다.",
+  "chains": [
+    {
+      "claim": "현대차의 6월 국내 판매량이 전년 대비 14.8% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "국내",
+      "segment": "현대차 전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "개별소비세율이 2023년 6월까지 3.5%로 인하된 뒤 7월부터 5%로 복귀했다.",
+          "quote": "6 월 내수시장 부진(현대차 -14.8%, 기아 -13.4%). 23 년 11 월부터 전년대비 역성장 지속(개별소비세 23년 6월까지 3.5%로 5년간 인하. 7월부터 다시 5%로).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "개별소비세 인하 종료 및 세율 5% 복귀 → 내수 판매 역성장 지속 → 현대차 6월 국내 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "역성장 지속",
+      "quote": "6 월 내수시장 부진(현대차 -14.8%, 기아 -13.4%). 23 년 11 월부터 전년대비 역성장 지속(개별소비세 23년 6월까지 3.5%로 5년간 인하. 7월부터 다시 5%로).",
+      "quote_verified": true
+    },
+    {
+      "claim": "기아의 6월 국내 판매량이 전년 대비 13.4% 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 6월",
+      "region": "국내",
+      "segment": "기아 전체",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "개별소비세율이 2023년 6월까지 3.5%로 인하된 뒤 7월부터 5%로 복귀했다.",
+          "quote": "6 월 내수시장 부진(현대차 -14.8%, 기아 -13.4%). 23 년 11 월부터 전년대비 역성장 지속(개별소비세 23년 6월까지 3.5%로 5년간 인하. 7월부터 다시 5%로).",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "개별소비세 인하 종료 및 세율 5% 복귀 → 내수 판매 역성장 지속 → 기아 6월 국내 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "역성장 지속",
+      "quote": "6 월 내수시장 부진(현대차 -14.8%, 기아 -13.4%). 23 년 11 월부터 전년대비 역성장 지속(개별소비세 23년 6월까지 3.5%로 5년간 인하. 7월부터 다시 5%로).",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 HEV가 EV 수요를 대체하며 EV 판매가 큰 폭으로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "유럽",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽은 HEV에 우호적이며 HEV가 EV 수요를 대체하고 있다.",
+          "quote": "유럽은 HEV에 대해 우호적인 지역으로 EV수요를 HEV가 대체 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 시장의 HEV 선호 → HEV가 EV 수요 대체 → 유럽 EV 판매량 감소",
+      "conditions_risks": [
+        {
+          "text": "유럽 EV 판매 급감으로 전기차 수요 우려가 확대됐다.",
+          "quote": "유럽 전기차 시장 큰폭의 역성장(-29.1%YoY, -19.8%MoM)을 하면서 전기차 수요에대한 우려 확대시킴.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대체 중",
+      "quote": "유럽 전기차 시장 큰폭의 역성장(-29.1%YoY, -19.8%MoM)을 하면서 전기차 수요에대한 우려 확대시킴. 유럽은 HEV에 대해 우호적인 지역으로 EV수요를 HEV가 대체 중",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서 EV 수요가 HEV로 이동하고 있다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024년 5월",
+      "region": "유럽",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "유럽이 HEV에 우호적인 지역이다.",
+          "quote": "유럽은 HEV에 대해 우호적인 지역으로 EV수요를 HEV가 대체 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "유럽 시장의 HEV 선호 → EV 수요를 HEV가 대체 → HEV 믹스 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "대체 중",
+      "quote": "유럽은 HEV에 대해 우호적인 지역으로 EV수요를 HEV가 대체 중",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 전체 차량 판매가 소폭 역성장했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "중국",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 내연기관 차량 판매가 역성장했다.",
+          "quote": "내연기관 차량은 역성장으로 전체 차량 판매 소폭 역성장 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "내연기관 차량 판매 역성장 → 전체 차량 판매 감소 → 중국 자동차 시장 소폭 역성장",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "역성장 중",
+      "quote": "중국은 여전히 30%대의 성장을 보이며, 전기차 침투율은 47%까지 상승함(내연기관 차량은 역성장으로 전체 차량 판매 소폭 역성장 중)",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 전기차 판매가 10%대 성장을 지속했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024년 5월",
+      "region": "미국",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "미국 시장에서 전기차 신차가 출시됐다.",
+          "quote": "미국도 전기차 신차 출시 등을 바탕으로 10%대의 성장 지속 중",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전기차 신차 출시 → 미국 EV 수요 및 판매 확대 → 10%대 성장 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "지속 중",
+      "quote": "미국도 전기차 신차 출시 등을 바탕으로 10%대의 성장 지속 중",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

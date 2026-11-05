@@ -1,0 +1,725 @@
+{
+  "report_idx": "t1-da8923dbc441",
+  "company": "미국 시장",
+  "date": "2023-12-14",
+  "brokerage": "S&P Global Mobility",
+  "title": "S&P Global Mobility forecasts 88.3M auto sales in 2024",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.prnewswire.com/news-releases/sp-global-mobility-forecasts-88-3m-auto-sales-in-2024--302015649.html",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:42:34+00:00",
+  "input_chars": {
+    "raw": 9333,
+    "cleaned": 9333,
+    "sent": 9333
+  },
+  "usage": {
+    "completion_tokens": 7597,
+    "prompt_tokens": 4073,
+    "total_tokens": 11670,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1627,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2037,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 62,
+    "verified": 62
+  },
+  "volume_stance": "mixed",
+  "summary": "2024년 글로벌 판매는 공급망 개선과 이연수요에 힘입어 증가하지만, 높은 가격·금리와 신용 긴축으로 성장세가 제한되고 재고 정상화로 글로벌 생산은 소폭 감소할 전망이다.",
+  "chains": [
+    {
+      "claim": "2024년 글로벌 신차 판매는 2.8% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "생산 회복이 재고 재축적을 촉진하고 공급망 회복과 잔존 이연수요가 수요를 지지한다.",
+          "quote": "The light vehicle output recovery continues to feed inventory restocking efforts across many regions, as supply chain and demand is further recovering, supported by lingering pent-up consumer demand.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 및 생산 회복 → 재고 재축적·차량 공급 개선 → 이연수요 충족 → 글로벌 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "높은 차량 가격과 어려운 신용·대출 여건이 소비자 수요를 제약한다.",
+          "quote": "S&P Global Mobility remains wary on recovery prospects, however, with consumer demand challenged by elevated vehicle pricing alongside challenging credit and lending conditions.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will see",
+      "quote": "Global new light vehicle sales in 2024 will see a 2.8% increase year-over-year, according to a new forecast by S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "claim": "정부의 인센티브·보조금 축소 가능성은 EV 수요의 하방 위험이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "각국 정부가 EV 인센티브와 보조금 등 정책 지원 축소를 검토하고 있다.",
+          "quote": "A major concern is how 'natural' EV demand will fare as governments consider scaling back interventionist policy support – especially for incentives and subsidies, industrial policy, and OEM planning targets.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "정부의 EV 정책 지원 축소 → 구매 유인 약화 → 자연 EV 수요 둔화 위험",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "A major concern",
+      "quote": "A major concern is how 'natural' EV demand will fare as governments consider scaling back interventionist policy support – especially for incentives and subsidies, industrial policy, and OEM planning targets.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 글로벌 경량차 판매는 공급 정상화에 힘입어 8.9% 증가할 전망이다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "공급망 정상화에 따른 생산 증가와 재고 재축적이 신차 수요를 뒷받침했다.",
+          "quote": "Full-year 2023 global light vehicle sales – projected to reach nearly 86.0 million units by S&P Global Mobility – represent a 8.9% increase from 2022 levels, with new auto demand benefiting from ongoing output gains from restocking inventories as supply chains normalize.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "공급망 정상화 → 생산 및 재고 증가 → 신차 수요 충족 → 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "projected to reach",
+      "quote": "Full-year 2023 global light vehicle sales – projected to reach nearly 86.0 million units by S&P Global Mobility – represent a 8.9% increase from 2022 levels, with new auto demand benefiting from ongoing output gains from restocking inventories as supply chains normalize.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 서·중부 유럽 판매는 생산·재고 회복으로 12.8% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "유럽",
+      "segment": "서·중부 유럽 경량차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "차량 생산 증가가 인도 기간 단축과 재고 회복을 지원한다.",
+          "quote": "Wrapping up 2023, solid Western/Central European market momentum should deliver 14.7 million units (+12.8% y/y), as improved vehicle production levels help delivery times and inventory recovery.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 생산 증가 → 인도 기간 개선·재고 회복 → 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should deliver",
+      "quote": "Wrapping up 2023, solid Western/Central European market momentum should deliver 14.7 million units (+12.8% y/y), as improved vehicle production levels help delivery times and inventory recovery.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 유럽 판매는 2.9% 증가하지만 성장세는 제약될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "유럽",
+      "segment": "유럽 경량차 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "경기침체 위험, 신용 긴축, 이연수요 약화, 높은 차량 가격과 EV 보조금 축소가 판매 전망을 제약한다.",
+          "quote": "For 2024, S&P Global Mobility forecasts 15.1 million units, up by 2.9% y/y – reflecting economic recession risks, tighter credit conditions, easing pent-up demand, still-high car prices, and tapering EV subsidies.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "경기침체 위험·신용 긴축·높은 가격·이연수요 약화·EV 보조금 축소 → 구매 여력과 수요 약화 → 판매 증가폭 제한",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasts",
+      "quote": "For 2024, S&P Global Mobility forecasts 15.1 million units, up by 2.9% y/y – reflecting economic recession risks, tighter credit conditions, easing pent-up demand, still-high car prices, and tapering EV subsidies.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 미국 신차 판매는 불확실한 소비 여건으로 완만하게 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "높은 금리, 신용 긴축과 더딘 신차 가격 하락이 구매 여력을 압박한다.",
+          "quote": "US consumers in the market for new vehicle in 2024 will continue to face affordability issues by way of high interest rates, tight credit conditions and slow-to-recede new vehicle prices",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "소비자 불확실성으로 판매 환경의 개선은 완만할 것으로 예상된다.",
+          "quote": "An uncertain consumer translates to an expectation of a mildly progressing auto sales environment next year.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 금리·신용 긴축·높은 신차 가격 → 구매 여력 악화·소비자 불확실성 → 판매의 완만한 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to reach",
+      "quote": "US sales volumes are expected to reach 15.9 million units in 2024, an estimated increase of 2.0% from the projected 2023 level of 15.5 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 미국의 생산·재고 증가는 인센티브와 할인 거래를 확대할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "inventory_incentive",
+      "horizon": "2024",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "자동차 생산 증가를 전제로 신차 재고가 늘어날 전망이다.",
+          "quote": "With an assumption that auto production levels will continue to advance in 2024, growth of new vehicle inventory presents the opportunity for rising incentive levels and deal making",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "인센티브와 할인 거래가 최근의 차량 가격 압력을 완화할 수 있다.",
+          "quote": "a potential release valve to the vehicle price pressures realized over the last year",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "자동차 생산 증가 → 신차 재고 증가 → 인센티브·할인 거래 확대",
+      "conditions_risks": [
+        {
+          "text": "2024년 자동차 생산이 계속 증가한다는 전제다.",
+          "quote": "With an assumption that auto production levels will continue to advance in 2024",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "presents the opportunity",
+      "quote": "With an assumption that auto production levels will continue to advance in 2024, growth of new vehicle inventory presents the opportunity for rising incentive levels and deal making – a potential release valve to the vehicle price pressures realized over the last year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 미국 BEV 판매는 신모델 확대와 선택지 증가로 성장할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "미국",
+      "segment": "BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "기대 모델 출시와 약 100개로 늘어나는 BEV 모델 수가 더 많은 세그먼트와 소비자 선택지를 제공한다.",
+          "quote": "With the rollout of several highly anticipated models, US BEV sales will continue to develop in the new year.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "2024년 말 BEV 모델 수는 2022년의 두 배인 약 100개로 늘어난다.",
+          "quote": "By the end of 2024, there will be nearly 100 BEV models available, double the number there were in 2022, covering several more segments and providing consumers interested in an electric vehicle even more choice.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "BEV 신모델 출시·세그먼트 확대 → 소비자 선택지 증가 → BEV 판매 성장",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "will continue to develop",
+      "quote": "With the rollout of several highly anticipated models, US BEV sales will continue to develop in the new year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 중국 본토 판매는 NEV 인센티브 연장과 생산 회복으로 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2023",
+      "region": "중국",
+      "segment": "중국 본토 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "1,000억 위안 규모 NEV 인센티브 연장과 현지 생산 회복이 내수 판매를 지원한다.",
+          "quote": "the CNY100 billion extension of New Energy Vehicle (NEV) incentives and recovering local vehicle production supporting domestic sales, 2023 should see a recovery to 25.3 million units (+4.9% y/y)",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "NEV 인센티브 연장·현지 생산 회복 → 구매 유인 및 공급 개선 → 내수 판매 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "should see a recovery",
+      "quote": "For the year ending, the CNY100 billion extension of New Energy Vehicle (NEV) incentives and recovering local vehicle production supporting domestic sales, 2023 should see a recovery to 25.3 million units (+4.9% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 중국 본토 판매는 이연수요와 소비심리 개선으로 4.2% 증가할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2024",
+      "region": "중국",
+      "segment": "중국 본토 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "이연수요와 점진적인 소비자 신뢰 회복이 시장을 지원한다.",
+          "quote": "For 2024, the market will continue to be supported by pent-up demand with gradual improvement of consumer confidence – which has not fully recovered to pre-pandemic levels.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "이연수요·소비자 신뢰 개선 → 차량 구매수요 회복 → 판매 증가",
+      "conditions_risks": [
+        {
+          "text": "소비자 신뢰는 아직 팬데믹 이전 수준을 완전히 회복하지 못했다.",
+          "quote": "consumer confidence – which has not fully recovered to pre-pandemic levels",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is forecasted",
+      "quote": "2024 demand is forecasted at 26.4 million units, up a further 4.2%.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 중국 본토 승용차의 NEV 비중은 44%로 상승할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2024",
+      "region": "중국",
+      "segment": "NEV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "배터리 셀 가격 하락으로 NEV 구매 여력이 개선될 가능성이 높다.",
+          "quote": "Mainland China NEV affordability is likely to further improve in 2024 with local battery cell prices already declining significantly through 2023.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "2024~2025년 NEV 세금 면제가 보급률 상승을 지원한다.",
+          "quote": "Coupled with NEV tax exemption into 2024-2025, NEV penetration (as % of passenger vehicles) is projected to further increase to 44% in 2024, from 36% in 2023.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "배터리 가격 하락·NEV 세금 면제 → NEV 구매 여력 개선 → 승용차 내 NEV 비중 상승",
+      "conditions_risks": [],
+      "drivers": [
+        "ev_policy",
+        "cost_macro",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is projected to further increase",
+      "quote": "Coupled with NEV tax exemption into 2024-2025, NEV penetration (as % of passenger vehicles) is projected to further increase to 44% in 2024, from 36% in 2023.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2023년 글로벌 경량차 생산은 중국과 인도의 증가에 힘입어 예상을 웃돌았다.",
+      "causal_type": "miss_attribution",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2023",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 생산",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "중국 본토와 인도의 생산 증가가 글로벌 생산을 팬데믹 이전 수준으로 회복시켰다.",
+          "quote": "This marks a welcome return to pre-pandemic levels of production on a global basis, powered by gains in mainland China and India.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "공급망 개선과 강한 주문잔고가 2023년 생산을 지원했다.",
+          "quote": "During 2023, vehicle production has benefitted from a virtuous cycle of improving supply chains and strong order backlogs.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국·인도 생산 증가와 공급망 개선·주문잔고 → 글로벌 생산 확대 → 지역별 기대치 상회",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "exceeds expectations",
+      "quote": "On the manufacturing side, global light vehicle production in 2023 is expected to finish at 89.8 million units – a healthy 9.0% improvement over 2022 levels that exceeds expectations in several regions, further building on implied inventory restocking.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 글로벌 경량차 생산은 재고 정상화와 수요 중심 전환으로 0.4% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2024",
+      "region": "글로벌",
+      "segment": "글로벌 경량차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "여러 시장의 재고가 균형 수준에 도달하면서 생산 성장률이 소폭 하락할 전망이다.",
+          "quote": "As we transition to 2024, with inventories reaching equilibrium in many markets, global production growth is expected to slip into a mild reverse as the industry navigates recovery after a tumultuous several years.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "공급망 개선과 강한 주문잔고가 약화되면서 제조업 지원도 줄어든다.",
+          "quote": "As these conditions recede, manufacturing will have less support.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 균형 도달·주문잔고 및 공급망 회복 효과 약화 → 재고 재축적용 생산 필요 감소 → 글로벌 생산 감소",
+      "conditions_risks": [
+        {
+          "text": "빠른 재고 재축적이 실제 소비자 수요 수준과 충돌할 수 있다.",
+          "quote": "Vehicle output levels are flirting with the top of the current cycle, with faster-than-expected inventory restocking potentially colliding with real-world consumer demand levels",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to slip",
+      "quote": "For 2024, S&P Global Mobility forecasts light vehicle production levels to decline by 0.4%, to 89.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 중국 본토 생산은 재고 정상화와 취약한 내수로 사실상 보합에 머물 전망이다.",
+      "causal_type": "forecast",
+      "direction": "flat",
+      "metric": "production",
+      "horizon": "2024",
+      "region": "중국",
+      "segment": "중국 본토 경량차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고가 위기 이전 수준으로 대부분 회복됐고 내수는 취약하다.",
+          "quote": "With inventories largely restored to pre-crisis levels and fragile domestic demand, further export gains are expected to provide the main positive effect.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "추가 수출 증가가 생산에 대한 주요 긍정 요인이다.",
+          "quote": "further export gains are expected to provide the main positive effect",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 정상화·취약한 내수 → 생산 확대 여력 제한, 수출 증가 → 일부 상쇄 → 생산 보합",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "forecasts effectively flat",
+      "quote": "In mainland China, S&P Global Mobility forecasts effectively flat production levels for 2024, down 0.1%, at 28.3 million units.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 유럽 경량차 생산은 1.8% 감소할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "2024",
+      "region": "유럽",
+      "segment": "유럽 경량차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "재고가 위기 이전 수준에 근접해 추가 생산 상승 여력이 작고, 주문잔고와 신규 수요도 약해지고 있다.",
+          "quote": "inventory levels are estimated to be restored close to pre-crisis levels and will provide little upside in an environment marked by diminishing backlogs and weaker incoming demand.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "중국산 수입 증가도 유럽 생산에 영향을 줄 전망이다.",
+          "quote": "Growing imports from China are also expected to be felt.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "재고 정상화·주문잔고 감소·신규 수요 약화·중국산 수입 증가 → 현지 생산 필요 감소 → 유럽 생산 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to produce",
+      "quote": "Europe is expected to produce 17.4 million units in 2024, off by 1.8% from an estimated 17.8 million this year.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2024년 북미 생산은 미국 생산 증가에 힘입어 0.5% 늘어날 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "2024",
+      "region": "북미",
+      "segment": "북미 경량차 생산",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "미국 생산 활동이 3.9% 성장해 북미 생산을 끌어올린다.",
+          "quote": "For the North American region, overall production is expected to make a small gain, 0.5%, at 15.7 million units – boosted by 3.9% growth in US activity.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "재고 재축적도 생산에 상승 요인이지만 브랜드별로 불균일하다.",
+          "quote": "Inventory restocking continues to provide an upside, but it is not uniform, with pockets of the Detroit-3's lineup overstocked while Japanese and Korean brands still have a pipeline to fill.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "미국 생산 활동 증가·일부 브랜드의 재고 재축적 수요 → 북미 생산 증가",
+      "conditions_risks": [
+        {
+          "text": "디트로이트 3사의 일부 라인업은 과잉재고인 반면 일본·한국 브랜드는 아직 재고를 채워야 한다.",
+          "quote": "with pockets of the Detroit-3's lineup overstocked while Japanese and Korean brands still have a pipeline to fill.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is expected to make a small gain",
+      "quote": "For the North American region, overall production is expected to make a small gain, 0.5%, at 15.7 million units – boosted by 3.9% growth in US activity.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 신차 판매",
+      "period": "2024",
+      "units": 88.3,
+      "unit_label": "백만대",
+      "yoy_pct": 2.8,
+      "is_forecast": true,
+      "quote": "As 2024 approaches, S&P Global Mobility forecasts 88.3 million new vehicle sales worldwide next year as the recovery rolls on.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 판매",
+      "period": "2023",
+      "units": 86.0,
+      "unit_label": "백만대",
+      "yoy_pct": 8.9,
+      "is_forecast": true,
+      "quote": "Full-year 2023 global light vehicle sales – projected to reach nearly 86.0 million units by S&P Global Mobility – represent a 8.9% increase from 2022 levels",
+      "quote_verified": true
+    },
+    {
+      "scope": "서·중부 유럽 경량차 판매",
+      "period": "2023",
+      "units": 14.7,
+      "unit_label": "백만대",
+      "yoy_pct": 12.8,
+      "is_forecast": true,
+      "quote": "Wrapping up 2023, solid Western/Central European market momentum should deliver 14.7 million units (+12.8% y/y), as improved vehicle production levels help delivery times and inventory recovery.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 경량차 판매",
+      "period": "2024",
+      "units": 15.1,
+      "unit_label": "백만대",
+      "yoy_pct": 2.9,
+      "is_forecast": true,
+      "quote": "For 2024, S&P Global Mobility forecasts 15.1 million units, up by 2.9% y/y",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2023",
+      "units": 15.5,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "US sales volumes are expected to reach 15.9 million units in 2024, an estimated increase of 2.0% from the projected 2023 level of 15.5 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 경량차 판매",
+      "period": "2024",
+      "units": 15.9,
+      "unit_label": "백만대",
+      "yoy_pct": 2.0,
+      "is_forecast": true,
+      "quote": "US sales volumes are expected to reach 15.9 million units in 2024, an estimated increase of 2.0% from the projected 2023 level of 15.5 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 차량 판매",
+      "period": "2023",
+      "units": 25.3,
+      "unit_label": "백만대",
+      "yoy_pct": 4.9,
+      "is_forecast": true,
+      "quote": "2023 should see a recovery to 25.3 million units (+4.9% y/y), according to S&P Global Mobility.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 차량 판매",
+      "period": "2024",
+      "units": 26.4,
+      "unit_label": "백만대",
+      "yoy_pct": 4.2,
+      "is_forecast": true,
+      "quote": "2024 demand is forecasted at 26.4 million units, up a further 4.2%.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 생산",
+      "period": "2023",
+      "units": 89.8,
+      "unit_label": "백만대",
+      "yoy_pct": 9.0,
+      "is_forecast": true,
+      "quote": "On the manufacturing side, global light vehicle production in 2023 is expected to finish at 89.8 million units – a healthy 9.0% improvement over 2022 levels",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경량차 생산",
+      "period": "2024",
+      "units": 89.4,
+      "unit_label": "백만대",
+      "yoy_pct": -0.4,
+      "is_forecast": true,
+      "quote": "For 2024, S&P Global Mobility forecasts light vehicle production levels to decline by 0.4%, to 89.4 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 본토 경량차 생산",
+      "period": "2024",
+      "units": 28.3,
+      "unit_label": "백만대",
+      "yoy_pct": -0.1,
+      "is_forecast": true,
+      "quote": "In mainland China, S&P Global Mobility forecasts effectively flat production levels for 2024, down 0.1%, at 28.3 million units.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 경량차 생산",
+      "period": "2023",
+      "units": 17.8,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Europe is expected to produce 17.4 million units in 2024, off by 1.8% from an estimated 17.8 million this year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "유럽 경량차 생산",
+      "period": "2024",
+      "units": 17.4,
+      "unit_label": "백만대",
+      "yoy_pct": -1.8,
+      "is_forecast": true,
+      "quote": "Europe is expected to produce 17.4 million units in 2024, off by 1.8% from an estimated 17.8 million this year.",
+      "quote_verified": true
+    },
+    {
+      "scope": "북미 경량차 생산",
+      "period": "2024",
+      "units": 15.7,
+      "unit_label": "백만대",
+      "yoy_pct": 0.5,
+      "is_forecast": true,
+      "quote": "For the North American region, overall production is expected to make a small gain, 0.5%, at 15.7 million units – boosted by 3.9% growth in US activity.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 승용차 판매",
+      "period": "2023",
+      "units": 9.6,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": false,
+      "quote": "For reference, 2023 posted an estimated 9.6 million BEVs, for 12% market share.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 BEV 승용차 판매",
+      "period": "2024",
+      "units": 13.3,
+      "unit_label": "백만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "S&P Global Mobility projects global sales for battery electric passenger vehicles to be on track to post 13.3 million units for 2024 – accounting for an estimated 16.2% of global passenger vehicle sales.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

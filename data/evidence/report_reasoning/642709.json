@@ -1,0 +1,45 @@
+{
+  "report_idx": "642709",
+  "company": "Hyundai",
+  "date": "2025-07-25",
+  "brokerage": "대신증권",
+  "title": "현대차(005380) 하방 대비 상방을 열어둘 필요",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642709",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-01T03:32:44+00:00",
+  "input_chars": {
+    "raw": 22833,
+    "cleaned": 2277,
+    "sent": 2277
+  },
+  "usage": {
+    "completion_tokens": 949,
+    "prompt_tokens": 3528,
+    "total_tokens": 4477,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 859,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 1484,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 0,
+    "verified": 0
+  },
+  "volume_stance": "not_discussed",
+  "summary": "북미 팰리세이드 FMC 출시와 미국 시장 점유율 방어 전략을 언급했으나, 판매량·생산·차종 믹스에 대한 명시적 인과 전망은 제시하지 않았다.",
+  "chains": [],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

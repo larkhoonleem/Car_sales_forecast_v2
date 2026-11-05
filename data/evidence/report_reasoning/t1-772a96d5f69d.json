@@ -1,0 +1,503 @@
+{
+  "report_idx": "t1-772a96d5f69d",
+  "company": "미국 시장",
+  "date": "2025-03-26",
+  "brokerage": "J.D. Power / GlobalData",
+  "title": "J.D. Power-GlobalData Automotive Forecast March 2025",
+  "source_group": "us_data_firm",
+  "source_url": "https://www.financialcontent.com/article/bizwire-2025-3-26-jd-power-globaldata-automotive-forecast-march-2025",
+  "model": "gpt-5.6",
+  "prompt_version": "v3-en",
+  "generated_at": "2026-11-01T03:45:42+00:00",
+  "input_chars": {
+    "raw": 11026,
+    "cleaned": 11026,
+    "sent": 11026
+  },
+  "usage": {
+    "completion_tokens": 6719,
+    "prompt_tokens": 4564,
+    "total_tokens": 11283,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2560,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2528,
+      "cached_tokens": 2033,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 41,
+    "verified": 41
+  },
+  "volume_stance": "up",
+  "summary": "2025년 3월 미국 신차 판매와 2025년 글로벌 판매는 증가할 전망이며, 미국에서는 관세 전 구매 선행과 견조한 소비자 수요가 소매 판매를 끌어올리지만 높은 구매 부담과 무역 긴장은 하방 요인이다.",
+  "chains": [
+    {
+      "claim": "판매일이 전년보다 하루 적어 미국 전체 신차 판매의 미조정 증가율은 조정 기준보다 낮은 5.5%다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "2025년 3월 판매일은 26일로 전년보다 하루 적으며, 판매일 미조정 증가율은 5.5%다.",
+          "quote": "March 2025 has 26 selling days, one fewer than March 2024. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 5.5% from 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년 대비 판매일 하루 감소 → 판매일 미조정 전체 판매 증가율이 조정 기준보다 낮아짐",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to reach",
+      "quote": "March 2025 has 26 selling days, one fewer than March 2024. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 5.5% from 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "판매일이 전년보다 하루 적어 미국 소매 신차 판매의 미조정 증가율은 조정 기준보다 낮은 8.9%다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "동일 판매량을 판매일수로 조정하지 않으면 소매 판매 증가율은 8.9%다.",
+          "quote": "Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 8.9% from 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "전년 대비 판매일 하루 감소 → 판매일 미조정 소매 판매 증가율이 조정 기준보다 낮아짐",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are expected to increase",
+      "quote": "Retail sales of new vehicles are expected to reach 1,268,200, a 13.0% increase from March 2024. Comparing the same sales volume without adjusting for the number of selling days translates to an increase of 8.9% from 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "견조한 수요와 관세 관련 가격 인상 전 구매 선행으로 미국 소매 신차 판매가 전년 대비 13.0% 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "소매",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "견조한 신차 소비자 수요가 6개월 연속 소매 판매 증가를 이끌었다.",
+          "quote": "“March results reflect a continuation of recent trends, with robust consumer demand for new vehicles delivering a sixth consecutive month of retail sales growth.",
+          "quote_verified": true
+        },
+        {
+          "type": "policy",
+          "text": "소비자들이 잠재적인 관세 관련 가격 인상을 피하려고 구매를 앞당겼다.",
+          "quote": "The 13.0% year-over-year retail sales increase is particularly strong, enabled by consumers accelerating purchases to avoid potential tariff-related price increases.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "잠재적 관세 관련 가격 인상 우려 → 소비자의 구매 시점 선행 → 소매 판매 13.0% 증가",
+      "conditions_risks": [
+        {
+          "text": "관세 상황은 유동적이고 불확실하다.",
+          "quote": "“While the tariff situation remains both fluid and uncertain, the prospect of tariffs is already beginning to affect the industry.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "high",
+      "hedge_wording": "enabled by",
+      "quote": "The 13.0% year-over-year retail sales increase is particularly strong, enabled by consumers accelerating purchases to avoid potential tariff-related price increases.",
+      "quote_verified": true
+    },
+    {
+      "claim": "관세 관련 향후 가격 인상 기대 때문에 재고 증가에도 제조사·딜러 할인은 크게 늘지 않는다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "inventory_incentive",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "향후 관세 관련 가격 인상 기대가 할인 확대를 억제하고 있다.",
+          "quote": "“The fact that discounts are not increasing materially, even as inventories rise, is consistent with emerging expectations of future tariff-related price increases.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "향후 관세 관련 가격 인상 기대 → 할인 확대 억제 → 재고 증가에도 할인 수준이 크게 상승하지 않음",
+      "conditions_risks": [],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "is consistent with",
+      "quote": "“The fact that discounts are not increasing materially, even as inventories rise, is consistent with emerging expectations of future tariff-related price increases.",
+      "quote_verified": true
+    },
+    {
+      "claim": "제조사가 소매 구매자를 우선하면서 3월 미국 플리트 판매는 전년 대비 4.7% 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "플리트",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "제조사가 수익성이 상대적으로 낮은 플리트보다 소매 구매자를 계속 우선한다.",
+          "quote": "Fleet sales are projected to decline 4.7% from a year ago, as manufacturers continue to prioritize retail buyers over the historically less profitable fleet channel.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "제조사의 소매 채널 우선 배분 → 플리트 공급·판매 축소 → 플리트 판매 4.7% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "are projected to decline",
+      "quote": "Fleet sales are projected to decline 4.7% from a year ago, as manufacturers continue to prioritize retail buyers over the historically less profitable fleet channel.",
+      "quote_verified": true
+    },
+    {
+      "claim": "연중 남은 기간 플리트 판매를 늘리려면 더 큰 할인이 필요하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 남은 기간",
+      "region": "미국",
+      "segment": "플리트",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "플리트 판매 확대 기회는 있지만 더 큰 할인이 필요하다.",
+          "quote": "Nevertheless, there is a significant opportunity for manufacturers to increase fleet sales during the rest of the year, although larger discounts will be required for this to happen.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "더 큰 할인 제공 → 플리트 구매 유인 강화 → 플리트 판매 증가 가능",
+      "conditions_risks": [
+        {
+          "text": "판매 증가에는 더 큰 할인이 필요하다.",
+          "quote": "Nevertheless, there is a significant opportunity for manufacturers to increase fleet sales during the rest of the year, although larger discounts will be required for this to happen.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "there is a significant opportunity",
+      "quote": "Nevertheless, there is a significant opportunity for manufacturers to increase fleet sales during the rest of the year, although larger discounts will be required for this to happen.",
+      "quote_verified": true
+    },
+    {
+      "claim": "차량 구매 부담 때문에 미국 신차 판매 속도는 개선 중이지만 팬데믹 이전 수준에는 아직 미치지 못한다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2025년 3월",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "macro",
+          "text": "구매 부담은 판매 속도가 팬데믹 이전 수준을 회복하지 못한 주된 이유다.",
+          "quote": "“Vehicle affordability remains a key challenge for the industry and is the main reason the sales pace—though improving—has yet to return to pre-pandemic levels.",
+          "quote_verified": true
+        },
+        {
+          "type": "macro",
+          "text": "높은 신차 가격과 마이너스 보유지분이 월 대출 상환액을 더 높이고 있다.",
+          "quote": "More consumers are now contending with both elevated new-vehicle prices and negative equity, resulting in even higher monthly loan payments.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "높은 신차 가격·마이너스 보유지분 → 월 대출 상환액 상승 → 구매 부담 심화 → 판매 속도의 팬데믹 이전 수준 회복 제한",
+      "conditions_risks": [
+        {
+          "text": "관세 관련 가격 인상이 현실화되면 구매 부담의 중요성이 더 커질 수 있다.",
+          "quote": "With monthly payments at record highs, and tariff-related price increases on the horizon, affordability is likely to become an even greater focus in the coming months.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "is the main reason",
+      "quote": "“Vehicle affordability remains a key challenge for the industry and is the main reason the sales pace—though improving—has yet to return to pre-pandemic levels.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국 신차 판매 속도는 더 큰 할인과 수익성 저하를 대가로 점진적으로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "미국",
+      "segment": "미국 전체 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "점진적인 할인 확대와 수익성 저하를 동반해 판매 속도가 점진적으로 높아지는 추세다.",
+          "quote": "There is a continuation of well-established trends that point to gradual increases in the sales pace at the expense of gradually larger discounts and reduced profitability.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "점진적인 할인 확대 → 판매 속도의 점진적 증가 → 수익성 저하",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "point to",
+      "quote": "There is a continuation of well-established trends that point to gradual increases in the sales pace at the expense of gradually larger discounts and reduced profitability.",
+      "quote_verified": true
+    },
+    {
+      "claim": "춘절 시점이 전년보다 빨랐던 영향으로 2025년 2월 중국 판매가 36% 증가했다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 2월",
+      "region": "중국",
+      "segment": "중국 경차 시장",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "2025년 춘절이 2024년보다 일찍 배치된 유리한 시점 효과가 있었다.",
+          "quote": "Global growth was driven by an extremely strong result in China, where sales increased 36% year over year on the advantageous timing of the Lunar New Year, which occurred earlier in 2025 than in 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "춘절의 전년 대비 이른 시점 → 월간 판매 시점 효과 → 중국 판매 36% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "on the advantageous timing",
+      "quote": "Global growth was driven by an extremely strong result in China, where sales increased 36% year over year on the advantageous timing of the Lunar New Year, which occurred earlier in 2025 than in 2024.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 강한 판매 실적이 2025년 2월 글로벌 경차 판매 증가를 이끌었다.",
+      "causal_type": "result_explanation",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년 2월",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "중국 판매가 전년 대비 36% 늘며 글로벌 성장의 핵심 동력이 됐다.",
+          "quote": "Global growth was driven by an extremely strong result in China, where sales increased 36% year over year on the advantageous timing of the Lunar New Year, which occurred earlier in 2025 than in 2024.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 판매 36% 증가 → 글로벌 판매 성장 견인 → 글로벌 경차 판매 8.3% 증가",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "was driven by",
+      "quote": "“February global light-vehicle sales increased 8.3% year over year to 6.6 million units, as the global market continued to improve overall.",
+      "quote_verified": true
+    },
+    {
+      "claim": "무역 긴장이 글로벌 경제 둔화와 자동차 판매 위축을 초래할 수 있다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "무역 긴장 상승은 글로벌 경제 둔화와 자동차 판매 위축 가능성을 높인다.",
+          "quote": "“Trade tensions are on the rise, bringing the potential for a slowdown in the global economy and a pullback in auto sales, in particular.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "무역 긴장 상승 → 글로벌 경제 둔화 가능성 → 자동차 판매 위축 가능성",
+      "conditions_risks": [
+        {
+          "text": "현재 자동차 산업은 회복력을 보이지만 하방 위험은 커지고 있다.",
+          "quote": "However, the industry is showing resilience for now, and we continue to forecast global sales growth in 2025 to 91.5 million units, up more than 3% on 2024 volumes.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "cost_macro",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "bringing the potential",
+      "quote": "“Trade tensions are on the rise, bringing the potential for a slowdown in the global economy and a pullback in auto sales, in particular.",
+      "quote_verified": true
+    },
+    {
+      "claim": "중국의 폐차 보조금과 다른 아시아 시장의 성장으로 2025년 글로벌 판매가 91.5백만 대로 증가한다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2025년",
+      "region": "글로벌",
+      "segment": "글로벌 경차 시장",
+      "evidence": [
+        {
+          "type": "policy",
+          "text": "중국 폐차 보조금이 전체 판매 증가에 기여할 전망이다.",
+          "quote": "Scrappage subsidies in China and growth in other Asian markets are expected to deliver an increase in sales overall, although downside risks are mounting.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "다른 아시아 시장의 성장이 글로벌 판매 증가에 기여할 전망이다.",
+          "quote": "Scrappage subsidies in China and growth in other Asian markets are expected to deliver an increase in sales overall, although downside risks are mounting.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "중국 폐차 보조금·기타 아시아 시장 성장 → 지역 판매 확대 → 글로벌 판매 3% 이상 증가",
+      "conditions_risks": [
+        {
+          "text": "하방 위험이 커지고 있다.",
+          "quote": "Scrappage subsidies in China and growth in other Asian markets are expected to deliver an increase in sales overall, although downside risks are mounting.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "ev_policy",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "we continue to forecast",
+      "quote": "However, the industry is showing resilience for now, and we continue to forecast global sales growth in 2025 to 91.5 million units, up more than 3% on 2024 volumes.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2025년 3월",
+      "units": 1525200,
+      "unit_label": "대",
+      "yoy_pct": 9.6,
+      "is_forecast": true,
+      "quote": "Total new-vehicle sales for March 2025, including retail and non-retail transactions, are projected to reach 1,525,200, an 9.6% increase from March 2024 according to a joint forecast from J.D. Power and GlobalData.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매 SAAR",
+      "period": "2025년 3월",
+      "units": 16.8,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "The seasonally adjusted annualized rate (SAAR) for total new-vehicle sales is expected to be 16.8 million units, up 1.2 million units from March 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 전체 신차 판매",
+      "period": "2025년 1분기",
+      "units": 3860000,
+      "unit_label": "대",
+      "yoy_pct": 5.3,
+      "is_forecast": true,
+      "quote": "New-vehicle total sales for Q1 2025 are projected to reach 3,860,000 units, a 5.3% increase from Q1 2024 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매",
+      "period": "2025년 3월",
+      "units": 1268200,
+      "unit_label": "대",
+      "yoy_pct": 13.0,
+      "is_forecast": true,
+      "quote": "Retail sales of new vehicles are expected to reach 1,268,200, a 13.0% increase from March 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매 SAAR",
+      "period": "2025년 3월",
+      "units": 14.1,
+      "unit_label": "백만 대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "Retail SAAR\t14.1 million units\t13.5 million units\t12.6 million units",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 소매 신차 판매",
+      "period": "2025년 1분기",
+      "units": 3168000,
+      "unit_label": "대",
+      "yoy_pct": 8.4,
+      "is_forecast": true,
+      "quote": "New-vehicle retail sales for Q1 2025 are projected to reach 3,168,000 units, an 8.4% increase from Q1 2024 when adjusted for selling days.",
+      "quote_verified": true
+    },
+    {
+      "scope": "미국 플리트 판매",
+      "period": "2025년 3월",
+      "units": 256991,
+      "unit_label": "대",
+      "yoy_pct": -4.7,
+      "is_forecast": true,
+      "quote": "Fleet sales are expected to total 256,991 units in March, down 4.7% from March 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2025년 3월",
+      "units": 88,
+      "unit_label": "백만 대 SAAR",
+      "yoy_pct": 5.0,
+      "is_forecast": true,
+      "quote": "“March sales are expected to increase about 5% from March 2024. China, Japan and India should be significant contributors to the gains. The selling rate is forecast to be close to 88 million units, up from a rate of 84.2 million units in March 2024.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 경차 판매",
+      "period": "2025년",
+      "units": 91.5,
+      "unit_label": "백만 대",
+      "yoy_pct": 3.0,
+      "is_forecast": true,
+      "quote": "However, the industry is showing resilience for now, and we continue to forecast global sales growth in 2025 to 91.5 million units, up more than 3% on 2024 volumes.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

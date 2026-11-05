@@ -1,0 +1,7 @@
+week_start,week_end,evidence_type,query,status,result_count,checked_at,error
+2021-01-01,2021-01-03,news_article,Hyundai (sales OR demand OR model OR factory OR EV OR tariff),error,0,2026-10-27T01:19:54-07:00,"<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2021-01-01,2021-01-03,market_research,"Hyundai (""market report"" OR forecast OR ""sales forecast"" OR automotive)",error,0,2026-10-27T01:19:54-07:00,"<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2021-01-01,2021-01-03,investment_research,"""Hyundai Motor"" (equity OR analyst OR ""target price"" OR research)",error,0,2026-10-27T01:19:54-07:00,"<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2021-01-04,2021-01-07,news_article,Hyundai (sales OR demand OR model OR factory OR EV OR tariff),error,0,2026-10-27T01:19:54-07:00,"<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2021-01-04,2021-01-07,market_research,"Hyundai (""market report"" OR forecast OR ""sales forecast"" OR automotive)",error,0,2026-10-27T01:19:54-07:00,"<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+2021-01-04,2021-01-07,investment_research,"""Hyundai Motor"" (equity OR analyst OR ""target price"" OR research)",error,0,2026-10-27T01:19:54-07:00,"<urlopen error [Errno 8] nodename nor servname provided, or not known>"
