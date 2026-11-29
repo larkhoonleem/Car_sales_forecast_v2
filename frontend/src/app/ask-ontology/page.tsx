@@ -35,7 +35,8 @@ type TargetTrace = {
 };
 type Trace = { trace_id: string; engine: string; snapshot: string; cutoff: string; knowledge: { id: string; built_at: string }; synthesis: { id?: string; built_at?: string; computed_at?: string; note?: string };
   query: { skill: string; targets: string[]; markets: string[]; period: { label: string }; unresolved?: boolean }; query_text: string; targets: TargetTrace[] };
-type OntoResult = { trace_id: string; mode: 'llm' | 'template'; cached: boolean; answer: string; rejected_numbers: string[]; question: string; trace: Trace; stage3?: Record<string, SynthesisTarget> };
+type OntoResult = { trace_id: string | null; mode: 'llm' | 'template' | 'clarify' | 'general'; cached: boolean; answer: string; rejected_numbers: string[]; question: string;
+  trace: Trace | null; stage3?: Record<string, SynthesisTarget>; route?: { route: string; reason: string; by: string } };
 type HistoryRow = { question: string; trace_id: string; cached: boolean; mode: string; period: string; forecasts: { label: string; total: number | null }[]; at: string };
 
 const EXAMPLES = [
@@ -44,6 +45,7 @@ const EXAMPLES = [
   'EV9 미국 판매 6개월 전망',
   'Model Y와 경쟁차 전망',
   '미국 주 대상 차종 전망',
+  '미국 EV 세액공제 폐지 영향은?',
 ];
 
 const STATUS: Record<RuleResult['status'], { label: string; cls: string }> = {
@@ -125,6 +127,8 @@ export default function AskOntologyPage() {
   const [history, setHistory] = useState<HistoryRow[]>([]);
   const [showJson, setShowJson] = useState(false);
   const [run, setRun] = useState<RunState | null>(null);
+  // a question outside the ontology: the general agent's answer streams here instead of the map
+  const [bypass, setBypass] = useState<{ reason: string; text: string } | null>(null);
   const agentHead = useRef<HTMLHeadingElement>(null);
   const answerBox = useRef<HTMLElement>(null);
   // Stage 3 starts: pin the agent heading and its status line to the top of the screen; content below grows downward,
@@ -144,9 +148,9 @@ export default function AskOntologyPage() {
 
   const record = (text: string, body: OntoResult) => {
     setResult(body);
-    setHistory(h => [{ question: text, trace_id: body.trace_id, cached: body.cached, mode: body.mode,
-      period: body.trace.query.period.label,
-      forecasts: body.trace.targets.map((t: TargetTrace) => ({ label: t.label, total: t.out_of_range ? null : t.window.total })),
+    setHistory(h => [{ question: text, trace_id: body.trace_id ?? '—', cached: body.cached, mode: body.mode,
+      period: body.trace?.query.period.label ?? (body.mode === 'general' ? '일반 에이전트' : '—'),
+      forecasts: (body.trace?.targets ?? []).map((t: TargetTrace) => ({ label: t.label, total: t.out_of_range ? null : t.window.total })),
       at: new Date().toLocaleTimeString('ko-KR') }, ...h]);
   };
 
@@ -170,6 +174,8 @@ export default function AskOntologyPage() {
         buf = buf.slice(i + 1);
         if (!line) continue;
         const ev = JSON.parse(line);
+        if (ev.type === 'route') { setRun(null); setBypass({ reason: ev.text, text: '' }); continue; }
+        if (ev.type === 'answer_chunk') { setBypass(b => b && { ...b, text: b.text + ev.text }); continue; }
         setRun(s => reduceRun(s ?? EMPTY_RUN, ev));
         if (ev.type === 'final') record(text, ev as OntoResult);
         if (ev.type === 'error') throw new Error(ev.text);
@@ -180,7 +186,7 @@ export default function AskOntologyPage() {
   const submit = async (q: string) => {
     const text = q.trim();
     if (!text || loading) return;
-    setQuestion(text); setLoading(true); setError(''); setResult(null); setRun(null);
+    setQuestion(text); setLoading(true); setError(''); setResult(null); setRun(null); setBypass(null);
     try {
       if (mode === 'llm') { await streamAsk(text); return; }
       const resp = await fetch(`${BACKEND}/api/onto/ask`, {
@@ -253,7 +259,22 @@ export default function AskOntologyPage() {
           <section className="min-w-0 space-y-3">
             <h2 ref={agentHead} className="scroll-mt-2 text-lg font-semibold uppercase tracking-wider text-indigo-700">온톨로지 에이전트</h2>
             {loading && !run && <div className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white p-4 text-sm text-slate-500"><Loader2 size={15} className="animate-spin" /> 추론하고 문장으로 옮기는 중…</div>}
-            {run && !result?.trace?.query?.unresolved && <OntologyRun run={run} finalChart={tid => {
+            {bypass && (
+              <>
+                <div className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-sm text-amber-900">
+                  <b>일반 에이전트 답변</b> — {bypass.reason}{!result && <Loader2 size={14} className="ml-2 inline animate-spin" />}
+                </div>
+                <article className="prose prose-sm max-w-none rounded-lg border border-slate-200 bg-white p-5 prose-headings:mb-2 prose-headings:mt-4 prose-table:text-xs">
+                  <ReactMarkdown remarkPlugins={[[remarkGfm, { singleTilde: false }]]}>{result?.mode === 'general' ? result.answer : bypass.text.replace(/^\s*\**질문 해석[^\n]*(\n+|$)/, '')}</ReactMarkdown>
+                </article>
+              </>
+            )}
+            {result?.mode === 'clarify' && !result.trace && (
+              <article className="prose prose-sm max-w-none rounded-lg border border-slate-200 bg-white p-5">
+                <ReactMarkdown remarkPlugins={[[remarkGfm, { singleTilde: false }]]}>{result.answer}</ReactMarkdown>
+              </article>
+            )}
+            {run && !bypass && result?.mode !== 'clarify' && !result?.trace?.query?.unresolved && <OntologyRun run={run} finalChart={tid => {
               const t = trace?.targets.find(x => x.target === tid);
               const d = result?.stage3?.[tid];
               if (!t || !d || t.out_of_range) return null;

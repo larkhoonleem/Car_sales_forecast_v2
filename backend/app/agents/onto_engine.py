@@ -1065,6 +1065,61 @@ def _cited_reports(text: str) -> list[dict[str, str]]:
     return persona_agent.cited_sources(text, ctx)
 
 
+ROUTE_PROMPT = """질문 하나를 분류한다. 이 시스템의 '온톨로지 답변'은 이름이 나온 차종의 판매(대수)를 다룬다: 향후 판매 전망·예측,
+시나리오별 판매, 판매가 왜 늘거나 줄었는지(변곡점), 지난달 판매 코멘트. 그 밖의 질문(차종의 사양·가격·배터리·공급사·생산지 같은 사실,
+회사·시장·정책 질문 등)은 '일반'이다. 질문이 차종 판매의 앞날이나 판매 변화의 원인을 묻는다면 ontology, 아니면 general로 답한다."""
+
+
+async def decide_route(question: str) -> dict[str, Any]:
+    """Rules first (query_parser.route); only a car named without a sales word is asked to a small classifier."""
+    r = await asyncio.to_thread(query_parser.route, question, load_kb()["targets"])
+    if r["ambiguous"] and rr.is_configured():
+        from app.agents import llm
+        try:
+            out = await llm.json_call(ROUTE_PROMPT, question, "route", rr._object({
+                "route": {"type": "string", "enum": ["ontology", "general"]}, "reason": {"type": "string"}}), max_tokens=2000)
+            r = {**r, "route": out["route"], "reason": out.get("reason") or r["reason"], "by": "classifier"}
+        except Exception:  # noqa: BLE001 — keep the rule's answer
+            pass
+    return r
+
+
+async def _bypass(question: str, routed: dict[str, Any]):
+    """Events for a question the ontology does not cover: the general agent's answer, streamed, then a final record."""
+    from app.agents import persona_agent
+    created = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    yield {"type": "route", "route": "general", "reason": routed["reason"],
+           "text": "온톨로지가 다루는 차종 판매 질문이 아니어서 일반 에이전트가 답합니다"}
+    text, sources, error = [], [], None
+    for attempt in range(2):  # a stream cut off before any text is asked again once
+        text, sources, error = [], [], None
+        async for raw in persona_agent.ask_stream(question, allow_no_target=True):
+            for part in raw.split("\n\n"):
+                if not part.startswith("data: "):
+                    continue
+                ev = json.loads(part[6:])
+                if ev.get("event") == "answer_chunk":
+                    text.append(ev["chunk"])
+                    yield {"type": "answer_chunk", "text": ev["chunk"]}
+                elif ev.get("event") == "answer_complete":
+                    sources = ev.get("sources", [])
+                elif ev.get("event") == "error":
+                    error = ev.get("message")
+        if not error or text or attempt:
+            break
+        await asyncio.sleep(2)
+    if error and not text:
+        yield {"type": "error", "text": f"일반 에이전트 답변 실패: {error}"}
+        return
+    answer = re.sub(r"^\s*\**질문 해석[^\n]*\n+", "", "".join(text))  # the parser's line is not part of the answer
+    if sources:
+        answer += "\n\n## 인용한 보고서\n" + "\n".join(
+            f"{i}. [{src['title']}]({src['url']})" if src.get("url") else f"{i}. {src['title']}" for i, src in enumerate(sources, 1))
+    yield {"type": "final", "mode": "general", "trace_id": None, "answer": scrub(answer), "rejected_numbers": [], "sources": sources,
+           "created_at": created, "first_question": question, "question": question, "cached": False, "trace": None, "stage3": {},
+           "route": {"route": "general", "reason": routed["reason"], "by": routed.get("by", "rule")}}
+
+
 async def ask_stream(question: str):
     """Newline-delimited JSON events while the ontology runs for the question: the map, each edge as it is computed,
     DLinear, stage 3 decisions, then the final synthesis streamed as text and the full record."""
@@ -1077,8 +1132,13 @@ async def ask_stream(question: str):
     def line(ev: dict) -> str:
         return scrub(json.dumps(ev, ensure_ascii=False)) + "\n"  # no model name anywhere on screen
 
-    first = await asyncio.to_thread(query_parser.parse, question, load_kb()["targets"])
-    if first.get("unresolved"):
+    routed = await decide_route(question)
+    if routed["route"] == "general":  # outside the ontology: the general agent answers, nothing of the map runs
+        async for ev in _bypass(question, routed):
+            yield line(ev)
+        return
+    first = routed["query"]
+    if routed["route"] == "clarify" or first.get("unresolved"):
         trace = await asyncio.to_thread(reason, question)
         yield line({"type": "final", "trace_id": trace["trace_id"], "mode": "clarify", "answer": trace["clarification"], "rejected_numbers": [],
                     "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "first_question": question, "question": question,

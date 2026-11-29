@@ -173,14 +173,18 @@ def _sse(event: str, **kwargs: Any) -> str:
     return f"data: {json.dumps({'event': event, **kwargs}, ensure_ascii=False)}\n\n"
 
 
-async def ask_stream(question: str) -> AsyncIterator[str]:
+async def ask_stream(question: str, allow_no_target: bool = False) -> AsyncIterator[str]:
+    """The general agent. allow_no_target: answer a question with no car in it (market, policy, company) from the market
+    data and reports instead of asking which car — used when the ontology page hands a question over."""
     try:
         sales, sources, data, graph = await asyncio.gather(
             asyncio.to_thread(persona.load_sales), asyncio.to_thread(persona.load_sources),
             asyncio.to_thread(signals.load_signals), asyncio.to_thread(ontology.load_ontology))
         cutoffs = query_parser.market_cutoffs(sales)
         query = query_parser.parse(question)
-        if query.get("unresolved"):  # no car in the question: ask again rather than answering for every car
+        if query.get("unresolved") and allow_no_target:  # a general question: no car forecasts, the market data and reports only
+            query = {**{k: v for k, v in query.items() if k not in ("unresolved", "clarification")}, "targets": []}
+        elif query.get("unresolved"):  # no car in the question: ask again rather than answering for every car
             yield _sse("answer_chunk", chunk=query["clarification"])
             yield _sse("answer_complete", sources=[])
             return

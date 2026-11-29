@@ -187,4 +187,32 @@ def describe(query: dict[str, Any], cutoffs: dict[str, str]) -> str:
         if r["forecast_months"]:
             bits.append(f"예측할 달 {r['forecast_months'][0]}–{r['forecast_months'][-1]}")
         parts.append(", ".join(bits))
+    if not query["targets"]:
+        return "일반 질문 · 대상 차종 없음 (시장·정책·회사 자료로 답함, 차종별 수치 예측은 하지 않음) · " + " / ".join(parts)
     return f"{SKILL_LABELS.get(query['skill'], query['skill'])} · 대상 {', '.join(query['targets'])} · " + " / ".join(parts)
+
+
+# --- routing: which agent answers ------------------------------------------------------------------------
+# The ontology answers one kind of question: the sales of named cars (forecast, scenario, turning point, monthly comment).
+# Everything else (markets, policy, companies, batteries, a car's facts) goes to the general agent.
+SALES_INTENT = (r"전망|예측|판매|팔[리릴렸]|몇\s*대|대수|수요|시나리오|만약|변곡|추이|코멘트|지난달|어땠|어떻게\s*될|앞으로|향후|"
+                r"왜|원인|떨어|늘[었어]|줄[었어]|감소|증가|forecast|outlook|sales|what\s*if|why")
+# subjects that are not one car: a question about these without a car name is a general question, not a missing car
+NON_CAR_SUBJECT = (r"시장|산업|업계|브랜드|회사|기업|정책|보조금|세액|ira|관세|유가|금리|환율|경기|배터리|충전|공장|"
+                   r"현대(?!\s*[가-힣]*\s*(?:아이오닉|ioniq))|기아(?!\s*(?:ev|EV))|테슬라|tesla|gm|포드|ford|폭스바겐|vw|bev\s*비중|ev\s*비중|점유율")
+
+
+def route(question: str, rows: list[dict[str, str]] | None = None) -> dict[str, Any]:
+    """{route: ontology | clarify | general, reason, ambiguous}. Rules only; `ambiguous` marks the one case left to a
+    classifier: a car is named but no sales word is there ("아이오닉 5 앞으로 괜찮을까?" vs "아이오닉 5 배터리 공급사는?")."""
+    q = question.lower()
+    p = parse(question, rows)
+    has_car = not p.get("unresolved")
+    intent = bool(re.search(SALES_INTENT, q, re.I))
+    if has_car and intent:
+        return {"route": "ontology", "reason": "차종 판매 질문", "ambiguous": False, "query": p}
+    if has_car:
+        return {"route": "general", "reason": "차종은 있지만 판매 예측 질문이 아님", "ambiguous": True, "query": p}
+    if intent and not re.search(NON_CAR_SUBJECT, q, re.I):
+        return {"route": "clarify", "reason": "판매 질문인데 차종을 못 찾음", "ambiguous": False, "query": p}
+    return {"route": "general", "reason": "차종 판매 예측이 아닌 질문", "ambiguous": False, "query": p}
