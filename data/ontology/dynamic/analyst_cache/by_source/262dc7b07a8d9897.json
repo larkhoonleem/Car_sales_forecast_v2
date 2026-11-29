@@ -1,0 +1,38 @@
+{
+ "key": [
+  "V_CHARGE>C_EVSHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-075085fce4b7-10",
+   "value_text": "9% from 12%",
+   "value_pct": null,
+   "period": "2024년 미국 EV 소매 점유율 전망",
+   "scope": "미국 EV 소매 점유율(전망 하향, 충전 인프라 포함 EV Index 기반)",
+   "relevance": "indirect",
+   "note": "증권사·리서치 리포트(J.D. Power/GlobalData). 판매 증감률이 아니라 점유율 수준의 하향 조정이다. 하향 근거인 EV Index에는 충전 인프라가 포함되지만, 하향 원인이 충전 인프라라고 따로 밝히지는 않는다.",
+   "date": "2024-07-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "미국 2024년 EV 소매 점유율 전망은 12%에서 9%로 하향 조정됐다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-7-26-jd-power-globaldata-us-automotive-forecast-for-july-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-3d06fa1001a0-7",
+   "value_text": "9.4%",
+   "value_pct": null,
+   "period": "2024년 8월~9월 중순",
+   "scope": "미국 EV 판매 비중",
+   "relevance": "indirect",
+   "note": "리서치 리포트(J.D. Power/GlobalData). 할인 가격과 연방 인센티브가 동인으로 제시돼 있고, 충전 인프라와의 직접 연관은 없다. 판매 증감률이 아니라 점유율 수준이다.",
+   "date": "2024-09-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "대폭 할인된 거래가격과 연방 인센티브가 EV 판매 비중을 높은 수준으로 유지한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-9-26-jd-power-globaldata-automotive-forecast-september-2024",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

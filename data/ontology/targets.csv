@@ -4,24 +4,24 @@ Kia_EV6,US,primary,Kia_EV6,EV6 (미국),,kia_us_model_monthly.csv,Kia_EV6,ev ?6,
 Hyundai_Ioniq9,US,primary,Hyundai_Ioniq9,아이오닉 9 (미국),,hyundai_us_model_monthly.csv,Hyundai_Ioniq9,아이오닉 ?9|ioniq ?9,SK On MV/ME_US
 Kia_EV9,US,primary,Kia_EV9,EV9 (미국),,kia_us_model_monthly.csv,Kia_EV9,ev ?9,SK On MV/ME_US
 Tesla_ModelY,US,competitor,Tesla_ModelY,Tesla Model Y (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Tesla_ModelY,model ?y|모델 ?y,
-Toyota_bZ4X,US,competitor,Toyota_bZ4X,Toyota bZ4X (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Toyota_bZ4X,bz ?4x,
-Ford_MustangMachE,US,competitor,Ford_MustangMachE,Ford Mustang Mach-E (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Ford_MustangMachE,mach-? ?e|마하 ?e,
+Toyota_bZ4X,US,competitor,Toyota_bZ4X,Toyota bZ4X (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Toyota_bZ4X,bz ?4x|비지포엑스,
+Ford_MustangMachE,US,competitor,Ford_MustangMachE,Ford Mustang Mach-E (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Ford_MustangMachE,mach-? ?e|마하 ?e|머스탱 ?마하|마하-?e,
 Chevrolet_EquinoxEV,US,competitor,Chevrolet_EquinoxEV,Chevrolet Equinox EV (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Chevrolet_EquinoxEV,equinox ?ev|이쿼녹스 ?ev,
 Honda_Prologue,US,competitor,Honda_Prologue,Honda Prologue (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Honda_Prologue,prologue|프롤로그,
 Cadillac_Lyriq,US,competitor,Cadillac_Lyriq,Cadillac Lyriq (미국),Hyundai_Ioniq5;Kia_EV6,competitor_us_model_monthly.csv,Cadillac_Lyriq,lyriq|리릭,
-Rivian_R1S,US,competitor,Rivian_R1S,Rivian R1S (미국),Hyundai_Ioniq9;Kia_EV9,competitor_us_model_monthly.csv,Rivian_R1S,r1s,
+Rivian_R1S,US,competitor,Rivian_R1S,Rivian R1S (미국),Hyundai_Ioniq9;Kia_EV9,competitor_us_model_monthly.csv,Rivian_R1S,r1s|리비안,
 Hyundai_Ioniq5_EU,EU,primary,Hyundai_Ioniq5,아이오닉 5 (유럽),,de_kba_bev_model_monthly.csv,HYUNDAI|IONIQ5,아이오닉 ?5|ioniq ?5,SK On NE PE · 독일 BEV 신규등록
 Kia_EV6_EU,EU,primary,Kia_EV6,EV6 (유럽),,de_kba_bev_model_monthly.csv,KIA|EV6,ev ?6,SK On NE PE · 독일 BEV 신규등록
 Hyundai_Ioniq9_EU,EU,primary,Hyundai_Ioniq9,아이오닉 9 (유럽),,de_kba_bev_model_monthly.csv,HYUNDAI|IONIQ 9,아이오닉 ?9|ioniq ?9,SK On MV/ME · 독일 BEV 신규등록
 Kia_EV9_EU,EU,primary,Kia_EV9,EV9 (유럽),,de_kba_bev_model_monthly.csv,KIA|EV9,ev ?9,SK On MV/ME · 독일 BEV 신규등록
-Ford_Puma_EU,EU,primary,Ford_Puma,Ford Puma Gen-E (유럽),,de_kba_bev_model_monthly.csv,FORD|PUMA,puma|푸마,SK On BEV-M · BEV 사양만 집계
+Ford_Puma_EU,EU,primary,Ford_Puma,Ford Puma Gen-E (유럽),,de_kba_bev_model_monthly.csv,FORD|PUMA,puma|푸마|퓨마|gen-?e,SK On BEV-M · BEV 사양만 집계
 Tesla_ModelY_EU,EU,competitor,Tesla_ModelY,Tesla Model Y (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,TESLA|MODEL Y,model ?y|모델 ?y,독일 월 2832대
-VW_ID4_EU,EU,competitor,VW_ID4,VW ID.4/ID.5 (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,"VW|ID.4;ID.4, ID.5",id\. ?4|id\. ?5,KBA는 ID.4와 ID.5를 합산 · 독일 월 2048대
-Skoda_Enyaq_EU,EU,competitor,Skoda_Enyaq,Skoda Enyaq (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,SKODA|ENYAQ,enyaq|엔야크,독일 월 2628대
-Audi_Q4etron_EU,EU,competitor,Audi_Q4etron,Audi Q4 e-tron (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,AUDI|Q4,q4,독일 월 1130대
+VW_ID4_EU,EU,competitor,VW_ID4,VW ID.4/ID.5 (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,"VW|ID.4;ID.4, ID.5",id\. ?4|id\. ?5|아이디 ?[45],KBA는 ID.4와 ID.5를 합산 · 독일 월 2048대
+Skoda_Enyaq_EU,EU,competitor,Skoda_Enyaq,Skoda Enyaq (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,SKODA|ENYAQ,enyaq|엔야크|엔약,독일 월 2628대
+Audi_Q4etron_EU,EU,competitor,Audi_Q4etron,Audi Q4 e-tron (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,AUDI|Q4,q4|큐 ?4|q4 ?이트론,독일 월 1130대
 Ford_ExplorerEV_EU,EU,competitor,Ford_ExplorerEV,Ford Explorer EV (유럽),Hyundai_Ioniq5;Kia_EV6,de_kba_bev_model_monthly.csv,FORD|EXPLORER,explorer|익스플로러,독일 월 1025대
-VW_IDBuzz_EU,EU,competitor,VW_IDBuzz,VW ID. Buzz (유럽),Hyundai_Ioniq9;Kia_EV9,de_kba_bev_model_monthly.csv,VW|ID. BUZZ,buzz|버즈,독일 월 894대
+VW_IDBuzz_EU,EU,competitor,VW_IDBuzz,VW ID. Buzz (유럽),Hyundai_Ioniq9;Kia_EV9,de_kba_bev_model_monthly.csv,VW|ID. BUZZ,buzz|버즈|아이디 ?버즈,독일 월 894대
 Mercedes_GLBEV_EU,EU,competitor,Mercedes_GLBEV,Mercedes GLB/EQB 전기 (유럽),Hyundai_Ioniq9;Kia_EV9,de_kba_bev_model_monthly.csv,MERCEDES|GLB,eqb|glb,KBA GLB 시리즈의 BEV 열 · 독일 월 825대
-Volvo_EX30_EU,EU,competitor,Volvo_EX30,Volvo EX30 (유럽),Ford_Puma,de_kba_bev_model_monthly.csv,VOLVO|EX30,ex ?30,독일 월 601대
+Volvo_EX30_EU,EU,competitor,Volvo_EX30,Volvo EX30 (유럽),Ford_Puma,de_kba_bev_model_monthly.csv,VOLVO|EX30,ex ?30|볼보 ?ex ?30,독일 월 601대
 Kia_EV3_EU,EU,competitor,Kia_EV3,Kia EV3 (유럽),Ford_Puma,de_kba_bev_model_monthly.csv,KIA|EV3,ev ?3,현대차그룹 차종 · 독일 월 817대
 Hyundai_KonaEV_EU,EU,competitor,Hyundai_Kona,Hyundai Kona Electric (유럽),Ford_Puma,de_kba_bev_model_monthly.csv,HYUNDAI|KONA,kona|코나,현대차그룹 차종 · BEV 사양만 집계 · 독일 월 570대

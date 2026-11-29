@@ -1,0 +1,53 @@
+{
+ "key": [
+  "V_VPRICE>C_MARKET",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "644021-1",
+   "value_text": "+12.7%",
+   "value_pct": 12.7,
+   "period": "2025년 9월(전년 대비)",
+   "scope": "현대차 미국 판매량(26.1만대)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). 관세에 따른 차량 가격 인상 전에 미리 사려는 수요로 판매가 늘었다는 내용이다. 가격 → 수요 관계를 보여주지만 대상이 EU가 아닌 미국 시장의 개별 업체다.",
+   "date": "2025-10-13",
+   "source": "SK증권",
+   "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "644021-1",
+   "value_text": "26.1 만대",
+   "value_pct": null,
+   "period": "2025년 9월",
+   "scope": "현대차 미국 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). 가격 인상 전 선구매 수요가 반영된 판매 대수이며, 미국 시장 수치다.",
+   "date": "2025-10-13",
+   "source": "SK증권",
+   "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "647190-3",
+   "value_text": "59.4만대(+11.1%)",
+   "value_pct": 11.1,
+   "period": "2026년 연간 목표",
+   "scope": "기아 유럽 판매 목표",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 저가형(Affordable) BEV 출시 효과에 따른 유럽 판매 목표다. 실적이 아닌 회사 목표치이고, 가격 탄력성을 직접 말한 것은 아니다.",
+   "date": "2026-02-26",
+   "source": "한화투자증권",
+   "claim": "유럽에서 EV2·EV4 등 신규 BEV 효과를 통해 판매 목표 59.4만대를 추진한다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=647190",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

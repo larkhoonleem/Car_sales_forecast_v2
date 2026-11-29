@@ -12,6 +12,7 @@ const C = { actual: '#3d3d3a', dlinear: '#2a78d6', final: '#eb6834', band: '#2a7
 export type Annotation = {
   month: string; phase: 'past' | 'forecast'; kind: string; direction: 'up' | 'down' | 'mixed'; units: number | null;
   label: string; comment: string; strength: string; rules: string[]; more?: string[];
+  headline?: string; body?: string;  // briefing-style explanation written at question time
 };
 export type PathRow = { month: string; dlinear: number | null; dlinear_band: [number, number] | null; base: number;
   effects: Record<string, number>; effect_pct: number; final: number;
@@ -145,10 +146,20 @@ export default function AnalysisChart({ t, from, to, highlight }: { t: Synthesis
         {note && hover && (
           <div className="pointer-events-none absolute z-10 w-[320px] rounded-md border border-slate-200 bg-white px-3 py-2 text-xs shadow-md"
             style={{ left: Math.max(0, hover.x - 160), top: hover.y + 16 }}>
-            <div className="font-medium text-slate-800">{hover.i + 1}. {note.month} {ARROW[note.direction]} {note.kind}</div>
-            <div className="mb-1 text-[10px] text-slate-500">{note.phase === 'past' ? '과거 실적' : '예측'} · 근거 {note.strength}</div>
-            <div className="text-slate-700">{note.comment}</div>
-            {note.more && note.more.length > 0 && <div className="mt-1 text-slate-400">{note.more.join(' / ')}</div>}
+            {note.headline ? (
+              <>
+                <div className="font-semibold text-slate-900">{note.headline}</div>
+                <div className="mt-1 leading-relaxed text-slate-700">{note.body}</div>
+                <div className="mt-1.5 text-[10px] text-slate-500">{hover.i + 1}. {note.month} {ARROW[note.direction]} {note.kind} · {note.phase === 'past' ? '과거 실적' : '예측'} · 근거 {note.strength}</div>
+              </>
+            ) : (
+              <>
+                <div className="font-medium text-slate-800">{hover.i + 1}. {note.month} {ARROW[note.direction]} {note.kind}</div>
+                <div className="mb-1 text-[10px] text-slate-500">{note.phase === 'past' ? '과거 실적' : '예측'} · 근거 {note.strength}</div>
+                <div className="text-slate-700">{note.comment}</div>
+                {note.more && note.more.length > 0 && <div className="mt-1 text-slate-400">{note.more.join(' / ')}</div>}
+              </>
+            )}
           </div>
         )}
       </div>

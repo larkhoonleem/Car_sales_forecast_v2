@@ -1,0 +1,68 @@
+{
+ "key": [
+  "V_INCENT>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-96547f185529-10",
+   "value_text": "5%",
+   "value_pct": 5,
+   "period": "2024년 11월 전망",
+   "scope": "글로벌 판매량(중국 폐차 인센티브 효과)",
+   "relevance": "indirect",
+   "note": "증권사 아닌 업계 리서치(J.D. Power/GlobalData). 중국 폐차 인센티브가 판매를 끌어올린 사례로, 대상이 EU EV 차종 점유율이 아님",
+   "date": "2024-11-27",
+   "source": "J.D. Power / GlobalData",
+   "claim": "중국의 폐차 인센티브 효과로 11월 글로벌 판매량이 5% 증가할 전망이다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-11-27-jd-power-globaldata-automotive-forecast-november-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-4510bc54fec4-9",
+   "value_text": "5.1%",
+   "value_pct": 5.1,
+   "period": "2022년 7월, 전년 대비",
+   "scope": "글로벌 판매",
+   "relevance": "indirect",
+   "note": "중국의 인센티브 주도 판매 급증이 글로벌 판매를 끌어올린 사례. EU EV 시장이 아님",
+   "date": "2022-08-24",
+   "source": "J.D. Power / GlobalData",
+   "claim": "중국의 인센티브 주도 판매 급증으로 2022년 7월 글로벌 판매가 전년 대비 5.1% 증가했다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2022-8-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2022",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-4510bc54fec4-9",
+   "value_text": "31%",
+   "value_pct": 31,
+   "period": "2022년 7월, 전년 대비",
+   "scope": "중국 판매(인센티브 주도)",
+   "relevance": "indirect",
+   "note": "중국 인센티브 효과로 판매가 늘어난 사례. 다른 시장",
+   "date": "2022-08-24",
+   "source": "J.D. Power / GlobalData",
+   "claim": "중국의 인센티브 주도 판매 급증으로 2022년 7월 글로벌 판매가 전년 대비 5.1% 증가했다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2022-8-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2022",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "602209-6",
+   "value_text": "YoY -30.3%",
+   "value_pct": -30.3,
+   "period": "2021년, 전년 대비",
+   "scope": "기아 중국 소매판매(인센티브 집행 축소)",
+   "relevance": "indirect",
+   "note": "인센티브를 줄이자 판매가 감소한 사례. 산업 수요 -13.5% 대비 부진. 중국 시장",
+   "date": "2021-12-06",
+   "source": "키움증권",
+   "claim": "중국은 인센티브 집행 축소와 브랜드 정상화 과정으로 산업 수요보다 판매 부진이 심했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=602209",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

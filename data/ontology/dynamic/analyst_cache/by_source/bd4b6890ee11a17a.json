@@ -1,0 +1,53 @@
+{
+ "key": [
+  "E_TARIFF>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "MI-ef86eb35",
+   "value_text": "20% 아래",
+   "value_pct": null,
+   "period": "2025년",
+   "scope": "EU 전기차 판매 중 중국산 수입 비중 (상계관세 효과)",
+   "relevance": "indirect",
+   "note": "MI 등급 C. EU 관세(CVD)가 EV 시장 점유율에 미친 효과이지만, 대상은 중국산 BEV이고 울산 생산 IONIQ 5는 아님. 증감률이 아니라 점유율 상한이다.",
+   "date": "2026-05",
+   "source": "IEA (MI C)",
+   "claim": "IEA는 Global EV Outlook 2026에서 EU 무역정책이 중국산 배터리 전기차 수입품에 대한 상계관세를 2029년 말까지 공식 유지하고 있고, 이 관세가 2025년 EU 전기차 판매에서 중국 수입 비중을 20% 아래로 묶어 두는 데 도움이 됐다고 밝혔다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "MI-84881c20",
+   "value_text": "20% 아래",
+   "value_pct": null,
+   "period": "2025년",
+   "scope": "EU 전기차 판매 중 중국산 수입 비중",
+   "relevance": "indirect",
+   "note": "MI 등급 C. MI-ef86eb35와 같은 원문(IEA GEVO 2026)이라 중복으로 봐야 한다. 관세 효과로 중국산 점유율이 묶였다는 내용이다.",
+   "date": "2026-05",
+   "source": "IEA (MI C)",
+   "claim": "IEA는 EU가 2029년 말까지 중국산 배터리 전기차에 상계관세를 유지하고, 2025년 중국산 수입이 EU 전기차 판매의 20% 아래에 머물렀다고 밝혔다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "t1-f702216f6706-16",
+   "value_text": "약 70만 대",
+   "value_pct": null,
+   "period": "2025년 전망",
+   "scope": "글로벌 경차 판매 전망 상향 폭 (관세 영향이 예상보다 작음 + 인도)",
+   "relevance": "indirect",
+   "note": "증권사 외 리서치(J.D. Power/GlobalData). 상향 폭은 글로벌 전체 기준이고 인도 효과가 섞여 있다. EU EV 점유율과 직접 연결되지 않는다.",
+   "date": "2025-12-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "인도의 강한 판매 모멘텀과 예상보다 작은 관세·무역갈등 영향으로 2025년 글로벌 판매 전망이 약 70만 대 상향됐다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-12-26-jd-power-globaldata-forecast-december-2025",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

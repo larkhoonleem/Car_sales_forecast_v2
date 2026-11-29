@@ -597,6 +597,12 @@ def reason(question: str, emit=None) -> dict[str, Any]:
     kb = load_kb()
     common = min(market_cutoffs(kb).values())
     query = query_parser.parse(question, kb["targets"])
+    if query.get("unresolved"):  # no car in the question: nothing is run, the answer asks again
+        trace = {"engine": ENGINE_VERSION, "snapshot": kb["snapshot"], "query": query, "query_text": "차종을 찾지 못함",
+                 "knowledge": {"id": "-", "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds")}, "synthesis": {},
+                 "cutoff": "", "targets": [], "clarification": query["clarification"]}
+        trace["trace_id"] = hashlib.sha256(json.dumps(trace, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
+        return trace
     targets = [t for t in query["targets"] if kb["sales"].get(t)]
     used = {next(x["market"] for x in kb["targets"] if x["target"] == t): common for t in targets}
     span = query_parser.resolve(query["period"], common)
@@ -844,6 +850,10 @@ async def ask(question: str, mode: str = "llm") -> dict[str, Any]:
     """Every question runs the ontology afresh (reason) and is answered from that run; nothing earlier is reused."""
     trace = await asyncio.to_thread(reason, question)
     stage3 = trace.pop("_stage3", {})
+    if trace.get("clarification"):
+        return {"trace_id": trace["trace_id"], "mode": "clarify", "answer": trace["clarification"], "rejected_numbers": [],
+                "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "first_question": question,
+                "question": question, "cached": False, "trace": trace, "stage3": {}}
     if mode == "template":
         answer, used, rejected = render_template(trace), "template", []
     else:
@@ -929,7 +939,7 @@ def merge_answers(onto: str, additions: list[dict]) -> str:
 
 UNION_PROMPT = """두 글이 있다. A는 판매 전망 답변의 '결론' 절이고, B는 같은 전망에 대한 '판단 요약'이다.
 두 글을 합쳐 하나의 결론을 쓴다. 두 글의 합집합이어야 한다:
-- A와 B에 있는 사실·숫자·원인·위험·상방/하방 요인을 하나도 빠뜨리지 않는다(예: 물가와 심리 압력, 웨이모 로보택시 공급, 리베이트, 비수기 위험).
+- A와 B에 있는 사실·숫자·원인·위험·상방/하방 요인을 하나도 빠뜨리지 않는다(예: 물가와 심리 압력, 자율주행 로보택시 공급, 리베이트, 비수기 위험).
 - 두 글에 같은 내용이 있으면 한 번만 쓴다. 숫자가 다르면 A의 숫자를 쓴다.
 - 두 글에 없는 숫자나 사실을 만들지 않는다. 새로 계산하지 않는다.
 - 순서: 전망 숫자(합계·월평균, 최근 실적 대비) → 가장 큰 원인 → 다른 원인과 상·하방 요인 → 위험 → 전년 대비(있으면).
@@ -979,8 +989,58 @@ async def union_conclusions(answer: str, theses: dict[str, str]) -> str:
     return answer
 
 
-async def _general_agent(question: str) -> dict[str, Any]:
-    """The general agent's (v2 persona) answer to the same question, collected from its stream."""
+NOTE_PROMPT = """당신은 자동차 산업 담당 기자다. 아래는 한 차종의 판매 그래프에 찍힌 표시(배지)들이다. 과거 표시는 판매가 꺾인 변곡점과 그 원인이고,
+예측 표시는 예측 구간에서 판매가 바뀌는 지점과 그 원인이다. 각 표시를 그래프 위에 마우스를 올렸을 때 보일 짧은 설명으로 다시 쓴다.
+- 표시마다 제목(headline) 한 줄과 본문(body) 1~2문장. 신문 기사처럼 쉽고 간결하게, 무엇이 왜 일어났는지(얼마나) 먼저.
+- 원인(comment, more, causes)에 있는 내용만 쓴다. 숫자는 그 표시의 입력에 있는 값만 쓴다. 새 숫자·사실을 만들지 않는다.
+- edge id, chain id, MI 등급([MI A] 등), 'C_SHARE' 같은 코드, '온톨로지'·'지도'·'규칙' 같은 내부 용어는 쓰지 않는다. 영어 원문은 한국어로 풀어 쓴다.
+- 모델 이름은 쓰지 않는다. DLinear는 '딥러닝 정량분석'으로 쓴다.
+- 원인이 '원인 미확인'이면 그렇게 짧게 쓴다."""
+
+
+def _note_schema():
+    return rr._object({"items": {"type": "array", "items": rr._object({
+        "id": {"type": "integer"}, "headline": {"type": "string"}, "body": {"type": "string"}})}})
+
+
+async def explain_notes(st: dict) -> None:
+    """Rewrite the chart's turning-point notes (annotations) briefing-style: a headline and one or two plain sentences
+    per badge, numbers only from that badge's own text. In place; a note that fails the number check keeps its text."""
+    from app.agents import llm, onto_map
+    notes = st.get("annotations") or []
+    if not notes or not rr.is_configured():
+        return
+    m = onto_map.load()
+    names = {e["id"]: onto_map.edge_name(m, e) for e in m["edges"]}
+    items = [{"id": i, "month": a["month"], "phase": "과거 실적" if a["phase"] == "past" else "예측", "kind": a["kind"],
+              "direction": a["direction"], "units": a.get("units"), "comment": a.get("comment", ""), "more": a.get("more") or [],
+              "causes": [names.get(r, r) for r in a.get("rules") or []]} for i, a in enumerate(notes)]
+    out = await llm.json_call(NOTE_PROMPT, json.dumps({"car": st.get("label"), "notes": items}, ensure_ascii=False), "notes", _note_schema())
+    for it in out.get("items", []):
+        i = it.get("id")
+        if not isinstance(i, int) or not 0 <= i < len(notes):
+            continue
+        src = items[i]
+        allowed = allowed_numbers(src)
+        text = f"{it.get('headline', '')} {it.get('body', '')}"
+        if any(n.replace(",", "").rstrip(".") not in allowed for n in NUMBER.findall(text)):
+            continue  # a number not in this badge's own text: keep the original
+        notes[i]["headline"] = scrub(it.get("headline", "").strip())
+        notes[i]["body"] = scrub(it.get("body", "").strip())
+
+
+async def _general_agent(question: str, tries: int = 2) -> dict[str, Any]:
+    """The general agent's (v2 persona) answer to the same question, collected from its stream. A stream cut off
+    mid-way (connection closed) is asked again once."""
+    for attempt in range(tries):
+        got = await _general_once(question)
+        if not got["error"] or attempt == tries - 1:
+            return got
+        await asyncio.sleep(2)
+    return got
+
+
+async def _general_once(question: str) -> dict[str, Any]:
     from app.agents import persona_agent
     text, sources, error = [], [], None
     async for raw in persona_agent.ask_stream(question):
@@ -1017,6 +1077,13 @@ async def ask_stream(question: str):
     def line(ev: dict) -> str:
         return scrub(json.dumps(ev, ensure_ascii=False)) + "\n"  # no model name anywhere on screen
 
+    first = await asyncio.to_thread(query_parser.parse, question, load_kb()["targets"])
+    if first.get("unresolved"):
+        trace = await asyncio.to_thread(reason, question)
+        yield line({"type": "final", "trace_id": trace["trace_id"], "mode": "clarify", "answer": trace["clarification"], "rejected_numbers": [],
+                    "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "first_question": question, "question": question,
+                    "cached": False, "trace": trace, "stage3": {}, "sources": []})
+        return
     yield line({"type": "map", "map": map_view()})
     general_job = asyncio.ensure_future(_general_agent(question))  # runs alongside; merged into the answer at the end
     job = asyncio.ensure_future(asyncio.to_thread(reason, question, emit))
@@ -1032,6 +1099,8 @@ async def ask_stream(question: str):
         yield line({"type": "error", "text": f"{type(exc).__name__}: {exc}"})
         return
     stage3 = trace.pop("_stage3", {})
+    # the chart badges are rewritten briefing-style while the answer is being written
+    notes_job = asyncio.ensure_future(asyncio.gather(*(explain_notes(st) for st in stage3.values()), return_exceptions=True))
     yield line({"type": "stage", "stage": 4, "text": "종합: 지나온 경로의 추론 결과를 모아 답변을 씁니다"})
     answer, mode, rejected = await narrate(trace)  # validated; not shown until the merge is done
     answer = scrub(answer)
@@ -1066,6 +1135,10 @@ async def ask_stream(question: str):
         merged += "\n\n## 인용한 보고서\n" + "\n".join(
             f"{i}. [{src['title']}]({src['url']})" if src.get("url") else f"{i}. {src['title']}" for i, src in enumerate(sources, 1))
     merged = scrub(merged)
+    try:
+        await notes_job
+    except Exception:  # noqa: BLE001 — the notes keep their original text
+        pass
     record = {"trace_id": trace["trace_id"], "mode": mode, "answer": merged, "rejected_numbers": rejected,
               "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "first_question": question,
               "ontology_answer": answer, "general_answer": scrub(general["answer"]), "merged_additions": additions, "sources": sources}

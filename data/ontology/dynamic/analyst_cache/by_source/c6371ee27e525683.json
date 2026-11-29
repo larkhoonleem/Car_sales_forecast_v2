@@ -1,0 +1,68 @@
+{
+ "key": [
+  "E_OWN_PLAN>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "MI-7c4414b7",
+   "value_text": "4% 미만",
+   "value_pct": null,
+   "period": "2026년(2026-02-04 보고서 기준)",
+   "scope": "기아 미국 EV 판매 비중 목표",
+   "relevance": "indirect",
+   "note": "MI 등급 B(SK증권). 보조금 폐지로 EV 판매 비중 목표를 4% 미만으로 낮춘 전략 변화. 비중 수치이며 증감률은 아님. 차종별 EV 내 점유율이 아니라 기아 전체 판매 중 EV 비중이어서 indirect로 분류함.",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서 Kia가 미국에서 EV 보조금 폐지 등으로 EV 수익성이 낮아짐에 따라 EV 판매 비중 목표를 4% 미만으로 낮췄다고 밝혔다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-8416dde9",
+   "value_text": "246%",
+   "value_pct": 246,
+   "period": "2026-07 보도",
+   "scope": "현대 쏘나타 미국 판매",
+   "relevance": "indirect",
+   "note": "MI 등급 C. EV가 아닌 차종의 판매 증가율이므로 indirect.",
+   "date": "2026-07-22",
+   "source": "뉴스와 (MI C)",
+   "claim": "뉴스와는 2026년 7월 22일 미국에서 쏘나타 판매가 246% 증가했다고 보도했다.",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMDNxdmZLWVhOWU1mZTlWblItR1hyMnJ5Njc2WFROSGtnV1U2V1c3c01HaXZ0eVktSGhUVlliTERKOVMyS3BNNFVlelNMbkFLWDRpZXA3OWNqSVdsUXJTNWtnX0g5RGtiZElmY2lTSkU1SXFXMExTaVc0WXVTVHFhcEpRUQ?oc=5",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "MI-2dee979f",
+   "value_text": "6만5,000~7만 대",
+   "value_pct": null,
+   "period": "2026년 연간 전망(2025년 4만2,247대 대비)",
+   "scope": "Rivian 미국 EV 인도량",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 경쟁 EV 업체의 인도량 증가 전망.",
+   "date": "2026-10-22",
+   "source": "fool.com (MI C)",
+   "claim": "fool.com은 2026년 10월 22일 Rivian이 2026년 전체 차량 인도 전망을 6만5,000~7만 대로 재확인했으며, 이는 2025년 인도량 4만2,247대보다 많다고 보도했다.",
+   "url": "https://www.fool.com/investing/2026/10/22/why-rivians-r2-could-be-worth-far-more-than-its/?source=iedfolrf0000001",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "MI-e4eec7d6",
+   "value_text": "2만 대 이상",
+   "value_pct": null,
+   "period": "R2 초기 출시 단계",
+   "scope": "Rivian R2 미국 인도량",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 경쟁 신형 EV 출시에 따른 물량 전망.",
+   "date": "2026-10-22",
+   "source": "fool.com (MI C)",
+   "claim": "fool.com은 2026년 10월 22일 애널리스트들이 Rivian R2의 초기 출시 단계 인도량을 2만 대 이상으로 전망했으며, 이후 인도량이 크게 증가할 것으로 예상한다고 보도했다.",
+   "url": "https://www.fool.com/investing/2026/10/22/why-rivians-r2-could-be-worth-far-more-than-its/?source=iedfolrf0000001",
+   "origin": "mi",
+   "grade": "C"
+  }
+ ]
+}

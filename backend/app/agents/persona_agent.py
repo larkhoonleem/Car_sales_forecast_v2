@@ -180,6 +180,10 @@ async def ask_stream(question: str) -> AsyncIterator[str]:
             asyncio.to_thread(signals.load_signals), asyncio.to_thread(ontology.load_ontology))
         cutoffs = query_parser.market_cutoffs(sales)
         query = query_parser.parse(question)
+        if query.get("unresolved"):  # no car in the question: ask again rather than answering for every car
+            yield _sse("answer_chunk", chunk=query["clarification"])
+            yield _sse("answer_complete", sources=[])
+            return
         used = {m: cutoffs[m] for m in query["markets"] if m in cutoffs} or cutoffs
         query_text = query_parser.describe(query, used)
         ctx = persona.context_at(sources, max(cutoffs.values()))

@@ -1,0 +1,113 @@
+{
+ "key": [
+  "E_OWN_PLAN>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "MI-5b10f392",
+   "value_text": "51%",
+   "value_pct": -51,
+   "period": "2026년 9월 보도 시점 (영국 시장)",
+   "scope": "영국 IONIQ 5 구매자 수 감소",
+   "relevance": "direct",
+   "note": "MI 등급 C. 기사 제목 기준 수치이며 비교 기간이 명시되어 있지 않음. 같은 제목의 73%는 Mustang Mach-E 수치라 제외함.",
+   "date": "2026-09-03",
+   "source": "Torque News (MI C)",
+   "claim": "Torque News는 2026년 9월 3일 영국 시장 관련 기사 제목에서 IONIQ 5 구매자가 51% 감소했다고 보도했다.",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLUk5SFI4czFtZFhrMHFHYmRMVHYySk9LNk54ZWk2YThwSUlrcG1tSG53V25DVHNzOXlKX0xwa21XZnRUNlQySWV0QzcxMnZpOVptMHppZl9nRmxtWWd1V0pQajJ5OFdKdnlVNGhBcGFXYlVzZ0QxWXZPT3BYLW1JMVZTZnptemxJSzI0SmZwdnEzUQ?oc=5",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "651941-4",
+   "value_text": "2025년 11.6만대에서 2027년 42만대이상",
+   "value_pct": null,
+   "period": "2025→2027",
+   "scope": "현대차 유럽 EV 판매량 목표",
+   "relevance": "direct",
+   "note": "iM증권 리포트. 신차 계획에 따른 유럽 EV 판매 확대 목표로, 증감률이 아닌 대수임.",
+   "date": "2026-08-27",
+   "source": "iM증권",
+   "claim": "유럽 EV 판매는 2027년 42만대 이상으로 확대될 전망이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651941",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651946-2",
+   "value_text": "2025년 11.6만대에서 2030년 42만대이상",
+   "value_pct": null,
+   "period": "2025→2030",
+   "scope": "현대차 유럽 EV 판매량 목표",
+   "relevance": "direct",
+   "note": "LS증권 리포트. iM증권(2027년)과 목표 연도가 다르게 기재되어 있음.",
+   "date": "2026-08-27",
+   "source": "LS증권",
+   "claim": "북미 HEV 판매 비중을 2030년 50%까지 확대한다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651946",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-dd8c3d21",
+   "value_text": "35%",
+   "value_pct": null,
+   "period": "2026년 11월 기준 목표",
+   "scope": "현대차 독일 내 전기차 판매 비중 목표",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 증감률이 아닌 판매 비중 목표치임.",
+   "date": "2026-11-06",
+   "source": "ecomento.de (MI C)",
+   "claim": "현대자동차는 2026년 11월 6일 기준 독일에서 전기차 판매 비중 35%를 목표로 한다고 ecomento.de가 보도했다.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbjRWbGhFWkhaRmVGRVlZb0tVU2RlTVkyZUdqZUJLNy05X0MzVHdPMTRkLTdHWHdsMGNzUl9JUFp3dXhIZWhBQXBTQm5zTW10T2FEZ3V4ckd5MlF1Yk5tTFlPYVBKRVcyaWFOQ0pyT3dGb0dOZzhWaTVDNEFWTXJxUTZaWU9LaENidTJmNmxMZW52enJfY2s4ag?oc=5",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "653523-9",
+   "value_text": "전년 동기 대비 18.1% 감소",
+   "value_pct": -18.1,
+   "period": "26.3Q YoY",
+   "scope": "현대차 유럽 도매 판매(전체)",
+   "relevance": "indirect",
+   "note": "iM증권 리포트. 수치는 claim에만 있음. 원인으로 EV 라인업 빈약과 중국 업체와의 경쟁을 지목함.",
+   "date": "2026-10-30",
+   "source": "iM증권",
+   "claim": "26.3Q 유럽 도매 판매는 전년 동기 대비 18.1% 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653523",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651941-3",
+   "value_text": "+22.5만대",
+   "value_pct": null,
+   "period": "2025→2030",
+   "scope": "현대차 유럽 판매 증가 목표(전체)",
+   "relevance": "indirect",
+   "note": "iM증권 리포트. EV만이 아닌 전체 판매 기준임.",
+   "date": "2026-08-27",
+   "source": "iM증권",
+   "claim": "유럽 판매는 2030년까지 22.5만대 증가할 목표다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651941",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-93dd95b6",
+   "value_text": "향후 판매 증가분의 50% 이상",
+   "value_pct": null,
+   "period": "~2030",
+   "scope": "현대차 신규 세그먼트·신차(유럽 EV 포함)가 판매 증가분에서 차지하는 비중",
+   "relevance": "indirect",
+   "note": "MI 등급 B (LS증권).",
+   "date": "2026-08-27",
+   "source": "LS증권 (MI B)",
+   "claim": "LS증권은 2026년 8월 27일 보고서에서, 현대차가 유럽 EV 등 신규 세그먼트와 신차 라인업을 중심으로 향후 판매 증가분의 50% 이상을 창출할 전망이라고 밝혔다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651946",
+   "origin": "mi",
+   "grade": "B"
+  }
+ ]
+}

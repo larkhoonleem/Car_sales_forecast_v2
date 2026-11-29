@@ -90,6 +90,25 @@ def _period(q: str, today: date) -> dict[str, Any]:
             "default": True}
 
 
+# Words that ask for a group of cars rather than one: only these may stand in for car names
+GROUP_WORDS = r"주\s*대상|타\s*[겟깃]|대상\s*차종|모든|전체|전\s*차종|sk\s*on|에스케이온|primary|all\s+(?:cars|models|targets)"
+
+
+def clarification(markets: list[str], rows: list[dict[str, str]]) -> str:
+    """The answer when no car could be found in the question: ask again, listing the cars that can be asked about."""
+    names = {"US": "미국", "EU": "유럽"}
+    lines = ["질문에서 어느 차종인지 찾지 못했습니다. 차종 이름을 넣어 다시 물어 주세요.", ""]
+    for m in markets:
+        prim = [re.sub(r"\s*\((미국|유럽)\)$", "", t["label"]) for t in rows if t["market"] == m and t["role"] == "primary"]
+        comp = [re.sub(r"\s*\((미국|유럽)\)$", "", t["label"]) for t in rows if t["market"] == m and t["role"] != "primary"]
+        lines.append(f"- {names.get(m, m)} SK On 대상 차종: {', '.join(prim)}")
+        if comp:
+            lines.append(f"- {names.get(m, m)} 경쟁 차종: {', '.join(comp)}")
+    lines += ["", "예: \"아이오닉 5 미국 판매 향후 3개월 전망은?\", \"Ford Puma 유럽 판매 향후 3개월 전망은?\". "
+              "여러 차종을 한꺼번에 보려면 \"유럽 주 대상 차종 전망\"처럼 물어 주세요."]
+    return "\n".join(lines)
+
+
 def parse(question: str, rows: list[dict[str, str]] | None = None, today: date | None = None) -> dict[str, Any]:
     """{skill, targets, markets, period}. Targets come from targets.csv aliases, limited to the markets named."""
     rows = rows if rows is not None else persona.TARGET_ROWS
@@ -106,10 +125,20 @@ def parse(question: str, rows: list[dict[str, str]] | None = None, today: date |
                   and (t["model"] in models or set(t["competes_with"].split(";")) & models)]
     if not named and re.search(r"경쟁|competitor|rival", q):
         named = [t["target"] for t in rows if t["market"] in markets]
-    targets = list(dict.fromkeys(named)) or [t["target"] for t in rows if t["role"] == "primary" and t["market"] in markets]
+    unresolved = False
+    if named:
+        targets = list(dict.fromkeys(named))
+    elif re.search(GROUP_WORDS, q, re.I):  # a group asked for by name ("유럽 주 대상 차종")
+        targets = [t["target"] for t in rows if t["role"] == "primary" and t["market"] in markets]
+    else:  # no car found: ask again instead of answering for every car
+        targets, unresolved = [], True
     skill = next((s for s, p in SKILLS if re.search(p, q)), "forecast")
-    return {"skill": skill, "targets": targets, "markets": sorted({t["market"] for t in rows if t["target"] in targets}),
-            "period": _period(q, today or date.today())}
+    out = {"skill": skill, "targets": targets,
+           "markets": sorted({t["market"] for t in rows if t["target"] in targets}) if targets else markets,
+           "period": _period(q, today or date.today())}
+    if unresolved:
+        out.update(unresolved=True, clarification=clarification(markets, rows))
+    return out
 
 
 def months(first: str, last: str) -> list[str]:

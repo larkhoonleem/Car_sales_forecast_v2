@@ -34,7 +34,7 @@ type TargetTrace = {
   paths: { rule: string; text: string }[]; falsify: string[];
 };
 type Trace = { trace_id: string; engine: string; snapshot: string; cutoff: string; knowledge: { id: string; built_at: string }; synthesis: { id?: string; built_at?: string; computed_at?: string; note?: string };
-  query: { skill: string; targets: string[]; markets: string[]; period: { label: string } }; query_text: string; targets: TargetTrace[] };
+  query: { skill: string; targets: string[]; markets: string[]; period: { label: string }; unresolved?: boolean }; query_text: string; targets: TargetTrace[] };
 type OntoResult = { trace_id: string; mode: 'llm' | 'template'; cached: boolean; answer: string; rejected_numbers: string[]; question: string; trace: Trace; stage3?: Record<string, SynthesisTarget> };
 type HistoryRow = { question: string; trace_id: string; cached: boolean; mode: string; period: string; forecasts: { label: string; total: number | null }[]; at: string };
 
@@ -253,7 +253,7 @@ export default function AskOntologyPage() {
           <section className="min-w-0 space-y-3">
             <h2 ref={agentHead} className="scroll-mt-2 text-lg font-semibold uppercase tracking-wider text-indigo-700">온톨로지 에이전트</h2>
             {loading && !run && <div className="flex items-center gap-2 rounded-lg border border-slate-200 bg-white p-4 text-sm text-slate-500"><Loader2 size={15} className="animate-spin" /> 추론하고 문장으로 옮기는 중…</div>}
-            {run && <OntologyRun run={run} finalChart={tid => {
+            {run && !result?.trace?.query?.unresolved && <OntologyRun run={run} finalChart={tid => {
               const t = trace?.targets.find(x => x.target === tid);
               const d = result?.stage3?.[tid];
               if (!t || !d || t.out_of_range) return null;

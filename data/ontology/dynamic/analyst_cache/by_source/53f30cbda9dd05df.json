@@ -1,0 +1,68 @@
+{
+ "key": [
+  "V_CHARGE>C_EVSHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "638523-6",
+   "value_text": "24 년 40%에서 49%로",
+   "value_pct": null,
+   "period": "2024→2025",
+   "scope": "기아 서유럽 xEV 판매 비중",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). EU 규제와 신차 출시가 동인이며 충전 인프라 효과는 아님. 비중 변화(%p)로 증감률이 아님",
+   "date": "2025-01-31",
+   "source": "SK증권",
+   "claim": "서유럽 xEV 판매 비중은 2024년 40%에서 2025년 49%로 확대될 전망이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638523",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "635978-16",
+   "value_text": "40% => 2025년 50%",
+   "value_pct": null,
+   "period": "2025 목표",
+   "scope": "기아 유럽 친환경차 판매 비중 목표",
+   "relevance": "indirect",
+   "note": "증권사 리포트(대신증권). 탄소 규제 강화가 동인. 비중 목표치라 증감률이 아님",
+   "date": "2024-10-28",
+   "source": "대신증권",
+   "claim": "유럽 친환경차 판매 비중 목표가 40%에서 2025년 50%로 높아진다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635978",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "638449-8",
+   "value_text": "2 배 이상",
+   "value_pct": null,
+   "period": "2025 목표 (2024 대비)",
+   "scope": "현대차 유럽 EV 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). 배출 규제 대응 목표이며, 2024년에는 7만대 정도 판매가 감소함",
+   "date": "2025-01-24",
+   "source": "SK증권",
+   "claim": "강화된 배출 규제에 대응해 2025년 유럽 EV 판매를 두 배 이상 늘릴 계획이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=638449",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "650565-1",
+   "value_text": "1.5만대증가",
+   "value_pct": null,
+   "period": "전년 동기 대비 (2026 기사 시점)",
+   "scope": "기아 유럽 EV 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 신차 효과가 동인이며 충전 인프라 효과는 아님",
+   "date": "2026-07-08",
+   "source": "LS증권",
+   "claim": "국내 EV 판매량이 전년 동기 대비 123% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "key": [
+  "E_OWN_PLAN>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "651941-4",
+   "value_text": "2025년 11.6만대에서 2027년 42만대이상",
+   "value_pct": null,
+   "period": "2025→2027",
+   "scope": "현대차 유럽 EV 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(iM증권). 브랜드 단위 유럽 EV 판매 확대 계획이며 특정 차종 점유율은 아님",
+   "date": "2026-08-27",
+   "source": "iM증권",
+   "claim": "유럽 EV 판매는 2027년 42만대 이상으로 확대될 전망이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651941",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651946-2",
+   "value_text": "2025년 11.6만대에서 2030년 42만대이상",
+   "value_pct": null,
+   "period": "2025→2030",
+   "scope": "현대차 유럽 EV 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 브랜드 단위 계획",
+   "date": "2026-08-27",
+   "source": "LS증권",
+   "claim": "북미 HEV 판매 비중을 2030년 50%까지 확대한다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651946",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-e966213f",
+   "value_text": "2025년 11.6만대에서 2030년 42만대",
+   "value_pct": null,
+   "period": "2025→2030",
+   "scope": "현대차 유럽 EV 판매량",
+   "relevance": "indirect",
+   "note": "MI 등급 B(LS증권). 브랜드 단위 계획",
+   "date": "2026-08-27",
+   "source": "LS증권 (MI B)",
+   "claim": "LS증권은 2026년 8월 27일에 현대차가 유럽 EV 판매를 2025년 11.6만 대에서 2030년 42만 대 이상으로 확대할 계획이라고 밝혔다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651946",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-681cba88",
+   "value_text": "유럽 EV 판매량 42만+(2030)",
+   "value_pct": null,
+   "period": "2030",
+   "scope": "현대차 유럽 EV 판매 목표",
+   "relevance": "indirect",
+   "note": "MI 등급 A(현대차증권 정리). 브랜드 단위 목표",
+   "date": "2026-08-27",
+   "source": "현대차증권 (MI A)",
+   "claim": "현대차증권은 2026년 8월 27일 현대차가 유럽 EV 경쟁력 강화 방안으로 차세대 배터리 원가 30% 절감을 제시했다고 정리했다.",
+   "url": "https://m.stock.naver.com/research/company/95922",
+   "origin": "mi",
+   "grade": "A"
+  },
+  {
+   "chain_id": "653523-9",
+   "value_text": "18.1% 감소",
+   "value_pct": -18.1,
+   "period": "26.3Q YoY",
+   "scope": "현대차 유럽 도매 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트(iM증권). claim에만 수치가 있고 quote에는 없음. EV 라인업 빈약과 중국 업체 경쟁이 원인으로 지목됨",
+   "date": "2026-10-30",
+   "source": "iM증권",
+   "claim": "26.3Q 유럽 도매 판매는 전년 동기 대비 18.1% 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653523",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651941-3",
+   "value_text": "+22.5만대",
+   "value_pct": null,
+   "period": "2030년까지",
+   "scope": "현대차 유럽 판매(전체)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(iM증권). 유럽 전체 판매 목표로 EV에 한정되지 않음",
+   "date": "2026-08-27",
+   "source": "iM증권",
+   "claim": "유럽 판매는 2030년까지 22.5만대 증가할 목표다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651941",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "652811-3",
+   "value_text": "3Q EV3 2.9만대, EV5 2.2만대",
+   "value_pct": null,
+   "period": "3Q26",
+   "scope": "기아 유럽 BEV 차종별 물량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 유사 브랜드의 유럽 EV 차종 판매 물량",
+   "date": "2026-10-08",
+   "source": "한화투자증권",
+   "claim": "유럽 BEV 물량 확대가 견조하게 이어졌다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=652811",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}
