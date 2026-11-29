@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 5.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 가격 상승 경로이며, 실측 추가 효과가 2026-10 +8.1%에서 2027-03 +3.6%로 낮아져 6개월 평균에 가까운 +5.5%를 적용한다. (b)의 현대차 HEV 판매 +27%(chain 648721-2)는 고유가 방향을 지지하지만 BEV·Model Y 직접 근거가 아니고, MI C의 중고 EV 체류기간 -25.2%(MI-2cd62893)도 간접적이어서 (a)를 더 신뢰했다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금의 최근 미반영 변화가 +0.15%에 불과하고, 과거 상관도 +0.13으로 가설과 반대여서 (a)가 0%로 계산됐다. 별도 (b) 수치도 없어 전기요금 효과는 적용하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE에서 $7,500 세액공제 종료의 누적 충격은 크지만 (a)는 2026-09 지원액이 이미 0이고 최근 추가 변화도 없어 0%다. 미국 EV 비중이 6.9%, 전년 대비 -1.9%p라는 (b)(chain t1-412e7226d950-6)와 미국 EV 판매 -19%라는 MI C(MI-801b2a67)는 구조적 약세를 확인하지만, 최근 실적과 DLinear에 이미 반영된 흐름으로 판단해 추가 차감하지 않는다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE는 미국 EV 세액공제 종료가 원인이지만 모든 차종의 공제가 끝나 Model Y의 경쟁차 대비 지원 차이가 새로 변하지 않았고, (a)도 추가 효과 0%다. (b)의 미국 EV 비중 -2.9%p(chain t1-2d394a740907-4)는 시장 전체 효과로 상대 점유율 근거가 아니므로 C_SHARE에는 적용하지 않는다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 정량 실측 (a)가 없지만, NEVI 지원이 2026년에 대부분 종료된다는 B등급 정보(MI-13891c37·MI-981321c7)와 미국 EV 비중 전망이 12%에서 9%로 낮아진 (b)(chain t1-075085fce4b7-10)를 반영했다. 다만 NEVI 충전소는 이후에도 개장하고 해당 전망은 충전 인프라만의 효과가 아니므로 -0.5%로 보수적으로 제한한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 수입차 관세 → 신차 가격 상승이 상류 원인이며, (a)의 미반영 효과가 2026-10 -0.3%에서 2027-03 -0.1%로 작다. 가격 인상 우려가 2025년 3~4월 약 17.3만 대의 선구매를 만들었다는 (b)(chain t1-f702216f6706-1)는 가격 민감도를 확인하지만 현재 효과와 시점이 달라 평균 수준인 -0.2%만 적용하며, C_MARKET fit 0%도 보수 판단의 근거다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE에서 Model Y는 프리몬트·오스틴 현지 생산이어서 (a)상 직접 관세 노출과 예측 기간의 새 정책 일정이 모두 없다. (b)의 미국 판매 -11.4% 및 소매판매 -13.3%(chain t1-412e7226d950-1)는 전년 선구매 기저에 따른 시장 전체 수치이고, 관련 MI도 C등급이므로 Model Y의 EV 내 점유율에는 0%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE는 합성 재고 데이터가 상류 원인이므로 크기를 직접 쓰지 않았고, 합성 신호의 Tesla 인센티브 +11%도 발동 기준인 ±15%에 못 미친다. 다만 세액공제 종료분을 OEM이 대당 약 $10,000 부담한다는 C등급 정보(MI-fe734560)와 최대 $25,000 할인 사례(MI-a77fa32d)를 방향 근거로 삼되 Tesla 직접성이 약해 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에 제시된 C등급 MI는 경쟁차 할인보다 중고 Model Y의 약 $24,800 가격(MI-02858db9)과 Model Y L 출시(MI-3c914fc7)처럼 자차 정보여서 이 edge의 크기로 사용할 수 없다. 테슬라 미국 EV 점유율이 65%에서 46%로 하락할 것이라는 과거 (b)(chain t1-093e8a1f895b-4)도 현재 경쟁차 가격 효과가 아니므로 추가 보정은 0%다.)"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 연료가격 상승에 따른 미반영 실측 효과가 월별 +2.1~+4.7%(a)이고, chain 648721-2의 +27%는 글로벌 HEV 판매에 대한 간접 수치다. C_EVSHARE fit이 0%이고 최근 실제 EV 비중이 모델 경로와 반대로 움직였으므로 공식 데이터(a)를 더 신뢰하되 +2.5%로 보수 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금의 최근 미반영 변화가 +0.15%에 불과하고, 과거 상관도 +0.13으로 가설과 반대여서 지도 실측(a)이 효과를 0%로 산정했다. 별도 MI 수치도 없고 C_EVSHARE fit도 0%이므로 0%를 적용한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.8,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 예측 기간 중 새 정책 일정과 실측(a)이 없지만, 미국 세액공제 종료 영향으로 현대차 미국 BEV 물량을 -0.8% 전망한 MI-c8682086(MI B)이 직접 근거다. 이미 2026년 실적에 상당 부분 반영된 정책인 만큼 B등급 수치 이상 확대하지 않고 -0.8%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 NEVI 연방 예산이 대부분 2026년에 종료된다는 MI-13891c37·MI-981321c7(MI B)을 반영하되, 지원 충전소 개장은 이후에도 이어져 영향은 점진적이다. chain t1-075085fce4b7-10의 미국 EV 비중 전망 하향(12%→9%)은 충전 외 요인도 포함한 수치이므로 -1.0%만 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 수입차 관세 → 신차가격 상승에 따른 미반영 실측 효과가 월별 -0.1~-0.3%(a)다. chain t1-7c66e4460504-8의 +11.3%와 t1-f702216f6706-1의 17.3만 대는 2025년 관세 전 선구매 수치로 현재 가격 탄력성을 직접 나타내지 않으므로, 공식 실측을 중심으로 -0.2%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 재고일수 → 인센티브 귀속이 합성 데이터이므로 크기를 더하지 않고, Hyundai Motor America의 IONNA 충전요금 10% 할인인 MI-102e6f66(MI A)만 반영한다. 차량 구매가격 할인보다 효력이 작고 DLinear가 최근 판촉 흐름을 일부 반영했을 가능성이 있어 +0.5%로 제한한다."
+  },
+  {
+   "rule": "V_AGE>C_SHARE",
+   "effect_pct": 5.0,
+   "basis_used": "both",
+   "rationale": "V_AGE>C_SHARE의 비교차종 성숙곡선 실측(a)은 +13.5%이고, 간접 신차 효과는 chain 650805-2의 +9.7%와 648836-6의 +11.6% 등으로 방향은 일치한다. 그러나 아이오닉 9은 2025-05 HMGMA 출시 후 이미 램프업 단계가 아니며 2026-05~10 판매가 1,145대에서 169대로 급감했고 DLinear도 반등을 예측하므로 중복을 줄여 +5.0%만 적용한다."
+  }
+ ]
+}

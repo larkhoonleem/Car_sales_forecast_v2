@@ -1,0 +1,31 @@
+model,market,plant,country,valid_from,valid_to,source,verified
+Hyundai_Ioniq5,US,울산,KR,2021-12,2024-09,agent.md 현재 맥락 (HMGMA 전환 이전),no
+Hyundai_Ioniq5,US,HMGMA(조지아),US,2024-10,,2025-11 리포트 (agent.md),no
+Hyundai_Ioniq5,EU,울산,KR,2021-05,,Claude 초안,no
+Kia_EV6,US,화성·광명,KR,2022-02,2025-03,Claude 초안,no
+Kia_EV6,US,조지아,US,2025-04,,640708-4 2025-04-28 SK증권 (EV6/9 조지아 생산지 조정),no
+Kia_EV6,EU,화성·광명,KR,2021-09,,Claude 초안,no
+Kia_EV9,US,광명,KR,2023-11,2024-04,Claude 초안,no
+Kia_EV9,US,조지아,US,2024-05,,640767-5 2025-04-28 한화투자증권 (북미 현지 생산),no
+Kia_EV9,EU,광명,KR,2023-10,,Claude 초안,no
+Hyundai_Ioniq9,US,HMGMA(조지아),US,2025-05,,2025-11 리포트 (agent.md),no
+Hyundai_Ioniq9,EU,아산,KR,2025-06,,Claude 초안,no
+Ford_Puma,EU,크라이오바,RO,2025-04,,Claude 초안 (Puma Gen-E),no
+Tesla_ModelY,US,프리몬트·오스틴,US,2020-01,,Claude 초안,no
+Toyota_bZ4X,US,일본,JP,2022-05,,Claude 초안,no
+Ford_MustangMachE,US,쿠아우티틀란,MX,2020-12,,Claude 초안,no
+Chevrolet_EquinoxEV,US,라모스아리스페,MX,2024-04,,Claude 초안,no
+Honda_Prologue,US,라모스아리스페,MX,2024-04,,Claude 초안,no
+Cadillac_Lyriq,US,스프링힐,US,2022-09,,Claude 초안,no
+Rivian_R1S,US,노멀,US,2022-10,,Claude 초안,no
+Tesla_ModelY,EU,그륀하이데(베를린),DE,2022-03,,Claude 초안 (그 이전은 상하이 수입),no
+VW_ID4,EU,츠비카우·엠덴,DE,2021-01,,Claude 초안,no
+Skoda_Enyaq,EU,믈라다볼레슬라프,CZ,2021-01,,Claude 초안,no
+Audi_Q4etron,EU,츠비카우,DE,2021-04,,Claude 초안,no
+Ford_ExplorerEV,EU,쾰른,DE,2024-07,,Claude 초안,no
+VW_IDBuzz,EU,하노버,DE,2022-05,,Claude 초안,no
+Mercedes_GLBEV,EU,케치케메트,HU,2021-09,,Claude 초안,no
+Volvo_EX30,EU,장자커우,CN,2023-11,2025-03,Claude 초안,no
+Volvo_EX30,EU,겐트,BE,2025-04,,Claude 초안 (유럽 생산 전환),no
+Kia_EV3,EU,광명,KR,2024-10,,Claude 초안,no
+Hyundai_Kona,EU,노쇼비체,CZ,2021-01,,Claude 초안,no

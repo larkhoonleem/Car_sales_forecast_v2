@@ -1,0 +1,44 @@
+Sign up with your email below to instantly access member features, newsletters and exclusive Insider perks
+By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over.
+Welcome to TechRadar Insider ! Hi , Your membership journey starts here.
+Keep exploring and earning more as a member.
+News, deals, reviews, guides and more on the newest computing gadgets
+Start exploring exclusive deals, expert advice and more
+Unlock and manage exclusive Techradar member rewards.
+Our readers' most-wanted products, with the price and the saving at a glance.
+Prices were correct when checked but can change. We may earn a commission when you buy through these links.
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+Unlock instant access to exclusive member features.
+Get full access to premium articles, exclusive features and a growing list of member rewards.
+(Image credit: Hyundai) {alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})" data-platform="copy_link" data-action="" class="font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case" aria-label="Copy link" role="menuitem" data-analytics-id="article-social" analytics-label="utility-bar-social-share-copy-link" analytics-name="utility-bar-secondary" data-mrf-recirculation="article-social"> Copy link Facebook X Whatsapp Reddit Pinterest Flipboard Threads Email Instagram Share this article 1 Join the conversation Follow us Add us as a preferred source on Google Newsletter Subscribe to our newsletter Not so long ago, you could have compared Hyundai (and sister company Kia) to the numerous Chinese newcomers currently wreaking havoc on the new car market.
+The pair did to the legacy automakers what the Chinese are doing now, in so much as they undercut prices with exceptional value propositions.
+How times have changed, as both Korean marques now offer luxurious electric vehicles that cost upwards of £70,000 / $70,000 / AU$130,000 and are now synonymous with quality, innovation and cutting-edge design.
+However, these companies also now find themselves fending off cut-price competition from the Far East .
+Not one to back down, Hyundai is ploughing on with its plans to be one of the leading electric vehicle manufacturers in the world, promising to launch or update 100 models by the year 2030.
+Spearheading that campaign is the new Ioniq 3 — a fully electric compact hatchback that Hyundai says is designed to make electrified mobility intuitive, comfortable and relevant for everyday European needs.
+To do this, it is offering highly competitive all-electric range, punchy performance and distinctive looks in a package that can easily be threaded through busy city streets and parked in typically tight urban spaces.
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+But above all this is the exceptional value proposition. In the UK, the Hyundai Ioniq 3 starts at £18,495 after the full £3,750 Electric Car Grant (that's around $25,000 / AU$35,000), slotting it in among some of the most affordable EVs on the market today, without the tech and space compromises of something like the super cheap Dacia Spring , Honda Super-N or Leapmotor T03.
+It might seem odd that one of Hyundai’s cheapest vehicles is also the first to sport Hyundai’s all-new Pleos infotainment system, but the technological update has helped keep costs down.
+Gone is the sweeping (and more expensive) multi-screen array found in other models, such as the Ioniq 5 , and in its place is either a 12.9-inch or 14.6-inch central touchscreen (depending on the trim level) that is based on the now ubiquitous Android Automotive Operating System .
+Zero points for guessing which company Pleos clearly drew a huge amount of inspiration from, as the graphical layout is almost identical to a Tesla, complete with the ability to adjust the on-screen set-up with a few intuitive swipes.
+Zero points for guessing which company Pleos clearly drew a huge amount of inspiration from
+There’s a graphical representation of the car on the left of the screen that can open the trunk and windows (like Tesla), navigation to the right (like Tesla) and a read-out for current speed in the corner closest to the driver (you guessed it, just like Tesla).
+Homework copying aside, Pleos isn’t as handsome as other Hyundai set-ups, as it feels a little ‘bolted on’ to the dash.
+But it all works seamlessly, is very fast to respond and is an improvement in so much as it offers much more detailed connected navigation with EV route planning, over-the-air software updates and access to the Pleos App Market, which will grow as the weeks pass.
+Weirdly, Hyundai has also opted to offer a second digital driver display, which sits behind the steering wheel, as an optional extra.
+Some corners of the internet lost their minds over this, forgetting that Tesla has relied solely on its central infotainment display for years.
+So, if you prefer your speed read-outs in a position where you don’t have to take your eyes off the road, it could be worth ticking that option box.
+Hyundai also introduces Gleo AI with the new infotainment system, an AI-powered voice assistant integrated into Pleos Connect.
+It uses natural-language commands to control selected vehicle functions, access information and interact with connected services.
+During testing, it worked very well, able to make the cabin warmer via chatty conversation and even interact with third-party apps, such as Spotify.
+There’s also the option of Hyundai Digital Key 2, which allows compatible smartphones and wearable devices to lock, unlock and start the car without a physical key, while a dedicated app provides remote access to vehicle information and selected functions through a smartphone.
+Despite the price, customers aren’t getting short-changed on the technology front and here, it feels like Hyundai has poured hours of dev work into the Ioniq 3 to make sure it’s all intuitive and easy to figure out… which can’t be said for many cut-price Chinese rivals.
+Hyundai’s decision to combine its ‘Art of Steel’ design language with what the company calls an ‘Aero Hatch’ silhouette is likely to raise eyebrows and cause some debate over whether or not it actually works, but this is a car that demands attention whichever side of the argument you sit on.
+The shape pairs a low front end with a roofline designed to maximize headroom for front and rear passengers before tapering toward the rear spoiler.
+Hyundai said it targeted a drag coefficient of approximately 0.263 in order to boost EV efficiency, while the company’s signature pixel lighting and four central dots referencing the letter ‘H’ in Morse code give the car a distinctive visual identity when it’s dark.
+Divisive exterior design aside, there’s plenty of room inside the car. The ‘Furnished Space’ approach of the concept has taken a bit of a backseat, but it’s a very minimalist space with a flat floor that’s intended to maximize passenger roominess, with Hyundai claiming the five-seat cabin can comfortably accommodate three adults in the rear — although it will be a squeeze.
+Customers can stash a total of 441 liters of stuff in the back, which is split between a 322-liter trunk and an integrated 119-liter “Megabox”, which is essentially a large space underneath the trunk floor.
+Having seen most of the variations Hyundai offers, the N-Line cars, with their larger wheels and more pronounced rear spoiler, certainly look the best. It’s no hot hatch, but ‘Aero Hatch’ wears the rear wing and diffuser with more confidence, making it look less awkward than base cars.
+Navigating Hyundai’s various trim levels is a little confusing, especially given that the cheaper, shorter-range versions are actually faster — which you can't specify in the racier N-Li

@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 5,
+   "basis_used": "both",
+   "rationale": "이란 전쟁·호르무즈 봉쇄 → 연료 가격(휘발유 $3.06→$4.48, +46%)에 따른 V_FUEL>C_EVSHARE의 (a) 미반영 추가 효과는 +8.1%(2026-10)에서 +3.6%(2027-03)로 줄어든다. (b)는 HEV 쏠림(t1-cf30c7afedce-10 +3.8%p, 648721-2 +27%) 같은 간접 수치뿐이라 방향 확인에만 썼고, R1S는 $7만대 고가 차종이라 연료비 민감도가 낮다. 7~8월 실적에 일부 반영된 점과 C_EVSHARE 설명력 68%를 감안해 (a)의 약 60%인 +5%를 적용하며, 전쟁 효과는 이 edge에만 한 번 반영한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 0이다. 전기요금이 +4.4% YoY(-0.6σ)로 평상 범위 안에 있고, 과거 관계가 가설과 반대 방향(상관 +0.13)이었다. (b) 수치도 없어 효과를 0으로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "OBBBA에 따른 2025-09-30 30D·45W 세액공제 종료(MI-4d3d13ce, A등급)로 생긴 EV 비중 하락은 (b) t1-412e7226d950-6(6.9%, -1.9%p)·t1-2d394a740907-4(-2.9%p)에서 보듯 이미 실현됐다. V_EVSUP>C_EVSHARE의 (a)도 미반영 변화 0%이고 종료 후 12개월이 지나 기저도 정상화됐으므로, DLinear에 반영된 것으로 보고 0으로 둔다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE의 (a)는 0이다. 세액공제 종료(2025-09) 이후 경쟁차 대비 지원액 차이가 +0 USD로 사라졌고, 과거 관계도 반대 방향이었다. (b) 645007-2(점유율 12%→6%)는 EV 비중 전체의 변화라 R1S 상대 점유율 근거로는 간접적이므로 0으로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없다. NEVI가 2026년 마지막 해라는 사실(MI-13891c37·MI-981321c7, B등급)이 하방 근거다. 다만 NEVI 지원 충전소가 몇 년간 계속 개소하고 Rivian은 자체 충전망도 있어, -0.5%로 보수적으로만 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "미국 수입차 관세 25% → 신차 가격(+0.6% YoY)에 따른 V_VPRICE>C_MARKET의 (a)는 -0.3%~-0.1%다. (b)의 17.3만대 선구매(t1-f702216f6706-1)는 2025년 일회성이라 현재 크기 근거로 쓰지 않았다. C_MARKET 설명력이 0%라 -0.2%로 보수적으로 잡는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "R1S는 Normal(IL) 현지 생산이라 E_TARIFF>C_SHARE의 관세 노출이 없다. (b)는 EV 연방 연간세 검토·CAFE 집행 완화(MI-222d1d79·MI-bb01025c) 같은 C등급 간접 사실뿐이고 시행이 확정되지 않았으므로 0으로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 Rivian 인센티브 +5%(재고일수 → 인센티브 경로)는 합성 데이터라 방향만 참고한다. MI-b3a38278(블랙프라이데이 최대 $2.5만 할인)·MI-fe734560(대당 $1만 보전)은 C등급이고 할인이 이미 지속 중이어서 DLinear 반영분으로 보고 0으로 둔다."
+  }
+ ]
+}

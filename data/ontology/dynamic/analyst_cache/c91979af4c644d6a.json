@@ -1,0 +1,68 @@
+{
+ "key": [
+  "V_FUEL>C_EVSHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-bfe2a2ae5a93-6",
+   "value_text": "approximately 6%",
+   "value_pct": null,
+   "period": "2022년 이후(전망)",
+   "scope": "미국 BEV 판매 비중 하한선",
+   "relevance": "direct",
+   "note": "높은 휘발유 가격과 신모델 출시로 BEV 비중 약 6%가 새 하한선이라는 전망. 증감률이 아닌 비중 수준이다. 증권사 외 리서치(S&P Global Mobility) 출처.",
+   "date": "2022-08-26",
+   "source": "S&P Global Mobility",
+   "claim": "신모델 출시와 높은 휘발유 가격으로 BEV 비중은 향후 약 6%를 하한선으로 유지할 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-monthly-light-vehicle-sales-preview-august-2022-us-light-vehicle-sales-to-mark-first-yoy-gain-in-12-months-according-to-sp-global-mobility-projection-301613106.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-cf30c7afedce-10",
+   "value_text": "up 3.8 percentage points",
+   "value_pct": null,
+   "period": "2025년 6월, 전년 동월 대비",
+   "scope": "미국 하이브리드 소매 점유율(14.1%, 사상 최고)",
+   "relevance": "indirect",
+   "note": "빠른 연료비 회수 효과로 HEV 점유율이 상승했다. BEV가 아닌 HEV이며 %p 변화다. 리서치(J.D. Power) 출처.",
+   "date": "2025-06-25",
+   "source": "J.D. Power / GlobalData",
+   "claim": "친숙성, 빠른 연료비 회수와 차종 확대가 미국 하이브리드 소매 점유율을 사상 최고인 14.1%로 높인다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648721-2",
+   "value_text": "27%",
+   "value_pct": 27,
+   "period": "2026년 1분기, 전년 대비",
+   "scope": "현대차 글로벌 HEV 판매",
+   "relevance": "indirect",
+   "note": "고유가 영향으로 HEV 수요가 증가했다. BEV가 아닌 HEV이고 글로벌 기준이다. 증권사 리포트(유진투자증권).",
+   "date": "2026-04-24",
+   "source": "유진투자증권",
+   "claim": "글로벌 HEV 판매가 전년 대비 27% 증가하고 17.8%를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648721",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648721-4",
+   "value_text": "24.8%",
+   "value_pct": null,
+   "period": "2026년 1분기",
+   "scope": "현대차 미국 시장 HEV 판매 비중",
+   "relevance": "indirect",
+   "note": "고유가에 따른 HEV 수요 증가 맥락의 비중 수준이며 증감률이 아니다. 증권사 리포트(유진투자증권).",
+   "date": "2026-04-24",
+   "source": "유진투자증권",
+   "claim": "미국 HEV 판매 비중이 24.8%에 달했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648721",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "key": [
+  "V_RIVAL_PRICE>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-43d20b741b94-3",
+   "value_text": "7.4%",
+   "value_pct": null,
+   "period": "2023년 1월",
+   "scope": "미국 전체 신차 판매 중 BEV 비중 (테슬라 가격 인하 영향)",
+   "relevance": "indirect",
+   "note": "증권사 아님(S&P Global Mobility 리서치). 경쟁차 가격 인하가 EV 비중을 사상 최고로 끌어올린 사례이다. EV 안의 차종 점유율이 아니라 전체 시장 내 BEV 비중이다. 증감률이 아닌 수준값이다.",
+   "date": "2023-01-26",
+   "source": "S&P Global Mobility",
+   "claim": "테슬라의 큰 폭 가격 인하로 2023년 1월 BEV 판매 비중이 사상 최고인 7.4%에 이를 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2023-us-auto-sales-highlight-mixed-messaging-301731501.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-2ca74e50a8be-5",
+   "value_text": "8.0%",
+   "value_pct": null,
+   "period": "2023년 2월",
+   "scope": "미국 전체 신차 판매 중 BEV 비중 (테슬라·포드 가격 인하 영향)",
+   "relevance": "indirect",
+   "note": "S&P Global Mobility 리서치이며, 수치는 claim에만 있다. 가격 인하가 BEV 수요를 늘린 효과를 보여준다. 차종 점유율이 아니라 시장 내 BEV 비중이고, 수준값이다.",
+   "date": "2023-02-23",
+   "source": "S&P Global Mobility",
+   "claim": "테슬라와 포드의 가격 인하가 2월 BEV 판매 비중을 8.0%까지 높일 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2023-us-auto-sales-holding-the-line-301754500.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-093e8a1f895b-4",
+   "value_text": "46%",
+   "value_pct": null,
+   "period": "2022년 (2021년 65% 대비)",
+   "scope": "미국 EV 시장 내 테슬라 점유율",
+   "relevance": "indirect",
+   "note": "Edmunds 리서치이다. EV 안의 차종(브랜드) 점유율 하락(65%→46%)을 다루지만, 원인은 가격·할인이 아니라 신규 업체 진입이다. 수준값이다.",
+   "date": "2021-12-16",
+   "source": "Edmunds",
+   "claim": "신규 업체 진입으로 테슬라의 미국 EV 시장점유율은 2022년 46%로 하락할 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/edmunds-experts-see-significant-pent-up-consumer-demand-forecast-15-2-million-new-vehicles-will-be-sold-in-2022--301446436.html",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 가격 상승 경로이며, 실측 (a)의 미반영 추가 효과가 2026-11 +4.7%에서 2027-04 +2.1%로 낮아져 평균 수준인 +3.0%를 적용한다. (b)의 고유가 관련 현대차 글로벌 HEV 판매 +27%(chain 648721-2)는 미국 BEV에 간접적인 수치이므로 방향만 신뢰했고, C_EVSHARE fit 68%와 DLinear의 반등을 감안해 보수적으로 잡았다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 최근 미반영 변화가 +0.15%에 불과하고 과거 관계도 가설과 반대여서 효과를 0%로 산출했으며, 이를 뒷받침할 (b) 수치도 없다. 전기요금 상승이 EV 비중을 낮춘다는 원리는 유효하지만 이번 예측에서 측정 가능한 추가 효과는 없다고 판단한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.8,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 지원 규모의 추가 변화가 없어 0%지만, (b)는 미국 보조금 폐지로 현대차 미국 BEV 물량이 -0.8% 감소할 것으로 전망했다(chain MI-c8682086, MI B). 세액공제 종료 충격 대부분이 최근 실적과 DLinear에 이미 반영됐다고 보고 신규 하방만 -0.8% 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정된 (a)가 없고, (b)의 미국 EV 소매 비중 전망 하향 12%→9%(chain t1-075085fce4b7-10)는 충전 외 요인도 포함해 직접 효과로 쓰기 어렵다. NEVI 연방 지원이 2026년에 대부분 끝난다는 MI B와 향후 충전소 개장이 이어진다는 상쇄 요인을 함께 반영해 -0.5%만 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 미국 수입차 관세 → 신차 가격 상승 귀속 아래 미반영 효과가 2026-11~-12 -0.3%에서 2027-04 -0.1%로 완화돼 -0.2%를 적용한다. (b)의 관세 우려 선수요 +17.3만대(chain t1-f702216f6706-1)와 2025-04 판매 +11.3%(chain t1-7c66e4460504-8)는 가격 상승 전 선구매 수치여서 크기에는 쓰지 않았으며, C_MARKET fit 0%도 보수적 판단의 근거다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 아이오닉 9이 HMGMA(조지아) 현지 생산이라 직접 관세 노출과 예측기간 정책 일정이 모두 없어 0%다. (b)의 미국 전체 신차 판매 -11.4%(chain t1-412e7226d950-1)는 전년 관세 선수요의 높은 기저에 따른 간접 수치이고 관련 MI도 C등급이므로 차종 점유율에 별도 적용하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 2.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 합성 데이터상 Hyundai 인센티브가 +11%로 큰 변화가 아니어서 (a) 크기로 사용하지 않았지만, 아이오닉 9 미국 10% 할인 보도(chain MI-9b475124, MI C)는 점유율 방어 방향을 지지한다. 다만 C등급이고 DLinear가 169대에서 빠른 반등을 이미 예상하므로 +2.0%만 적용하며, 재고일수 귀속은 별도 효과로 더하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 측정된 (a)가 없고, 경쟁 할인 근거 중 Polestar 최대 $25,000 할인(chain MI-ba27d1ab)은 MI C이며 미국 철수 전 판촉이라 아이오닉 9과의 직접 경쟁성이 낮다. 기존 (b)의 미국 리스 비중 24.2%(chain t1-6148bc1533e5-7)도 경쟁차 가격 효과를 분리하지 못하므로 -1.0%로 제한한다.)"
+  },
+  {
+   "rule": "V_AGE>C_SHARE",
+   "effect_pct": 3.5,
+   "basis_used": "both",
+   "rationale": "V_AGE>C_SHARE의 (a)는 18개월 차 성숙곡선 중앙값 +13.5%지만, 아이오닉 9 실제 판매가 2026-05 1,145대에서 10월 169대로 하락했고 DLinear도 이미 큰 반등을 예측해 +3.5%만 적용한다. (b)의 기아 글로벌 EV 판매 +88.4%(chain 651076-1)는 다른 신차 효과가 섞인 간접 수치이므로 방향만 참고했으며, 차종별 C_SHARE fit도 없어 보수적으로 판단한다."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 5.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 연료 가격(2026-02 $3.06 → 2026-09 $4.48, +46%)에서 비롯된 미반영 추가 효과로, (a)는 2026-10 +8.1%에서 2027-03 +3.6%로 줄어든다. (b)는 HEV 쪽 간접 수치뿐이고(t1-cf30c7afedce-10 하이브리드 점유율 +3.8%p, 648721-2 HEV +27%) 고유가 수요 일부가 HEV로 흡수된다. 또 Equinox EV가 7월 이후 월 600대대로 급감한 지도 밖 요인이 있고 DLinear(1,861대)가 이미 최근 실적보다 높으므로, 초기 월 기준 약 +5%로 낮춰 반영한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금이 전년 대비 +4.4%(-0.6σ)로 평상 범위에 가깝다. 과거 관계가 가설과 반대 방향(상관 +0.13)이라 (a)가 0이고 (b) 수치도 없어 0으로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -1.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a) 추가 효과는 0%다. 2025-09-30 세액공제 종료(MI-4d3d13ce, A 등급)의 -48.5% 기여는 이미 최근 실적에 반영돼 있다. (b) J.D. Power의 EV 비중 6.9%(-1.9%p, t1-412e7226d950-6)와 MI 순방향 -7(A1·B2·C6)도 대부분 기반영된 하락으로 보고, GM이 Chevrolet EV 판매 지속을 밝힌 점(MI-fc8b6bdc)을 감안해 잔여 약세만 -1%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없다. (b)는 NEVI 등 연방 충전 지원이 2026년에 끝난다는 B 등급 사실(MI-13891c37, MI-981321c7)이지만, 신규 충전소는 몇 년간 계속 열린다. 수치 근거(t1-075085fce4b7-10)도 2024년 것이라 -0.5%로 보수적으로 잡는다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET은 미국 수입차 관세 25% → 신차 가격(+0.6%)으로 귀속되며, (a)는 -0.3%(2026-10)에서 -0.1%로 줄어든다. (b)의 2025년 관세 선구매 수치(t1-f702216f6706-1 17.3만대)는 이번 예측 기간과 무관하다. C_MARKET 지도 설명력이 0%라 -0.2%로 보수적으로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE는 Equinox EV가 라모스아리스페(MX)에서 수입돼 관세에 노출돼 있지만, (a)는 2025-04 시행 이후 이미 반영된 것으로 보아 추가 보정이 없다. (b)는 EV 연방 연간세 검토·CAFE 집행 약화 등 C 등급 간접 사실 4건(MI-222d1d79, MI-bb01025c)뿐이라 -0.5%로 작게 반영한다."
+  }
+ ]
+}

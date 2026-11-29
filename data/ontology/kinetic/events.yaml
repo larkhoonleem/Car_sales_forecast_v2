@@ -1,0 +1,107 @@
+# Policy, trade and supply events the engine checks a target's exposure against.
+# Dates are months (YYYY-MM). A target is exposed when its market, powertrain and
+# production country (production.csv, at that month) match `scope`.
+# `effect` gives the analyst-stated bounds (% change in monthly units vs the level
+# before the event). The engine calibrates the size from past sales of exposed targets
+# and clips it to these bounds (rules.yaml, policy_timing).
+events:
+  - id: US_IRA_2022
+    type: policy_change
+    name: IRA 시행 — 북미 외 생산 EV 구매 세액공제 제외
+    market: US
+    start: 2022-08
+    scope: {powertrain: BEV, country_not: US}
+    edges: [V_ELIG>C_SHARE]
+    note: 한국산 아이오닉 5·EV6가 구매 세액공제에서 빠졌다. 리스 우회로 일부 방어.
+    source: skills.md 참고 사례
+
+  - id: US_TARIFF_2025
+    type: tariff
+    name: 미국 수입차 관세 25% (한국산은 이후 15%)
+    market: US
+    start: 2025-04
+    scope: {country_not: US}
+    edges: [E_TARIFF>C_SHARE]
+    windows:
+      pre_buy: {from: 2025-03, to: 2025-03, effect: [0, 30]}
+    note: 시행 직전 선구매. 현지 생산 차종은 노출 없음.
+    source: skills.md 참고 사례
+
+  - id: US_CREDIT_END_2025
+    type: policy_end
+    name: 미국 EV 세액공제 종료 (2025-09-30)
+    market: US
+    start: 2025-09
+    scope: {powertrain: BEV}
+    edges: [E_EVPOL_END>C_EVSHARE, V_EVSUP>C_EVSHARE]
+    windows:
+      pre_buy: {from: 2025-07, to: 2025-09, effect: [5, 120]}
+      gap: {from: 2025-10, to: 2025-12, effect: [-75, -10]}
+    note: 종료 전 3개월 선구매, 종료 후 3개월 수요 공백. 4Q25 현대 북미 EV -56%.
+    source: agent.md 현재 맥락, soul.md 신념 3
+
+  - id: KR_STRIKE_2026
+    type: supply_disruption
+    name: 국내 공장 파업 (약 5.5만대 생산 차질)
+    start: 2026-07
+    end: 2026-08
+    scope: {country: KR}
+    edges: [E_DISRUPT>C_SUPPLY]
+    windows:
+      disruption: {from: 2026-07, to: 2026-08, effect: [-40, 0]}
+    note: 한국 생산 차종의 수출 물량이 줄고, 정상화 후 반등을 전망한다.
+    source: agent.md 현재 맥락
+
+  - id: DE_BONUS_CUT_2023
+    type: policy_change
+    name: 독일 전기차 보조금(Umweltbonus) 축소 (2023-01)
+    market: EU
+    start: 2023-01
+    scope: {powertrain: BEV}
+    edges: [E_EVPOL_END>C_EVSHARE, V_EVSUP>C_EVSHARE]
+    windows:
+      pre_buy: {from: 2022-10, to: 2022-12, effect: [5, 80]}
+      gap: {from: 2023-01, to: 2023-03, effect: [-60, -5]}
+    note: 축소 직전 선등록, 직후 공백. 유럽 대리 지표가 독일이므로 독일 정책을 유럽 이벤트로 둔다.
+    source: Claude 초안 (KBA 월별 BEV 합계 2022-12 급증과 일치)
+
+  - id: DE_BONUS_END_2023
+    type: policy_end
+    name: 독일 전기차 보조금(Umweltbonus) 조기 종료 (2023-12)
+    market: EU
+    start: 2023-12
+    scope: {powertrain: BEV}
+    edges: [E_EVPOL_END>C_EVSHARE, V_EVSUP>C_EVSHARE]
+    windows:
+      pre_buy: {from: 2023-11, to: 2023-12, effect: [0, 60]}
+      gap: {from: 2024-01, to: 2024-03, effect: [-60, -5]}
+    note: 2023-12 갑작스러운 종료. 2024 초 독일 BEV 등록 급감.
+    source: Claude 초안 (KBA 월별 BEV 합계 2024-01 급감과 일치)
+
+  # --- wars and conflicts : checked through fuel prices  and consumer sentiment  ---
+  - id: RU_UA_WAR_2022
+    type: conflict
+    name: 러시아의 우크라이나 침공
+    start: 2022-02
+    end: 2022-12
+    scope: {}
+    edges: [E_WAR>V_FUEL, E_WAR>V_SENT]
+    note: 2022-02-24 침공. 브렌트유 2022-03 월평균 $112, 2022-06 $118(이전 $85 안팎). 유럽 에너지 가격과 부품(와이어링 하네스) 공급 차질.
+    source: FRED POILBREUSDM, 보도
+  - id: MIDEAST_REDSEA_2023
+    type: conflict
+    name: 이스라엘-하마스 전쟁과 홍해 해운 공격
+    start: 2023-10
+    end: 2024-12
+    scope: {}
+    edges: [E_WAR>V_FUEL, E_DISRUPT>C_SUPPLY]
+    note: 2023-10-07 전쟁 시작, 2023-12부터 홍해 해운 우회로 유럽행 물류 지연. 유가 영향은 작았다(2023-10 $89 → 2023-12 $78).
+    source: FRED POILBREUSDM, 보도
+  - id: IRAN_WAR_2026
+    type: conflict
+    name: 이란 전쟁·호르무즈 해협 봉쇄
+    start: 2026-03
+    scope: {}
+    edges: [E_WAR>V_FUEL, E_WAR>V_SENT]
+    note: 브렌트유 2026-02 $69 → 2026-03 $99, 2026-05 $104, 2026-09 $102. 증권사는 장기화 시 신차 수요 감소와 단기 생산 차질을 경고(648357-3, 648357-5, 648261-11). 종료 미확인.
+    source: FRED POILBREUSDM·DCOILBRENTEU, 리포트 chain 648357-5 등

@@ -1,0 +1,22 @@
+{
+ "decisions": [
+  {
+   "rule": "MI1",
+   "effect_pct": -3.0,
+   "basis_used": "b",
+   "rationale": "실측은 없으며, 미국 EV 점유율이 12%에서 6%로 하락했다는 직접 근거(chain_id 645007-2)와 현대차 미국 BEV 물량 -0.8% 전망(B, chain_id MI-c8682086)을 반영했다. 다만 기아 전체 판매는 +2.8%를 유지할 전망(B, chain_id MI-cd7b763b)이고 DLinear도 최근 하락세를 상당 부분 반영하므로 -3.0%로 제한했다."
+  },
+  {
+   "rule": "MI4",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "NEVI 지원 종료 우려는 B등급이지만 신규 충전소는 계속 개장할 예정이며, A등급 수치상 2025년 공공 충전기 신규 설치도 20% 증가했다(chain_id MI-e92ffa18). 충전기 1기당 전기차가 20대 미만에서 33대로 악화된 수급 지표(A, chain_id MI-bf8dc9a8)는 하방 요인이지만 판매로의 전이는 간접적이어서 -1.5%만 반영했다."
+  },
+  {
+   "rule": "MI5",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "미국 EV 생산이 이후 연평균 약 25% 증가할 전망(C, chain_id MI-91a41d4d)은 상방이나, 캐나다의 중국산 EV 수입 상한 약 5만 대(C, chain_id MI-59a2675f)는 Honda의 미국 판매에 간접적인 경쟁 하방이다. 두 신호가 상쇄되고 모두 C등급이며 DLinear가 기본 수요 흐름을 반영한다고 보아 추가 효과를 0%로 뒀다."
+  }
+ ]
+}

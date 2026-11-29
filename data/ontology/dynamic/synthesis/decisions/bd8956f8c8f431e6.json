@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.5,
+   "basis_used": "a",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 $3.06→$4.45(+45%)로 (a) 미반영 추가 효과는 +4.7%(2026-11)에서 +2.1%(2027-04)로 줄어든다. (b)에는 예측 기간 수치가 없다(t1-bfe2a2ae5a93-6의 BEV 하한 약 6%는 과거 전망). 같은 전쟁이 E_WAR>V_SENT로 시장 수요를 누르고 Prologue 실적이 1,540대에서 1,241대로 꺾였으므로 평균 +3.5%로 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE: 전기요금은 +4.4%로 -0.6σ, 평상 범위 안이다. 과거 관계(r=+0.13)가 가설과 반대 방향이라 (a)는 0이고 (b) 수치도 없으므로 0으로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE: (a)는 지원 규모 변화가 0이라 추가 효과 0%다. (b)의 J.D. Power EV 비중 -1.9%p(t1-412e7226d950-6)와 -2.9%p(t1-2d394a740907-4)는 2025-09 세액공제 종료 충격으로 이미 실적에 반영됐다. 캘리포니아 리베이트(MI C, 상승)와 보조금 축소 보도(MI B·C, 하강)가 상쇄되므로 0으로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE: (a)는 없다. 연방 NEVI 충전 예산이 2026년에 끝난다는 MI B 사실(MI-13891c37·MI-981321c7, IEA)이 하강 방향이지만, 승인된 충전소는 몇 년간 계속 개소한다. 등급 B와 간접성을 감안해 -0.5%로 작게 잡는다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET: 미국 수입차 관세 25% → 신차 가격(+0.7%)으로 이어지며, (a) 추가 효과는 -0.3~-0.1%다. (b)의 관세 선구매 17.3만대(t1-f702216f6706-1)는 2025년의 일이라 이번 예측과 무관하다. C_MARKET 지도 설명력이 0%라 -0.2%로 보수적으로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE: Prologue는 멕시코 라모스아리스페에서 수입돼 관세에 노출되지만, 2025-04 시행 이후 판매 수준에 이미 반영돼 (a)는 0이다. EV 연방 연간세 검토·CAFE 집행 약화(MI C 4건, 하강)는 혼다가 GM 생산 Prologue를 밀 유인을 낮추지만 간접 근거라 -0.5%만 반영한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE: 혼다 인센티브 +11%는 합성 데이터라 방향만 보고 크기는 적용하지 않는다. 블랙프라이데이 EV 할인 최대 $25,000(MI C)도 일회성 판촉이라 DLinear의 11~12월 반등에 포함된 것으로 보고 0으로 둔다."
+  }
+ ]
+}

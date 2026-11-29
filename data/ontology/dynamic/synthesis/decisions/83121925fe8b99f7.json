@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측(a)은 이란 전쟁·호르무즈 봉쇄 → 미국 연료가격 상승을 원인으로 2026-11 +4.7%에서 2027-04 +2.1%까지 제시하지만, 최근 C_EVSHARE fit이 0%이고 DLinear도 반등을 예상해 일부만 반영한다. 애널리스트 수치(b)인 글로벌 HEV 판매 +27%(chain 648721-2)는 고유가의 방향을 지지하지만 Mach-E·BEV에는 간접 근거이므로 a보다 낮게 신뢰한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 실측(a)이 과거 상관 +0.13으로 지도 가설과 반대이고 미반영 전기요금 변화도 +0.15%에 불과해 계산 효과가 0.0%다. 별도 애널리스트 수치(b)도 없어 추가 효과를 적용하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -1.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측(a)은 없지만, 미국 EV 비중이 6.9%로 전년 대비 1.9%p 하락했다는 직접 근거(chain t1-412e7226d950-6)와 Ford의 세액공제 종료 관련 공식 공시(A, MI-0862678f)는 하방을 지지한다. 다만 세액공제 종료 충격은 2025-10 이후 실적과 DLinear에 대부분 반영됐고, MI는 B 하방과 C 상방이 상충하므로 잔여 효과만 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 실측(a)이 없고, NEVI 연방 예산이 대부분 2026년에 끝난다는 MI 2건이 모두 B등급 하방인 반면 지원 충전소는 향후에도 개장할 예정이어서 영향이 완만하다. 미국 EV 비중 전망이 12%에서 9%로 낮아진 수치(chain t1-075085fce4b7-10)는 충전 외 요인도 포함한 간접 근거이므로 -0.5%만 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 실측(a)은 미국 수입차 관세 → 신차가격 상승을 원인으로 2026-11~-12 -0.3%, 이후 -0.2~-0.1%이며, 가격 변화 대부분이 이미 실적에 반영돼 이 범위의 중간값을 적용한다. 관세 우려 당시 미국 판매 +11.3%(chain t1-7c66e4460504-8)와 선수요 17.3만대(chain t1-f702216f6706-1)는 가격 민감도를 보여주지만 일회성 선수요 수치이고 C_MARKET fit도 0%라 a를 더 신뢰한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -1.5,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE는 Mach-E가 멕시코 쿠아우티틀란 생산 수입차여서 관세에 노출되지만, 2025-04 시행 이후 영향은 최근 판매와 DLinear에 대부분 반영됐다. 미국 전체 판매 -11.4%, 소매판매 -13.3%(chain t1-412e7226d950-1)는 높은 전년 기저를 포함한 간접 수치이므로 그대로 적용하지 않고 점유율의 소폭 잔여 하락만 반영한다."
+  }
+ ]
+}

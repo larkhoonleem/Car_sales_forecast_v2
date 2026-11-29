@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과는 2026-10 +8.1%에서 2027-03 +3.6%로 감소하지만, 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승(+46.2%)의 상당 부분이 최근 실적에 반영됐고 C_EVSHARE fit도 0%라 +3.0%만 적용한다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 간접 근거여서 (a)를 더 신뢰하되, 고유가에도 실제 미국 BEV 비중이 하락한 점을 반영해 크게 할인했다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 (a)에서 최근 미반영 전기요금 변화가 +0.15%에 불과하고 과거 관계도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없으므로 0%로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -2.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE는 (a)의 신규 정책 구간 수치가 없지만, (b)는 미국 EV 비중 6.9%와 전년 대비 -1.9%p(chain t1-412e7226d950-6)를 제시하며 세액공제 종료의 하방을 확인한다. 다만 종료 충격은 2026-07~09 실적과 DLinear에 상당 부분 반영됐고 GM 기존 EV 라인업은 계속 판매된다는 공식 MI(A)도 있어, MI A/B/C 혼재와 fit 0%를 감안해 -2.0%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE의 (b)는 미국 EV 소매 비중 전망이 12%에서 9%로 낮아졌다는 수치(chain t1-075085fce4b7-10)를 제공하지만 충전 인프라만의 효과는 분리하지 못한다. NEVI 예산 종료 정보는 MI B이고 이미 지원된 충전소는 향후에도 개장하므로, 낮은 fit와 자료의 간접성을 감안해 추가 효과를 0%로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 미국 수입차 관세 → 신차 가격 상승의 미반영 효과를 2026-10 -0.3%에서 2027-03 -0.1%로 계산해 평균적으로 -0.2%를 적용한다. (b)의 2025-04 미국 판매 +11.3%(chain t1-7c66e4460504-8)는 가격 인상 전 선수요라 지속 효과로 보기 어려우며, C_MARKET fit 0%를 고려해 (a) 이상 확대하지 않는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE는 멕시코 생산·미국 수입으로 노출되지만 (a)는 2025-04 이후 관세가 판매 수준에 이미 반영돼 추가 효과를 0%로 판단한다. (b)의 미국 전체 판매 -11.4%·소매 -13.3%(chain t1-412e7226d950-1)는 높은 선수요 기저가 섞인 간접 수치이므로, V_VPRICE>C_MARKET에서 반영한 -0.2%와 이중 계산하지 않고 0%로 둔다."
+  }
+ ]
+}

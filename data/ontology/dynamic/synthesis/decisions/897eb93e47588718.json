@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01이라 추가 효과가 0.0%다. 다만 연료비 절감액 +35%(MI-8496a60b, C)와 고유가 국면의 HEV 판매 +27%(648721-2, 간접)를 고려하되, EV 비중 fit 24%와 DLinear의 추세 반영 가능성 때문에 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 2026-11 +0.2%, 이후 +0.1%로 대부분 이미 반영됐고, (b)는 유럽 EV 판매 +20% 전망(MI-2a2c4fb4, B)이다. 영국 보조금은 유럽 BEV의 17.0%에만 작용하고 +20%에는 정책 외 요인도 포함되므로 +0.2%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE에는 영국 충전기 설치비 75%·최대 £500 지원(MI-b02cbdbf, A)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B)이 있으나, EV 판매 효과율 수치는 없다. 영국 비중도 17.0%에 그치고 DLinear가 점진적 확충 흐름을 반영했을 가능성이 있어 별도 효과는 0%로 둔다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 최근 3개월 대비 변하지 않았고 과거 방향도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률 효과를 분리하지 못한 간접 수치이며 C_MARKET fit도 0%이므로 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격의 미반영 변화가 -0.01%로 추가 효과가 0.0%다. (b)의 기아 유럽 판매목표 +11.1%(647190-3)는 Ford Explorer EV의 가격 효과가 아니므로, 낮은 C_MARKET fit과 DLinear 반영 가능성을 감안해 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 재고 → 인센티브라는 합성 데이터 귀속 아래 Ford 인센티브가 전년 대비 +2%에 그쳐 크기를 적용할 수 없다. (b)의 인센티브 주도 글로벌 판매 +5%(t1-96547f185529-10)는 중국 정책의 간접 사례이고, 유럽 경쟁사 할인은 V_RIVAL_PRICE>C_SHARE와 중복될 수 있어 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE의 MI는 IONIQ 3 출시·497km 주행거리(MI-4c7e411e, A)와 유럽 생산 확대(MI-3495cefe, B)를 제시하지만 가격 인하나 할인 폭은 제시하지 않는다. 이는 본래 경쟁 신차 출시 경로에 가까우므로 가격 edge에 임의의 크기를 부여하지 않고 0%로 둔다.)"
+  }
+ ]
+}

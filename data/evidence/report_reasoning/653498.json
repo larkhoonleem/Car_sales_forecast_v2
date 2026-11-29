@@ -1,0 +1,257 @@
+{
+  "report_idx": "653498",
+  "company": "Hyundai",
+  "date": "2026-10-30",
+  "brokerage": "한화투자증권",
+  "title": "현대차(005380) 생산 차질의 이연이 내년 성장으로",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653498",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-28T02:42:14+00:00",
+  "input_chars": {
+    "raw": 12683,
+    "cleaned": 1416,
+    "sent": 1416
+  },
+  "usage": {
+    "completion_tokens": 3654,
+    "prompt_tokens": 2984,
+    "total_tokens": 6638,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1600,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 940,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 19,
+    "verified": 19
+  },
+  "volume_stance": "mixed",
+  "summary": "파업과 노후차종 운영으로 2026년 판매 목표가 하향됐지만, 이연된 신차 판매의 2027년 확대와 미국 HEV 믹스 개선·유럽 아이오닉3 판매 확대를 전망한다.",
+  "chains": [
+    {
+      "claim": "3Q26 판매량이 92.1만대로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "파업으로 생산 차질이 발생했다.",
+          "quote": "파업으로 인한 생산 차질로 3Q 판매량 92.1만대(-11.3%)에 그치며 자동차부문 매출은 큰 폭으로 감소(33조원, -10.0%)했으나,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "파업 → 생산 차질 → 3Q26 판매량 92.1만대로 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "그치며",
+      "quote": "파업으로 인한 생산 차질로 3Q 판매량 92.1만대(-11.3%)에 그치며 자동차부문 매출은 큰 폭으로 감소(33조원, -10.0%)했으나,",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 연간 판매목표가 415.8만대에서 400만대로 하향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "차량 판매 감소와 인플레이션으로 연간 가이던스가 하향됐다.",
+          "quote": "3Q26 매출액과 영업이익은 비현금성 비용 항목 개선으로 시장 기대치를 상회했으나, 차량 판매 감소와 인플레이션 등으로 연간 가이던스는하향되었습니다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "연간 판매목표를 연초 415.8만대에서 400만대로 낮췄다.",
+          "quote": "연간판매목표를 연초 415.8만대에서 400만대로 하향했고 영업이익률 목표는 6.3~7.3%에서 5.5~6.5%로 0.8%p 하향했으며,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "차량 판매 감소·인플레이션 → 연간 가이던스 조정 → 판매목표 400만대로 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "cost_macro"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "하향되었습니다",
+      "quote": "연간판매목표를 연초 415.8만대에서 400만대로 하향했고 영업이익률 목표는 6.3~7.3%에서 5.5~6.5%로 0.8%p 하향했으며,",
+      "quote_verified": true
+    },
+    {
+      "claim": "생산 차질로 이연된 신차 판매가 2027년에 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2027년",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "2026년 하반기 생산 차질로 신차 판매 효과가 2027년으로 이연됐다.",
+          "quote": "그러나 매크로 상황을 제외하면  ’26년 하반기 생산 차질에 따른 신차판매효과가 ’27년으로 이연된 것이라는 점에 주목 필요하다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "생산 차질로 이연된 신차 판매를 2027년에 확대한다.",
+          "quote": "올해 생산 차질에 따라 이연된 신차 판매를 ’27년에확대하며 매출/이익 회복을 가시화하는 부분에 주목 필요합니다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "2026년 하반기 생산 차질 → 신차 판매 시점 이연 → 2027년 신차 판매 확대",
+      "conditions_risks": [
+        {
+          "text": "매크로 상황을 제외한 전망이다.",
+          "quote": "그러나 매크로 상황을 제외하면  ’26년 하반기 생산 차질에 따른 신차판매효과가 ’27년으로 이연된 것이라는 점에 주목 필요하다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "주목 필요하다",
+      "quote": "올해 생산 차질에 따라 이연된 신차 판매를 ’27년에확대하며 매출/이익 회복을 가시화하는 부분에 주목 필요합니다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "미국에서 고수익 HEV 중심으로 차종 믹스가 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "2027년",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "엘란트라·투싼 풀체인지와 GV80·G80 등 고수익 HEV 차종으로 미국 수요에 대응한다.",
+          "quote": "‘북미 HEV, 유럽 BEV’ 전략 하에서 엘란트라, 투싼 풀세인지, GV80, G80 등 고수익 HEV 차종중심 미국 수요 대응을 통해 Mix 개선하는 모습이 확인되고,",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "고수익 HEV 차종 중심의 미국 수요 대응 → HEV 판매 비중 확대 → 믹스 개선",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "확인되고",
+      "quote": "‘북미 HEV, 유럽 BEV’ 전략 하에서 엘란트라, 투싼 풀세인지, GV80, G80 등 고수익 HEV 차종중심 미국 수요 대응을 통해 Mix 개선하는 모습이 확인되고,",
+      "quote_verified": true
+    },
+    {
+      "claim": "아이오닉3의 유럽 판매가 확대되고 중국 로컬업체의 공세를 방어할 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "2027년",
+      "region": "유럽",
+      "segment": "아이오닉3·BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉3 생산이 본격화됐다.",
+          "quote": "생산이 본격화된아이오닉3 유럽 판매 확대 시 중국 로컬업체들의 공세를 방어하는 모습을확인하는 것이 가능할 것으로 판단한다.",
+          "quote_verified": true
+        },
+        {
+          "type": "comparison",
+          "text": "유럽 판매 확대를 통해 중국 로컬업체들의 공세를 방어한다.",
+          "quote": "생산이 본격화된아이오닉3 유럽 판매 확대 시 중국 로컬업체들의 공세를 방어하는 모습을확인하는 것이 가능할 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉3 생산 본격화 → 유럽 판매 확대 → 중국 로컬업체 공세 방어",
+      "conditions_risks": [
+        {
+          "text": "아이오닉3의 유럽 판매 확대가 전제다.",
+          "quote": "생산이 본격화된아이오닉3 유럽 판매 확대 시 중국 로컬업체들의 공세를 방어하는 모습을확인하는 것이 가능할 것으로 판단한다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "가능할 것으로 판단한다",
+      "quote": "생산이 본격화된아이오닉3 유럽 판매 확대 시 중국 로컬업체들의 공세를 방어하는 모습을확인하는 것이 가능할 것으로 판단한다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "노후차종 중심 운영으로 판매가 둔화됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "노후차종",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "노후차종 중심으로 제품군을 운영했다.",
+          "quote": "노후차종 중심 운영에 따른 판매 둔화",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "노후차종 중심 운영 → 제품 경쟁력 약화 → 판매 둔화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "",
+      "quote": "노후차종 중심 운영에 따른 판매 둔화",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 연간 판매목표(연초)",
+      "period": "2026년",
+      "units": 415.8,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "연간판매목표를 연초 415.8만대에서 400만대로 하향했고 영업이익률 목표는 6.3~7.3%에서 5.5~6.5%로 0.8%p 하향했으며,",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 연간 판매목표(하향 후)",
+      "period": "2026년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "연간판매목표를 연초 415.8만대에서 400만대로 하향했고 영업이익률 목표는 6.3~7.3%에서 5.5~6.5%로 0.8%p 하향했으며,",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

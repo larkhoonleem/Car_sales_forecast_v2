@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%에도 과거 상관이 -0.01이라 추가 효과가 0.0%다. 다만 (b) MI-8496a60b는 EU의 EV 연료비 절감액이 35% 확대됐다고 제시해 방향은 신뢰하되 C등급이고 지도 설명력도 0%이므로 +2.0%만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 측정된 (a)가 없지만, (b) MI-2a2c4fb4(B등급)는 2026년 유럽 EV 판매를 약 +20%로 전망하고 MI-663d481f(A등급)는 영국 보조금 £1,500·£3,750을 확인한다. 영국의 유럽 BEV 비중이 17.0%이고 독일에는 신규 정책 일정이 없으므로 유럽 전체 효과를 +3.0%로 축소한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)와 애널리스트 정량치가 없지만, MI-3725fd2e·MI-b02cbdbf(A등급)는 영국에서 소켓당 £350 및 설치비의 75%(최대 £500) 지원을 확인한다. 영국 비중 17.0%, 충전 인프라의 장기적 성격과 지도 설명력 0%를 감안해 +0.8%만 적용한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년보다 +0.20%p 높지만 최근 3개월 대비 변화가 없어 추가 효과가 0.0%이며, 과거 회귀 방향도 가설과 반대다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률 효과를 직접 분리하지 못한 간접 수치이고 DLinear에 현 고용 흐름이 반영됐다고 보아 0.0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격의 최근 미반영 변화가 -0.01%에 불과해 추가 효과가 +0.0%다. (b)의 기아 유럽 판매목표 +11.1%(647190-3)는 아이오닉 5의 가격 효과가 아닌 타사 목표치이므로 신뢰하지 않고, 지도 설명력 0%를 감안해 0.0%를 적용한다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 5.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 국내 공장 파업 정상화 효과를 2026-11~2027-01 각각 +7.3%로 계산했고, (b) 653013-1은 파업에 따른 글로벌 생산 차질 약 5.5만대를 확인한다. 다만 아이오닉 5 유럽 물량의 직접 차질 규모가 없고 최근 실적과 DLinear에 일부 회복이 반영됐을 수 있어 +5.0%로 낮춘다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 (a)가 없고 합성 데이터의 현대차 인센티브 변화도 +3%로 크지 않아 크기 산정에 쓰지 않는다. (b) MI-ebd1ccdd·MI-fc58f205(B등급)는 기아의 유럽 인센티브 상향 계획일 뿐 아이오닉 5 자체 인센티브가 아니며, 중국 사례 +5.1%(t1-4510bc54fec4-9)도 간접적이어서 0.0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 정량 (a)가 없고, (b) MI-4c7e411e(A등급)와 MI-3495cefe(B등급)는 IONIQ 3의 2026년 8월 판매 개시 및 9월 생산 확대를 보여 아이오닉 5의 내부 잠식 가능성을 시사한다. 다만 가격·할인 수치가 없고 8~10월 실적을 통해 DLinear에 대부분 반영됐다고 판단해 잔여 효과만 -0.5% 적용한다.)"
+  }
+ ]
+}

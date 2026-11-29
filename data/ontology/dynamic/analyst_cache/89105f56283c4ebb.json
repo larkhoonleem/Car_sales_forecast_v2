@@ -1,0 +1,98 @@
+{
+ "key": [
+  "V_RIVAL_PRICE>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-6148bc1533e5-7",
+   "value_text": "24.2%",
+   "value_pct": null,
+   "period": "2024년 8월",
+   "scope": "미국 소매 자동차 판매 중 리스 비중",
+   "relevance": "indirect",
+   "note": "리스 할인 확대에 따른 리스 판매 비중 전망치",
+   "date": "2024-08-29",
+   "source": "J.D. Power / GlobalData",
+   "claim": "리스 할인 확대에 힘입어 리스가 소매 판매에서 차지하는 비중이 전년 대비 상승한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-8-29-jd-power-globaldata-us-automotive-forecast-for-august-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-6148bc1533e5-7",
+   "value_text": "up 3.8 percentage points from 20.4% in August 2023",
+   "value_pct": null,
+   "period": "2023년 8월 대비 2024년 8월",
+   "scope": "미국 소매 자동차 판매 중 리스 비중",
+   "relevance": "indirect",
+   "note": "리스 할인 확대에 따른 리스 비중 상승 폭 및 전년 기준치",
+   "date": "2024-08-29",
+   "source": "J.D. Power / GlobalData",
+   "claim": "리스 할인 확대에 힘입어 리스가 소매 판매에서 차지하는 비중이 전년 대비 상승한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-8-29-jd-power-globaldata-us-automotive-forecast-for-august-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-2ca74e50a8be-5",
+   "value_text": "8.0%",
+   "value_pct": null,
+   "period": "2023년 2월",
+   "scope": "미국 BEV 월간 판매 비중",
+   "relevance": "direct",
+   "note": "테슬라와 포드의 가격 인하에 따른 BEV 판매 비중 전망치; 수치는 claim에 기재",
+   "date": "2023-02-23",
+   "source": "S&P Global Mobility",
+   "claim": "테슬라와 포드의 가격 인하가 2월 BEV 판매 비중을 8.0%까지 높일 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2023-us-auto-sales-holding-the-line-301754500.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-43d20b741b94-3",
+   "value_text": "7.4%",
+   "value_pct": null,
+   "period": "2023년 1월",
+   "scope": "미국 BEV 판매 비중",
+   "relevance": "direct",
+   "note": "테슬라 가격 인하에 따른 BEV 판매 비중 전망치",
+   "date": "2023-01-26",
+   "source": "S&P Global Mobility",
+   "claim": "테슬라의 큰 폭 가격 인하로 2023년 1월 BEV 판매 비중이 사상 최고인 7.4%에 이를 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2023-us-auto-sales-highlight-mixed-messaging-301731501.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-093e8a1f895b-4",
+   "value_text": "46%",
+   "value_pct": null,
+   "period": "2022년",
+   "scope": "테슬라의 미국 EV 시장점유율",
+   "relevance": "indirect",
+   "note": "신규 경쟁업체 진입에 따른 시장점유율 전망치",
+   "date": "2021-12-16",
+   "source": "Edmunds",
+   "claim": "신규 업체 진입으로 테슬라의 미국 EV 시장점유율은 2022년 46%로 하락할 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/edmunds-experts-see-significant-pent-up-consumer-demand-forecast-15-2-million-new-vehicles-will-be-sold-in-2022--301446436.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-093e8a1f895b-4",
+   "value_text": "65%",
+   "value_pct": null,
+   "period": "2021년",
+   "scope": "테슬라의 미국 EV 시장점유율",
+   "relevance": "indirect",
+   "note": "2022년 전망치와 비교되는 전년 시장점유율",
+   "date": "2021-12-16",
+   "source": "Edmunds",
+   "claim": "신규 업체 진입으로 테슬라의 미국 EV 시장점유율은 2022년 46%로 하락할 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/edmunds-experts-see-significant-pent-up-consumer-demand-forecast-15-2-million-new-vehicles-will-be-sold-in-2022--301446436.html",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

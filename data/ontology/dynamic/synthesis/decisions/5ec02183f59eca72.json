@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 상승에도 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 0.0%다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 유럽 BEV에 간접적인 수치이므로, 유가의 중요성은 인정하되 낮은 EV 비중 fit(24%)과 최근 실적 반영을 감안해 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b)는 2026년 유럽 EV 판매 약 +20% 전망(chain MI-2a2c4fb4, MI B)이다. 다만 +20%는 정책의 순수 증분이 아니고 2026년 10월까지 상당 부분 실적과 DLinear에 반영됐으므로 +0.2%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE에는 영국 충전기 보조금 등 A급 방향성 사실이 있으나 (a) 월별 실측 효과와 (b) 정량 수치가 모두 없다. 영국 비중도 유럽 BEV의 17.0%에 그치므로 별도 크기는 0%로 둔다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 최근 실업률 변화가 0.00이고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률 효과를 분리하지 못한 간접 수치이며 C_MARKET fit도 0%이므로 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격의 최근 미반영 변화가 -0.01%에 불과해 추가 효과가 0.0%다. (b)의 기아 유럽 판매 목표 +11.1%(chain 647190-3)는 Audi Q4 e-tron의 가격 효과가 아니므로 보정 근거로 쓰지 않고 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 Audi 인센티브 +3% 신호는 합성 데이터라 크기에 적용할 수 없고, (b)의 +5% 글로벌 판매 효과(chain t1-96547f185529-10)는 중국 폐차 인센티브 사례로 유럽 Audi와 직접 관련이 없다. 기아의 유럽 인센티브 확대 정보도 MI B의 방향성 근거일 뿐이므로 별도 점유율 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에 배정된 IONIQ 3 출시 정보(MI-27f40720·MI-4c7e411e, A)는 경쟁 강화 방향은 시사하지만 가격·할인 효과의 (a)나 정량 (b)는 없다. 최근 Audi Q4 e-tron 독일 등록 급증이 이미 DLinear 기준선에 반영됐을 가능성도 있어 0%로 둔다.)"
+  }
+ ]
+}

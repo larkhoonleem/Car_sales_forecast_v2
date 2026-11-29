@@ -32,6 +32,11 @@ export default function PersonaAnswer({ state }: Props) {
               메커니즘 {context.mechanisms ?? 0} · 활성 트리거 {context.triggers ?? 0}
             </span>
           )}
+          {context?.query_text && (
+            <span className="w-full rounded bg-indigo-50 px-2 py-1 text-xs text-indigo-900">
+              <span className="font-semibold">질문 해석 (공유 파서)</span> {context.query_text}
+            </span>
+          )}
           {context?.signal_warnings?.length ? (
             <span className="w-full text-xs text-amber-700" title={context.signal_warnings.join('\n')}>
               데이터 파일 문제 {context.signal_warnings.length}건: {context.signal_warnings[0]}
@@ -47,7 +52,7 @@ export default function PersonaAnswer({ state }: Props) {
 
         {answer && (
           <div className={clsx('px-6 py-5 prose', isStreaming && 'streaming-cursor')}>
-            <ReactMarkdown remarkPlugins={[remarkGfm]}>{answer}</ReactMarkdown>
+            <ReactMarkdown remarkPlugins={[[remarkGfm, { singleTilde: false }]]}>{answer}</ReactMarkdown>
           </div>
         )}
 

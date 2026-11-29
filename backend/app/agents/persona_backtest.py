@@ -27,7 +27,6 @@ from datetime import datetime
 from statistics import median
 from typing import Any
 
-from openai import AsyncOpenAI
 
 from app.agents import persona
 from app.agents import report_reasoning as rr
@@ -92,7 +91,7 @@ def _user(arm: str, cutoff: str, sales: dict, ctx: Context) -> str:
     return "\n\n".join(parts)
 
 
-async def _predict(client: AsyncOpenAI, model: str, arm: str, cutoff: str, sales: dict, ctx: Context, force: bool) -> dict:
+async def _predict(client: Any, model: str, arm: str, cutoff: str, sales: dict, ctx: Context, force: bool) -> dict:
     path = CALLS_DIR / f"{arm}_{cutoff}.json"
     if path.exists() and not force:
         return json.loads(path.read_text(encoding="utf-8"))
@@ -133,7 +132,7 @@ def _summarize(rows: list[dict]) -> dict[str, Any]:
 async def run_backtest(force: bool = False) -> dict[str, Any]:
     sales = persona.load_sales()
     sources = persona.load_sources()
-    client = AsyncOpenAI(api_key=get_settings().openai_api_key)
+    client = None  # llm.py owns the Claude client
     model = rr.model_name()
     semaphore = asyncio.Semaphore(4)
 

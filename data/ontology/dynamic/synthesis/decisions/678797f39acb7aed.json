@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과(a)는 2026-11 +4.7%에서 2027-04 +2.1%로 약해지며, 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승에서 비롯됐다. 유진투자증권의 고유가 국면 글로벌 HEV 판매 +27%(chain 648721-2)는 BEV에는 간접 근거이므로 공식 실측(a)을 더 믿되, DLinear의 반등 전망과 C_EVSHARE fit 68%를 고려해 +3.0%로 축소한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금의 최근 미반영 변화가 +0.15%에 불과하고, 과거 상관도 +0.13으로 지도 가설과 반대여서 실측(a)이 0%로 처리됐다. 별도 애널리스트 수치도 없어 0%를 적용한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.4,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 추가 효과(a)는 0%지만, 한화투자증권은 보조금 폐지에 따른 현대차 미국 BEV 물량을 -0.8%로 전망했다(MI B, chain MI-c8682086); J.D. Power/GlobalData도 미국 EV 비중 6.9%, 전년 대비 -1.9%p를 제시했다(chain t1-412e7226d950-6). 다만 세액공제 종료 충격은 2026-10까지의 실적과 DLinear에 상당 부분 반영됐고 MI가 B등급이므로 -0.4%만 추가한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정된 (a)가 없고, NEVI 연방 예산이 대부분 2026년에 끝난다는 MI B 2건과 EV 소매 비중 전망이 12%에서 9%로 낮아진 수치(chain t1-075085fce4b7-10)를 방향 근거로 삼는다. 다만 신규 충전소는 향후에도 개장하고 해당 3%p 하향이 충전 인프라만의 효과는 아니므로 -0.5%로 보수적으로 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 공식 실측(a)은 미국 수입차 관세 → 신차 가격 상승을 원인으로 2026-11~-12 -0.3%, 이후 -0.2~-0.1%다. 관세 가격 인상 우려가 2025년 3~4월 판매를 17.3만 대 앞당겼다는 직접 근거(chain t1-f702216f6706-1)가 있지만 현재의 추가 가격 효과를 뜻하지 않고 C_MARKET fit도 0%이므로 -0.2%만 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE에는 신뢰할 실측(a)이 없으며, 공식 MI A인 IONNA 충전료 10% 할인(MI-102e6f66)과 IONIQ 5 N 가격 $6,300 인하(MI-f2126a46)는 긍정적이다. 그러나 충전 할인은 구매 인센티브로서 약하고 가격 인하는 N 트림에 한정되며 모두 2026년 7~9월 시행돼 10월까지의 실적과 DLinear에 이미 반영됐다고 보고 추가 효과는 0%로 둔다."
+  }
+ ]
+}

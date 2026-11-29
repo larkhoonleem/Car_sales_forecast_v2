@@ -1,0 +1,38 @@
+{
+ "key": [
+  "E_TARIFF>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "MI-ef86eb35",
+   "value_text": "20%",
+   "value_pct": null,
+   "period": "2025년",
+   "scope": "EU 전기차 판매 중 중국산 수입 비중 (상계관세 효과로 20% 미만 유지)",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 이 비중은 EU 상계관세가 EV 시장 내 중국산 점유율을 억제한 결과로, 판매 증감률이 아니다. 대상은 크라이오바(RO) 생산 차종이 아니라 중국산 BEV 전체여서 간접 근거다.",
+   "date": "2026-05",
+   "source": "IEA (MI C)",
+   "claim": "IEA는 Global EV Outlook 2026에서 EU 무역정책이 중국산 배터리 전기차 수입품에 대한 상계관세를 2029년 말까지 공식 유지하고 있고, 이 관세가 2025년 EU 전기차 판매에서 중국 수입 비중을 20% 아래로 묶어 두는 데 도움이 됐다고 밝혔다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "MI-84881c20",
+   "value_text": "20%",
+   "value_pct": null,
+   "period": "2025년",
+   "scope": "EU 전기차 판매 중 중국산 수입 비중 (20% 미만)",
+   "relevance": "indirect",
+   "note": "MI 등급 C. MI-ef86eb35와 같은 IEA 원문을 중복 보도한 것이다. 관세가 EV 내 점유율에 미친 효과를 보여 주며, 판매 증감률은 아니다.",
+   "date": "2026-05",
+   "source": "IEA (MI C)",
+   "claim": "IEA는 EU가 2029년 말까지 중국산 배터리 전기차에 상계관세를 유지하고, 2025년 중국산 수입이 EU 전기차 판매의 20% 아래에 머물렀다고 밝혔다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "C"
+  }
+ ]
+}

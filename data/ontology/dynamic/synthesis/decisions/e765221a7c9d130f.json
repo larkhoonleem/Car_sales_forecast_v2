@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.5,
+   "basis_used": "both",
+   "rationale": "이란 전쟁·호르무즈 봉쇄로 미국 휘발유가가 2026-02 $3.06에서 2026-10 $4.45(+45%)로 올랐다(E_WAR>V_FUEL). V_FUEL>C_EVSHARE의 (a) 미반영 효과는 +4.7%(11월)에서 +2.1%(4월)로 줄어들고, (b)는 HEV 쪽 이동을 보여 주는 간접 수치뿐이다(t1-cf30c7afedce-10 하이브리드 점유율 +3.8%p, 648721-2 현대 HEV +27%). 고유가에도 Mach-E 판매가 2,647대(5월)에서 1,239대(10월)로 줄어 반증 조건에 가깝고 DLinear(약 3,300대)가 이미 실적보다 높으므로 (a)를 보수적으로 줄여 +2.5%로 둔다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금 +4.4%(-0.6σ)가 평상 범위에 가깝다. 과거 관계의 방향이 가설과 반대라 (a)가 0이고 (b) 수치도 없으므로 0으로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 0%다. 지원 규모 12개월 차이가 0이고, 2025-09 세액공제 종료 효과는 이미 실적 수준에 반영됐다. (b)의 EV 비중 -1.9%p(t1-412e7226d950-6)와 -2.9%p(t1-2d394a740907-4)도 같은 과거 충격이다. 캘리포니아 리베이트(MI-bcb8c6c9, 등급 C)는 상승, 한화 BEV 둔화(MI-cd7b763b, 등급 B)는 하강으로 서로 상쇄돼 0으로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없다. NEVI 등 연방 충전 지원이 2026년에 끝난다는 등급 B 사실(MI-13891c37, MI-981321c7)이 하강 쪽이다. 다만 IEA는 신규 충전소가 몇 년간 계속 개장한다고 했고 (b) 수치(t1-075085fce4b7-10, 2024 EV 점유율 12%→9%)는 오래된 간접 근거라 -0.5%로 작게 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.3,
+   "basis_used": "a",
+   "rationale": "미국 수입차 관세 25%(2025-04~)가 신차 가격 +0.7%로 이어졌다(E_TARIFF>V_VPRICE 귀속). V_VPRICE>C_MARKET의 (a) 미반영 효과 -0.3%를 그대로 쓴다. (b)의 17만3천 대 선구매(t1-f702216f6706-1)는 과거 타이밍 효과라 크기에 쓰지 않으며, C_MARKET의 지도 설명력이 0%라 이보다 키우지 않는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "Mach-E는 쿠아우티틀란(MX)에서 수입돼 관세에 노출되지만, (a)는 2025-04 시행 이후 판매 수준에 이미 반영된 것으로 보고 추가 보정 0이다. E_TARIFF>C_SHARE의 (b)는 등급 C 사실뿐이다(MI-222d1d79 EV 연방 연간세 검토, MI-bb01025c CAFE 집행 약화, MI-f649039f 로드아일랜드 EV 할증료). 그래서 -0.5%로 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 Ford 인센티브 전년 대비 변화 0%는 합성 데이터라 크기를 적용하지 않는다. 블랙프라이데이 EV 할인 최대 $25,000 보도(MI-b3a38278)는 등급 C 단일 사실이라 방향만 상승으로 참고하고 0으로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE의 유일한 사실(MI-fb826d17, 등급 C)은 Mach-E 자체 가격($37,795~$45,345)이고 경쟁차 가격 변화가 아니다. (b) 수치(t1-093e8a1f895b-4 등)도 2021~2023년의 간접 근거라 0으로 둔다.)"
+  }
+ ]
+}

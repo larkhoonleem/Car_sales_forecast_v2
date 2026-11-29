@@ -18,6 +18,7 @@ export interface PersonaContext {
   triggers: number;           // triggers whose condition holds now
   signal_warnings: string[];  // problems in data/signals and data/ontology files
   model: string;
+  query_text?: string;        // shared question parser: targets, markets, period (same as the ontology agent)
 }
 
 export interface PersonaState {

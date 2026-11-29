@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01이라 추가 효과가 0.0%지만, (b)는 고유가 국면의 글로벌 HEV 판매 +27%(chain 648721-2)를 제시한다. 유럽에서는 정책 영향이 더 크고 유가 상승 대부분이 최근 실적에 반영됐다고 보아 공식 데이터와 페르소나 판단을 절충해 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b)는 2026년 유럽 EV 판매 약 +20% 전망(MI-2a2c4fb4, MI B)을 제시한다. 다만 전망치는 지원정책 외 요인까지 포함하고 C_EVSHARE 지도 설명력도 24%에 그쳐, 공식 계산값 상단인 +0.2%만 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "none",
+   "rationale": "V_CHARGE>C_EVSHARE는 영국 충전기 설치비 75%·최대 £500 지원(MI-b02cbdbf, MI A) 등 방향성 근거는 있으나 (a) 월별 계산값과 충전 인프라 자체의 판매효과를 계량한 (b) 수치가 없다. 영국 비중 17.0%를 감안하더라도 크기를 잴 수 없어 0%로 둔다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.2%p지만 최근 3개월 대비 변화가 없고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률만의 효과가 아니며 C_MARKET 설명력이 0%이므로 0%를 적용한다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 효과 -0.7%가 대부분 최근 실적에 반영됐고 직전 3개월 대비 가격 변화도 -0.01%여서 추가 효과가 0.0%다. (b)의 미국 현대차 판매 +12.7%(chain 644021-1)는 유럽 가격효과와 직접 연결되지 않고 C_MARKET 설명력도 0%라 추가 보정하지 않는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: E_TARIFF>C_SHARE의 (a)는 예측기간에 적용되는 관세 일정이나 유럽 내 아이오닉 5의 신규 관세 노출을 확인하지 못했다. (b)의 중국산 수입 EV 비중 20% 미만(MI-84881c20, MI C)은 한국산 아이오닉 5의 관세 효과를 계량하지 못하므로 0%로 둔다.)"
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 4,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 국내 공장 파업 후 정상화 효과를 2026-11~2027-01 각각 +7.3%로 계산했고, (b)는 3분기 파업 생산차질 약 5.5만대(chain 653013-1)를 확인한다. 다만 9~10월 실적에 일부 회복이 이미 나타났고 DLinear도 이를 반영했을 가능성이 있어 +4.0%로 축소한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 합성 데이터상 인센티브 +3%는 방향만 참고하고 크기에는 쓰지 않았으며, 독일 IONIQ 5 택시 개조비 인하(MI-58b3b93d, MI B)와 일반적인 인센티브 주도 판매 +5%(chain t1-96547f185529-10)가 상승 방향을 뒷받침한다. 차종 직접 수치가 없고 MI 구성도 B 4건·C 10건으로 낮아 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 IONIQ 3 출시·주행거리 497km(MI-27f40720·MI-4c7e411e, MI A) 등 잠식 방향의 정보가 있지만, 이는 경쟁차 가격·할인 효과를 계량한 (a) 또는 (b) 수치가 아니다. 별도의 E_RIVAL_LAUNCH>C_SHARE 경로가 아닌 이 edge에 임의 크기를 부여하지 않고 0%로 둔다.)"
+  }
+ ]
+}

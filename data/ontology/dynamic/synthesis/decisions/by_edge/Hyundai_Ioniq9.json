@@ -1,0 +1,65 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 3.5,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과는 2026-11 +4.7%에서 2027-04 +2.1%로 낮아지며, 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승 경로에 해당한다. 다만 유진투자증권의 +27%는 글로벌 HEV 판매 수치로 간접적이다(chain 648721-2). DLinear의 반등과 C_EVSHARE fit 68%를 감안해 실측보다 소폭 낮춘다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_ELEC>C_EVSHARE": {
+  "rule": "V_ELEC>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금의 미반영 변화가 +0.15%에 불과하고, 과거 상관도 +0.13으로 지도 가설과 반대여서 실측 효과가 0%다. 별도 애널리스트 수치도 없어 0%를 적용한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": -0.5,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 실측 추가 효과는 0%로 세액공제 종료 충격 대부분이 최근 판매 급락에 반영됐지만, 한화투자증권은 보조금 폐지로 현대차 미국 BEV 물량이 -0.8% 감소할 것으로 전망했다(chain MI-c8682086, MI B). DLinear에도 약세가 일부 반영됐다고 보고 -0.5%만 추가한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정된 (a)가 없고, J.D. Power/GlobalData가 미국 EV 소매 점유율 전망을 12%에서 9%로 낮춘 수치가 있다(chain t1-075085fce4b7-10). 다만 이는 충전 인프라만의 효과가 아니고 관련 MI도 B 3건·C 6건으로 약해 -1.0%로 보수적으로 반영한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": -0.2,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 실측 미반영 효과는 2026-11 -0.3%에서 2027-04 -0.1%이며, 미국 관세 → 신차 가격 상승이 상류 원인이다. 관세 우려 당시 미국 판매 +11.3%는 선구매 효과여서 현재 가격 부담의 직접 크기로 쓰기 어렵다(chain t1-7c66e4460504-8). C_MARKET fit이 0%인 점도 감안해 -0.2%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "E_TARIFF>C_SHARE": {
+  "rule": "E_TARIFF>C_SHARE",
+  "effect_pct": 0,
+  "basis_used": "both",
+  "rationale": "E_TARIFF>C_SHARE는 아이오닉 9이 HMGMA(조지아) 현지 생산이라 직접 관세 노출이 없고, 예측 기간에 새로운 관세 일정도 없어 (a)는 0%로 판단한다. 미국 전체 판매 -11.4% 수치(chain t1-412e7226d950-1)는 전년 선구매 기저에 관한 간접 수치이므로 차종 점유율에는 별도로 적용하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 2.5,
+  "basis_used": "b",
+  "rationale": "V_INCENT>C_SHARE의 합성 인센티브 시계열은 크기 산정에 쓰지 않았고, IONIQ 9의 10% 할인 보도(chain MI-9b475124, MI C)와 Hyundai EV의 IONNA 10% 충전 할인 발표(chain MI-102e6f66, MI A)를 근거로 방향만 신뢰한다. DLinear가 이미 큰 반등을 예상하고 있고 구매 할인 근거 등급도 C이므로 +2.5%로 축소한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 측정된 (a)가 없으며, 6인승 Model Y L의 $61,990 출시(chain MI-86935e03, MI B) 등 경쟁 압력이 확인된다. 다만 47건 중 43건이 MI C이고 직접적인 점유율 효과 수치가 없어 -2.0%만 적용한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_AGE>C_SHARE": {
+  "rule": "V_AGE>C_SHARE",
+  "effect_pct": 4,
+  "basis_used": "both",
+  "rationale": "V_AGE>C_SHARE의 동연령 비교 실측은 +13.5%지만, 아이오닉 9은 출시 18개월로 초기 램프업이 아니며 최근 판매가 1,145대에서 169대로 하락해 성숙곡선 적용의 불확실성이 크다. 간접 신차 효과 +9.7% 사례(chain 650805-2)보다도 낮게 보고, DLinear의 강한 반등과 중복되지 않도록 +4.0%만 반영한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

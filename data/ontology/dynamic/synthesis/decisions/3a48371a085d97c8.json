@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄 → 연료 가격 경로로 유로권 연료 물가가 +30%(+1.6σ)이고 미반영분도 +3.9% 남아 있다. 다만 유럽은 보조금·CO₂ 규제가 BEV 비중을 좌우해 과거 상관(-0.01)이 약하므로 (a)는 0이고, (b)는 HEV +27%(648721-2) 같은 간접 수치뿐이다. 대형 고가 SUV인 EV9은 연료비 민감도가 낮고 C_EVSHARE 설명력도 24%라, 페르소나 신념에 따른 상향을 +2%로만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 1,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 +0.1~0.2%이고, (b)인 IEA 2025 유럽 EV +30%(MI-2d8bf001, B)는 이미 실적(EV 비중 YoY +51%)과 DLinear에 반영돼 있다. 영국 ECG(MI-663d481f, A)는 £37,000 상한이라 EV9은 대상이 아니고 영국 비중 17%를 감안하면 시장 차원의 효과도 작아, 보수적으로 +1%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없다. 근거는 영국 가정·사업장 충전기 보조금(MI-b02cbdbf·MI-3725fd2e, A)과 EU 전동화 행동계획(MI-5ddd8b87, B)이다. 영국 비중 17%와 낮은 지도 설명력을 감안해 +0.5%만 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": -0.5,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 과거 방향이 가설과 반대라 0이고 미반영 변화도 0이다. (b)는 서유럽 판매 -2.2~-3%(t1-7c66e4460504-11 등, 간접)다. 실업률 상승폭이 +0.2%p로 경고선(0.5%p) 아래이고 C_MARKET 설명력이 0%여서 -0.5%로 최소화한다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET은 신차 가격이 +1.22%(-0.9σ)로 평상 범위 이하이고, (a) 추가 효과도 0.0%로 이미 반영됐다. (b)의 기아 유럽 목표 +11.1%(647190-3)는 가격 경로와 무관한 간접 수치라 0으로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE: EV9은 한국 생산이고 EU-한국 FTA로 관세 노출이 없어 (a)는 0이다. 다만 MI C 등급인 EV9 2.1만대 리콜(MI-c3b0e385)이 점유율에 소폭 부담이 될 수 있어 -0.5%만 반영한다. 한국산 EU 수출 +26.7%(MI-dd02ade3, A)는 다른 차종 이야기라 쓰지 않는다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 3,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 파업 후 정상화로 +10.4%(2026-11~2027-01)이고, (b)는 국내 파업 5.5만대 차질(653013-1)과 4분기 생산 회복 전망(653013-4)이다. 그러나 이 차질은 현대차 중심이라 기아 EV9의 노출이 불확실하다. 또 DLinear(86~88대)가 이미 최근 3개월 평균(67대)보다 25% 이상 높아 반등을 상당 부분 담고 있으므로 +3%로 줄인다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -1,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터(-3%)라 크기를 적용하지 않는다. (b)에서는 기아의 유럽 인센티브 상향 계획(MI-daddd2e4, B)이 지지 요인이지만, 대리 지표인 독일(23.3%)에서 EV9 2027년형 가격 인상(MI-8ba88212, C)이 상쇄한다. 그래서 순효과를 -1%로 보수적으로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -3,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE: EV9의 직접 경쟁차인 BYD Atto 8이 2027년 유럽 출시 예정(MI-1da5d640·MI-c37ae11c, B)이고, 중국 EV발 가격 경쟁도 지속된다(650993-3). IONIQ 3(MI-4c7e411e, A)는 B세그먼트라 잠식이 작다. 출시 시점이 불확실해 (b) -6.9%(651050-2, 간접)보다 작은 -3%로 반영한다."
+  }
+ ]
+}

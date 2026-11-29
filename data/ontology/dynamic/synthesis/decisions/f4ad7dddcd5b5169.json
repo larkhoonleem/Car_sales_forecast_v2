@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01로 반대여서 추가 효과가 0.0%다. 다만 (b) MI-8496a60b의 EU EV 연료비 절감액 +35%(MI C)를 일부 신뢰하되 최근 실적 반영과 C_EVSHARE fit 24%를 감안해 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.1,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a) 미반영 효과는 2026-11 +0.2%, 이후 +0.1%이며, (b) MI-2a2c4fb4는 2026년 유럽 EV 판매 약 +20%(MI B)를 전망한다. 다만 영국 보조금 £1,500/£3,750(MI-663d481f, MI A)은 유럽 BEV의 17.0%에만 직접 작용하고 ID. Buzz의 £37,000 가격요건 충족도 불확실해 +0.1%만 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 (a) 실측 효과가 없고, (b) 영국 충전기 지원이 소켓당 £350~£500(MI-3725fd2e·MI-b02cbdbf, MI A)라는 방향성만 확인된다. 영국 비중 17.0%, 장기 인프라 효과 및 DLinear의 추세 반영 가능성을 고려해 이번 예측의 추가 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 최근 3개월 추가 변화가 없고 과거 관계도 가설과 반대여서 0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률 단독 효과가 아니며 C_MARKET fit도 0%이므로 별도 하향 조정하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격의 최근 미반영 변화가 -0.01%에 불과해 추가 효과가 +0.0%다. (b) +12.7%(644021-1)는 미국 현대차 판매로 유럽 시장가격 효과와 직접 연결되지 않고 C_MARKET fit도 0%이므로 0%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 VW 인센티브 +14%는 합성 데이터이므로 크기에 쓰지 않고, 경쟁 브랜드의 유럽 인센티브 확대가 부정적이라는 MI-f57b7689·MI-fc58f205(MI B)를 반영한다. 인센티브가 판매를 약 +5% 높인 간접 사례(t1-96547f185529-10)는 중국·시장 전체 수치이므로 ID. Buzz 점유율에는 보수적으로 -0.5%만 적용하며 재고일수 원인은 따로 더하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 IONIQ 3의 2026년 8월 출시와 497km 주행거리(MI-4c7e411e, MI A), 유럽 생산 확대(MI-3495cefe, MI B)로 경쟁 방향은 확인된다. 그러나 가격·할인 또는 ID. Buzz 점유율 잠식률 수치가 없어 정량 효과는 0%로 둔다.)"
+  }
+ ]
+}

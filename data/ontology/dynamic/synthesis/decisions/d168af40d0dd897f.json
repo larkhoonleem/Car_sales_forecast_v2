@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 유럽 과거 상관이 -0.01로 가설과 반대여서 +3.90%의 미반영 연료가격 변화에도 효과가 0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료가격 상승과 EU의 EV 연료비 절감액 확대 35%(MI-8496a60b, C등급)를 감안해 +1.0%만 반영한다. HEV 판매 +27%(648721-2)는 간접 근거이고 C_EVSHARE 설명력도 24%에 불과해 크게 적용하지 않았다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.4,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 추가 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b)는 2026년 유럽 EV 판매 약 +20%(MI-2a2c4fb4, B등급)를 전망한다. 다만 +20%는 보조금만의 효과가 아니고 영국 정책은 유럽 BEV의 17.0%에만 직접 작용하며 DLinear에도 상승 흐름이 일부 반영됐다고 보아 +0.4%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없지만 영국의 충전기 설치비 75%, 최대 £500 지원(MI-b02cbdbf, A등급)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B등급)이 방향을 지지한다. 판매 탄력성 수치가 없고 영국 비중이 17.0%이며 지도 설명력이 낮아 +0.2%만 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 최근 3개월 대비 변화가 없고 과거 방향도 가설과 반대여서 0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률 효과를 분리하지 못한 간접 수치이며 C_MARKET fit도 0%이므로 추가 반영하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 기존 전년 대비 기여 -0.7%가 대부분 실적에 반영됐고 최근 미반영 가격 변화 -0.01%의 추가 효과는 0.0%다. (b)의 미국 현대차 판매 +12.7%(644021-1)는 유럽 신차가격 효과와 직접 연결되지 않아 적용하지 않으며, C_MARKET fit 0%도 보수적 판단의 근거다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 재고일수 → 인센티브 귀속이 합성 데이터이므로 크기를 더하지 않았고, 현대차 인센티브의 실측 변화도 없다. 유럽 경쟁 심화와 인센티브 상승을 지적한 B등급 정보(MI-f57b7689) 및 중국 인센티브의 글로벌 판매 효과 +5%(t1-96547f185529-10)가 모두 간접 근거이므로 상대적 점유율 효과를 -0.5%로 보수적으로 잡았다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 (a)가 없지만 유럽에서 IONIQ 3가 2026년 8월 판매를 시작했고 497km 주행거리를 제공한다는 A등급 정보(MI-4c7e411e)와 9월 터키 생산 본격화 전망(MI-3495cefe, B등급)이 Kona Electric의 내부 경쟁을 높인다. 다만 경쟁차 가격·할인이나 실제 잠식률 수치가 없어 -1.0%만 반영한다.)"
+  }
+ ]
+}

@@ -1,0 +1,618 @@
+{
+ "data_version": "b3786d7876ea",
+ "folder": "b3786d7876ea-1step",
+ "code_version": "00e94b2973d9",
+ "trained_at": "2026-11-28T13:02:21+00:00",
+ "torch": "2.8.0",
+ "settings": {
+  "kind": "one_step",
+  "lookbacks": [
+   6,
+   12,
+   24
+  ],
+  "weight_decay_grid": [
+   0.0,
+   0.01,
+   0.1,
+   1.0
+  ],
+  "select_cutoffs": 12,
+  "min_examples": 8,
+  "epochs": 400,
+  "lr": 0.005,
+  "seed": 0,
+  "revin": true,
+  "path_months": 24,
+  "projection": "other channels: same month a year earlier × latest 3-month YoY ratio",
+  "abnormal": "excluded as answers, inputs replaced by the 3 months before the run"
+ },
+ "targets": {
+  "Hyundai_Ioniq5": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    24,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 8.9,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 24,
+    "weight_decay": 1.0,
+    "median_ape": 14.8,
+    "bias_pct": 5.7,
+    "n": 10
+   },
+   "next3": [
+    2982,
+    3712,
+    2238
+   ]
+  },
+  "Kia_EV6": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 8.5,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 22.4,
+    "bias_pct": 28.9,
+    "n": 10
+   },
+   "next3": [
+    733,
+    723,
+    733
+   ]
+  },
+  "Hyundai_Ioniq9": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.5,
+   "weight_decay": 0.1,
+   "selection_best": null,
+   "next3": [
+    568,
+    450,
+    573
+   ]
+  },
+  "Kia_EV9": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 5.6,
+   "weight_decay": 0.1,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.1,
+    "median_ape": 26.7,
+    "bias_pct": -5.5,
+    "n": 10
+   },
+   "next3": [
+    1931,
+    1538,
+    1519
+   ]
+  },
+  "Tesla_ModelY": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 10.3,
+   "weight_decay": 0.01,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.01,
+    "median_ape": 6.3,
+    "bias_pct": 0.6,
+    "n": 9
+   },
+   "next3": [
+    37592,
+    37724,
+    40886
+   ]
+  },
+  "Toyota_bZ4X": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    24,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 8.5,
+   "weight_decay": 0.0,
+   "selection_best": {
+    "lookback": 24,
+    "weight_decay": 0.0,
+    "median_ape": 10.3,
+    "bias_pct": -23.4,
+    "n": 10
+   },
+   "next3": [
+    2263,
+    2621,
+    3264
+   ]
+  },
+  "Ford_MustangMachE": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 9.5,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 12,
+    "weight_decay": 1.0,
+    "median_ape": 16.1,
+    "bias_pct": 29.8,
+    "n": 10
+   },
+   "next3": [
+    2636,
+    2884,
+    1866
+   ]
+  },
+  "Chevrolet_EquinoxEV": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 3.4,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 79.3,
+    "bias_pct": 48.8,
+    "n": 4
+   },
+   "next3": [
+    772,
+    805,
+    880
+   ]
+  },
+  "Honda_Prologue": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 3.6,
+   "weight_decay": 0.01,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.01,
+    "median_ape": 6.1,
+    "bias_pct": -6.5,
+    "n": 5
+   },
+   "next3": [
+    1350,
+    960,
+    415
+   ]
+  },
+  "Cadillac_Lyriq": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 8.3,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 11.0,
+    "bias_pct": 9.6,
+    "n": 9
+   },
+   "next3": [
+    1261,
+    1251,
+    1249
+   ]
+  },
+  "Rivian_R1S": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 8.2,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 4.3,
+    "bias_pct": -0.2,
+    "n": 9
+   },
+   "next3": [
+    1880,
+    1828,
+    1763
+   ]
+  },
+  "Hyundai_Ioniq5_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 9.1,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 17.8,
+    "bias_pct": 0.6,
+    "n": 10
+   },
+   "next3": [
+    501,
+    530,
+    514
+   ]
+  },
+  "Kia_EV6_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 8.9,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 25.5,
+    "bias_pct": 19.0,
+    "n": 10
+   },
+   "next3": [
+    157,
+    178,
+    143
+   ]
+  },
+  "Hyundai_Ioniq9_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.3,
+   "weight_decay": 0.1,
+   "selection_best": null,
+   "next3": [
+    124,
+    133,
+    105
+   ]
+  },
+  "Kia_EV9_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 6.5,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 29.6,
+    "bias_pct": -16.1,
+    "n": 10
+   },
+   "next3": [
+    74,
+    69,
+    80
+   ]
+  },
+  "Ford_Puma_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 1.1,
+   "weight_decay": 0.1,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.1,
+    "median_ape": 39.2,
+    "bias_pct": -22.0,
+    "n": 5
+   },
+   "next3": [
+    894,
+    738,
+    616
+   ]
+  },
+  "Tesla_ModelY_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 9.0,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 31.0,
+    "bias_pct": -26.7,
+    "n": 12
+   },
+   "next3": [
+    2150,
+    7641,
+    1924
+   ]
+  },
+  "VW_ID4_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 9.3,
+   "weight_decay": 0.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.0,
+    "median_ape": 11.4,
+    "bias_pct": -7.8,
+    "n": 12
+   },
+   "next3": [
+    4272,
+    3994,
+    4233
+   ]
+  },
+  "Skoda_Enyaq_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 9.2,
+   "weight_decay": 0.1,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.1,
+    "median_ape": 9.1,
+    "bias_pct": -4.7,
+    "n": 12
+   },
+   "next3": [
+    2740,
+    2524,
+    2706
+   ]
+  },
+  "Audi_Q4etron_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 9.2,
+   "weight_decay": 1.0,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 1.0,
+    "median_ape": 26.2,
+    "bias_pct": -13.3,
+    "n": 12
+   },
+   "next3": [
+    1633,
+    1485,
+    1616
+   ]
+  },
+  "Ford_ExplorerEV_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 4.3,
+   "weight_decay": 0.01,
+   "selection_best": {
+    "lookback": 12,
+    "weight_decay": 0.01,
+    "median_ape": 12.2,
+    "bias_pct": -12.7,
+    "n": 8
+   },
+   "next3": [
+    2126,
+    1630,
+    226
+   ]
+  },
+  "VW_IDBuzz_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 8.7,
+   "weight_decay": 0.0,
+   "selection_best": {
+    "lookback": 12,
+    "weight_decay": 0.0,
+    "median_ape": 19.2,
+    "bias_pct": 0.7,
+    "n": 12
+   },
+   "next3": [
+    1608,
+    2332,
+    1752
+   ]
+  },
+  "Mercedes_GLBEV_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    24,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 8.9,
+   "weight_decay": 0.0,
+   "selection_best": {
+    "lookback": 24,
+    "weight_decay": 0.0,
+    "median_ape": 27.3,
+    "bias_pct": -3.9,
+    "n": 12
+   },
+   "next3": [
+    1388,
+    1062,
+    622
+   ]
+  },
+  "Volvo_EX30_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 6.2,
+   "weight_decay": 0.01,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.01,
+    "median_ape": 18.2,
+    "bias_pct": -9.9,
+    "n": 4
+   },
+   "next3": [
+    1542,
+    2373,
+    3721
+   ]
+  },
+  "Kia_EV3_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 3.5,
+   "weight_decay": 0.1,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.1,
+    "median_ape": 19.5,
+    "bias_pct": -0.7,
+    "n": 9
+   },
+   "next3": [
+    846,
+    1129,
+    867
+   ]
+  },
+  "Hyundai_KonaEV_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 9.3,
+   "weight_decay": 0.1,
+   "selection_best": {
+    "lookback": 6,
+    "weight_decay": 0.1,
+    "median_ape": 19.9,
+    "bias_pct": -4.9,
+    "n": 12
+   },
+   "next3": [
+    619,
+    724,
+    776
+   ]
+  }
+ }
+}

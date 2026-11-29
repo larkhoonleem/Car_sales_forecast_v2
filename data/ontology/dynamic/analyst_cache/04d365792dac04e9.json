@@ -1,0 +1,83 @@
+{
+ "key": [
+  "V_RIVAL_PRICE>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "651050-2",
+   "value_text": "99.2만대, -6.9%",
+   "value_pct": -6.9,
+   "period": "2026년 2분기(리포트 2026-07-24)",
+   "scope": "현대차 자동차부문 전체 판매량 (북미/유럽 판매 부진, 인센티브 증가 맥락)",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 전체 판매 감소율이며 EU EV 내 특정 차종 점유율을 직접 말하지 않음",
+   "date": "2026-07-24",
+   "source": "한화투자증권",
+   "claim": "북미·유럽 판매 부진을 만회하기 위한 인센티브 지급이 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651050",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-f8b91f66",
+   "value_text": "전년 대비 60% 이상",
+   "value_pct": 60,
+   "period": "2026년 (목표)",
+   "scope": "기아 유럽 전기차 판매",
+   "relevance": "indirect",
+   "note": "MI 등급 B. 실적이 아닌 판매 목표치",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서, 기아가 2026년 유럽 전기차 판매를 전년 대비 60% 이상 늘리고 전체 유럽 판매의 30% 이상을 전기차로 구성하는 것을 목표로 한다고 전했다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-f8b91f66",
+   "value_text": "30% 이상",
+   "value_pct": null,
+   "period": "2026년 (목표)",
+   "scope": "기아 유럽 전체 판매 중 EV 비중",
+   "relevance": "indirect",
+   "note": "MI 등급 B. 판매 증감률이 아닌 EV 구성비 목표",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서, 기아가 2026년 유럽 전기차 판매를 전년 대비 60% 이상 늘리고 전체 유럽 판매의 30% 이상을 전기차로 구성하는 것을 목표로 한다고 전했다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-55a17463",
+   "value_text": "EV3(5 만 대)",
+   "value_pct": null,
+   "period": "2026년 (목표)",
+   "scope": "기아 EV3 유럽 판매",
+   "relevance": "indirect",
+   "note": "MI 등급 B. 차종별 판매 목표 대수이며 경쟁차 가격 효과를 직접 말하지 않음",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서, 기아가 2026년 유럽에서 EV3를 5만 대 판매할 계획이라고 전했다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-776da840",
+   "value_text": "13%",
+   "value_pct": null,
+   "period": "2024년 1분기 (전년 동기 대비)",
+   "scope": "Tesla 자동차 판매 매출 (가격 인하에 따른 ASP 하락)",
+   "relevance": "indirect",
+   "note": "MI 등급 A. 경쟁사 가격 인하 관련이나 판매 대수가 아닌 매출 감소율",
+   "date": "2024-04-24",
+   "source": "Tesla (SEC filing) (MI A)",
+   "claim": "Tesla는 2024년 4월 24일 공시한 10-Q에서, 2024년 1분기(3월 31일 마감) 자동차 판매 매출이 전년 동기 대비 13% 감소했으며 주된 이유가 차량 전반의 전년 대비 가격 인하에 따른 평균 판매가격 하락이라고 밝혔다.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024017503/tsla-20240331.htm",
+   "origin": "mi",
+   "grade": "A"
+  }
+ ]
+}

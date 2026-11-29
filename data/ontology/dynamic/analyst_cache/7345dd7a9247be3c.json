@@ -1,0 +1,98 @@
+{
+ "key": [
+  "MI2",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "646456-12",
+   "value_text": "약 70~80%",
+   "value_pct": null,
+   "period": "2026년 2월 4일 기준 계획",
+   "scope": "기아 유럽 인센티브의 산업 평균 대비 수준",
+   "relevance": "direct",
+   "note": "증권사 리포트. 인센티브를 산업 평균 수준까지 상향할 계획.",
+   "date": "2026-02-04",
+   "source": "SK증권",
+   "claim": "유럽 인센티브가 산업 평균 수준까지 추가 상승할 수 있다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=646456",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-ebd1ccdd",
+   "value_text": "약 70~80%",
+   "value_pct": null,
+   "period": "2026년 2월 4일 기준 계획",
+   "scope": "기아 유럽 인센티브의 산업 평균 대비 수준",
+   "relevance": "direct",
+   "note": "MI 등급 B. 인센티브를 산업 평균 수준까지 상향할 계획.",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서, 기아가 유럽 인센티브를 산업 평균 수준까지 올릴 계획이라고 전했다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-fc58f205",
+   "value_text": "약 70~80%",
+   "value_pct": null,
+   "period": "2026년 2월 4일 기준 계획",
+   "scope": "기아 유럽 인센티브의 산업 평균 대비 수준",
+   "relevance": "direct",
+   "note": "MI 등급 B. 인센티브를 산업 평균 수준까지 상향할 계획.",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서 기아가 유럽 인센티브를 산업 평균 수준(약 70~80%)까지 상향할 계획이라고 밝혔다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-a8481180",
+   "value_text": "약 3,400 억 원",
+   "value_pct": null,
+   "period": "2025년 4분기",
+   "scope": "유럽 시장 경쟁 심화에 따른 기아 인센티브 비용 증가",
+   "relevance": "direct",
+   "note": "MI 등급 B. 유럽 인센티브 비용 증가액.",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서 2025년 4분기 기아의 인센티브 비용이 유럽 시장의 경쟁 심화(전기차 중심)로 약 3,400억 원 증가했다고 밝혔다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-a8481180",
+   "value_text": "약 $200",
+   "value_pct": null,
+   "period": "2025년 4분기 전분기 대비",
+   "scope": "기아 미국 인센티브 증가",
+   "relevance": "indirect",
+   "note": "MI 등급 B. 같은 OEM의 미국 시장 인센티브 증가액으로 EU 시장에는 간접적.",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서 2025년 4분기 기아의 인센티브 비용이 유럽 시장의 경쟁 심화(전기차 중심)로 약 3,400억 원 증가했다고 밝혔다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-daddd2e4",
+   "value_text": "약 70~80%",
+   "value_pct": null,
+   "period": "2026년 2월 4일 기준 계획",
+   "scope": "기아 유럽 인센티브의 산업 평균 대비 수준",
+   "relevance": "direct",
+   "note": "MI 등급 B. 인센티브를 산업 평균 수준까지 높일 계획.",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서 기아가 유럽 인센티브를 산업 평균 수준(약 70~80%)까지 높일 계획이라고 전했다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  }
+ ]
+}

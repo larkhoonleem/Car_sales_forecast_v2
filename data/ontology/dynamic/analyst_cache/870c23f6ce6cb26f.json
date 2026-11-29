@@ -1,0 +1,98 @@
+{
+ "key": [
+  "H14",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "629264-2",
+   "value_text": "1월 24.5만 대 → 2월 24.0만 대",
+   "value_pct": null,
+   "period": "2024년 1월→2월",
+   "scope": "기아 글로벌 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 설날 연휴에 따른 판매 감소로, EU 판매일수 효과와 유사한 글로벌 사례.",
+   "date": "2024-03-26",
+   "source": "하이투자증권",
+   "claim": "2월 판매량이 1월 24.5만 대에서 24.0만 대로 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629264",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "629081-1",
+   "value_text": "4.5%",
+   "value_pct": -4.5,
+   "period": "2024년 2월, 전년 대비",
+   "scope": "기아 글로벌 도매 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 영업일수 조정 전 감소율이며, 영업일수 감안 시 전년과 유사.",
+   "date": "2024-03-20",
+   "source": "유진투자증권",
+   "claim": "2월 글로벌 도매 판매는 전년 대비 4.5% 감소했지만 영업일수 조정 시 전년과 유사했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629081",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "629081-1",
+   "value_text": "24.3만대",
+   "value_pct": null,
+   "period": "2024년 2월",
+   "scope": "기아 글로벌 도매 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 영업일수 차이가 반영된 글로벌 도매 판매량.",
+   "date": "2024-03-20",
+   "source": "유진투자증권",
+   "claim": "2월 글로벌 도매 판매는 전년 대비 4.5% 감소했지만 영업일수 조정 시 전년과 유사했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=629081",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "653518-1",
+   "value_text": "92.1만대",
+   "value_pct": null,
+   "period": "3Q26",
+   "scope": "현대차 글로벌 도매 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 국내 파업 및 영업일수 감소 영향이 함께 반영된 판매량.",
+   "date": "2026-10-30",
+   "source": "IBK투자증권",
+   "claim": "3Q26 글로벌 도매 판매량이 92.1만대로 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653518",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "653518-1",
+   "value_text": "-11.3%",
+   "value_pct": -11.3,
+   "period": "3Q26, 전년 대비",
+   "scope": "현대차 글로벌 도매 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 국내 파업 및 영업일수 감소 영향이 함께 반영된 감소율.",
+   "date": "2026-10-30",
+   "source": "IBK투자증권",
+   "claim": "3Q26 글로벌 도매 판매량이 92.1만대로 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653518",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "630409-1",
+   "value_text": "1Q24 96만대에서 2Q24 105만대",
+   "value_pct": null,
+   "period": "1Q24→2Q24",
+   "scope": "현대차 전체 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 아산공장 가동 재개 및 영업일수 증가에 따른 판매량 증가 전망.",
+   "date": "2024-04-26",
+   "source": "메리츠증권",
+   "claim": "전체 판매량이 1Q24 96만대에서 2Q24 105만대로 증가한다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=630409",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

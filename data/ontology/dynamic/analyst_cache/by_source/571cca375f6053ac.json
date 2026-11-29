@@ -1,0 +1,113 @@
+{
+ "key": [
+  "V_SENT>C_MARKET",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "648298-4",
+   "value_text": "5.8% 감소",
+   "value_pct": -5.8,
+   "period": "2026년 1분기 (전년비)",
+   "scope": "미국 전체 시장 판매",
+   "relevance": "direct",
+   "note": "증권사 리포트(유진투자증권). EV 판매 감소와 시장 수요 둔화로 미국 시장 판매가 전년비 감소",
+   "date": "2026-04-13",
+   "source": "유진투자증권",
+   "claim": "미국 시장의 EV 판매 감소와 수요 둔화로 1분기 전체 시장 판매가 전년 대비 5.8% 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648298",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648790-4",
+   "value_text": "7.2% 감소",
+   "value_pct": -7.2,
+   "period": "2026년 1분기 (전년 동기 대비)",
+   "scope": "글로벌 산업 수요",
+   "relevance": "indirect",
+   "note": "증권사 리포트(iM증권). 미국 도매 판매 증가를 제한한 산업 수요 감소로 언급",
+   "date": "2026-04-27",
+   "source": "iM증권",
+   "claim": "26.1Q 미국 도매 판매 증가는 높은 기저와 산업 수요 감소로 제한됐다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648790",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648159-1",
+   "value_text": "-2.6%",
+   "value_pct": -2.6,
+   "period": "2026년 1분기 (전년비)",
+   "scope": "현대차 글로벌 판매량 97.5만대",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 미국 수요 둔화와 유럽 판매 부진이 원인",
+   "date": "2026-04-07",
+   "source": "한화투자증권",
+   "claim": "1Q 글로벌 판매량이 97.5만대로 2.6% 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648159",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "650468-1",
+   "value_text": "-7.1%",
+   "value_pct": -7.1,
+   "period": "2026년 2분기 (전년비)",
+   "scope": "현대차 글로벌 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 글로벌 수요 둔화와 협력사 화재로 인한 공급 차질이 혼재",
+   "date": "2026-07-06",
+   "source": "한화투자증권",
+   "claim": "2Q26 글로벌 판매량이 전년 동기 대비 감소하고 기존 전망치를 1.1만대 하회했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650468",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-cf30c7afedce-14",
+   "value_text": "1.2% 감소",
+   "value_pct": -1.2,
+   "period": "2025년 6월 (전년비)",
+   "scope": "글로벌 신차 판매",
+   "relevance": "indirect",
+   "note": "MI grade B (J.D. Power / GlobalData). 북미·서유럽 약세",
+   "date": "2025-06-25",
+   "source": "J.D. Power / GlobalData",
+   "claim": "북미와 서유럽의 약세로 글로벌 6월 판매가 전년 대비 1.2% 감소할 전망이다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-4ebcf717a3fd-16",
+   "value_text": "2% increase",
+   "value_pct": 2.0,
+   "period": "2025년 연간 전망 (전년비)",
+   "scope": "글로벌 경량차 판매",
+   "relevance": "indirect",
+   "note": "MI grade B (J.D. Power / GlobalData). 인플레이션 압력 완화 환경을 배경으로 함",
+   "date": "2024-12-19",
+   "source": "J.D. Power / GlobalData",
+   "claim": "인플레이션 압력 완화 환경에서 2025년 글로벌 경차 판매가 증가할 전망이다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-12-19-jd-power-globaldata-automotive-forecast-december-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "635894-1",
+   "value_text": "-2.2%",
+   "value_pct": -2.2,
+   "period": "2024년 3분기",
+   "scope": "글로벌 시장 성장률",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). 글로벌 시장 성장률 둔화 수치",
+   "date": "2024-10-25",
+   "source": "SK증권",
+   "claim": "3Q24 글로벌 도매판매량이 전년 대비 3.3% 감소했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=635894",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

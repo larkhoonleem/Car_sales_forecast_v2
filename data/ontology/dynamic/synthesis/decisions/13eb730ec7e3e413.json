@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "H2",
+   "effect_pct": 3.0,
+   "basis_used": "both",
+   "rationale": "실측 정상화 효과는 +10.4%이나, 현대차 유럽 판매 -9.8%(chain_id 651034-3)와 글로벌 판매 -11.3%(chain_id 653498-1)는 차질의 존재만 뒷받침하고 EV9 독일 판매와는 간접적이다. DLinear가 이미 63대에서 87대 수준의 반등을 반영했으므로 실측을 더 신뢰하되 추가 효과는 +3.0%로 축소한다."
+  },
+  {
+   "rule": "MI1",
+   "effect_pct": 2.0,
+   "basis_used": "b",
+   "rationale": "유럽 전기차 판매가 2026년 약 20% 증가할 전망이라는 B등급 근거(chain_id MI-2a2c4fb4)는 상승 방향을 지지한다. 다만 영국의 1,500~3,750파운드 보조금 등 A등급 정책은 독일 KBA 판매에 간접적이고 시장 성장도 DLinear에 일부 반영됐다고 보아 +2.0%만 적용한다."
+  },
+  {
+   "rule": "MI2",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "B등급 자료에서 기아가 유럽 인센티브를 산업 평균의 약 70~80% 수준까지 높이고(chain_id MI-daddd2e4), 경쟁 심화로 관련 비용이 약 3,400억원 증가했다(chain_id MI-a8481180). 수치는 판매 감소율이 아니라 경쟁 강도의 지표이므로 독일 EV9 효과는 -2.0%로 보수적으로 반영한다."
+  },
+  {
+   "rule": "MI3",
+   "effect_pct": -5.0,
+   "basis_used": "b",
+   "rationale": "A등급 비교 사례에서 신차 출시에도 Ford Model e 판매가 9% 감소했고(chain_id MI-62033858), B등급 자료는 유럽 신차 효과에 따른 친환경차 판매 증가를 +60%로 제시한다(chain_id MI-9ca86399). IONIQ 3의 EV9 직접 대체성은 제한적이므로 경쟁 압력만 절충해 -5.0%를 적용한다."
+  },
+  {
+   "rule": "MI4",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "A등급 자료에서 독일 제휴 충전소 할인은 최대 30%(chain_id MI-fd209a11)로 수요에 우호적이지만, 영국 충전기 설치비 75%·최대 500파운드 지원(chain_id MI-b02cbdbf)은 독일 판매에 간접적이다. EV9의 기존 급속충전 경쟁력과 DLinear 반영 가능성을 고려해 +1.0%만 적용한다."
+  },
+  {
+   "rule": "MI5",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "B등급 근거가 현대차 유럽 도매판매 -18.1%(chain_id 653523-9)를 보이는 반면 독일 BEV 판매는 +95%(chain_id MI-ce6b7b4c), 유럽 BEV 판매는 +60%(chain_id MI-f2775412)로 상충한다. 신호 자체도 B·C등급 기준 약한 하락이고 광범위한 시장 흐름은 DLinear에 반영됐다고 보아 추가 효과는 0%로 둔다."
+  }
+ ]
+}

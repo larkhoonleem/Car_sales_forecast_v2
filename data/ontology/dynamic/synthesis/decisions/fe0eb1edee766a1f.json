@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과는 상관 -0.01로 가설과 반대여서 0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%와 고유가 국면의 글로벌 HEV 판매 +27%(chain 648721-2)는 전동화 수요의 상방 가능성을 뒷받침한다. 다만 유럽의 과거 관계가 약하고 대부분 최근 실적과 DLinear에 반영됐으며 C_EVSHARE fit도 24%에 불과해 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 미반영 효과는 2026-11 +0.2%, 이후 +0.1%이며, IEA는 유럽 EV 판매가 2026년 약 +20% 증가할 것으로 전망했다(MI-2a2c4fb4, B등급). 다만 시장 전망에는 지원 외 요인도 포함되고 영국 보조금은 £37,000 상한으로 EV9 직접 수혜가 제한적이므로 +0.2%만 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.1,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE에는 실측치가 없지만 영국의 충전기 보조금이 소켓당 £350까지 지원된다는 공식 정보(MI-3725fd2e, A등급)가 있다. 영국의 유럽 BEV 비중이 17.0%이고 충전 인프라 효과의 별도 판매 탄력성이 없어 +0.1%로 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 실측 추가 효과는 실업률의 최근 변화가 0.00%p이고 과거 관계도 가설과 반대여서 0.0%이며, 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률만의 효과로 분리할 수 없는 간접 수치다. C_MARKET fit이 0%이고 DLinear가 기존 경기 흐름을 이미 반영한 것으로 보아 0.0%를 적용한다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET은 신차 가격의 미반영 변화가 -0.01%에 그쳐 실측 추가 효과가 0.0%이며, 미국 현대차 판매 +12.7%(chain 644021-1)는 유럽 가격 효과와 범위가 맞지 않는다. 최근 가격 흐름이 사실상 정체이고 C_MARKET fit도 0%이므로 별도 보정하지 않는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE은 예측 기간에 EV9에 적용되는 신규 유럽 관세 일정이나 실측 효과가 없고, 가격 10% 인상 시 미국 수출 -20%(chain 640156-3)는 미국 대상 간접 수치라 이전할 수 없다. EU 중국산 EV 비중이 20% 미만이라는 MI도 C등급(MI-84881c20)이며 한국산 EV9의 상대 점유율 효과를 정량화하지 못해 0.0%로 둔다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 5.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 차질 전후 실적은 74대 대비 67대로 정상화 효과 +10.4%를 가리키지만, 약 5.5만대 생산 차질 근거(chain 653013-1)는 현대차 글로벌 기준으로 기아 EV9에 간접적이다. 최근 EV9 판매 부진과 낮은 지도 설명력을 감안해 2026-11~2027-01 공급 회복분을 절반 수준인 +5.0%만 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE은 재고일수 변화에서 유래한 합성 인센티브 신호가 -3%에 불과해 크기 산정에 사용할 수 없고, 중국 정책 인센티브의 글로벌 판매 +5%(chain t1-96547f185529-10)는 EV9 유럽 점유율에 직접 적용할 수 없다. 기아의 유럽 인센티브 상향 계획은 B등급이지만 EV9 가격 인상 신호와 상충하므로 별도 효과를 0.0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE은 IONIQ 3 출시(MI-4c7e411e, A등급)와 XPENG G9L의 영국 £65,000 출시(MI-a732b994, C등급) 등 경쟁 강화 방향은 확인되지만, EV9 점유율 잠식률을 나타내는 실측 또는 분석 수치가 없다. 세그먼트와 가격대의 직접 비교도 불충분하므로 규칙에 따라 0.0%로 둔다.)"
+  }
+ ]
+}

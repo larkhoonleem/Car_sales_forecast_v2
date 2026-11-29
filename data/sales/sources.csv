@@ -1,26 +1,47 @@
 series,geography,granularity,source_name,source_url,retrieved_on,notes
-Hyundai,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-us-sales-figures/,2026-10-31,2015-01 through 2026-09; GCBC can revise historical figures.
-Kia,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-us-sales-figures/,2026-10-31,2015-01 through 2026-09; GCBC can revise historical figures.
-Genesis,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/genesis-us-sales-figures/,2026-10-31,2016-08 through 2026-09; GCBC can revise historical figures.
-Hyundai_Elantra,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-elantra-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Hyundai_Tucson,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-tucson-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Hyundai_Kona,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-kona-sales-figures/,2026-10-31,2018-02 through 2026-09; blank before first sale.
-Hyundai_Ioniq5,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-ioniq-5-sales-figures/,2026-10-31,2021-12 through 2026-09; blank before first sale.
-Hyundai_Palisade,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-palisade-sales-figures/,2026-10-31,2019-06 through 2026-09; blank before first sale.
-Hyundai_SantaFe,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-santa-fe-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Hyundai_Sonata,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-sonata-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Hyundai_Venue,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-venue-sales-figures/,2026-10-31,2019-11 through 2026-09; blank before first sale.
-Hyundai_SantaCruz,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-santa-cruz-sales-figures/,2026-10-31,2021-07 through 2026-09; blank before first sale.
-Hyundai_Ioniq6,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-ioniq-6-sales-figures/,2026-10-31,2023-03 through 2026-09; blank before first sale.
-Hyundai_Ioniq9,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-ioniq-9-sales-figures/,2026-10-31,2025-05 through 2026-09; blank before first sale.
-Kia_Sportage,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-sportage-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Kia_Sorento,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-sorento-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Kia_Telluride,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-telluride-sales-figures/,2026-10-31,2019-02 through 2026-09; blank before first sale.
-Kia_K5,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-k5-sales-figures/,2026-10-31,2020-07 through 2026-09; blank before first sale.
-Kia_Forte,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-forte-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Kia_Carnival,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-carnival-sedona-sales-figures/,2026-10-31,2015-12 through 2026-09; blank before first sale.
-Kia_Soul,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-soul-sales-figures/,2026-10-31,2015-01 through 2026-09; blank before first sale.
-Kia_Seltos,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-seltos-sales-figures/,2026-10-31,2020-01 through 2026-09; blank before first sale.
-Kia_Niro,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-niro-sales-figures-usa-canada/,2026-10-31,2017-01 through 2026-09; blank before first sale.
-Kia_EV6,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-ev6-sales-figures/,2026-10-31,2022-02 through 2026-09; blank before first sale.
-Kia_EV9,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-ev9-sales-figures/,2026-10-31,2023-11 through 2026-09; blank before first sale.
+Hyundai,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-us-sales-figures/,2026-11-28,2015-01 through 2026-10; GCBC can revise historical figures.
+Kia,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-us-sales-figures/,2026-11-28,2015-01 through 2026-10; GCBC can revise historical figures.
+Genesis,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/genesis-us-sales-figures/,2026-11-28,2016-08 through 2026-10; GCBC can revise historical figures.
+Hyundai_Elantra,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-elantra-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Hyundai_Tucson,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-tucson-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Hyundai_Kona,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-kona-sales-figures/,2026-11-28,2018-02 through 2026-10; blank before first sale.
+Hyundai_Ioniq5,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-ioniq-5-sales-figures/,2026-11-28,2021-12 through 2026-10; blank before first sale.
+Hyundai_Palisade,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-palisade-sales-figures/,2026-11-28,2019-06 through 2026-10; blank before first sale.
+Hyundai_SantaFe,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-santa-fe-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Hyundai_Sonata,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-sonata-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Hyundai_Venue,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-venue-sales-figures/,2026-11-28,2019-11 through 2026-10; blank before first sale.
+Hyundai_SantaCruz,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-santa-cruz-sales-figures/,2026-11-28,2021-07 through 2026-10; blank before first sale.
+Hyundai_Ioniq6,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-ioniq-6-sales-figures/,2026-11-28,2023-03 through 2026-10; blank before first sale.
+Hyundai_Ioniq9,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/hyundai-ioniq-9-sales-figures/,2026-11-28,2025-05 through 2026-10; blank before first sale.
+Kia_Sportage,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-sportage-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Kia_Sorento,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-sorento-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Kia_Telluride,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-telluride-sales-figures/,2026-11-28,2019-02 through 2026-10; blank before first sale.
+Kia_K5,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-k5-sales-figures/,2026-11-28,2020-07 through 2026-10; blank before first sale.
+Kia_Forte,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-forte-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Kia_Carnival,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-carnival-sedona-sales-figures/,2026-11-28,2015-12 through 2026-10; blank before first sale.
+Kia_Soul,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-soul-sales-figures/,2026-11-28,2015-01 through 2026-10; blank before first sale.
+Kia_Seltos,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-seltos-sales-figures/,2026-11-28,2020-01 through 2026-10; blank before first sale.
+Kia_Niro,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-niro-sales-figures-usa-canada/,2026-11-28,2017-01 through 2026-10; blank before first sale.
+Kia_EV6,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-ev6-sales-figures/,2026-11-28,2022-02 through 2026-10; blank before first sale.
+Kia_EV9,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/kia-ev9-sales-figures/,2026-11-28,2023-11 through 2026-10; blank before first sale.
+Tesla_ModelY,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/tesla-model-y-sales-figures/,2026-11-28,2020-01 through 2026-09; blank before first sale. EV competitor.
+Toyota_bZ4X,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/toyota-bz4x-sales-figures/,2026-11-28,2022-05 through 2026-10; blank before first sale. EV competitor.
+Ford_MustangMachE,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/ford-mustang-mach-e-sales-figures/,2026-11-28,2020-12 through 2026-10; blank before first sale. EV competitor.
+Rivian_R1S,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/rivian-r1s-sales-figures/,2026-11-28,2022-10 through 2026-09; blank before first sale. EV competitor.
+Chevrolet_EquinoxEV,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/chevrolet-equinox-ev-sales-figures/,2026-11-28,2024-04 through 2026-09; blank before first sale. EV competitor.
+Honda_Prologue,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/honda-prologue-sales-figures/,2026-11-28,2024-04 through 2026-10; blank before first sale. EV competitor.
+Cadillac_Lyriq,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/cadillac-lyriq-sales-figures/,2026-11-28,2022-09 through 2026-09; blank before first sale. EV competitor.
+Tesla,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/tesla-us-sales-figures/,2026-11-28,2015-01 through 2026-09; DLinear input.
+Toyota,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/toyota-us-sales-figures/,2026-11-28,2015-01 through 2026-10; DLinear input.
+Ford,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/ford-us-sales-figures/,2026-11-28,2015-01 through 2026-10; DLinear input.
+Chevrolet,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/chevrolet-us-sales-figures/,2026-11-28,2015-01 through 2026-09; DLinear input.
+Cadillac,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/cadillac-us-sales-figures/,2026-11-28,2015-01 through 2026-09; DLinear input.
+Honda,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/honda-us-sales-figures/,2026-11-28,2015-01 through 2026-10; DLinear input.
+Rivian,United States,brand-month,GoodCarBadCar,https://www.goodcarbadcar.net/rivian-us-sales-figures/,2026-11-28,2022-03 through 2026-09; DLinear input.
+Cadillac_Optiq,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/cadillac-optiq-sales-figures/,2026-11-28,2025-01 through 2026-09; DLinear input.
+Cadillac_Vistiq,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/cadillac-vistiq-sales-figures/,2026-11-28,2025-01 through 2026-09; DLinear input.
+Cadillac_EscaladeIQ,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/cadillac-escalade-iq-sales-figures/,2026-11-28,2025-01 through 2026-09; DLinear input.
+Chevrolet_BlazerEV,United States,model-month,GoodCarBadCar,https://www.goodcarbadcar.net/chevrolet-blazer-ev-sales-figures/,2026-11-28,2024-04 through 2026-09; DLinear input.
+region_US,US,region-month,Ember (CC-BY-4.0),https://files.ember-energy.org/public-downloads/transport/outputs/monthly_ev_sales.csv,2026-11-28,"Monthly registrations: all drivetrains, BEV, PHEV. DLinear inputs (4) and (5)."
+region_DE,DE,region-month,Ember (CC-BY-4.0),https://files.ember-energy.org/public-downloads/transport/outputs/monthly_ev_sales.csv,2026-11-28,"Monthly registrations: all drivetrains, BEV, PHEV. DLinear inputs (4) and (5)."
+region_EU,EU,region-month,Ember (CC-BY-4.0),https://files.ember-energy.org/public-downloads/transport/outputs/monthly_ev_sales.csv,2026-11-28,"Monthly registrations: all drivetrains, BEV, PHEV. DLinear inputs (4) and (5)."

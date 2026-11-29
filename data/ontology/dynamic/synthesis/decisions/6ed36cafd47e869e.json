@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄로 연료 가격이 2026-02 대비 +26.8% 올랐지만 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 0.0%였다. 다만 (b) 고유가 국면의 HEV 판매 +27%(chain 648721-2)는 간접 근거이고 유럽에서는 정책 영향이 더 크며 최근 실적에도 상당 부분 반영됐다고 보아 C_EVSHARE에 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 추가 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b)는 2026년 유럽 EV 판매가 약 +20% 증가할 전망이라는 MI-2a2c4fb4(등급 B)다. 연간 전망 대부분은 DLinear와 최근 EV 비중 상승에 이미 포함됐고 지도 설명력도 24%에 그쳐, 직접 계산치 상단인 +0.2%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a) 실측 효과가 없지만 영국의 충전기 설치비 75%·최대 £500 지원(MI-b02cbdbf, 등급 A)과 사업자 소켓당 £350 지원(MI-3725fd2e, 등급 A)이 구매 장벽을 낮춘다. 다만 영국 비중은 유럽 BEV의 17.0%이고 판매 탄력성이 제시되지 않아 C_EVSHARE에 +0.2%만 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p이나 최근 3개월 대비 변화가 없어 추가 효과가 0.0%이고, 과거 관계도 가설과 반대였다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률에 직접 귀속되지 않는 간접 수치이며 C_MARKET fit이 0%이므로 별도 보정하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격의 최근 미반영 변화가 -0.01%에 불과해 추가 효과가 0.0%다. (b)의 미국 판매 +12.7%(chain 644021-1)는 유럽 가격 효과와 직접 연결되지 않고 C_MARKET fit도 0%이므로 적용하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 +14% 인센티브 신호는 합성 데이터여서 크기 산정에는 쓰지 않았으며, 유럽 경쟁 심화로 경쟁사의 인센티브가 산업 평균의 약 70~80%까지 높아진다는 MI-fc58f205(등급 B)를 방향 근거로 삼았다. 중국 인센티브의 글로벌 판매 효과 +5.1%(chain t1-4510bc54fec4-9)는 지역·대상이 다른 간접 수치이므로 VW ID.4/ID.5의 C_SHARE에는 -0.5%만 적용한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 IONIQ 3의 유럽 출시와 497km 주행거리(MI-4c7e411e, 등급 A), 터키 생산 확대(MI-3495cefe, 등급 B)가 있으나 경쟁차의 실제 가격·할인 폭이나 점유율 잠식 수치가 없다. 해당 정보는 경쟁 신차 효과에는 해당할 수 있어도 이 가격 edge의 크기를 정할 근거는 부족하므로 0%로 둔다.)"
+  }
+ ]
+}

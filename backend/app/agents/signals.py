@@ -105,6 +105,11 @@ def _wanted(target: str, targets: list[str], question: str) -> bool:
         return True
     lowered = target.lower()
     wanted = {t.lower() for t in targets} | {t.split("_")[0].lower() for t in targets} | {INDUSTRY}
+    # market-level series (US, EU, GLOBAL) and brand supply series (e.g. "US:Kia") of the asked targets
+    from app.agents import persona
+    rows = [r for r in persona.TARGET_ROWS if r["target"] in targets]
+    markets = {r["market"] for r in rows}
+    wanted |= {"global"} | {m.lower() for m in markets} | {f"{m}:{t.split('_')[0]}".lower() for m in markets for t in targets}
     model = lowered.split("_", 1)[-1].replace("_", " ")
     return lowered in wanted or (len(model) > 2 and model in question.lower())
 

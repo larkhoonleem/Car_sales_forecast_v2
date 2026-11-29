@@ -1,0 +1,53 @@
+{
+ "key": [
+  "V_RIVAL_PRICE>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "651050-2",
+   "value_text": "-6.9%",
+   "value_pct": -6.9,
+   "period": "2026년 분기 실적(2026-07-24 리포트)",
+   "scope": "현대차 자동차부문 전체 판매량(99.2만대), 북미/유럽 판매 부진과 인센티브 증가 맥락",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 전 지역 합산 판매 감소율이며 EU EV 내 특정 차종 점유율이 아님. 경쟁 심화에 따른 인센티브 증가와 함께 언급됨.",
+   "date": "2026-07-24",
+   "source": "한화투자증권",
+   "claim": "북미·유럽 판매 부진을 만회하기 위한 인센티브 지급이 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651050",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651050-2",
+   "value_text": "99.2만대",
+   "value_pct": null,
+   "period": "2026년 분기 실적(2026-07-24 리포트)",
+   "scope": "현대차 자동차부문 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 판매 대수 수준이며 감소율 -6.9%와 짝을 이룸.",
+   "date": "2026-07-24",
+   "source": "한화투자증권",
+   "claim": "북미·유럽 판매 부진을 만회하기 위한 인센티브 지급이 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651050",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-776da840",
+   "value_text": "13%",
+   "value_pct": null,
+   "period": "2024년 1분기 (전년 동기 대비)",
+   "scope": "Tesla 자동차 판매 매출 감소(가격 인하로 평균 판매가격 하락)",
+   "relevance": "indirect",
+   "note": "MI grade A (SEC 공시). 판매 대수가 아닌 매출 감소율이고 경쟁사 자체 가격 인하 효과라서 간접에 해당함.",
+   "date": "2024-04-24",
+   "source": "Tesla (SEC filing) (MI A)",
+   "claim": "Tesla는 2024년 4월 24일 공시한 10-Q에서, 2024년 1분기(3월 31일 마감) 자동차 판매 매출이 전년 동기 대비 13% 감소했으며 주된 이유가 차량 전반의 전년 대비 가격 인하에 따른 평균 판매가격 하락이라고 밝혔다.",
+   "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828024017503/tsla-20240331.htm",
+   "origin": "mi",
+   "grade": "A"
+  }
+ ]
+}

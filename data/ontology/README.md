@@ -60,3 +60,21 @@ policy, tariffs, plant strikes).
 The starter rows: `first_us_sales` comes from the GoodCarBadCar data; segment and powertrains are a
 draft from general knowledge; U.S. plants are filled in only where a report states them. Every row is
 `verified=no`, and the persona has to label unverified attributes as such — set `yes` after checking.
+
+## `battery_supply.csv` — hand-edited
+
+Which SK On battery product each vehicle uses in each market. SK On supplies batteries to these five
+models only — Kia EV6, Hyundai IONIQ 5, Kia EV9, Hyundai IONIQ 9 and Ford Puma — and they are sold
+only in Korea, the U.S. and Europe (Ford Puma: Europe only). A missing (target, market) row means the
+model is not sold there with an SK On battery.
+
+| Column | Example | Notes |
+|---|---|---|
+| `target` | `Kia_EV6` | Same ids as `models.csv` |
+| `market` | `KR`, `US`, `EU` | |
+| `battery_product` | `NE PE`, `MV/ME_US`, `MV/ME`, `BEV-M` | SK On product name, kept exactly as given |
+| `supplier` | `SK On` | |
+| `source`, `verified` | | Rows come from SK On's supply table and are `verified=yes` |
+
+Product names have the same pattern across models: in the U.S. every model uses `MV/ME_US`; IONIQ 5
+and EV6 use `NE PE` in Korea and Europe; IONIQ 9 and EV9 use `MV/ME` in Korea and Europe.

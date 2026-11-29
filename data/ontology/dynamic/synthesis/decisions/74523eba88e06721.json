@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 연료가격의 미반영 상승 +3.90%에도 과거 상관이 -0.01로 가설과 반대여서 +0.0%다. 다만 이란 전쟁·호르무즈 봉쇄 → 연료가격 상승과 MI-8496a60b의 연료비 절감 확대 35%(MI C), 648721-2의 고유가 국면 HEV 판매 +27%를 감안하되 간접 근거이고 C_EVSHARE fit이 0%라 +1.0%만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 적용 가능한 (a) 정책구간 수치가 없지만, MI-2a2c4fb4는 2026년 유럽 EV 판매를 약 +20%로 전망했다(MI B). 다만 이는 정책만의 효과가 아니며 영국 보조금은 가격 £37,000 이하로 제한되고 영국 비중도 17.0%이므로, DLinear 중복과 fit 0%를 고려해 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE의 실측 (a)와 판매효과 수치는 없지만, MI-b02cbdbf 등 영국 충전기 설치비 75%·최대 £500 지원(MI A)과 MI-5ddd8b87의 EU 충전 인프라 확충 계획(MI B)은 방향상 긍정적이다. 영국의 유럽 BEV 비중 17.0%와 인프라 효과의 장기성을 감안해 +0.2%로 제한한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률 미반영 변화가 0.00이고 과거 관계도 가설과 반대여서 +0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률의 직접 효과가 아니며 C_MARKET fit도 0%이므로 추가 효과를 0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고 추가 변화는 -0.01%여서 미반영 효과가 +0.0%다. (b)의 기아 유럽 판매목표 +11.1%(647190-3)는 VW ID. Buzz의 가격 효과를 측정하지 않으므로 추가 보정하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 VW 인센티브 +14%는 합성 데이터라 크기에 쓰지 않았고, 5% 판매효과(t1-96547f185529-10)는 중국 폐차 인센티브 사례로 간접성이 높다. 유럽 인센티브 상승을 언급한 MI-f57b7689도 기아 관련 MI B이며 VW 자체 판촉을 확인하지 못해 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE의 MI-4c7e411e·MI-27f40720(MI A)은 IONIQ 3 출시 사실만 제시하고 가격·할인 수치가 없으며, 소형 IONIQ 3는 ID. Buzz와 직접 같은 세그먼트라고 보기 어렵다. VW ID. Buzz 점유율 잠식 규모를 잴 근거가 없어 0%로 둔다.)"
+  }
+ ]
+}

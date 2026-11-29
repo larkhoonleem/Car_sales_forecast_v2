@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 상관 -0.01로 방향이 가설과 반대여서 추가 효과가 0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%와 (b)의 고유가 국면 HEV 판매 +27%(chain 648721-2)는 전동화 수요 이동을 지지한다. 다만 (b)는 글로벌 HEV 간접 수치이고 C_EVSHARE 설명력도 24%에 불과해 +1.0%만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 2026-11 +0.2%, 2026-12~2027-04 +0.1%이며, (b)는 유럽 EV 판매가 2026년 약 20% 증가한다는 MI-2a2c4fb4(B)를 제시한다. 그러나 20%는 지원정책만의 효과가 아니고 기존 증가세가 최근 실적과 DLinear에 상당 부분 반영됐으므로 +0.2%만 적용한다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE의 (a)는 독일 대리 지표로 영국·프랑스 자격 효과를 측정하지 못해 +0.0%이며, (b)의 +123%(chain 650565-1)는 기아 국내 EV 판매로 Enyaq의 지원 자격과 무관하다. Enyaq의 국가별 자격·지원액이 확인되지 않아 0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없지만 영국 충전기 설치비의 75%, 최대 £500 지원(MI-b02cbdbf, A) 등 공식 시장정보가 EV 구매 장벽 완화를 지지한다. 영국의 유럽 BEV 비중이 17.0%이고 효과 수치가 직접 제시되지 않았으며 C_EVSHARE fit도 낮아 +0.2%로 제한한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 최근 미반영 변화가 0.00이고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서·중부 유럽 시장 +0.1% 전망(chain t1-2478b6eb9548-5)은 시장 정체를 시사하지만 실업 효과를 분리하지 못하며 C_MARKET fit이 0%이므로 별도 조정하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격의 기존 -0.7% 기여가 대부분 실적에 반영됐고 최근 추가 변화가 -0.01%여서 효과가 +0.0%다. (b)의 현대차 미국 판매 +12.7%(chain 644021-1)는 지역·브랜드가 달라 유럽 Enyaq의 가격 효과로 이전할 수 없어 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 Skoda 인센티브 +7%라는 합성 데이터뿐이어서 크기를 적용할 수 없고, (b)의 인센티브 효과 +5%(chain t1-96547f185529-10)는 중국발 글로벌 간접 수치다. 유럽 MI B도 기아 인센티브에 관한 것으로 Enyaq 자체 인센티브가 아니므로 별도 점유율 효과는 0%다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE의 MI는 IONIQ 3 출시와 497km 주행거리(MI-4c7e411e, A)를 확인하지만 경쟁차 가격 인하나 할인 폭은 제시하지 않는다. 출시 효과를 가격 edge에 잘못 대입하지 않기 위해 수치 근거가 없는 이번 효과는 0%로 둔다.)"
+  }
+ ]
+}

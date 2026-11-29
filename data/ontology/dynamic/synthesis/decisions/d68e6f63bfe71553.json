@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01이라 추가 효과를 0.0%로 산출했지만, (b) chain 648721-2는 고유가 국면의 글로벌 HEV 판매 +27%를 제시한다. 유럽에서는 정책 영향이 더 크고 DLinear가 유가 상승을 상당 부분 반영했으므로 EV 비중 효과는 +2.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b) chain MI-2a2c4fb4는 유럽 EV 판매가 2026년 약 +20% 증가할 것으로 전망한다(MI B). 다만 연간 증가 전망과 지원 확대의 대부분이 최근 실적 및 DLinear에 반영됐고 지도 설명력도 24%에 그쳐 +0.5%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 측정된 (a)가 없지만 영국 충전기 보조금 관련 공식 사실(MI A)과 chain 650565-1의 기아 유럽 EV 판매 증가분 1.5만대가 방향을 지지한다. 영국 비중이 유럽 BEV의 17.0%이고 해당 증가분을 충전 지원만의 효과로 볼 수 없어 +0.5%만 반영한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 최근 미반영 변화가 0.00이고 과거 관계도 가설과 반대여서 0.0%이며, (b) chain t1-7c66e4460504-11의 서유럽 판매 -2.2%는 실업률 단독 효과가 아니다. C_MARKET 지도 설명력이 0%이고 DLinear 중복 가능성이 커 추가 효과를 0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승의 기존 기여 -0.7%가 대부분 반영됐고 최근 미반영 효과는 +0.0%다. (b) chain 644021-1의 미국 판매 +12.7%는 유럽 가격 효과와 범위·방향이 맞지 않아 사용하지 않고 0%로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: E_TARIFF>C_SHARE의 (a)는 EV6가 한국 생산이지만 미국 관세 대상이 아니며 유럽 예측기간에 해당하는 새 관세 일정도 없다고 판단한다. (b) chain MI-84881c20의 중국산 수입 비중 20% 미만은 MI C의 간접 시장 사실일 뿐 EV6의 관세 효과 수치가 아니므로 0%를 적용한다.)"
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 파업기 112대에서 차질 전 158대로 정상화될 경우 +41.1%지만, DLinear의 2026-11~12 예측 198·194대가 이미 정상 수준을 웃돌아 회복을 반영했다. (b) chain 653013-1의 약 5.5만대 차질은 현대차 글로벌 수치로 기아 EV6에 간접적이므로 추가 적용은 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 1.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 합성 (a)는 기아 유럽 인센티브가 전년 대비 -3%로 큰 변화가 없어 크기 산정에 쓰지 않는다. 기아가 유럽 인센티브를 산업 평균의 약 70~80%까지 높일 계획이라는 MI B chain MI-fc58f205를 반영하되 경쟁 심화에 따른 방어적 판촉인 만큼 점유율 효과는 +1.0%로 제한한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -2.0,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE는 측정된 (a)가 없고, (b) chain 651050-2의 북미·유럽 판매 -6.9%와 €28,950의 IONIQ 3 출시(MI B)가 경쟁 압력을 시사한다. 다만 IONIQ 3는 EV6보다 작은 세그먼트이고 26개 사실 중 21개가 MI C여서 -2.0%만 적용한다."
+  }
+ ]
+}

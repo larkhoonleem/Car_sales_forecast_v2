@@ -1,0 +1,68 @@
+{
+ "key": [
+  "E_OWN_PLAN>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "MI-55833189",
+   "value_text": "38% 감소",
+   "value_pct": -38,
+   "period": "비교 기간 미제시 (2026-08-09 보도)",
+   "scope": "현대 IONIQ 5 미국 판매",
+   "relevance": "direct",
+   "note": "MI 등급 B. 기사 제목 기준이며 비교 기간이 명시되지 않음.",
+   "date": "2026-08-09",
+   "source": "오토트리뷴 (MI B)",
+   "claim": "오토트리뷴은 2026-08-09 기사 제목에서 아이오닉 5의 미국 판매가 38% 감소했다고 보도했으나, 판매 감소의 비교 기간은 제시하지 않았다.",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE94am9sd2RXd0hxYVpXdU85OWtWQlRQXzhmUmVXLU84RWh4NkRDRHFsYmE2QTZRZzNHWExPQk1tbV9FRTJJUjEyTDBKZlVQYzNfM2lHYks0d04zcVQyY3UtbFlqeENnSGxHZE5xVmZoUEo?oc=5",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-983b465f",
+   "value_text": "20,000",
+   "value_pct": null,
+   "period": "2026년 상반기",
+   "scope": "현대 IONIQ 5 미국 판매량",
+   "relevance": "direct",
+   "note": "MI 등급 C. 증감률이 아닌 판매 대수 수준(2만 대 돌파).",
+   "date": "2026-07-03",
+   "source": "Electrek (MI C)",
+   "claim": "Electrek는 2026년 7월 3일 현대차 IONIQ 5의 미국 판매량이 2026년 상반기에 2만 대를 넘어섰다고 보도했다.",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUVhWTG5kZWF3TVhFckVxb05yOE9Ua0VuN21EcDZ1NkhmXzB3SndFZndYZTVDU09UMnVST1hST0xoR1BNdFpkT2VpSGQtR01QODN4b3lxY2RzWXV0dWN6Wl85Mmx0UWl0UURETTBkTVlSNTVkVmh2WWFQeUNvcU90MG9xVnA5Zm9xelg0NnBDNA?oc=5",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "MI-b3a39f3b",
+   "value_text": "55%",
+   "value_pct": null,
+   "period": "2026년 9월 보도 시점",
+   "scope": "테슬라의 미국 EV 시장 점유율 (Cox 데이터)",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 경쟁사 점유율로, IONIQ 5의 EV 내 점유율 환경을 보여주는 간접 지표.",
+   "date": "2026-09-07",
+   "source": "Torque News (MI C)",
+   "claim": "Torque News는 2026년 9월 7일 Cox 데이터를 인용해 테슬라의 미국 전기차 시장 점유율이 55%로 상승했다고 보도했다.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkVtRW5XM3VMOWo3c0w3VHYzbHQtNzRweExNa283aHVrRDlUX1V5X1E5WjJ6Y2ZwLXVYWlJxbTctZ1FtRW5fN0JkenNvSVZheUlEazB1bkpyS2VKaHpPZDlIZzBDQWxGbzRWS0lZN2ppSW83X0l1d2lfaThRc185LWxiM0VRTHg0WE5rLThRZF8wdVp6N2wtRGctUTRIU29zeld4NjFpUUFVbXFHTzR2WGRpWkxseGgzOGZtYU44M0Y?oc=5",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "MI-2dee979f",
+   "value_text": "65,000 to 70,000 vehicles in 2026, up from 42,247",
+   "value_pct": null,
+   "period": "2026년 연간 전망 vs 2025년 실적",
+   "scope": "Rivian 차량 인도량 (미국 EV 경쟁사)",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 경쟁 EV 업체 물량 확대로 미국 EV 시장 내 점유율 경쟁에 간접적으로 영향.",
+   "date": "2026-10-22",
+   "source": "fool.com (MI C)",
+   "claim": "fool.com은 2026년 10월 22일 Rivian이 2026년 전체 차량 인도 전망을 6만5,000~7만 대로 재확인했으며, 이는 2025년 인도량 4만2,247대보다 많다고 보도했다.",
+   "url": "https://www.fool.com/investing/2026/10/22/why-rivians-r2-could-be-worth-far-more-than-its/?source=iedfolrf0000001",
+   "origin": "mi",
+   "grade": "C"
+  }
+ ]
+}

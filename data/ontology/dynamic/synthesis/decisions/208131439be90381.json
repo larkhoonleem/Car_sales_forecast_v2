@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 상승에도 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 +0.0%였고, (b)의 고유가 관련 +27%(chain 648721-2)는 글로벌 HEV 수치라 유럽 BEV에 직접 적용하기 어렵다. 다만 연료비 절감 폭이 35% 확대됐다는 MI-8496a60b(C)를 감안하되, 최근 실적 반영과 지도 fit 0%를 고려해 EV 비중 효과를 +1.0%로 제한한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 측정된 (a)가 없지만, 유럽 EV 판매 +20% 전망(chain MI-2a2c4fb4, B)과 영국의 £1,500·£3,750 Electric Car Grant(MI-663d481f, A), 프랑스 social leasing(MI-5a47bcb6, B)이 상승 방향을 지지한다. 영국·프랑스 비중은 각각 17.0%·15.3%이고 Puma Gen-E의 실제 수혜 자격이 불확실하며 DLinear에도 시장 성장세가 일부 반영됐다고 보아 +2.0%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 판매효과를 측정한 (a)나 직접적인 판매 증가율은 없지만, 영국의 설치비 75%·최대 £500 지원(MI-b02cbdbf, A)과 사업자용 소켓당 £350 지원(MI-3725fd2e, A)이 구매 장벽을 낮춘다. 영국의 유럽 BEV 비중 17.0%와 충전 인프라의 긴 시차를 반영해 EV 비중 효과는 +0.5%로 보수적으로 잡는다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률 상승에도 과거 관계가 가설과 반대이고 최근 미반영 변화도 없어 +0.0%이며, (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 과거 시장 실적이자 실업률 단독 효과가 아니다. C_MARKET fit이 0%이고 DLinear가 기존 경기 흐름을 반영했을 가능성이 높아 추가 효과를 0.0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승에 따른 전년 대비 기여가 -0.7%이나 대부분 최근 실적에 반영됐고, 추가 변화는 +0.0%다. (b)의 기아 유럽 판매목표 +11.1%(chain 647190-3)는 가격 효과가 아닌 회사 목표이므로 신뢰하지 않으며, 낮은 지도 fit을 고려해 추가 효과를 0.0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 재고일수 → 인센티브라는 합성 데이터 귀속과 Ford 인센티브 +2%로 큰 변화가 없으므로 크기를 직접 적용하지 않고, (b)의 인센티브 주도 판매 +5%(chain t1-96547f185529-10)도 중국·글로벌 간접 사례라 신뢰도가 낮다. 다만 기아가 유럽 인센티브를 산업 평균의 약 70~80%까지 높인다는 MI-fc58f205(B)는 Puma Gen-E 점유율에 불리해 -0.5%만 반영하며, 재고 귀속 효과는 별도로 더하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -3.0,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE는 측정된 (a)가 없지만, IONIQ 3의 2026년 8월 유럽 출시(MI-4c7e411e, A), EV3 유럽 목표 5만대(MI-55a17463, B), 기아 유럽 EV 판매 +60% 이상 목표(MI-f8b91f66, B)가 B세그먼트 EV 경쟁 심화를 시사한다. 직접적인 가격 인하 폭은 없고 C_EVSHARE fit도 0%이므로 해당 목표치를 그대로 쓰지 않고 Puma Gen-E의 EV 내 점유율 효과를 -3.0%로 제한한다."
+  }
+ ]
+}

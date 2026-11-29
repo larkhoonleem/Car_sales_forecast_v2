@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과는 2026-11 +4.7%에서 2027-04 +2.1%로 낮아지지만, 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승의 상당 부분이 최근 실적에 이미 반영됐다. 리포트 수치 +27%(글로벌 HEV 판매, chain 648721-2)는 BEV에 간접적이고 C_EVSHARE fit도 0%이므로 +1.5%만 반영한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금의 미반영 변화가 +0.15%에 불과하고, 실측 관계도 가설과 반대여서 (a)가 0.0%로 계산됐다. 별도 (b) 수치도 없어 효과를 0%로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE 관련 미국 EV 비중은 세액공제 종료 영향으로 2026년 3월 6.9%, 전년 대비 -1.9%p였다(chain t1-412e7226d950-6). 다만 종료가 2025-09-30에 발생해 2026-10까지의 실적과 DLinear에 이미 반영됐고, 향후 새 정책 일정도 없으므로 추가 효과는 0%로 판단한다(MI B chain MI-cd7b763b, MI C의 캘리포니아 리베이트는 일부 상쇄)."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 NEVI 연방 예산이 2026년에 대부분 종료된다는 MI B 2건이 하방이지만, 이미 지원된 충전소는 향후에도 개장해 인프라 자체가 감소하는 것은 아니다. 2024년 EV 비중 전망이 12%에서 9%로 낮아진 수치(chain t1-075085fce4b7-10)도 충전만의 효과가 아니므로 -0.5%로 보수 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 2026-11~-12 -0.3%에서 2027-04 -0.1%로 소멸하며, 관세 → 신차 가격 상승의 대부분은 최근 실적에 반영됐다. 관세 우려 당시 미국 판매 +11.3%(chain t1-7c66e4460504-8)와 17.3만대 선수요(chain t1-f702216f6706-1)는 과거 타이밍 효과이고 C_MARKET fit도 0%여서 -0.2%만 반영한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE는 멕시코산 Mustang Mach-E의 관세 노출이 있지만 2025-04 시행 이후 판매와 DLinear에 이미 반영됐으며, 예측 기간에 추가 관세 일정이 없어 (a)는 0%다. (b)의 미국 전체 판매 -11.4%·소매 -13.3%(chain t1-412e7226d950-1)는 전년 선수요 기저에 따른 간접 수치이므로 점유율에 다시 더하지 않는다."
+  }
+ ]
+}

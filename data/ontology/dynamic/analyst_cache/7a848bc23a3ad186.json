@@ -1,0 +1,83 @@
+{
+ "key": [
+  "V_RIVAL_PRICE>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-6148bc1533e5-7",
+   "value_text": "24.2%",
+   "value_pct": null,
+   "period": "2024년 8월",
+   "scope": "미국 소매 판매 중 리스 비중",
+   "relevance": "indirect",
+   "note": "리스 할인 확대에 따른 리스 판매 비중 전망치",
+   "date": "2024-08-29",
+   "source": "J.D. Power / GlobalData",
+   "claim": "리스 할인 확대에 힘입어 리스가 소매 판매에서 차지하는 비중이 전년 대비 상승한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-8-29-jd-power-globaldata-us-automotive-forecast-for-august-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-6148bc1533e5-7",
+   "value_text": "3.8 percentage points",
+   "value_pct": null,
+   "period": "2024년 8월, 전년 동월 대비",
+   "scope": "미국 소매 판매 중 리스 비중 변화",
+   "relevance": "indirect",
+   "note": "리스 할인 확대에 따른 비중 상승 폭",
+   "date": "2024-08-29",
+   "source": "J.D. Power / GlobalData",
+   "claim": "리스 할인 확대에 힘입어 리스가 소매 판매에서 차지하는 비중이 전년 대비 상승한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-8-29-jd-power-globaldata-us-automotive-forecast-for-august-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-6148bc1533e5-7",
+   "value_text": "20.4%",
+   "value_pct": null,
+   "period": "2023년 8월",
+   "scope": "미국 소매 판매 중 리스 비중",
+   "relevance": "indirect",
+   "note": "리스 할인 확대 효과의 전년 비교 기준",
+   "date": "2024-08-29",
+   "source": "J.D. Power / GlobalData",
+   "claim": "리스 할인 확대에 힘입어 리스가 소매 판매에서 차지하는 비중이 전년 대비 상승한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-8-29-jd-power-globaldata-us-automotive-forecast-for-august-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-2ca74e50a8be-5",
+   "value_text": "8.0%",
+   "value_pct": null,
+   "period": "2023년 2월",
+   "scope": "미국 월간 BEV 판매 비중",
+   "relevance": "indirect",
+   "note": "테슬라·포드 가격 조정에 따른 BEV 판매 비중 전망치",
+   "date": "2023-02-23",
+   "source": "S&P Global Mobility",
+   "claim": "테슬라와 포드의 가격 인하가 2월 BEV 판매 비중을 8.0%까지 높일 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-february-2023-us-auto-sales-holding-the-line-301754500.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-43d20b741b94-3",
+   "value_text": "7.4%",
+   "value_pct": null,
+   "period": "2023년 1월",
+   "scope": "미국 BEV 판매 비중",
+   "relevance": "indirect",
+   "note": "테슬라 가격 인하에 따른 BEV 판매 비중 전망치",
+   "date": "2023-01-26",
+   "source": "S&P Global Mobility",
+   "claim": "테슬라의 큰 폭 가격 인하로 2023년 1월 BEV 판매 비중이 사상 최고인 7.4%에 이를 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2023-us-auto-sales-highlight-mixed-messaging-301731501.html",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

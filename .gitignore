@@ -1,19 +1,15 @@
-__pycache__/
+# Python virtual environment and bytecode
 .venv/
+__pycache__/
 *.py[cod]
-output/*/
+
+# npm packages and the Next.js build output
+frontend/node_modules/
+frontend/.next/
+
+# Secrets (API keys): never committed
 .env
 backend/.env
-frontend/.next/
-frontend/node_modules/
 frontend/.env.local
-.DS_Store
 
-# Downloaded third-party reports: kept locally, re-downloadable with scripts/.
-# Manifests and READMEs stay in the repo.
-data/evidence/investment_reports/**/*.pdf
-data/evidence/investment_reports/**/*.html
-data/evidence/investment_reports/**/*.txt
-data/evidence/investment_reports/**/extracted_text*.jsonl
-data/evidence/investment_reports/**/*.xlsx
-/investment_reports/
+.DS_Store

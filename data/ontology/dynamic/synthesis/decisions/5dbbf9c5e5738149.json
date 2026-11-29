@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01이라 추가 효과가 0.0%로 계산됐다. 다만 (b)의 고유가 관련 HEV 판매 +27%(chain 648721-2)는 간접 근거이고 유럽에서는 정책 영향이 더 크므로, 유가의 중요성은 인정하되 이미 반영된 부분과 낮은 지도 설명력(C_EVSHARE 24%)을 고려해 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 최근 미반영 지원 확대 효과를 2026-11 +0.2%, 이후 +0.1%로 계산했다. (b)의 유럽 EV 판매 약 +20% 전망(chain MI-2a2c4fb4, MI B)은 시장 전체 연간 전망이며 대부분 최근 실적과 DLinear에 반영됐다고 판단해 +0.2%만 적용한다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_ELIG>C_SHARE는 영국·프랑스 정책에 따른 경쟁차 대비 지원 차이가 +309 EUR 늘었지만 독일 대리 지표로 실측할 수 없고 Enyaq의 구체적 자격도 확인되지 않았다. (b)의 리스 비중 9%→25% 이상(chain 620995-5)은 미국 기아 사례로 이전 가능성이 낮아, 국가별 유럽 BEV 비중을 감안하더라도 이번에는 0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 설치비의 75%, 최대 £500 지원(MI-b02cbdbf, A)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B)이 상승 방향을 지지한다. 다만 영국 비중은 유럽 BEV의 17.0%이고 인프라 효과는 점진적이며 정량 판매효과가 없어 +0.2%로 보수적으로 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률 +0.2%p에도 과거 관계가 가설과 반대이고 최근 추가 변화도 없어 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률 효과를 분리하지 못한 간접 수치이며 최근 시장 수요가 실제 +3.1%인 반면 지도 설명력은 0%이므로 0%를 적용한다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격의 최근 추가 변화가 -0.01%에 그쳐 미반영 효과가 0.0%로 계산됐다. (b)의 기아 유럽 판매목표 +11.1%(chain 647190-3)는 가격 효과가 아닌 회사 목표이므로 신뢰하지 않고, 낮은 C_MARKET fit을 고려해 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 상류 재고일수 → 인센티브 관계는 합성 데이터이므로 크기를 더하지 않으며, Skoda 인센티브도 전년 대비 +7%로 큰 변화가 아니다. (b)의 인센티브 주도 글로벌 판매 +5%(chain t1-96547f185529-10)와 기아 유럽 인센티브의 산업 평균 70~80% 상향(MI-fc58f205, B)은 Skoda 자체 효과가 아니어서 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 IONIQ 3의 497km 주행거리와 출시 사실(MI-4c7e411e, A)은 있으나 경쟁차 가격·할인 수치나 Enyaq 점유율 잠식 효과가 없다. 이는 가격 edge보다 경쟁 신차 출시 edge에 가까운 정보이므로, 해당 edge가 입력되지 않은 이번 계산에서는 0%로 둔다.)"
+  }
+ ]
+}

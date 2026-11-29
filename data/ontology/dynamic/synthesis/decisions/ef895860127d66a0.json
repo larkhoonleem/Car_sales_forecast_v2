@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 0.0%지만, 이란 전쟁·호르무즈 봉쇄로 연료가격이 2026-02 대비 26.8% 올라 EV의 비용 우위는 커졌다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 유럽 BEV에 간접적인 수치이므로, 지도 설명력 0%와 DLinear의 일부 반영 가능성을 감안해 +3.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 10.1,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 (a) 정책 구간 실측치가 없지만, (b) IEA가 2026년 유럽 EV 판매를 약 +20%로 전망했다(chain MI-2a2c4fb4, MI B등급). 다만 이는 지원정책만의 효과가 아니고 영국 정책은 유럽 BEV의 17.0%에만 직접 작용하며 DLinear 중복 가능성과 fit 0%를 고려해 +10.1%로 보수적으로 낮춘다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 설치비 75%·최대 £500 지원 등 A등급 방향 근거는 있으나, (a) 실측 효과와 (b) EV 비중 변화율 수치가 모두 없다. 영국 비중 17.0%를 감안하더라도 정량화할 수 없어 0%로 둔다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 미반영 변화가 0이고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 수요 -3%(chain t1-5022e7afd62c-10)는 2025년의 간접 사례로 현재 실업률 효과와 분리하기 어려워 0%를 적용한다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고 미반영 변화는 +0.0%다. (b)의 기아 유럽 판매목표 +11.1%(chain 647190-3)는 아이오닉 9의 가격 효과가 아니므로 추가 보정에는 쓰지 않고 0%로 둔다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 12.5,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 파업 전 평균 126대와 최근 평균 103대의 차이로 정상화 효과를 +22.3%로 측정했고, (b)도 3분기 파업에 따른 현대차 글로벌 생산 차질 약 5.5만대를 확인한다(chain 653013-1). 다만 DLinear가 111~116대로 이미 일부 회복을 반영하므로 중복분을 제외해 +12.5%만 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터상 현대차 인센티브가 전년 대비 +3%에 그쳐 크기를 적용할 수 없으며, (b)의 인센티브발 글로벌 판매 +5%(chain t1-96547f185529-10)는 중국 시장의 간접 사례다. 유럽 인센티브 상승 정보도 기아 중심의 MI B등급이고 아이오닉 9 직접 근거가 없어 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 IONIQ 3의 2026년 8월 출시라는 A등급 경쟁 방향 근거가 있지만, 경쟁차 가격·할인이나 아이오닉 9 잠식률에 관한 (a)·(b) 수치가 없다. 같은 브랜드라도 세그먼트 차이가 크므로 정량 효과는 0%로 둔다.)"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 가격 상승 경로이며, 실측 (a)는 2026-11 +4.7%에서 2027-04 +2.1%로 약화된다. 리서치 B인 648721-2의 고유가 국면 HEV 판매 +27%는 BEV에 대한 간접 수치이므로 낮게 가중하고, DLinear의 일부 반영 가능성과 C_EVSHARE fit 68%를 고려해 +3.5%만 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 전기요금의 최근 미반영 변화가 +0.15%에 불과하고 과거 상관도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없으므로 전기요금 상승의 부정 효과를 이번 예측에는 적용하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -1.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 지원 규모의 새로운 변화가 없어 0.0%지만, 2025년 세액공제 종료 후 미국 EV 비중이 1.9%p 하락했다는 t1-412e7226d950-6과 2.9%p 하락했다는 t1-2d394a740907-4가 하방을 지지한다. 다만 이미 최근 실적과 DLinear에 상당 부분 반영됐고 MI는 B 1건·C 7건으로 약해 잔여 효과만 -1.0% 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a) 실측치가 없으며, MI B에서 NEVI 연방 예산이 대부분 2026년에 종료된다는 하방 정보와 t1-075085fce4b7-10의 미국 EV 소매 비중 전망 12%→9%가 있다. 다만 이미 지원된 충전소는 향후에도 개장하고 해당 전망치는 충전 인프라만의 효과가 아니므로 -0.5%로 보수적으로 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 미국 수입차 관세 → 신차 가격 상승에 따른 추가 효과가 2026-11 -0.3%에서 2027-04 -0.1%이며, t1-7c66e4460504-8의 +11.3%는 2025년 관세 전 선구매 실적으로 현재 가격 효과와 직접 비교하기 어렵다. C_MARKET fit이 0%이고 관세·가격 흐름도 DLinear에 상당 부분 반영됐다고 판단해 -0.2%만 적용한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE는 멕시코 라모스아리스페 생산 Prologue의 관세 노출이 있으나, (a)는 2025-04 시행 이후 판매에 이미 반영됐고 예측 기간에 새로운 정책 일정이 없어 0.0%로 본다. t1-412e7226d950-1의 미국 판매 -11.4%와 -13.3%는 전년 선구매 기저가 섞인 시장 전체 수치이고 추가 MI도 C등급뿐이므로, V_VPRICE>C_MARKET과의 이중 반영을 피하기 위해 별도 점유율 효과를 두지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 Honda 인센티브 +11%가 합성 데이터여서 크기에 사용할 수 없고, t1-c7011c30dea3-8의 EV 리스 비중 54%도 시장 전체 수치라 Prologue 점유율 효과를 계량하지 못한다. 최대 2만5천달러 할인 보도 역시 MI C등급의 비차종 특정 정보이며 최근 판매와 DLinear에 판촉 흐름이 반영됐을 가능성이 높아 0.0%로 둔다."
+  }
+ ]
+}

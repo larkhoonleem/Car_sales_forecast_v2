@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3,
+   "basis_used": "a",
+   "rationale": "이란 전쟁·호르무즈 봉쇄로 미국 휘발유가 $3.06에서 $4.45(+45%)로 올랐고, V_FUEL>C_EVSHARE의 (a) 미반영 추가 효과는 +4.7%(11월)에서 +2.1%(4월)로 줄어든다. (b)는 HEV 비중 수치(t1-cf30c7afedce-10, 648721-2) 같은 간접 근거뿐이라 (a)를 따르되 약 +3%로 낮춰 잡는다. 유가가 오르는 동안에도 아이오닉 5 실적은 8월 3,818대에서 10월 1,981대로 꺾였고 DLinear(월 3.5천대)가 이미 최근 3개월 평균 2.9천대보다 높기 때문이다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 과거 관계 방향이 가설과 반대(상관 +0.13)라 0이다. 전기요금도 +4.4%로 평상 범위(-0.6σ) 안에 있고 (b) 수치가 없어 반영하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 지원 규모 12개월 변화가 0이라 0%다. 세액공제 종료(2025-09)는 1년이 지나 DLinear 학습 구간에 대부분 반영돼 있다. 그래서 (b) 한화투자증권의 현대차 미국 BEV 물량 -0.8%(MI-c8682086, 등급 B) 중 일부인 -0.5%만 보수적으로 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 시장 정보가 상승 5건·하강 5건으로 등급 가중 합이 0이다. IONNA 충전 할인(B)과 NEVI 예산 종료(B)가 상쇄되고, (b) 수치(t1-075085fce4b7-10)는 2024년 과거 전망이라 0으로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "미국 수입차 관세 → 신차 가격 경로로 V_VPRICE>C_MARKET의 (a)는 -0.3%~-0.1%다. 지도 설명력 fit이 C_MARKET 0%로 낮고, (b)의 관세 선구매 17만3천 대(t1-f702216f6706-1)는 2025년 일회성이라 -0.2%로 보수적으로 잡는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "none",
+   "rationale": "아이오닉 5는 HMGMA(조지아)에서 현지 생산되므로 E_TARIFF>C_SHARE의 관세 노출이 없다. (b)는 2025년 관세 선구매 같은 간접 수치(t1-412e7226d950-1, 644021-1)뿐이고 MI도 대부분 C등급이라 0으로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 인센티브 데이터(+11%)라 크기를 적용하지 않는다. A등급 MI로 IONIQ 5 N 가격 $6,300 인하(MI-f2126a46)와 IONNA 충전 10% 할인(MI-102e6f66)이 있지만, N 트림 비중이 작고 (b) 수치(MI-220ca340 +59%)는 2024년 과거치라 +0.5%만 반영한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 시장 정보 48건 중 하강이 39건이지만 대부분 C등급이다. B등급 근거로는 Kia EV3 $31,385 출시(MI-cd0a250d), Tesla Model Y L(MI-86935e03), 2027년 봄 IONIQ 6 N 출시(MI-820a7352)가 있다. (b) 수치(t1-2ca74e50a8be-5 등)는 2023년 과거치라 -1.5%로 보수적으로 잡는다.)"
+  }
+ ]
+}

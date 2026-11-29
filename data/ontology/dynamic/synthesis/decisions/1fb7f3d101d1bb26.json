@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄로 연료가격이 2026-02 대비 +26.8% 올랐음에도 과거 상관이 -0.01이라 추가 효과가 0.0%로 계산됐고, (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 유럽 BEV에 간접적이다. 유가는 핵심 변수지만 상승분 대부분이 최근 실적과 DLinear에 반영됐고 지도 fit도 0%이므로 C_EVSHARE에 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 측정된 (a)가 없지만, 유럽 EV 판매가 2026년 약 +20% 증가한다는 MI B 전망(chain MI-2a2c4fb4)과 영국의 £1,500·£3,750 보조금(MI-663d481f, A)이 상승 방향을 지지한다. 다만 영국 비중은 유럽 BEV의 17.0%이고 전망치에는 정책 외 요인도 포함되므로 C_EVSHARE 효과를 +2.0%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)와 애널리스트 효과 수치는 없지만, 영국의 충전기 설치비 75%·최대 £500 지원(MI-b02cbdbf, A)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B)이 채택 장벽을 낮춘다. 영국의 유럽 비중 17.0%와 장기적으로 나타나는 인프라 효과, 지도 fit 0%를 감안해 +0.5%만 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": -0.5,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률 6.20%, 12개월 +0.20%p에도 과거 관계가 가설과 반대이고 최근 추가 변화도 없어 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 간접 근거이므로 고용 부담의 방향만 인정해 C_MARKET에 -0.5%를 적용한다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승에 따른 전년 대비 기여가 -0.7%였지만 대부분 최근 실적에 반영됐고, 직전 3개월 대비 추가 효과는 +0.0%다. (b)의 기아 유럽 판매목표 +11.1%(chain 647190-3)는 가격 효과를 직접 측정하지 않으므로 DLinear 위에 별도 보정하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터상 Ford 인센티브가 전년 대비 +2%로 큰 변화가 아니어서 크기에 쓰지 않았고, (b)의 인센티브 주도 글로벌 판매 +5%(chain t1-96547f185529-10)는 중국 사례라 간접적이다. 기아의 유럽 인센티브 확대(MI-ebd1ccdd, B)는 아래 V_RIVAL_PRICE>C_SHARE에서 경쟁 효과로 한 번만 반영해 이 edge는 0.0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -3.0,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE는 측정된 (a)가 없지만, 기아의 2026년 유럽 EV 판매 +60% 이상 목표(chain MI-f8b91f66, B)와 EV3 5만 대 등 신규 라인업 목표(chain MI-55a17463, B), IONIQ 3 출시 사실(MI-4c7e411e, A)이 Puma Gen-E의 점유율 경쟁을 높인다. 목표치가 실제 가격 인하 효과는 아니고 지도 fit도 0%이므로 C_SHARE에는 보수적으로 -3.0%만 적용한다."
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "key": [
+  "C_EVSHARE>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "651941-4",
+   "value_text": "2025년 11.6만대에서 2027년 42만대이상",
+   "value_pct": null,
+   "period": "2025→2027",
+   "scope": "현대차 유럽 EV 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트(iM증권). 브랜드 단위 유럽 EV 판매 확대 전망이며 특정 차종 점유율 아님",
+   "date": "2026-08-27",
+   "source": "iM증권",
+   "claim": "유럽 EV 판매는 2027년 42만대 이상으로 확대될 전망이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651941",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651946-4",
+   "value_text": "2025년 11.6만대에서 2030년 42만대이상",
+   "value_pct": null,
+   "period": "2025→2030",
+   "scope": "현대차 유럽 EV 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 회사 목표치이며 브랜드 단위",
+   "date": "2026-08-27",
+   "source": "LS증권",
+   "claim": "유럽 EV 판매를 2030년 42만대 이상으로 확대한다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651946",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651076-1",
+   "value_text": "2Q 11만대 판매하며 88.4% 고성장",
+   "value_pct": 88.4,
+   "period": "2026 2Q YoY",
+   "scope": "기아 글로벌 EV 판매(유럽 경제형 EV·EV2 주도)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 글로벌 수치로 유럽 단독 아님",
+   "date": "2026-07-27",
+   "source": "한화투자증권",
+   "claim": "유럽 전기차 판매가 EV2 등 신차 출시에 힘입어 2Q 11만대로 88.4% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651076",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "650565-2",
+   "value_text": "1.5만대증가",
+   "value_pct": null,
+   "period": "2026 2Q YoY",
+   "scope": "기아 유럽 EV 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 브랜드 단위 유럽 EV 판매 증가",
+   "date": "2026-07-08",
+   "source": "LS증권",
+   "claim": "유럽 EV 판매량이 1.5만대 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648378-1",
+   "value_text": "8.7만대(+62.8%)",
+   "value_pct": 62.8,
+   "period": "2026 1Q YoY",
+   "scope": "기아 EV 판매(글로벌)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 글로벌 EV 판매 증가율",
+   "date": "2026-04-14",
+   "source": "LS증권",
+   "claim": "유럽 중심의 EV 판매량이 크게 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648378",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648378-1",
+   "value_text": "약 1만대 판매가 증가",
+   "value_pct": null,
+   "period": "2026 1Q YoY",
+   "scope": "기아 유럽 EV(EV5/EV3 신차 효과)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 유럽 EV 증가분",
+   "date": "2026-04-14",
+   "source": "LS증권",
+   "claim": "유럽 중심의 EV 판매량이 크게 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648378",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648475-2",
+   "value_text": "24년기준48% 수준에서26년58%",
+   "value_pct": null,
+   "period": "2024→2026",
+   "scope": "서유럽 EV 수요 중 A~C 세그먼트 비중",
+   "relevance": "indirect",
+   "note": "증권사 리포트(iM증권). EV 내 세그먼트 구성비 변화로 판매 증감률 아님",
+   "date": "2026-04-16",
+   "source": "iM증권",
+   "claim": "EV2 판매 본격화로 유럽 B세그먼트 EV 시장 공략이 강화될 전망이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648475",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

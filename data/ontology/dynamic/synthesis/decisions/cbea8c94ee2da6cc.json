@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과는 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승으로 2026-11 +4.7%에서 2027-04 +2.1%까지이나, C_EVSHARE 지도 설명력이 0%이고 최근 실제 방향도 반대여서 +2.0%만 반영한다. 애널리스트 수치 27%(648721-2)는 글로벌 HEV 판매 증가로 간접적이며, 미국 BEV 비중 하한 약 6%(t1-bfe2a2ae5a93-6)도 증분 효과가 아니어서 (a)를 더 신뢰했다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금의 최근 미반영 변화가 +0.15%에 불과하고, 실측 관계도 가설과 반대여서 (a)가 0.0%로 산출됐다. 별도 애널리스트 수치가 없고 C_EVSHARE 설명력도 0%이므로 효과를 적용하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.4,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 (a)가 없으며, 미국 보조금 폐지로 현대차 미국 BEV 물량이 -0.8% 감소한다는 MI-c8682086(MI B)을 근거로 한다. 다만 세액공제 종료가 2025-09에 이미 발생해 DLinear와 최근 실적에 상당 부분 반영됐고 지도 설명력도 0%이므로 절반인 -0.4%만 추가 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE 관련 NEVI 예산 종료 정보는 MI-13891c37·MI-981321c7(MI B)이지만, 지원 충전소는 향후에도 개소하며 충전 축소만의 판매 효과 수치가 없다. 과거 미국 EV 비중 전망이 12%에서 9%로 낮아진 수치(t1-075085fce4b7-10)도 충전 요인만 분리하지 못하므로 0%로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 미국 관세 → 신차 가격 상승의 최근 미반영분을 2026-11 -0.3%에서 2027-04 -0.1%로 계산해 평균적인 -0.2%를 적용한다. 관세 우려로 2025년 3~4월 약 17.3만 대가 선구매됐다는 (b)(t1-f702216f6706-1)는 시점 이동을 확인하지만 현재 증분 크기는 아니며, C_MARKET 설명력 0%를 감안해 (a) 이상 확대하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 1.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 실측 (a)가 없지만 IONNA 충전료 10% 할인(MI-102e6f66, MI A)과 IONIQ 5 N 가격 6,300달러 인하(MI-f2126a46, MI A)가 점유율을 소폭 방어할 수 있어 +1.0%를 반영한다. 재고일수 → 인센티브 신호와 인센티브 +11%는 합성 데이터라 크기에 더하지 않았고, 가격 인하가 N 트림에 한정된 점을 반영해 보수적으로 잡았다."
+  }
+ ]
+}

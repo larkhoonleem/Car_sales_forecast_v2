@@ -24,37 +24,55 @@ from collections.abc import AsyncIterator
 from datetime import date
 from typing import Any
 
-from openai import AsyncOpenAI
+from app.agents import llm
 
-from app.agents import ontology, persona, persona_backtest, signals
+from app.agents import dlinear, europe
+from app.agents import ontology, persona, persona_backtest, query_parser, signals
 from app.agents import report_reasoning as rr
 from app.agents.persona import PERSONA_DIR, TARGETS
 from app.agents.report_research import PROJECT_ROOT
 from app.config import get_settings
 
 FORECAST_DIR = PROJECT_ROOT / "output"
-TARGET_ALIASES = {
-    "Hyundai_Tucson": r"투싼|tucson", "Hyundai_Elantra": r"엘란트라|아반떼|elantra", "Hyundai_SantaFe": r"싼타페|santa ?fe",
-    "Hyundai_Ioniq5": r"아이오닉 ?5|ioniq ?5", "Kia_Sportage": r"스포티지|sportage", "Kia_Telluride": r"텔루라이드|telluride",
-    "Kia_Sorento": r"쏘렌토|sorento", "Kia_EV6": r"ev ?6",
-    "Hyundai": r"현대|hyundai", "Kia": r"기아|kia",
-}
 CHAIN_ID = re.compile(r"\b(?:t1-[0-9a-f]{12}|\d{6})-\d+\b")
 
 
 def mentioned_targets(question: str) -> list[str]:
-    return [t for t, pattern in TARGET_ALIASES.items() if re.search(pattern, question, re.I)]
+    """Targets the shared question parser (query_parser) finds; the same parse the ontology engine uses."""
+    return query_parser.parse(question)["targets"]
 
 
-def model_forecast(target: str) -> str | None:
-    """Latest DLinear forecast for a target, if one has been produced."""
-    files = sorted(FORECAST_DIR.glob(f"*/Dlinear_{target}.csv"))
-    if not files:
+def models_of(targets: list[str]) -> list[str]:
+    """Model ids (models.csv) behind market-specific targets; the primary cars and their competitors when none is named."""
+    rows = [r for r in persona.TARGET_ROWS if r["target"] in targets] or persona.TARGET_ROWS
+    return list(dict.fromkeys(r["model"] for r in rows))
+
+
+def model_forecast(target: str, stage1: dict | None = None) -> str | None:
+    """The stage 1 DLinear forecast for a target (same model output the ontology agent starts from)."""
+    s1 = stage1 or dlinear.current()
+    d = s1["targets"].get(target)
+    if not d:
         return None
-    with files[-1].open(encoding="utf-8") as handle:
-        rows = list(csv.DictReader(handle))
-    cells = [f"{r['date'][:7]}:{float(r['forecast']):,.0f} ({float(r['lower']):,.0f}~{float(r['upper']):,.0f})" for r in rows]
-    return f"[{target}] {files[-1].parent.name} 생성, 월 판매 예측 (하한~상한):" + " ".join(cells)
+    if d["status"] != "ok":
+        return f"[{target}] DLinear 사용 불가 ({d.get('reason')}). 최근 실적 수준에서 출발하세요."
+    cells = [f"{m}:{v:,} ({lo:,}~{hi:,})" for m, v, lo, hi in zip(d["months"], d["forecast"], d["lower"], d["upper"])]
+    stale = f" [{s1['note']}]" if s1.get("note") else ""
+    text = (f"[{target}] DLinear (차종별 PyTorch 모델, 입력: 이 차종 판매만 최근 {d['window'][0]}개월, 출력: 다음 1개월을 굴려서 예측, "
+            f"정규화·벌점·백테스트 없음, 실적 {d['last_month']}까지){stale}, 월 예측 (학습 잔차 범위): " + " ".join(cells))
+    if d.get("market") == "EU":
+        row = next((r for r in persona.TARGET_ROWS if r["target"] == target), {})
+        bf = europe.brand_factor(row.get("model", ""))
+        eu_cells = []
+        for m, v in zip(d["months"], d["forecast"]):
+            r, lo, hi, _ = europe.month_ratio(m, d["last_month"])
+            if r:
+                eu_cells.append(f"{m}:{round(v * r * bf['factor']):,} (×{r * bf['factor']:.2f})")
+        sm = europe.summary(row.get("model", ""), d["last_month"])
+        text += ("\n  유럽 전체 환산 (독일 KBA 대리 지표 × 1년 전 같은 달 유럽/독일 BEV 비율 × 브랜드 계수 "
+                 f"{bf['factor']}{'' if bf['verified'] == 'yes' else ' 초안'}; 최근 12개월 비율 {sm['ratio_12m']}): " + " ".join(eu_cells)
+                 + "\n  유럽 BEV 비중(최근 12개월): " + ", ".join(f"{c} {v}%" for c, v in sm["shares"].items()))
+    return text
 
 
 def persona_definition() -> str:
@@ -81,7 +99,7 @@ def track_record() -> str:
     lines += [f"- {labels[m]}: MAE {s['mae_pp']}%p, 방향 정확도 {s['direction_accuracy']:.0%}" for m, s in results["summary"].items()]
     lines.append("대상별 MAE (페르소나 vs 가장 나은 다른 방법):")
     for target, s in results["by_target"].items():
-        if "persona" not in s:
+        if "persona" not in s or target not in TARGETS:
             continue
         rival, best = min(((m, v["mae_pp"]) for m, v in s.items() if m != "persona"), key=lambda kv: kv[1])
         verdict = "페르소나 우위" if s["persona"]["mae_pp"] < best else "페르소나 열위 → 근거 강도 낮출 것"
@@ -89,11 +107,18 @@ def track_record() -> str:
     return "\n".join(lines)
 
 
-def _system(cutoff: str) -> str:
+def query_parser_label(market: str) -> str:
+    return {"US": "미국 판매", "EU": "유럽(대리 지표: 독일 KBA BEV 신규등록)"}.get(market, market)
+
+
+def _system(cutoffs: dict[str, str], query_text: str) -> str:
+    data_line = " / ".join(f"{query_parser_label(m)} {c}까지" for m, c in sorted(cutoffs.items()))
     return (
         persona_definition() + "\n\n"
         "## 이번 대화의 조건\n"
-        f"- 오늘은 {date.today().isoformat()}입니다. 미국 월간 판매 실적(GoodCarBadCar 기준)은 {cutoff}까지 있습니다.\n"
+        f"- 오늘은 {date.today().isoformat()}입니다. 월간 실적: {data_line}. 유럽 질문의 답은 유럽 전체(EU+EFTA+UK) 판매입니다. 차종별 정량 데이터가 독일 KBA BEV 신규등록뿐이라 그것을 대리 지표로 쓰고, "
+        "결론 수치는 '모델(DLinear) 예측'의 '유럽 전체 환산' 값에서 출발하세요(독일 수치는 괄호로 함께). "
+        "영국·프랑스 등 독일 밖 나라의 정책·시장 근거도 유럽 전체 판매에 직접 작용하므로 적극 쓰고, 그 나라의 유럽 BEV 비중만큼 무게를 주세요.\n"
         "- 파일이나 API를 직접 읽을 수 없습니다. 아래 사용자 메시지에 담긴 판매 실적, 판단 규칙(H#), 패턴(P#), 보고서 chain, "
         "판매 전망치, 모델 예측, 백테스트 성적이 쓸 수 있는 자료의 전부입니다.\n"
         "- 자료에 없는 사실은 지어내지 말고 \"리포트에서 확인되지 않음\"이라고 쓰세요.\n"
@@ -105,8 +130,12 @@ def _system(cutoff: str) -> str:
         "끝은 판매 영향(▲/▼와 크기)입니다. 온톨로지에 없는 연결을 쓰면 '(온톨로지 밖 추론)'이라고 표시하세요. "
         "'활성 트리거'가 있으면 그 트리거에서 출발하는 경로를 우선 검토하세요.\n"
         "- 시장 전체 근거를 특정 차종에 옮길 때는 '차종 속성'(세그먼트, 파워트레인, 생산지)으로 노출도를 설명하세요.\n"
-        f"- 예측 기간을 묻지 않았다면 {persona.shift(cutoff, 1)}~{persona.shift(cutoff, persona_backtest.HORIZON)} "
-        "3개월(백테스트와 같은 과제)을 기본으로 답하세요.\n"
+        f"- 질문 해석(온톨로지 에이전트와 같은 공유 파서 결과): {query_text}\n"
+        "  이 대상과 기간으로 답하세요. 결론의 합계·월평균은 이 '질문 기간' 기준으로 쓰고, 이미 관측된 달은 위 판매 실적을 그대로 쓰세요. "
+        "답 첫 줄에 이 질문 해석을 한 줄로 적으세요.\n"
+        "- 예측 숫자는 반드시 '모델(DLinear) 예측' 섹션의 값에서 출발하세요(skills.md 3. 모델 예측 검토). 결론에 DLinear 값을 먼저 적고, "
+        "그 값을 얼마나(%) 왜 조정했는지 [규칙]·[데이터]·리포트 근거와 함께 밝히세요. DLinear를 쓸 수 없는 대상은 제시된 기준선에서 출발하세요.\n"
+        "- 날짜 범위는 2026-11–2027-12처럼 en dash(–)로 쓰고 물결표(~)는 쓰지 마세요.\n"
         "- 질문이 현대차·기아 판매와 무관하면 짧게 그 점을 말하고 답할 수 있는 범위를 안내하세요."
     )
 
@@ -116,12 +145,13 @@ def _user(question: str, sales: dict, ctx: persona.Context, targets: list[str], 
     forecasts = [f for t in targets if (f := model_forecast(t))]
     parts = [
         f"## 질문\n{question}",
-        f"## 판매 실적 (최근 24개월, 괄호는 전년 동월 대비)\n{persona.sales_table(sales, ctx.cutoff)}",
-        ontology.model_section(graph, targets, question),
+        f"## 판매 실적 (시장별 기준월까지 최근 24개월, 괄호는 전년 동월 대비. 유럽은 독일 BEV 신규등록 = 유럽 전체의 대리 지표)\n"
+        f"{persona.sales_table(sales, query_parser.market_cutoffs(sales))}",
+        ontology.model_section(graph, models_of(targets), question),
         market,
         triggers,
         *persona.evidence_sections(ctx, ontology.mechanism_section(graph, ctx) if graph["mechanisms"] else None),
-        "## 모델(DLinear) 예측\n" + ("\n".join(forecasts) or "(질문 대상의 모델 예측 없음)"),
+        "## 모델(DLinear) 예측 — 예측의 출발점\n" + ("\n".join(forecasts) or "(질문 대상의 모델 예측 없음)"),
         f"## 백테스트 성적 (얼마나 믿을지)\n{track_record()}",
     ]
     return "\n\n".join(parts)
@@ -148,29 +178,26 @@ async def ask_stream(question: str) -> AsyncIterator[str]:
         sales, sources, data, graph = await asyncio.gather(
             asyncio.to_thread(persona.load_sales), asyncio.to_thread(persona.load_sources),
             asyncio.to_thread(signals.load_signals), asyncio.to_thread(ontology.load_ontology))
-        cutoff = persona.latest_month(sales)
-        ctx = persona.context_at(sources, cutoff)
-        targets = mentioned_targets(question)
+        cutoffs = query_parser.market_cutoffs(sales)
+        query = query_parser.parse(question)
+        used = {m: cutoffs[m] for m in query["markets"] if m in cutoffs} or cutoffs
+        query_text = query_parser.describe(query, used)
+        ctx = persona.context_at(sources, max(cutoffs.values()))
+        targets = query["targets"]
         today = date.today().isoformat()
         # Market data is shown up to today, not the sales cutoff: inventory or prices often arrive before sales
         market, series, events = signals.signals_section(data, today, targets, question)
         triggers, fired = ontology.trigger_section(graph, data, today, targets, question)
-        yield _sse("context", cutoff=cutoff, as_of=today, targets=targets,
+        yield _sse("context", cutoff=" · ".join(f"{m} {c}" for m, c in sorted(used.items())), as_of=today, targets=targets,
+                   query=query, query_text=query_text,
                    heuristics=len(ctx.heuristics), patterns=len(ctx.patterns), chains=len(ctx.chains),
                    forecasts=len(ctx.forecasts), signals=series, events=events,
                    mechanisms=len(graph["mechanisms"]), links=len(graph["links"]), triggers=fired,
                    signal_warnings=(data.warnings + graph["warnings"])[:20], model=rr.model_name())
 
-        client = AsyncOpenAI(api_key=get_settings().openai_api_key)
-        stream = await client.chat.completions.create(
-            model=rr.model_name(),
-            messages=[{"role": "system", "content": _system(cutoff)},
-                      {"role": "user", "content": _user(question, sales, ctx, targets, market, graph, triggers)}],
-            stream=True,
-        )
         answer = []
-        async for event in stream:
-            chunk = event.choices[0].delta.content if event.choices else None
+        async for chunk in llm.stream_text(_system(cutoffs, query_text),
+                                           [{"role": "user", "content": _user(question, sales, ctx, targets, market, graph, triggers)}]):
             if chunk:
                 answer.append(chunk)
                 yield _sse("answer_chunk", chunk=chunk)

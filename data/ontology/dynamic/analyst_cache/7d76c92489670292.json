@@ -1,0 +1,83 @@
+{
+ "key": [
+  "V_VPRICE>C_MARKET",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "647190-3",
+   "value_text": "59.4만대",
+   "value_pct": null,
+   "period": "2026년",
+   "scope": "기아 유럽 판매 목표",
+   "relevance": "direct",
+   "note": "증권사 리포트. Affordable BEV 대응 및 신규 BEV 판매 효과를 반영한 목표 판매량.",
+   "date": "2026-02-26",
+   "source": "한화투자증권",
+   "claim": "유럽에서 EV2·EV4 등 신규 BEV 효과를 통해 판매 목표 59.4만대를 추진한다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=647190",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "647190-3",
+   "value_text": "+11.1%",
+   "value_pct": 11.1,
+   "period": "2026년",
+   "scope": "기아 유럽 판매 목표",
+   "relevance": "direct",
+   "note": "증권사 리포트. Affordable BEV 대응 및 신규 BEV 판매 효과를 반영한 판매 증가율.",
+   "date": "2026-02-26",
+   "source": "한화투자증권",
+   "claim": "유럽에서 EV2·EV4 등 신규 BEV 효과를 통해 판매 목표 59.4만대를 추진한다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=647190",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "644021-1",
+   "value_text": "26.1 만대",
+   "value_pct": null,
+   "period": "미명시",
+   "scope": "현대차 미국 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 차량 가격 인상 전 구매 수요가 호조 요인으로 제시됐으나 대상 시장은 미국.",
+   "date": "2025-10-13",
+   "source": "SK증권",
+   "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "644021-1",
+   "value_text": "+12.7%",
+   "value_pct": 12.7,
+   "period": "전년 대비",
+   "scope": "현대차 미국 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 차량 가격 인상 전 구매 수요가 호조 요인으로 제시됐으나 대상 시장은 미국.",
+   "date": "2025-10-13",
+   "source": "SK증권",
+   "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "640156-2",
+   "value_text": "전년 수준",
+   "value_pct": null,
+   "period": "연간, 전년 대비",
+   "scope": "기아 미국 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 판매가격을 인상하지 않는 조건에서 판매량이 전년 수준을 기록하는 시나리오이며 대상 시장은 미국.",
+   "date": "2025-04-08",
+   "source": "SK증권",
+   "claim": "미국 판매가격을 전년 수준으로 유지하면 미국 판매량도 전년 수준을 기록할 수 있다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=640156",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

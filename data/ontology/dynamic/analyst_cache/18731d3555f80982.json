@@ -1,0 +1,38 @@
+{
+ "key": [
+  "H19",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "622565-4",
+   "value_text": "1,700 만대",
+   "value_pct": null,
+   "period": "연평균",
+   "scope": "미국 자동차 신차 시장",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 미국 신차 시장의 평년 규모.",
+   "date": "2023-07-11",
+   "source": "SK증권",
+   "claim": "코로나19와 차량용 반도체 부족으로 2022년 미국 신차 시장이 1,390만대로 축소됐다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=622565",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "622565-4",
+   "value_text": "1,390 만대",
+   "value_pct": null,
+   "period": "22 년",
+   "scope": "미국 자동차 신차 시장",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 코로나19와 차량용 반도체 부족에 따른 시장 축소 규모.",
+   "date": "2023-07-11",
+   "source": "SK증권",
+   "claim": "코로나19와 차량용 반도체 부족으로 2022년 미국 신차 시장이 1,390만대로 축소됐다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=622565",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

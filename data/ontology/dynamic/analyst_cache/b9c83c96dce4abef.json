@@ -1,0 +1,23 @@
+{
+ "key": [
+  "E_OWN_PLAN>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "MI-7c4414b7",
+   "value_text": "4% 미만",
+   "value_pct": null,
+   "period": "2026년 (2026-02-04 보고서 기준)",
+   "scope": "Kia 미국 EV 판매 비중 목표",
+   "relevance": "indirect",
+   "note": "MI 등급 B(SK증권). EV 보조금 폐지로 기아가 미국 EV 판매 비중 목표를 4% 미만으로 낮췄다. 기아 전체 판매에서 EV가 차지하는 비중이며, EV 시장 안 EV9 점유율과는 다른 지표다.",
+   "date": "2026-02-04",
+   "source": "SK증권 (MI B)",
+   "claim": "SK증권은 2026년 2월 4일 보고서에서 Kia가 미국에서 EV 보조금 폐지 등으로 EV 수익성이 낮아짐에 따라 EV 판매 비중 목표를 4% 미만으로 낮췄다고 밝혔다.",
+   "url": "https://m.stock.naver.com/research/company/89847",
+   "origin": "mi",
+   "grade": "B"
+  }
+ ]
+}

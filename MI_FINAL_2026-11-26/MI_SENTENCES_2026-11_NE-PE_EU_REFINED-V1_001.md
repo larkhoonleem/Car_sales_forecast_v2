@@ -1,0 +1,764 @@
+# NE-PE EV 사실 (유럽, 2026-11 기준)
+
+
+## 1. 국가·지자체 EV 보조금·세제(확대·축소·신규 프로그램·세액공제)
+
+- EV6의 경쟁 차종인 Škoda Enyaq는 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 올라 있다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-ENYAQ@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 Enyaq 다수 버전 등재. 편입 시점 미확인.”
+- EV6은 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 없다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-EV6@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 없음.”
+- EV6의 경쟁 차종인 IONIQ 5는 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 없다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-IONIQ5@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 없음(현대는 IONIQ 3 등만 등재). 환경점수 미달·미신청 여부는 목록에서 구분 불가.”
+- EV6의 경쟁 차종인 Tesla Model Y는 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 올라 있다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-MODEL_Y@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 Model Y(LR/SR RWD 등) 등재. 편입 시점 미확인.”
+- IONIQ 5의 경쟁 차종인 Škoda Enyaq는 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 올라 있다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-ENYAQ@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 Enyaq 다수 버전 등재. 편입 시점 미확인.”
+- IONIQ 5의 경쟁 차종인 EV6은 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 없다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-EV6@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 없음.”
+- IONIQ 5는 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 없다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-IONIQ5@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 없음(현대는 IONIQ 3 등만 등재). 환경점수 미달·미신청 여부는 목록에서 구분 불가.”
+- IONIQ 5의 경쟁 차종인 Tesla Model Y는 2026년 9월 21일 기준 프랑스 친환경차 보너스(bonus écologique) 적격 차종 목록(ADEME 환경점수)에 올라 있다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09-21 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: score-environnemental-bonus.ademe.fr, 2026-09-21 발표 <https://score-environnemental-bonus.ademe.fr/>
+  - 근거: `F-FR-SUB-SUBSIDY_BAND-MODEL_Y@2026-09-21#1`
+  - 원문: “ADEME 적격 목록(2026-09-21)에 Model Y(LR/SR RWD 등) 등재. 편입 시점 미확인.”
+- IEA의 2026년 8월 3일자 자료에 따르면, 아일랜드는 6월 3일에 2013년 이전에 처음 등록한 내연기관차를 폐차하고 새 배터리 전기차를 사는 신청자 2천 명에게 5천 유로씩 주는 ICE2EV 폐차 시범사업을 제공했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026-06-03 · 영향 기간: 2026-06 ~ 종료 미정 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-IE-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035` (같은 원문 문단의 다른 사실)
+  - 원문: “|Ireland|3 June|<br>|The ICE2EV pilot scrappage scheme offered EUR 5 000 for 2 000 eligible| |Ireland|3 June|<br>|<br>applicants scrapping ICEVs first registered in 2013 or earlier, to be used for| |Ireland|3 June|<br>|the purchase of a new…”
+- IEA의 2026년 8월 3일자 자료에 따르면, 네덜란드는 4월 20일에 휘발유·경유차를 중고 전기차로 바꾸려는 저소득 개인을 위한 보상 판매(trade-in) 제도를 도입하고 있다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-04-20 · 영향 기간: 2026-04 ~ 종료 미정 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-NL-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035`
+  - 원문: “|Netherlands|20 April||A trade-in scheme is being introduced for individuals with low incomes who| |Netherlands|20 April||<br>wish to trade in their petrol or diesel car for a second-hand electric car.|”
+- IEA의 2026년 8월 3일자 자료에 따르면, 프랑스는 4월 10일에 전동화 공공 재원을 연 55억 유로에서 2030년까지 연 100억 유로로 늘리기로 했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026-04-10 · 영향 기간: 2026-04 ~ 2030-12 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-FR-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035` (같은 원문 문단의 다른 사실)
+  - 원문: “|France|10 April|<br> <br>|Public funding for electrification will increase from EUR 5.5 billion to| |France|10 April|<br> <br>|<br>EUR 10 billion per year by 2030, which includes the renewal of the social|”
+- 프랑스의 전동화 공공 재원 확대에는 전기차 사회적 리스(social leasing) 프로그램의 갱신이 포함된다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-04-10 · 영향 기간: 2026-04 ~ 2030-12 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-FR-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035`
+  - 원문: “|France|10 April|<br> <br>|<br>EUR 10 billion per year by 2030, which includes the renewal of the social| |France|10 April|<br> <br>|<br>leasing programme for electric cars.|”
+- IEA의 2026년 8월 3일자 자료에 따르면, 스페인은 3월 20일에 전기차·수소전기차 구매와 충전 포인트 설치에 대한 소득세 공제를 2026년 12월 31일까지 연장했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026-03-20 · 영향 기간: 2026-03 ~ 2026-12 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-ES-SUB-EV_TAX_BENEFIT-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035` (같은 원문 문단의 다른 사실)
+  - 원문: “|Spain|20 March|<br> <br>|Income tax deductions for the purchase of electric and fuel cell vehicles| |Spain|20 March|<br> <br>|and the installation of charging points have been extended until| |Spain|20 March|<br> <br>|<br>31 December 2026.…”
+- 독일 Umweltbonus(연방 지원분) 최대액은 2021년 11월 1일 6,000유로 → 2023년 1월 1일 4,500유로 → 2023년 12월 17일 0유로 (종료) → 2026년 1월 1일 6,000유로로 바뀌었다.
+  - 대상: EV 시장 공통 · 신뢰 B(T3·미검수·출처 2개) · 기준 시점: 2026-01-01 · 영향 기간: 2026-01 ~ 종료 미정 · 출처: ecomento.de, 2026-01-01 발표 <https://ecomento.de/2023/01/02/elektroauto-kaufpraemie-umweltbonus-was-der-staat-2023-noch-zahlt/>
+  - 근거: `F-DE-SUB-NATIONAL_SUBSIDY-MARKET@2026-01-01#1`
+  - 원문: “2026 신제도: 2026-01-01 등록분부터 소급, 연방 최대 6,000€(BEV 기본 3,000€ + 소득·자녀 가산), 소득 상한 있음. 신청 포털 2026-05 개시(newmobility 2026-05-19).”
+- 노르웨이 전기차 부가세 면제는 2021년 11월 1일 가격 한도 없이 전액 면제 → 2023년 1월 1일 차량 가격 NOK 500,000까지만 면제 → 2026년 1월 1일 차량 가격 NOK 300,000까지만 면제로 바뀌었다.
+  - 대상: EV 시장 공통 · 신뢰 B(T3·미검수·출처 3개) · 기준 시점: 2026-01-01 · 영향 기간: 2026-01 ~ 종료 미정 · 출처: home.kpmg, 2026-01-01 발표 <https://home.kpmg/us/en/home/insights/2022/12/tnf-norway-changes-vat-law.html>
+  - 근거: `F-NO-SUB-EV_TAX_BENEFIT-MARKET@2026-01-01#1`
+  - 원문: “2026 예산 합의: 2026-01-01 부터 NOK 300,000 초과분 부가세. 2027 폐지안은 철회. 2027 NOK 150,000 안은 미확정(기록 안 함).”
+- 영국 Electric Car Grant(ECG) 최대액은 2025년 7월 16일 기준 £3,750이다.
+  - 대상: EV 시장 공통 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2025-07-16 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: gov.uk, 2025-07-16 발표 <https://www.gov.uk/government/news/discount-of-up-to-3750-on-electric-cars-set-to-slash-costs-for-thousands>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2025-07-16#1`
+  - 원문: “ECG scheme launch (OZEV). Band 1 up to £3,750, Band 2 up to £1,500; price cap £37,000; models listed only after manufacturer approval. Scheme-level row (no model).”
+- 프랑스 친환경차 보너스(bonus écologique)(저소득 가구) 최대액은 2023년 1월 1일 7,000유로 → 2024년 12월 2일 4,000유로 → 2025년 7월 1일 4,200유로로 바뀌었다.
+  - 대상: EV 시장 공통 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-07-01 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: automobile-propre.com, 2025-07-01 발표 <https://www.automobile-propre.com/articles/mauvaises-surprises-avec-les-regles-du-bonus-ecologique-2023/>
+  - 근거: `F-FR-SUB-NATIONAL_SUBSIDY-MARKET-LOW_INCOME@2025-07-01#1`
+  - 원문: “2025-07-01: 소득 1~5분위(가구 구성에 따라 6~8분위) 4,200€.”
+- 프랑스 친환경차 보너스(bonus écologique)(일반 가구) 최대액은 2022년 6월 30일 6,000유로 → 2023년 1월 1일 5,000유로 → 2024년 2월 14일 4,000유로 → 2024년 12월 2일 2,000유로 → 2025년 7월 1일 3,100유로로 바뀌었다.
+  - 대상: EV 시장 공통 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-07-01 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: automobile-propre.com, 2025-07-01 발표 <https://www.automobile-propre.com/articles/mauvaises-surprises-avec-les-regles-du-bonus-ecologique-2023/>
+  - 근거: `F-FR-SUB-NATIONAL_SUBSIDY-MARKET-STANDARD@2025-07-01#1`
+  - 원문: “2025-07-01 coup de pouce(CEE 재원)로 대체: 그 외 가구 3,100€.”
+- EV6은 2026년 11월 기준 영국 Electric Car Grant(ECG) 지원 차종 목록에 없다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-11 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: gov.uk, 2026-11-01 발표 <https://www.gov.uk/zero-emission-vehicle-grants/cars>
+  - 근거: `F-GB-SUB-SUBSIDY_BAND-EV6@2026-11#1`
+  - 원문: “Not on GOV.UK Band 1/Band 2 car lists (checked 2026-11-01). Scheme price cap £37,000.”
+- EV6의 경쟁 차종인 IONIQ 5는 2026년 11월 기준 영국 Electric Car Grant(ECG) 지원 차종 목록에 없다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-11 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: gov.uk, 2026-11-01 발표 <https://www.gov.uk/zero-emission-vehicle-grants/cars>
+  - 근거: `F-GB-SUB-SUBSIDY_BAND-IONIQ5@2026-11#1`
+  - 원문: “Not on GOV.UK Band 1/Band 2 car lists (checked 2026-11-01). Scheme price cap £37,000.”
+- IONIQ 5의 경쟁 차종인 EV6은 2026년 11월 기준 영국 Electric Car Grant(ECG) 지원 차종 목록에 없다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-11 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: gov.uk, 2026-11-01 발표 <https://www.gov.uk/zero-emission-vehicle-grants/cars>
+  - 근거: `F-GB-SUB-SUBSIDY_BAND-EV6@2026-11#1`
+  - 원문: “Not on GOV.UK Band 1/Band 2 car lists (checked 2026-11-01). Scheme price cap £37,000.”
+- IONIQ 5는 2026년 11월 기준 영국 Electric Car Grant(ECG) 지원 차종 목록에 없다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-11 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: gov.uk, 2026-11-01 발표 <https://www.gov.uk/zero-emission-vehicle-grants/cars>
+  - 근거: `F-GB-SUB-SUBSIDY_BAND-IONIQ5@2026-11#1`
+  - 원문: “Not on GOV.UK Band 1/Band 2 car lists (checked 2026-11-01). Scheme price cap £37,000.”
+- Kia UK는 2026년 6월 29일 게시글에서 영국 정부의 Electric Car Grant가 대상 전기차 가격을 £37,000 이하로 제한하고 두 단계(Band)로 나눠 각각 £1,500와 £3,750를 할인하며, 구매 시점에 바로 적용된다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.5 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A1` · 문단 `c247a4384edf29df-h2-c005`
+  - 원문: “The grant caps the price of eligible electric cars at £37,000 and divides them into two bands with separate discounts of £1,500 and £3,750. This is applied at the point of sale rather than applied for or claimed afterwards.”
+- Kia UK는 2026년 6월 29일 게시글에서 영국 Electric Car Grant 대상이 되려면 1회 충전 주행거리 100마일(160km) 이상이어야 하고 배터리 보증이 8년 또는 10만 마일 이상이어야 한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.5 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A1` · 문단 `c247a4384edf29df-h2-c005`
+  - 원문: “Have a minimum battery range of 100 miles (160km) • Have a 3-year or 60,000 mile warranty, whichever is reached first • Be powered by a battery with an 8-year or 100,000 mile warranty, whichever is reached first”
+- Kia UK는 2026년 6월 29일 게시글에서 영국 Electric Car Grant 대상이 되려면 제조사가 검증된 과학기반감축목표(Science Based Target)를 보유하고 저탄소 조립·배터리 생산 공정을 사용하는 등 최소 지속가능성 기준을 충족해야 한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.5 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A1` · 문단 `c247a4384edf29df-h2-c005`
+  - 원문: “Meet minimum sustainability criteria with manufacturer holding a verified Science Based Target and uses low-carbon assembly and battery production processes.”
+- Kia UK는 2026년 6월 29일 게시글에서 확대된 영국 Electric Car Grant 대상에 Kia EV2, EV3, EV4, PV5 Passenger의 일부 트림이 포함된다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.5 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A1` · 문단 `c247a4384edf29df-h2-c005`
+  - 원문: “Under the expanded scheme, certain derivatives of the Kia EV2, EV3 EV4, and PV5 Passenger models are eligible.”
+- 스페인은 2026년에 Plan Auto+ 프로그램을 추진하고 있다고 IEA는 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.47 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-ES-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c137`
+  - 원문: “Policy support is strengthening in key markets, with Germany reintroducing incentives and Spain advancing its Plan Auto+ programme.”
+- IEA는 2026년 유럽 전기차 판매가 500만 대로 20%에 가깝게 늘 것으로 전망했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.47 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-ES-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c137`
+  - 원문: “As a result, European EV sales are expected to reach 5 million, marking an increase of close to 20%.”
+- 스웨덴과 이탈리아는 2026년에 전기차 구매 보조금 프로그램을 갱신했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.67 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-IT-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c190`
+  - 원문: “Sweden and Italy also renewed their EV purchase subsidy programmes in 2026.”
+- IEA는 일부 국가가 구매 보조금을 재도입하면서 2026년 유럽 전체의 정부 지원이 더 늘어날 것으로 보인다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.67 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-IT-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c190`
+  - 원문: “In 2026, government support across Europe is likely to increase further as some countries reinstate their purchase subsidy programmes.”
+- 네덜란드는 2026년에 배터리 전기차의 자동차세(motor vehicle tax) 할인을 줄였고, 2030년부터는 이 할인을 완전히 없앤다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.262 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-NL-SUB-EV_TAX_BENEFIT-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c744`
+  - 원문: “In 2026, the Netherlands reduced the discount on motor vehicle tax for battery electric vehicles, and will end it altogether from 2030.”
+- EV6의 경쟁 차종인 Škoda Enyaq는 2025년 9월부터 영국 Electric Car Grant(ECG) Band 2 지원 차종이며, 최대 지원액은 £1,500이다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-09 · 영향 기간: 2025-09 ~ 종료 미정 · 출처: web.archive.org, 2025-09-06 발표 <https://web.archive.org/web/20250906031255/https://www.gov.uk/plug-in-vehicle-grants/cars>
+  - 근거: `F-GB-SUB-SUBSIDY_BAND-ENYAQ@2025-09#1`
+  - 원문: “Skoda Enyaq Band 2 첫 확인: 웹 아카이브 2025-09-06 스냅샷(직전 2025-08-13 스냅샷에는 없음) → 편입은 2025-08-14~09-06 사이(2025-08-27 정부 발표분일 가능성, 발표문에 차종명 미확인). 현행 목록(2026-11-01)도 Band 2.”
+- IONIQ 5의 경쟁 차종인 Škoda Enyaq는 2025년 9월부터 영국 Electric Car Grant(ECG) Band 2 지원 차종이며, 최대 지원액은 £1,500이다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-09 · 영향 기간: 2025-09 ~ 종료 미정 · 출처: web.archive.org, 2025-09-06 발표 <https://web.archive.org/web/20250906031255/https://www.gov.uk/plug-in-vehicle-grants/cars>
+  - 근거: `F-GB-SUB-SUBSIDY_BAND-ENYAQ@2025-09#1`
+  - 원문: “Skoda Enyaq Band 2 첫 확인: 웹 아카이브 2025-09-06 스냅샷(직전 2025-08-13 스냅샷에는 없음) → 편입은 2025-08-14~09-06 사이(2025-08-27 정부 발표분일 가능성, 발표문에 차종명 미확인). 현행 목록(2026-11-01)도 Band 2.”
+- IEA는 2025년 이탈리아(+65%), 폴란드(+125%), 스페인(+80%)의 전기차 판매 증가가 전기차 구매 보조금의 재도입 또는 지속에 힘입었다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-ES-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c057`
+  - 원문: “round 25% of total car sales. Impressive sales growth in Italy (+65%), Poland (+125%) and Spain (+80%) was supported by the reintroduction or continuation of EV purchase subsidies in 2025. In the Unit”
+- IEA는 2025년 유럽 전기차 판매가 30% 늘었고, 이는 여러 나라에서 전기차 구매 보조금이 이어지거나 일부 국가에서 재도입된 것의 지원을 일부 받았다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.197 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c538`
+  - 원문: “As a result, electric car sales grew 30% in 2025, supported in part by the continuation, or – in some cases – the reintroduction of purchase subsidies in various countries (see Chapter 1).”
+- 프랑스는 2025년에 대부분의 지역이 전기차 등록세 면제를 끝냈다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.262 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-FR-SUB-EV_TAX_BENEFIT-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c744`
+  - 원문: “most regions in France ended registration tax exemptions for EVs in 2025, and the United Kingdom introduced vehicle excise duties for EVs for the first time in the same year.”
+- IEA는 등록세·구매 관련 세금처럼 차량 구매 시점 비용에 영향을 주는 세금이 사용량 기반 세금보다 전기차 보급에 더 큰 영향을 준다고 분석했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.262 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-FR-SUB-EV_TAX_BENEFIT-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c744`
+  - 원문: “Taxes affecting upfront vehicle cost, such as registration or purchase- related charges, tend to have a stronger effect on EV uptake, as they directly affect cost-competitiveness. By contrast, usage-based taxation has a more limited impact …”
+- 영국은 2025년에 전기차에 처음으로 자동차세(vehicle excise duty)를 부과했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.262 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-GB-SUB-EV_TAX_BENEFIT-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c744`
+  - 원문: “most regions in France ended registration tax exemptions for EVs in 2025, and the United Kingdom introduced vehicle excise duties for EVs for the first time in the same year.”
+- 영국은 2025년에 6억 5천만 파운드(약 8억 3천만 달러) 규모의 전기차 보조금(Electric Car Grant)으로 구매 보조금을 다시 도입했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.66 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c188`
+  - 원문: “The United Kingdom reinstated purchase subsidies in 2025 with the GBP 650 million (about USD 830 million) “Electric Car Grant”,”
+- 영국의 2025년 Electric Car Grant는 가격이 3만 7천 파운드(약 4만 7천 달러) 미만인 일부 대상 전기차의 판매를 지원한다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.66 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c188`
+  - 원문: ““Electric Car Grant”, supporting the sales of a few eligible electric models priced below GBP 37 000 (about USD 47 000).”
+- 벨기에, 네덜란드, 오스트리아는 2024년 12월에 전기차 구매 보조금 제도를 모두 종료했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.65 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-AT-SUB-NATIONAL_SUBSIDY-MARKET@2024-12#A1` · 문단 `7f0e1575fa3679fe-p3-c187`
+  - 원문: “Belgium, the Netherlands and Austria all ended their purchase subsidy schemes in”
+- Kia UK는 2022년 10월 12일 게시글에서 영국에서 전기차는 첫해 자동차세(road tax)가 면제된다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-10 · 영향 기간: 미상 · 출처: Kia UK, 2022-10-12 발표, Kia EV6: why it amps up your choice for a company car, p.7 <https://www.kia.com/uk/about/news/autocar-partnership-ev6/>
+  - 근거: `F-GB-SUB-EV_TAX_BENEFIT-MARKET@2022-10#A1` · 문단 `366f5ab050568e32-h2-c010`
+  - 원문: “Add in zero road tax for the first year, exemptions for urban congestion charges and ULEZ ultra-low-emission zones”
+- Kia UK는 2022년 10월 12일 게시글에서 영국 전기차는 도심 혼잡통행료와 초저배출구역(ULEZ) 부과가 면제되고 지방의회가 무료 주차 등 혜택을 준다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-10 · 영향 기간: 미상 · 출처: Kia UK, 2022-10-12 발표, Kia EV6: why it amps up your choice for a company car, p.7 <https://www.kia.com/uk/about/news/autocar-partnership-ev6/>
+  - 근거: `F-GB-SUB-EV_TAX_BENEFIT-MARKET@2022-10#A1` · 문단 `366f5ab050568e32-h2-c010`
+  - 원문: “Add in zero road tax for the first year, exemptions for urban congestion charges and ULEZ ultra-low-emission zones, and many of the other benefits that local councils offer all-electric cars – such as free parking”
+- Kia UK는 2022년 10월 12일 게시글에서 영국에서 Kia EV6가 Air부터 GT-Line, GT-Line S까지 전 트림에 2022 과세연도 현물급여세(BIK) 세율 2%만 적용된다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-12 · 출처: Kia UK, 2022-10-12 발표, Kia EV6: why it amps up your choice for a company car, p.6 <https://www.kia.com/uk/about/news/autocar-partnership-ev6/>
+  - 근거: `F-GB-SUB-EV_TAX_BENEFIT-EV6@2022-01#A1` · 문단 `366f5ab050568e32-h2-c007`
+  - 원문: “Thanks to the Kia EV6’s all-electric powertrain, all these models boast a benefit-in-kind (BIK) rate of just 2% for the 2022 tax year.”
+- Kia UK는 2022년 10월 12일 게시글에서 40% 소득세율 구간 운전자 기준 월 납부액이 EV6 Air는 £20, EV6 GT-Line S는 £40라고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-12 · 출처: Kia UK, 2022-10-12 발표, Kia EV6: why it amps up your choice for a company car, p.6 <https://www.kia.com/uk/about/news/autocar-partnership-ev6/>
+  - 근거: `F-GB-SUB-EV_TAX_BENEFIT-EV6@2022-01#A1` · 문단 `366f5ab050568e32-h2-c007`
+  - 원문: “Monthly payments are also impressively low for someone in the 40% tax bracket, with the entry-level Kia EV6 Air available for £20 per month and the range-topping Kia EV6 GT-Line S available for just £40 per month.”
+- IEA는 2026년 유럽 주요 시장에서 정책 지원이 강화되고 있으며 독일이 전기차 인센티브를 다시 도입하고 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2026 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.47 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-ES-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c137` (같은 원문 문단의 다른 사실)
+  - 원문: “Policy support is strengthening in key markets, with Germany reintroducing incentives and Spain advancing its Plan Auto+ programme.”
+- 영국의 무공해차 의무 판매 비율은 2025년 28%에서 2026년 33%로 오른다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2026 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.47 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-ES-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c137` (같은 원문 문단의 다른 사실)
+  - 원문: “In the United Kingdom, the mandated share of zero-emission vehicles rises to 33% under the Vehicle Emissions Trading Schemes, up from 28% in 2025.”
+- 독일은 2026년에 30억 유로(32억 달러) 예산으로 가계 소득과 차량 가격에 연동되는 전기차 보조금을 다시 도입했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026 · 영향 기간: 2026-01 ~ 2026-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.67 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-IT-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c190` (같은 원문 문단의 다른 사실)
+  - 원문: “Germany has reintroduced subsidies supported by a EUR 3 billion (USD 3.2 billion) budget envelope, with subsidies linked to household income and vehicle price.”
+- IEA는 2025년 유럽 각국 정부의 전기차 구매 지원 규모가 일부 국가의 보조금 축소·폐지에도 불구하고 전기차 판매 증가 덕분에 110억 달러 넘게 늘어 사상 최고였고 전년보다 40% 넘게 증가했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.65 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-AT-SUB-NATIONAL_SUBSIDY-MARKET@2024-12#A1` · 문단 `7f0e1575fa3679fe-p3-c187` (같은 원문 문단의 다른 사실)
+  - 원문: “increasing electric car sales pushed government support to a record high of over USD 11 billion in 2025, up more than 40% from the previous year.”
+- 이탈리아는 2025년에 저소득 가구의 노후차 폐차를 대상으로 한 개정 '에코 보너스'로 차량당 지원을 두 배로 늘렸다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.66 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c188` (같은 원문 문단의 다른 사실)
+  - 원문: “Italy doubled per-vehicle support through the revised “Eco bonus,” which targets lower-income households scrapping older vehicles.”
+
+## 2. OEM 인센티브(캐시 보너스·리스 지원·APR·디포짓·컨트리뷰션)
+
+- SK증권은 2026년 2월 4일 보고서에서 유럽에서는 중국업체 진출 등 경쟁 심화로 인센티브가 상승 추세에 있어 기아에 다소 부정적 요인이 될 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-01 ~ 2026-12 · 출처: SK증권, 2026-02-04 발표, [기아] 26년은 미국 HEV와 유럽 EV가 성장의 축, p.4 <https://m.stock.naver.com/research/company/89847>
+  - 근거: `F-EU-CMP-COMPETITOR_OTHER-MARKET@2026-02#A1` · 문단 `b41bb7d1d182a328-p3-c007`
+  - 원문: “유럽: 경쟁 심화(중국업체 진출 등)로 인센티브가 상승 추세에 있어 다소 부정적 요인으로 작용할 수 있음.”
+- SK증권은 2026년 2월 4일 보고서에서 기아가 유럽 인센티브를 산업 평균 수준(약 70~80%)까지 상향할 계획이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-01 ~ 2026-12 · 출처: SK증권, 2026-02-04 발표, [기아] 26년은 미국 HEV와 유럽 EV가 성장의 축, p.4 <https://m.stock.naver.com/research/company/89847>
+  - 근거: `F-EU-CMP-COMPETITOR_OTHER-MARKET@2026-02#A1` · 문단 `b41bb7d1d182a328-p3-c007`
+  - 원문: “부정적 요인으로 작용할 수 있음. 산업 평균 수준(약 70~80%)까지 인 센티브 상향 계획”
+- SK증권은 2026년 2월 4일 보고서에서 2025년 4분기 기아의 유럽 인센티브 비용이 전기차 중심의 시장 경쟁 심화로 약 3,400억 원 증가했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-12 · 출처: SK증권, 2026-02-04 발표, [기아] 26년은 미국 HEV와 유럽 EV가 성장의 축, p.2 <https://m.stock.naver.com/research/company/89847>
+  - 근거: `F-EU-OEM-CASH_ALLOWANCE-BRAND_KIA@2025-10#A2` · 문단 `b41bb7d1d182a328-p3-c005`
+  - 원문: “했으나, 관세 제외 시 78.1%로 오히려 0.7%p 개선된 수준 - 인센티브 증가: 유럽 시장 경쟁 심화(전기차 중심)로 인센티브 비용이 약 3,400 억 원 증가. 미국 인센티브는 전분기 대비 약 $200 증가 - 지역 믹스: 인도 등 수익성이 낮은 지역의 판매 비중이 늘면서 약 1,300 억 원의 마이너스 영향 - 기타 비용: 기말 환율 변동 및 품질”
+- 유진투자증권은 2024년 3월 20일 기아 Corporate Day 후기에서 경쟁 심화와 가격 인하 등으로 기아의 EV 인센티브가 증가했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: 유진투자증권, 2024-03-20 발표, [기아] Corporate Day 후기 : EV 빼고 다 좋다, p.1 <https://m.stock.naver.com/research/company/72286>
+  - 근거: `F-EU-SUP-INVENTORY-BRAND_KIA@2024-03#A1` · 문단 `c4c568c47cf1d129-p3-c002`
+  - 원문: “| **인센티브:** 경쟁 심화와 가격 인하 등으로 EV 인센티브는 증가. 단, EV에 한해 인센티브 사용 중으로 판매대수 비중|”
+- 유진투자증권은 2024년 3월 20일 기아 Corporate Day 후기에서 기아가 인센티브를 EV에 한해 적극 사용하고 있으며, EV 판매대수 비중이 미미해 전체 손익에 미치는 영향은 크지 않다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: 유진투자증권, 2024-03-20 발표, [기아] Corporate Day 후기 : EV 빼고 다 좋다, p.1 <https://m.stock.naver.com/research/company/72286>
+  - 근거: `F-EU-SUP-INVENTORY-BRAND_KIA@2024-03#A1` · 문단 `c4c568c47cf1d129-p3-c002`
+  - 원문: “| **인센티브:** 경쟁 심화와 가격 인하 등으로 EV 인센티브는 증가. 단, EV에 한해 인센티브 사용 중으로 판매대수 비중| |미미하기 때문에 전체 손익에 미치는 영향은 크지 않음. 전체적인 인센티브 증가 추세는 기대보다 완만한 편|”
+
+## 3. 경쟁 차종 가격 경쟁력(가격 인하·할인 확대·신형 출시)
+
+- EV6의 독일 시작가(MSRP)는 2026년 11월 2일 기준 44,990유로이다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: kia.com, 2026-11-02 발표 <https://www.kia.com/de/modelle/ev6/entdecken/>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “AS-W5-* | ab 44.990 € | netto=False”
+- EV6의 경쟁 차종인 IONIQ 5의 독일 시작가(MSRP)는 2026년 11월 2일 기준 45,750유로이다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/de/de/modelle/ioniq-5.html>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5|| | basePrice(UPE, MwSt. 포함) | discount 0”
+- EV6의 프랑스 시작가(MSRP)는 2026년 11월 2일 기준 49,990유로이다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: kia.com, 2026-11-02 발표 <https://www.kia.com/fr/modeles/ev6/decouvrir/>
+  - 근거: `F-FR-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “AS-W5-* | ab 49 990 € | netto=False”
+- EV6의 경쟁 차종인 IONIQ 5의 프랑스 시작가(MSRP)는 2026년 11월 2일 기준 46,200유로이다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/fr/fr/modeles/ioniq5.html>
+  - 근거: `F-FR-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||A → GI|*||A | tenant hmc-fr-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- EV6의 영국 시작가(MSRP)는 2026년 11월 2일 기준 £45,635이다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: kia.com, 2026-11-02 발표 <https://www.kia.com/uk/new-cars/ev6/>
+  - 근거: `F-GB-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “ev6-2021 | OTR 최저 45635 | EV6 'Air' 84.0kWh lithium-ion 225bhp RWD EV Automatic | basicPrice 46335 | 트림 7개”
+- EV6의 경쟁 차종인 IONIQ 5의 영국 시작가(MSRP)는 2026년 11월 2일 기준 £40,695이다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/uk/en/models/ioniq5.html>
+  - 근거: `F-GB-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||PE → GI|W5||PE | tenant hmc-gb-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- EV6의 경쟁 차종인 IONIQ 5의 노르웨이 시작가(MSRP)는 2026년 11월 2일 기준 NOK 465,375이다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/no/no/bilmodeller/ioniq-5.html>
+  - 근거: `F-NO-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||A → GI|W5||A | tenant hmc-no-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- 2026년 11월 2일 기준 EV6의 경쟁 차종인 IONIQ 5의 독일 시작가(MSRP) 45,750유로는 EV6의 44,990유로보다 760유로 높다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/de/de/modelle/ioniq-5.html>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5|| | basePrice(UPE, MwSt. 포함) | discount 0”
+- 2026년 11월 2일 기준 EV6의 경쟁 차종인 IONIQ 5의 프랑스 시작가(MSRP) 46,200유로는 EV6의 49,990유로보다 3,790유로 낮다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/fr/fr/modeles/ioniq5.html>
+  - 근거: `F-FR-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||A → GI|*||A | tenant hmc-fr-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- 2026년 11월 2일 기준 EV6의 경쟁 차종인 IONIQ 5의 영국 시작가(MSRP) £40,695는 EV6의 £45,635보다 £4,940 낮다.
+  - 대상: EV6 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/uk/en/models/ioniq5.html>
+  - 근거: `F-GB-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||PE → GI|W5||PE | tenant hmc-gb-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- IONIQ 5의 경쟁 차종인 EV6의 독일 시작가(MSRP)는 2026년 11월 2일 기준 44,990유로이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: kia.com, 2026-11-02 발표 <https://www.kia.com/de/modelle/ev6/entdecken/>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “AS-W5-* | ab 44.990 € | netto=False”
+- IONIQ 5의 독일 시작가(MSRP)는 2026년 11월 2일 기준 45,750유로이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/de/de/modelle/ioniq-5.html>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5|| | basePrice(UPE, MwSt. 포함) | discount 0”
+- IONIQ 5의 경쟁 차종인 EV6의 프랑스 시작가(MSRP)는 2026년 11월 2일 기준 49,990유로이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: kia.com, 2026-11-02 발표 <https://www.kia.com/fr/modeles/ev6/decouvrir/>
+  - 근거: `F-FR-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “AS-W5-* | ab 49 990 € | netto=False”
+- IONIQ 5의 프랑스 시작가(MSRP)는 2026년 11월 2일 기준 46,200유로이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/fr/fr/modeles/ioniq5.html>
+  - 근거: `F-FR-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||A → GI|*||A | tenant hmc-fr-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- IONIQ 5의 경쟁 차종인 EV6의 영국 시작가(MSRP)는 2026년 11월 2일 기준 £45,635이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: kia.com, 2026-11-02 발표 <https://www.kia.com/uk/new-cars/ev6/>
+  - 근거: `F-GB-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “ev6-2021 | OTR 최저 45635 | EV6 'Air' 84.0kWh lithium-ion 225bhp RWD EV Automatic | basicPrice 46335 | 트림 7개”
+- IONIQ 5의 영국 시작가(MSRP)는 2026년 11월 2일 기준 £40,695이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/uk/en/models/ioniq5.html>
+  - 근거: `F-GB-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||PE → GI|W5||PE | tenant hmc-gb-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- IONIQ 5의 노르웨이 시작가(MSRP)는 2026년 11월 2일 기준 NOK 465,375이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/no/no/bilmodeller/ioniq-5.html>
+  - 근거: `F-NO-PRC-MSRP_CHANGE-IONIQ5@2026-11-02#1`
+  - 원문: “IONIQ 5 GI|W5||A → GI|W5||A | tenant hmc-no-1 | basePrice(부가세 포함) | discount 0 | 일치 1건 중 최저”
+- 2026년 11월 2일 기준 IONIQ 5의 경쟁 차종인 EV6의 독일 시작가(MSRP) 44,990유로는 IONIQ 5의 45,750유로보다 760유로 낮다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/de/de/modelle/ioniq-5.html>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “AS-W5-* | ab 44.990 € | netto=False”
+- 2026년 11월 2일 기준 IONIQ 5의 경쟁 차종인 EV6의 프랑스 시작가(MSRP) 49,990유로는 IONIQ 5의 46,200유로보다 3,790유로 높다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/fr/fr/modeles/ioniq5.html>
+  - 근거: `F-FR-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “AS-W5-* | ab 49 990 € | netto=False”
+- 2026년 11월 2일 기준 IONIQ 5의 경쟁 차종인 EV6의 영국 시작가(MSRP) £45,635는 IONIQ 5의 £40,695보다 £4,940 높다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-02 · 영향 기간: 2026-11 ~ 종료 미정 · 출처: hyundai.com, 2026-11-02 발표 <https://www.hyundai.com/uk/en/models/ioniq5.html>
+  - 근거: `F-GB-PRC-MSRP_CHANGE-EV6@2026-11-02#1`
+  - 원문: “ev6-2021 | OTR 최저 45635 | EV6 'Air' 84.0kWh lithium-ion 225bhp RWD EV Automatic | basicPrice 46335 | 트림 7개”
+- Volkswagen(Anhui) 합작사는 2026년 2월에 처음으로 가격 약속을 제출해 최저 수입 가격, 수출 물량 제한, EU 내 BEV 현지 생산 투자를 약속했다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.233 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-TRD-TARIFF-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c640` (같은 원문 문단의 다른 사실)
+  - 원문: “Volkswagen (Anhui)’s joint venture was the first to file such an undertaking in February 2026, whereby it committed to minimum import prices, export quotas and local BEV manufacturing investments in the European Union.”
+- 유럽연합 집행위원회는 2026년 1월에 중국 완성차 업체가 상계관세(CVD)를 피하려고 가격 약속(price undertaking)을 제출할 수 있다는 지침을 냈고, 이 틀은 차종 단위의 최저 수입 가격을 정할 수 있게 한다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.233 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-TRD-TARIFF-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c640`
+  - 원문: “In January 2026, in an attempt to prevent any tariff escalation with China, the commission issued guidance on possible submissions from Chinese carmakers of price undertaking offers to avoid current CVDs.”
+- Ford는 2025년 7월 31일 공시한 10-Q에서, 2025년 2분기 Ford Model e의 도매 판매가 유럽에서의 Explorer, Puma, Capri 등 EV 출시 덕분에 전년 대비 크게 증가했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 2025-06 · 출처: Ford (SEC filing), 2025-07-31 발표, FORD MOTOR CO 10-Q for period ended 2025-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000147/f-20250630.htm>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_PUMA@2025-04#A1` · 문단 `2aeb5d28c7820d59-h2-c008`
+  - 원문: “In the second quarter of 2025, Ford Model e’s wholesales increased significantly from a year ago, primarily due to the launch of EV products in Europe, including the Explorer, Puma, and Capri, and higher F-150 Lightning and Mustang Mach-E w…”
+- Ford는 2025년 5월 6일 공시한 10-Q에서, 2025년 1분기 Ford Model e의 도매 판매가 유럽에서의 Explorer, Capri, Puma 등 EV 출시 덕분에 전년 대비 크게 증가했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-03 · 출처: Ford (SEC filing), 2025-05-06 발표, FORD MOTOR CO 10-Q for period ended 2025-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000072/f-20250331.htm>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_PUMA@2025-01#A1` · 문단 `7a3b03222c4751ca-h2-c008`
+  - 원문: “In the first quarter of 2025, Ford Model e’s wholesales increased significantly from a year ago, primarily due to the launch of EV products in Europe, including the Explorer, Capri, and Puma,”
+- 유럽에서 2025년 배터리 전기차 평균 가격은 수년간 오른 뒤 처음으로 하락했다.
+  - 대상: 경쟁:Tesla Model Y · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.53 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-CMP-COMPETITOR_PRICE-UNMAPPED_TESLA_S_MODEL_3_AND_MODEL_Y_WI@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c156`
+  - 원문: “The affordability of electric models made substantial progress in Europe in 2025, with the average price of battery electric cars decreasing for the first time following years of increases.”
+- EU CO2 기준의 2025년 목표 때문에 유럽에서 2025년 Renault 5 E-Tech, Hyundai Inster, Tesla Model 3와 Model Y(스탠더드 트림), 중국 신차 등 더 저렴한 모델이 시장에 나왔다.
+  - 대상: 경쟁:Tesla Model Y · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.53 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-CMP-COMPETITOR_PRICE-UNMAPPED_TESLA_S_MODEL_3_AND_MODEL_Y_WI@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c156`
+  - 원문: “The EU CO2 standards’ 2025 target pushed carmakers to introduce more affordable models to the market, such as the Renault 5 E-Tech, the Hyundai Inster, Tesla’s Model 3 and Model Y (with standard trims), and new Chinese models hit the Europe…”
+- 독일과 영국에서 2025년 모델·트림 구성 확대는 전년 대비 가격 하락의 약 3분의 1을 설명하며, IEA는 나머지를 배터리 가격 하락과 완성차 업체의 가격 전략 등으로 설명했다.
+  - 대상: 경쟁:Tesla Model Y · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.53 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-CMP-COMPETITOR_PRICE-UNMAPPED_TESLA_S_MODEL_3_AND_MODEL_Y_WI@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c156`
+  - 원문: “the larger range of model and trim offerings explained about one- third of the year-on-year price decline observed in 2025. The remainder can be explained by the decrease in battery prices and other factors such as original equipment makers…”
+- IEA는 유럽에서 CO2 기준이 계속 전기차 판매를 이끌고 있으며, 2025년에 완성차 업체들이 새 배출 목표를 맞추려고 가격 전략을 조정하고 더 저렴한 전기차 모델을 내놓았다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.12 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-PRC-MSRP_CHANGE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c026`
+  - 원문: “In Europe, CO2 standards continue to drive sales of electric cars; in 2025, car manufacturers adjusted their pricing strategies and introduced more affordable EV models to comply with the new emissions targets.”
+- Tesla는 2024년 4월 24일 공시한 10-Q에서, 2024년 1분기(3월 31일 마감) 자동차 판매 매출이 전년 동기 대비 13% 감소했으며 주된 이유가 차량 전반의 전년 대비 가격 인하에 따른 평균 판매가격 하락이라고 밝혔다.
+  - 대상: 경쟁:Tesla Model Y · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-03 · 출처: Tesla (SEC filing), 2024-04-24 발표, Tesla, Inc. 10-Q for period ended 2024-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000162828024017503/tsla-20240331.htm>
+  - 근거: `F-DE-SUP-INVENTORY-MODEL_Y@2024-01#A1` · 문단 `dfeba037fa4996c9-h2-c011`
+  - 원문: “Automotive sales revenue decreased $2.42 billion, or 13%, in the three months ended March 31, 2024 as compared to the three months ended March 31, 2023, primarily due to lower average selling price on our vehicles driven by overall price re…”
+- Ford는 2025년 2월 6일 공시한 10-K에서, 2024년 Ford Model e의 도매 판매가 전년 대비 9% 감소했으며 경쟁적인 시장 상황으로 Mustang Mach-E와 F-150 Lightning 도매가 줄었으나 유럽에서 Explorer BEV와 Capri를 출시해 일부 상쇄했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-12 · 출처: Ford (SEC filing), 2025-02-06 발표, FORD MOTOR CO 10-K for period ended 2024-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000013/f-20241231.htm>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_CAPRI@2024-01#A1` · 문단 `d6129328fe701fa0-h2-c016`
+  - 원문: “wholesales decreased 9% from a year ago, reflecting lower Mustang Mach-E and F-150 Lightning wholesales due to competitive market conditions, offset partially by the introduction of the Explorer BEV”
+- Ford는 2025년 2월 6일 공시한 10-K에서, 2024년 Ford Model e의 EBIT 손실이 $5,076 million이며 업계 전반의 경쟁 압력에 따른 판매가격 하락이 주된 원인이고 배터리 관련 원자재 비용 등 비용 감소가 일부 상쇄했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-12 · 출처: Ford (SEC filing), 2025-02-06 발표, FORD MOTOR CO 10-K for period ended 2024-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000013/f-20241231.htm>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_CAPRI@2024-01#A1` · 문단 `d6129328fe701fa0-h2-c016`
+  - 원문: “| | | Exchange | | (112) | | | Other | | 38 | | | 2024 Full Year EBIT | | $ | (5,076) | | In 2024, Ford Model e’s wholesales decreased 9% from a year ago, reflecting lower Mustang Mach-E and F-150 Li”
+- IEA는 EU가 제안한 자동차 패키지(Automotive Package)가 시행되면 EU의 2035년 전망이 낮아지지만, 전기차 판매 비중은 그래도 90%를 넘는다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2035 · 영향 기간: 2035-01 ~ 2035-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.12 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-PRC-MSRP_CHANGE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c026` (같은 원문 문단의 다른 사실)
+  - 원문: “Enacting the proposed Automotive Package in the European Union would reduce the 2035 outlook nonetheless, but the sales share of electric cars still exceeds 90%.”
+- IEA의 STEPS 시나리오는 상계관세가 2029년 이후에도 이어진다고 가정하며, 이로 인해 저가 중국 모델의 시장 점유율이 제한된다고 본다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026 · 영향 기간: 2030-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.233 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-TRD-TARIFF-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c640` (같은 원문 문단의 다른 사실)
+  - 원문: “The STEPS assumes the CVDs will continue beyond 2029, thereby constraining the market share of lower-priced Chinese models.”
+
+## 4. 충전 인프라·충전 정책
+
+- IEA의 2026년 8월 3일자 자료에 따르면, 유럽연합 집행위원회는 7월 17일에 운송·산업·건물 전반의 비용 효율적 전동화를 앞당기려는 전동화 행동계획(Electrification Action Plan)을 내놓았다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-07-17 · 영향 기간: 2026-07 ~ 종료 미정 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-EU-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035`
+  - 원문: “|European<br>Union|17 July|The European Commission presented an Electrification Action Plan aimed<br>at accelerating cost-effective electrification across transport, industry and<br>buildings.”
+- 유럽연합 집행위원회의 7월 17일 전동화 행동계획에서 도로 운송 전동화 조치에는 공공 조달 강화, 충전 인프라 구축 가속 지원, 차량-전력망 연계(V2G) 충전 허용이 들어 있다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-07-17 · 영향 기간: 2026-07 ~ 종료 미정 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-EU-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035`
+  - 원문: “Actions related to road transport electrification include<br>strengthening public procurement, supporting accelerated roll-out of<br>charging infrastructure and enabling vehicle-to-grid charging.”
+- 헝가리는 6월 19일 수정 회복계획에 기업의 전기차 도입 지원과 전기차 충전소 구축 재원 마련을 포함했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-06-19 · 영향 기간: 2026-06 ~ 종료 미정 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-EU-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035`
+  - 원문: “|Hungary|19 June|<br> <br>|supporting company uptake of EVs and financing the roll-out of EV| |Hungary|19 June|<br> <br>|charging stations.|”
+- 영국 정부는 4월 21일에 신축·대규모 개보수 건물의 전기차 충전 설비를 늘리고 임차인의 충전기 설치 요청을 쉽게 하는 법안을 도입할 계획이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-04-21 · 영향 기간: 2026-04 ~ 종료 미정 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-EU-SUB-NATIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035`
+  - 원문: “|United<br>Kingdom|21 April|<br> <br> <br>|Plans to introduce legislation to increase EV charging provision in new| |United<br>Kingdom|21 April|<br> <br> <br>|<br>buildings and those undergoing major renovations, as well as to give| |United…”
+- Kia UK는 2026년 6월 29일 게시글에서 영국 정부가 전기차 충전 소켓 구매·설치 비용의 75%를 최대 £500까지 지원한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.10 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A2` · 문단 `c247a4384edf29df-h2-c010`
+  - 원문: “You can get 75% off the cost of buying and installing a socket, up to a maximum of £500.”
+- Kia UK는 2026년 6월 29일 게시글에서 영국의 이 충전기 보조금은 본인 소유 아파트 거주자 또는 주거용 부동산 임차인으로서 전용 노외 주차공간이 있고 대상 차량을 소유하거나 사용하는 경우에 받을 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.10 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A2` · 문단 `c247a4384edf29df-h2-c010`
+  - 원문: “To be eligible the following must all apply: · Live in a flat that you own (this includes flats bought through the shared ownership scheme), or you rent a residential property · Your home has its own private off-street parking space · You o…”
+- Kia UK는 2026년 6월 29일 게시글에서 영국에는 주거지 충전기 설치 비용을 줄여 주는 £350 전기차 충전기 보조금이 있으며 주택 소유·임대 여부와 노상·노외 주차 여부에 따라 달라진다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.14 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A3` · 문단 `c247a4384edf29df-h2-c014`
+  - 원문: “There is a £350 EV charger grant that can reduce the installation cost at residential properties. This depends on if you own or rent your home or flat and have on-street or off-street parking.”
+- Kia UK는 2026년 6월 29일 게시글에서 영국 기업도 충전기 보조금을 받을 수 있으며 전체 사업장에 걸쳐 최대 40개 설치분까지 소켓당 £350를 받는다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 미상 · 출처: Kia UK, 2026-06-29 발표, UK Electric Car Grant Scheme Expansion, p.14 <https://www.kia.com/uk/about/news/electric-car-grant-expansion/>
+  - 근거: `F-GB-SUB-NATIONAL_SUBSIDY-MARKET@2026-06#A3` · 문단 `c247a4384edf29df-h2-c014`
+  - 원문: “Businesses are also eligible for the grant and can get £350 per socket on up to 40 installed across all sites.”
+- Hyundai Motor Europe는 2025년 7월 21일, Hyundai Connected Mobility가 2025년 7월 1일부터 독일, 노르웨이, 스웨덴, 영국에서 Charge myHyundai Smart 요금제를 개편한다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: Hyundai Motor Europe, 2025-07-21 발표, Hyundai Connected Mobility updates Smart Tariff for Charge myHyundai subscribers, p.2 <https://www.hyundai.news/eu/articles/press-releases/charge-myhyundai-smart-tariff-update.html>
+  - 근거: `F-EU-OTH-OTHER-BRAND_HYUNDAI@2025-07#A1` · 문단 `61f7a3c4216e45c8-h2-c002`
+  - 원문: “Starting July 1st, the Charge myHyundai Smart tariff will be updated in Germany, Norway, Sweden, and the UK”
+- Hyundai Connected Mobility의 개편된 Charge myHyundai Smart 요금제 가입자는 기본 요금이 약간 오르는 대신 제휴 충전소에서 최대 30% 할인을 받을 수 있으며 영국은 고정 가격이 적용된다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: Hyundai Motor Europe, 2025-07-21 발표, Hyundai Connected Mobility updates Smart Tariff for Charge myHyundai subscribers, p.2 <https://www.hyundai.news/eu/articles/press-releases/charge-myhyundai-smart-tariff-update.html>
+  - 근거: `F-EU-OTH-OTHER-BRAND_HYUNDAI@2025-07#A1` · 문단 `61f7a3c4216e45c8-h2-c002`
+  - 원문: “For a slightly increased base fee, subscribers can save up to 30 % at partner stations (UK: fixed prices apply)”
+- Hyundai Connected Mobility의 기존 Charge myHyundai Smart 요금제는 AC와 DC 충전 모두에 15% 일괄 할인을 제공했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-06 · 영향 기간: 2025-06 ~ 2025-06 · 출처: Hyundai Motor Europe, 2025-07-21 발표, Hyundai Connected Mobility updates Smart Tariff for Charge myHyundai subscribers, p.2 <https://www.hyundai.news/eu/articles/press-releases/charge-myhyundai-smart-tariff-update.html>
+  - 근거: `F-EU-OTH-OTHER-BRAND_HYUNDAI@2025-07#A1` · 문단 `61f7a3c4216e45c8-h2-c002`
+  - 원문: “Previously, Smart Tariff offered a flat 15% discount for both alternating current (AC) and direct current (DC) charging.”
+
+## 5. EV 시장 심리·수요 전망(EV 판매 전망·OEM 생산 계획·신차 출시·시장 성장률)
+
+- 한화투자증권은 2026년 10월 8일 보고서에서, 현대차가 2026년 9월부터 터키에서 아이오닉3 생산을 본격화하면서 유럽 시장 부진 회복을 기대한다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 종료 미정 · 출처: 한화투자증권, 2026-10-08 발표, 05_한화투자증권_자동차_3Q26프리뷰_및_HMGMA가동률전망_20261008.pdf, p.9 <https://m.stock.naver.com/research/industry/46398>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_3@2026-09#A2` · 문단 `742e8550bdd2c535-p3-c031`
+  - 원문: “되며, 지난 9월부터 터키에서 아이오닉3 생산이 본격화되면서 유럽 시장 부진 회복을 기대한다.”
+- 미래에셋증권은 2026년 11월 2일 자료에서, 2026년 9월 유럽 전체 BEV 판매가 416,433대로 전년 동월 대비 60% 증가했다고 정리했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: 미래에셋증권, 2026-11-02 발표, [기아] 3Q26 리뷰: 전기차 영향, 배당수익률 7%, p.4 <https://m.stock.naver.com/research/company/97449>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2026-09#A1` · 문단 `6b37408fe1029d63-p3-c031`
+  - 원문: “br>190,683<br>344,064<br>255,296<br>268,487<br>360,843<br>281,722<br>243,207<br>416,433| |**(%YoY)**|**25.07**<br>**25.08**<br>**25.09**<br>**25.10**<br>**25.11**<br>**25.12**|**26.01**<br>**26.02**<b”
+- 미래에셋증권은 2026년 11월 2일 자료에서, 2026년 9월 독일 BEV 판매가 88,599대로 전년 동월 대비 95% 증가했다고 정리했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: 미래에셋증권, 2026-11-02 발표, [기아] 3Q26 리뷰: 전기차 영향, 배당수익률 7%, p.4 <https://m.stock.naver.com/research/company/97449>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2026-09#A1` · 문단 `6b37408fe1029d63-p3-c031`
+  - 원문: “42,692<br>46,275<br>70,663<br>64,350<br>59,969<br>84,057<br>78,609<br>68,930<br>88,599<br>30,308<br>32,371<br>49,407<br>36,216<br>37,412<br>55,851<br>44,378<br>36,159<br>65,243<br>29,654<br>21,840<br>”
+- 현대자동차는 2026년 8월 26일 발표에서 신형 IONIQ 3의 판매가 2026년 8월에 시작되며 1회 충전 주행거리는 497km(309마일)라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: 현대자동차, 2026-08-26 발표, 01_현대자동차_2026_CEO_Investor_Day_공식발표문.pdf, p.4 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_IONIQ_3@2026-08#A1` · 문단 `6602f459637248a5-p3-c008`
+  - 원문: “0, from 116,000 in 2025. The brand-new IONIQ 3 starts sale this month, offering 497 kilometers of range (309 miles) and is the first vehicle in Europe to feature Pleos Connect, Hyundai Motor Group’s n”
+- 현대자동차는 2026년 8월 26일 발표에서 IONIQ 3가 유럽에서 처음으로 Pleos Connect 인포테인먼트 플랫폼을 탑재한 차량이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: 현대자동차, 2026-08-26 발표, 01_현대자동차_2026_CEO_Investor_Day_공식발표문.pdf, p.4 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_IONIQ_3@2026-08#A1` · 문단 `6602f459637248a5-p3-c008`
+  - 원문: “The brand-new IONIQ 3 starts sale this month, offering 497 kilometers of range (309 miles) and is the first vehicle in Europe to feature Pleos Connect, Hyundai Motor Group’s next-generation connected-car infotainment platform.”
+- LS증권은 2026년 8월 27일 보고서에서, 현대차가 유럽 EV 등 신규 세그먼트와 신차 라인업을 중심으로 향후 판매 증가분의 50% 이상을 창출할 전망이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-01 ~ 2030-12 · 출처: LS증권, 2026-08-27 발표, 10_LS증권_현대차_CID2026_이슈브리프_20260827.pdf, p.1 <https://consensus.hankyung.com/analysis/downpdf?report_idx=651946>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_HYUNDAI@2026-08#A1` · 문단 `8f8352629bfd30e9-p3-c001`
+  - 원문: “중국 판매는 2025년 13만대에서 2030년 50만대 이상으로 확대할 계획이다. 향후 판매 증가분의 50% 이상”
+- 현대차증권은 2026년 8월 27일 리포트에서 현대차의 유럽 EV 경쟁력 항목으로 현지 생산능력 58만 대와 BEV 생산 비중 50% 이상을 제시했다고 정리했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.6 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-EU-SUP-PLANT_START-BRAND_HYUNDAI@2026-08#A2` · 문단 `fe13dbf371a79e19-p3-c023`
+  - 원문: “|∙ EV 경쟁력||유럽 EV 판매량 42만+(2030), 58만 대 현지 생산능력, BEV 생산 비중 50%+, 차세대 배터리 원가 30% 절감|”
+- iM증권은 2026년 7월 24일 리포트에서 현대차가 유럽에서 기아보다 EV 라인업의 폭이 좁지만, EV 수요 회복 국면을 앞둔 유럽 시장에 캐스퍼EV와 EV 3로 대응할 예정이라고 정리했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 미상 · 출처: iM증권, 2026-07-24 발표, 11_iM증권_현대차_기업분석리포트_20260724.pdf, p.6 <https://m.stock.naver.com/research/company/94406>
+  - 근거: `F-EU-BRD-BRAND_QUALITY-BRAND_HYUNDAI@2026-07#A1` · 문단 `4ad776e9efd71e0d-p3-c011`
+  - 원문: “유럽: 기아대비EV 라인업의폭에열위에있으나, 캐스퍼EV, EV 3를 유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신 통해EV 수요회복국면을앞두고있는유럽시장대응에나설예정”
+- iM증권은 2026년 7월 24일 리포트에서 기아가 유럽에서 EV2 출시를 통해 EV 라인업의 완성도를 높일 것이라고 정리했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 미상 · 출처: iM증권, 2026-07-24 발표, 11_iM증권_현대차_기업분석리포트_20260724.pdf, p.6 <https://m.stock.naver.com/research/company/94406>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_EV2@2026-07#A1` · 문단 `4ad776e9efd71e0d-p3-c011`
+  - 원문: “유럽: 기아대비EV 라인업의폭에열위에있으나, 캐스퍼EV, EV 3를 유럽: EV2 출시를통한EV 라인업완성도높임. 소형해치백차량과신 통해EV 수요회복국면을앞두고있는유럽시장대응에나설예정”
+- iM증권은 2026년 7월 24일 리포트에서 중국 전기차 업체의 유럽 침투가 본격화되고 있다고 자동차산업에 대한 영향 요인으로 제시했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 미상 · 출처: iM증권, 2026-07-24 발표, 11_iM증권_현대차_기업분석리포트_20260724.pdf, p.6 <https://m.stock.naver.com/research/company/94406>
+  - 근거: `F-EU-CMP-COMPETITOR_OTHER-MARKET@2026-07#A1` · 문단 `4ad776e9efd71e0d-p3-c010`
+  - 원문: “미국, 유럽간의유대관계약화 중국전기차업체의유럽침투본격화 폭스바겐, GM, Stellantis, 현대차그룹”
+- 유진투자증권은 2026년 10월 12일 보고서에서, 기아의 2026년 3분기 유럽 도매 판매가 저가 EV 모델 출시에 따른 판매 증가로 현대차와 확연히 차이가 났다고 설명했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-09 · 출처: 유진투자증권, 2026-10-12 발표, [기아] 3Q26 Preview: 아쉬운 매크로 변수, p.1 <https://m.stock.naver.com/research/company/96604>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_KIA@2026-07#A2` · 문단 `14b5c778e3363b01-p3-c001`
+  - 원문: “현대차와 확연히 차이가 난 지역은 국내와 유럽 시장으로, 50,000 저가 EV 모델 출시로 인한 판매 증가가 차별화 요인.”
+- 한화투자증권은 2026년 7월 27일 보고서에서, 유럽에서 경제형 EV 수요가 증가하고 있으며 기아의 EV2 등 신차가 이 수요에 부합한다고 설명했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 미상 · 출처: 한화투자증권, 2026-07-27 발표, [기아] 판매 경쟁력은 견조, 신차 효과는 기대 대비 저조, p.1 <https://m.stock.naver.com/research/company/94566>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2026-07#A1` · 문단 `c413f35ab152c3af-p3-c005`
+  - 원문: “시현했고 친환경차 판매량 29.6만대 기록(+60%)하며 매출 성장에 기여. 특히 글로벌 전기차 판매는 유럽 경제형 EV 수요 증가에 부합하는 EV2 등 신차”
+- 유럽의 전기차 판매는 2026년 상반기에 2025년 상반기보다 30% 많았고, 주요 EV 시장 중 성장이 가장 강했다고 IEA는 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-DE-DEM-DEMAND_TREND-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c021`
+  - 원문: “Europe recorded the strongest growth in electric car sales of the major EV markets during the first half of 2026. Second-quarter electric car sales were higher than those in the first quarter, resulting in 2026 H1 sales being 30% higher tha…”
+- 독일에서 2026년 상반기에 전기차는 2025년 같은 기간보다 14만 대 더 팔렸다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-DE-DEM-DEMAND_TREND-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c021`
+  - 원문: “Countries with particularly strong sales across the first six months of 2026 include Germany, where 140 000 more electric cars were sold than over the same period of 2025, the United Kingdom (+100 000), France (+95 000), Italy (+75 000) and…”
+- 스페인에서 2026년 상반기 전기차 판매는 2025년 같은 기간보다 4만 대 늘었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-ES-DEM-DEMAND_TREND-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c021`
+  - 원문: “Countries with particularly strong sales across the first six months of 2026 include Germany, where 140 000 more electric cars were sold than over the same period of 2025, the United Kingdom (+100 000), France (+95 000), Italy (+75 000) and…”
+- 유럽연합 전기차 판매에서 중국산 수입이 차지하는 비중은 2026년 상반기에 약 20%로 비교적 일정하게 유지됐다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.17 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-EU-CMP-COMPETITOR_OTHER-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c048`
+  - 원문: “While they have held fairly steady in the European Union in H1 2026, at around 20%, Chinese imports have continued to grow in the United Kingdom, particularly driven by increased sales of Chery and BYD models.”
+- 영국에서 중국산 수입 전기차는 2026년 상반기에 Chery와 BYD 모델 판매 증가에 힘입어 계속 늘었다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.17 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-EU-CMP-COMPETITOR_OTHER-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c048`
+  - 원문: “While they have held fairly steady in the European Union in H1 2026, at around 20%, Chinese imports have continued to grow in the United Kingdom, particularly driven by increased sales of Chery and BYD models.”
+- 유럽의 전기차 판매는 2026년 1분기에 전년 같은 기간보다 30%에 가깝게 늘었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-03 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.11 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2026-01#A1` · 문단 `7f0e1575fa3679fe-p3-c024`
+  - 원문: “However, this overall decline masks strong sales growth in many countries: in Europe, sales were up close to 30% year-on-year;”
+- 영국에서 2026년 상반기 전기차 판매는 2025년 같은 기간보다 10만 대 늘었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-GB-DEM-DEMAND_TREND-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c021`
+  - 원문: “Countries with particularly strong sales across the first six months of 2026 include Germany, where 140 000 more electric cars were sold than over the same period of 2025, the United Kingdom (+100 000), France (+95 000), Italy (+75 000) and…”
+- 영국의 전기차 판매 비중은 2026년 상반기에 38%로 높아졌다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-GB-DEM-DEMAND_TREND-MARKET@2026-01#A2` · 문단 `4e7388e4d5e846fe-p3-c021`
+  - 원문: “The EV sales share in the United Kingdom has also grown, to 38% in H1 2026.”
+- 유럽연합 전체에서 전기차 판매는 2026년 상반기에 신차 판매의 30% 넘게를 차지했으며, 2025년 연간 비중은 27%였다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-GB-DEM-DEMAND_TREND-MARKET@2026-01#A2` · 문단 `4e7388e4d5e846fe-p3-c021`
+  - 원문: “Across the European Union, electric car sales have grown to represent more than 30% of total car sales during the first half of 2026, compared to 27% in 2025.”
+- 유럽연합 집행위원회는 2025년 12월에 자동차 패키지(Automotive Package) 안을 내놓아 승용차의 2035년 CO2 감축 목표를 100%에서 90%로 낮추고, 내연기관차가 배터리·수소 전기차와 함께 판매되도록 허용하자고 제안했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-12 · 영향 기간: 2025-12 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.197 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-MARKET@2025-12#A1` · 문단 `7f0e1575fa3679fe-p3-c539`
+  - 원문: “y-neutral CO2 reductions target for passenger cars, reducing the 2035 goal from 100% to 90%, 43 allowing conventional vehicles to be sold alongside battery and fuel cell electric cars, with the remain”
+- 유럽연합 집행위원회의 2025년 12월 자동차 패키지 안은 나머지 10%를 EU산 저탄소 철강과 e-fuel·바이오연료 사용으로 상쇄하도록 했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-12 · 영향 기간: 2025-12 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.197 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-MARKET@2025-12#A1` · 문단 `7f0e1575fa3679fe-p3-c539`
+  - 원문: “with the remaining 10% offset through the use of low-carbon steel made in the European Union and e-fuels and biofuels.”
+- SK증권은 2026년 2월 4일 보고서에서 2025년 4분기 기준 기아의 유럽 판매에서 가솔린차보다 전기차가 더 많이 팔렸다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-12 · 출처: SK증권, 2026-02-04 발표, [기아] 26년은 미국 HEV와 유럽 EV가 성장의 축, p.4 <https://m.stock.naver.com/research/company/89847>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_KIA@2025-10#A1` · 문단 `b41bb7d1d182a328-p3-c007`
+  - 원문: “시장 상황: 4 분기 기준 기아의 유럽 판매에서 가솔린차보다 전기차가 더 많이 팔리는 등 EV 전환이 가속화.”
+- 산업통상자원부는 2025년 5월 20일 발표에서 2025년 4월 EU 시장에서 EV3와 캐스퍼EV 등이 흥행을 이어갔고 한국의 EU 자동차 수출이 26.7% 증가했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 2025-04 · 출처: 산업통상부, 2025-05-20 발표, 2025년 4월 자동차산업 동향, p.1 <https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/170535/view>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2025-04#A1` · 문단 `f9c4e655a22f8cdf-p3-c001`
+  - 원문: “자동차 수출은 북미 외 지역에서의 선전으로 65.3억불을 기록하였다. EU 시장에서는 EV3, 캐스퍼EV 등이 흥행을 이어나가며 EU 수출은 26.7% 증가하였다. 또한, 시리아 특수* 등 중고차 수출 호황으로 기타 유럽(+11.6%), 아시아(+53.9%)로의 자동차 수출이 증가하였다. 다만, 대미(對美) 수출은 관세부과 본격화 및 조지아 신공장 가동”
+- 한화투자증권은 2025년 3월 27일 보고서에서, 기아가 유럽에서 CO2 Action Plan에 따른 규제치(115g/km에서 93.6g/km) 충족을 위해 3년간 BEV 확대가 중요한 상황이라고 평가했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2025-03 · 영향 기간: 2025-01 ~ 2027-12 · 출처: 한화투자증권, 2025-03-27 발표, [기아] [1Q25 Preview] 신차 효과로 펀더멘털 개선, p.1 <https://m.stock.naver.com/research/company/81612>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-BRAND_KIA@2025-03#A1` · 문단 `3a6b2033d6896134-p3-c011`
+  - 원문: “Plan 제시에 따른 규제치(115g/km → 93.6g/km) 충족 목적의 3년간 BEV”
+- 한화투자증권은 2025년 3월 27일 보고서에서, 기아의 유럽 판매가 2025년 1분기 마이너스 성장을 지속하고 있으나 EV3 물량 증가와 향후 투입 예정인 EV4, EV5 등 affordable EV 라인업 확대 효과가 유효할 전망이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2025-03 · 영향 기간: 2025-01 ~ 2025-12 · 출처: 한화투자증권, 2025-03-27 발표, [기아] [1Q25 Preview] 신차 효과로 펀더멘털 개선, p.1 <https://m.stock.naver.com/research/company/81612>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-BRAND_KIA@2025-03#A1` · 문단 `3a6b2033d6896134-p3-c011`
+  - 원문: “투입 예정인 EV4, EV5 등 affordable EV 라인업 확대 효과가 유효할 전망.”
+- 독일에서 2025년 전기차 판매는 전년보다 50% 늘어 85만 대로 사상 최고를 기록했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c057`
+  - 원문: “In Germany, the largest electric car market in Europe, electric car sales increased by 50% in 2025, to reach a record high of 850 000.”
+- IEA는 독일의 2025년 전기차 판매 반등이 전기 회사차에 대한 우대 세제와 더 저렴한 모델의 확대에 힘입었다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c057`
+  - 원문: “This rebound was supported not only by preferential tax treatment for electric company cars, but also by the wider availability of more affordable models,”
+- 독일의 2025년 배터리 전기차(BEV) 평균 가격은 약 6% 하락했고, 그해 독일 신차 판매의 약 30%가 전기차였다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-DE-PRC-MSRP_CHANGE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c057`
+  - 원문: “the wider availability of more affordable models, which contributed to a fall in the average battery electric vehicle (BEV) price of around 6% in 2025. Around 30% of cars sold in Germany in 2025 were electric,”
+- 유럽에서 2025년 중국산 전기차 판매는 2024년보다 50% 가까이 늘어 약 94만 대에 이르렀다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.132 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-CMP-COMPETITOR_OTHER-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c369`
+  - 원문: “In Europe, sales of Chinese-made electric cars grew almost 50% from 2024 levels to reach about 940 000 in 2025.”
+- 2025년 중국 전기차 수출 총액에서 유럽이 차지하는 비중은 약 40%로 계속 낮아졌다고 IEA는 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.132 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-CMP-COMPETITOR_OTHER-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c369`
+  - 원문: “Despite this, Europe’s share in total Chinese export value continued declining to reach around 40% in 2025”
+- Hyundai Motor Europe은 2026년 1월 21일 발표에서, 현대차의 2025년 유럽 전기차(EV) 소매 판매가 49% 증가한 112,266대였다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: Hyundai Motor Europe, 2026-01-21 발표, Hyundai Motor Reports 2025 Global Retail Sales Results, p.7 <https://www.hyundai.news/eu/articles/press-releases/2025-global-retail-sales-results.html>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_HYUNDAI@2025-01#A1` · 문단 `b321c6f04d948b9b-h2-c007`
+  - 원문: “cation momentum accelerated significantly. EV retail sales jumped 49 percent to 112,266 units, while PHEV sales grew 39 percent to 35,833 units. Hybrid retail sales increased 10 percent to 121,472 uni”
+- EU의 전기차 생산은 정책에 힘입은 판매 증가로 2025년에 2024년보다 30% 늘어 약 320만 대에 가까웠다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.130 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c364`
+  - 원문: “In the European Union, policy-driven growth in electric car sales resulted in production increasing 30% from 2024 to reach nearly 3.2 million in 2025.”
+- EU의 전기차 수입은 2025년에 전년보다 약 35% 늘어 90만 대를 넘었고, 이 중 중국이 60% 가까이를 차지해 EU 수요의 20% 미만에 해당했다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.130 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c364`
+  - 원문: “imports went up around 35% year-on-year to reach more than 900 000 in 2025. China accounted for almost 60% of these, equivalent to less than 20% of EU demand, a similar share to the previous year.”
+- 한화투자증권은 2025년 1월 14일 보고서에서, 유럽의 CO2 배출량 기준이 2025년부터 기존 110g/km에서 93.5g/km로 변경돼 기아에 BEV 물량 확대가 중요하다고 평가했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: 한화투자증권, 2025-01-14 발표, [기아] [4Q24 Preview] 주주환원으로 디스카운트 방어, p.1 <https://m.stock.naver.com/research/company/79834>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-BRAND_KIA@2025-01#A1` · 문단 `1fa39359dced9ef5-p3-c011`
+  - 원문: “5 4.6 4.1 3.7 PBR 0.9 0.9 0.7 0.6 응을 위한 차종을 확대할 계획. 특히, 유럽은 올해부터 CO2 배출량 기준이 기존 110g/km에서 93.5g/km로 변경됨에 따라 BEV 물량 확대가 중요. 동 EV/EBITDA 2.0 2.1 1.4 1.0 사는 지난해 하반기 판매 시작한 EV3의 물량 확대와 상반기 출시 예정인 배당수익률 5.”
+- 유럽 전기차 판매는 2025년에 30% 넘게 늘어 전년보다 100만 대 많은 420만 대에 이르렀고, 신차 판매의 28%를 차지했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c056`
+  - 원문: “200 80% 150 60% 100 40% 50 20% 0 0% BEV PHEV (excluding EREVs) EREV Sales share (right) IEA. CC BY 4.0. Note: BEV = battery electric veh”
+- EU의 전기차 판매는 2025년에 3백만 대에 가까웠고 전기차 판매 비중은 27% 바로 아래였다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c056`
+  - 원문: “In the European Union, electric car sales totalled almost 3 million and the EV sales share reached just under 27%.”
+- EU 27개 회원국 중 24개국이 2025년에 전기차 판매 비중이 늘었으며, 전년에는 13개국이었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c056`
+  - 원문: “Additionally, 24 of the 27 EU member states recorded an increase in electric car sales shares, compared with just 13 the previous year.”
+- IEA는 2025년 EU 전기차 판매 증가가 2021년 대비 15% 감축을 목표로 2025년에 발효된 EU CO2 기준의 단계적 강화에 따른 결과라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-REG-EMISSION_REGULATION-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c056`
+  - 원문: “The increase in EU electric car sales was the result of policy design, notably the step change in the EU CO2 standards that came into effect in 2025, targeting an emissions reduction of 15% compared to 2021 levels.”
+- 영국에서 2025년 전기차 판매는 25% 넘게 늘어 신차 3대 중 1대 넘게를 차지했으며, 2024년에는 신차 4대 중 1대였다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-GB-REG-ZEV_MANDATE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c057`
+  - 원문: “In the United Kingdom, electric car sales increased by more than 25%, accounting for over 1 in 3 new cars sold in 2025 – a significant increase from 1 in 4 new cars in 2024.”
+- 영국에서 2025년 배터리 전기차 판매는 50만 대에 가까웠고 신차 판매의 23%를 차지했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-GB-REG-ZEV_MANDATE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c057`
+  - 원문: “Nearly half a million electric car sales were battery electric, representing 23% of all new cars sold.”
+- 영국의 2025년 배터리·수소 전기차 합산 목표는 무공해차 배출권거래제(Vehicle Emissions Trading Schemes)에서 신규 등록의 28%였으며, 배터리 전기차 23%는 이 목표에 못 미쳤다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.21 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-GB-REG-ZEV_MANDATE-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c057`
+  - 원문: “This fell short of the target set under the Vehicle Emissions Trading Schemes, which aimed for zero-emission cars (battery electric and fuel cell) to reach 28% of new registrations in 2025.”
+- SK증권은 2024년 10월 16일 보고서에서, 현대차의 2024년 3분기 전기차 판매량이 전분기 대비 9.2% 증가한 6.4만대로 회복 중일 것으로 추정했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-07 · 영향 기간: 2024-07 ~ 2024-09 · 출처: SK증권, 2024-10-16 발표, [현대차] 3Q24 Preview 자사주 매입 전 수급 공백기 = 저가매수 시기, p.1 <https://m.stock.naver.com/research/company/77581>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-07#A1` · 문단 `ff621ede9e156703-p3-c001`
+  - 원문: “+9.2%QoQ 증가한 6.4 만대로 회복 중이며, 특히 하이브리드 판매량이”
+- SK증권은 2024년 10월 16일 보고서에서, 기아의 2024년 3분기 BEV 판매량이 5.3만대일 것으로 추정했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-07 · 영향 기간: 2024-07 ~ 2024-09 · 출처: SK증권, 2024-10-16 발표, [기아] 3Q24 Preview : 높은 배당수익률과 주주환원 강화 기대, p.1 <https://m.stock.naver.com/research/company/77580>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_KIA@2024-07#A1` · 문단 `ecdf23298db87864-p3-c001`
+  - 원문: “친환경차 판매량 +3.5% 증가한 15.4 만대(비중 20.2%)로 BEV 5.3 만대, HEV 8.3 만대를 기록했으며”
+- 키움증권은 2024년 7월 11일 보고서에서, 기아 EV3가 E-GMP 기반 최초의 B-Segment SUV로서 최근 유럽 BEV 판매 둔화 업황을 타개할 전략모델로 활약할지가 관건이라고 평가했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2024-07 · 영향 기간: 미상 · 출처: 키움증권, 2024-07-11 발표, [기아] EV3로 중소형 세그먼트 공략 개시, p.1 <https://m.stock.naver.com/research/company/75187>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2024-07#A1` · 문단 `05dd755294005bc8-p3-c003`
+  - 원문: “E-GMP 기반의 최초 B-Segment SUV인 만큼 최근 유럽에서의 BEV 판매”
+- 신한투자증권은 2023년 6월 7일 보고서에서, 기아가 2023년 4~5월 한국에서 수출한 전기차의 유럽 판매 물량이 월 6천 대를 상회한 것으로 추정했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-05 · 영향 기간: 2023-04 ~ 2023-05 · 출처: 신한투자증권, 2023-06-07 발표, [기아] 서구권에서 브랜드 약진 지속, p.2 <https://m.stock.naver.com/research/company/65442>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_KIA@2023-06#A1` · 문단 `3b66c0b03bebc6fb-p3-c004`
+  - 원문: “이 HEV 및 PHEV로 전환됐고, 국내에서 수출한 전기차 판매 물량도 종합주가지수=100 90,000 월 6천대를 상회한 것으로 추정된다.”
+- 하나증권은 2022년 1월 26일 현대차가 2022년 BEV 판매 목표로 22.0만 대(전년 대비 +56%)를 제시했다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-12 · 출처: 하나증권, 2022-01-26 발표, [현대차] 아직은 빡빡한 반도체 수급, p.1 <https://m.stock.naver.com/research/company/58292>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_GV60@2022-01#A1` · 문단 `1540fb3fb31dd2cc-p3-c006`
+  - 원문: “현대차는 2022년 친환경차 판매로 34% 증가한 56.4만대, BEV 목표로 22.0만대(+56%)를 제시했다.”
+- 하나증권은 2022년 1월 26일 현대차가 GV60, G80 EV, GV70 EV를 북미와 유럽에 투입하고 2022년 하반기에 전용 전기차 아이오닉 6 출시를 계획 중이라고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-12 · 출처: 하나증권, 2022-01-26 발표, [현대차] 아직은 빡빡한 반도체 수급, p.1 <https://m.stock.naver.com/research/company/58292>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_GV60@2022-01#A1` · 문단 `1540fb3fb31dd2cc-p3-c006`
+  - 원문: “GV60/G80 EV/GV70 EV의 북 미/유럽 투입과 함께 하반기에 전용 모델 신차인 아이오닉6의 출시를 계획 중이다.”
+- 기아는 2022년 1분기 실적 컨퍼런스콜에서, 서유럽 시장에서 반도체 차질 영향이 상대적으로 적었던 EV 판매가 크게 증가했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-03 · 출처: 하나증권, 2022-04-26 발표, [기아] 8.8%라는 놀라운 이익률, p.3 <https://m.stock.naver.com/research/company/59106>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_KIA@2022-01#A1` · 문단 `0f232f1a80bb1d06-p3-c009`
+  - 원문: “서유럽 시장에서는 반도체 차질 영향이 상대적으로 적었던 EV 판매가 크게 증가하였 고,”
+- 기아는 2022년 1분기 글로벌 ASP가 유럽과 북미에서 판매가 본격화된 EV6와 스포티지 신차 등의 영향으로 11.7% 상승한 2,900만원을 기록했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-03 · 출처: 하나증권, 2022-04-26 발표, [기아] 8.8%라는 놀라운 이익률, p.3 <https://m.stock.naver.com/research/company/59106>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_KIA@2022-01#A1` · 문단 `0f232f1a80bb1d06-p3-c009`
+  - 원문: “선적 중단 으로 전년동기대비 1.2%p 축소되었음 글로벌 ASP의 경우, 유럽/북미에서 판매가 본격화된 EV6와 스포티지 신차 등의 영향 으로 11.7% 상승한 2,900만원을 기록함 내수 ASP는 재고부족으로 고가의 카니발/쏘렌토의 판매가 감소하였으나, 스포티지의 신차 효과와 전 차종에 걸친 고른 ASP 상승세로 전년동기대비 4.4% 상승한 2,940만”
+- 하나증권은 2022년 1월 26일 현대차 컨퍼런스콜 Q&A에서 현대차가 유럽 시장에 작년에 이어 2022년에도 신규 전기차를 투입해 라인업을 확장하려 한다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-12 · 출처: 하나증권, 2022-01-26 발표, [현대차] 아직은 빡빡한 반도체 수급, p.8 <https://m.stock.naver.com/research/company/58292>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2022-01#A2` · 문단 `1540fb3fb31dd2cc-p3-c015`
+  - 원문: “유럽 시장은 친환경차로의 전환이 빠르게 진행되고 있는데, 작년에 이어 올해도 신규 전기차 투입으로 라인업을 확장하고 친환경차 비중을 32%에서 40%로 확대하고자 함”
+- 프랑스에서 2026년 상반기 전기차 판매는 2025년 같은 기간보다 9만 5천 대 늘었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2026-H1 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-ES-DEM-DEMAND_TREND-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c021` (같은 원문 문단의 다른 사실)
+  - 원문: “Countries with particularly strong sales across the first six months of 2026 include Germany, where 140 000 more electric cars were sold than over the same period of 2025, the United Kingdom (+100 000), France (+95 000), Italy (+75 000) and…”
+- 이탈리아에서 2026년 상반기 전기차 판매는 2025년 같은 기간보다 7만 5천 대 늘었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2026-H1 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.10 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-ES-DEM-DEMAND_TREND-MARKET@2026-01#A1` · 문단 `4e7388e4d5e846fe-p3-c021` (같은 원문 문단의 다른 사실)
+  - 원문: “Countries with particularly strong sales across the first six months of 2026 include Germany, where 140 000 more electric cars were sold than over the same period of 2025, the United Kingdom (+100 000), France (+95 000), Italy (+75 000) and…”
+- EU에서 팔린 중국산 전기차 중 중국 브랜드 비중은 2023년 50%에서 2025년 70% 넘게 늘었고, Tesla의 중국산 비중은 같은 기간 30%에서 10%로 줄었다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2025 · 영향 기간: 2023-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.130 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-EU-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c364` (같은 원문 문단의 다른 사실)
+  - 원문: “The share of Chinese brands in total imports from China grew from 50% in 2023 to more than 70% in 2025, while the share of Chinese-made electric cars from Tesla fell from 30% to 10% over the same period.”
+
+## 6. EV 배터리(가격·화학계·공급사·용량·원자재·수명)
+
+- Hyundai Motor Europe (hyundai.com/eu) 공식 사양 기준 IONIQ 5(유럽) Standard range 63 kWh (2WD)의 배터리는 63kWh이다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Hyundai Motor Europe (hyundai.com/eu), 2026-11-19 발표, Standard range 63 kWh (2WD) <https://www.hyundai.com/eu/en/models/ioniq5/performance.html>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-IONIQ5-63_0KWH@2026-11-19#P1`
+  - 원문: “Choose from two battery pack options: 63 kWh (standard range) or 84 kWh (long range) and all-wheel or rear-wheel drive.”
+- Hyundai Motor Europe (hyundai.com/eu) 공식 사양 기준 IONIQ 5(유럽) Long range 84 kWh (RWD/AWD)의 배터리는 84kWh이다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Hyundai Motor Europe (hyundai.com/eu), 2026-11-19 발표, Long range 84 kWh (RWD/AWD) <https://www.hyundai.com/eu/en/models/ioniq5/performance.html>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-IONIQ5-84_0KWH@2026-11-19#P1`
+  - 원문: “Choose from two battery pack options: 63 kWh (standard range) or 84 kWh (long range) and all-wheel or rear-wheel drive.”
+- Kia Belgium (price & specifications from 01/10/2026, EV6-MY27) 공식 사양 기준 2027년형 EV6(유럽) 62,9 kWh RWD의 배터리는 63kWh이다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-10-01 · 영향 기간: 미상 · 출처: Kia Belgium (price & specifications from 01/10/2026, EV6-MY27), 2026-10-01 발표, 62,9 kWh RWD <https://www.kia.com/content/dam/kwcms/kme/be/price-specs/Kia-EV6-Pricelist.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-EV6-63_0KWH@2026-10-01#P1`
+  - 원문: “Énergie embarquée (kWh) | 63 | 84”
+- Kia Belgium (price & specifications from 01/10/2026, EV6-MY27) 공식 사양 기준 2027년형 EV6(유럽) 84 kWh RWD의 배터리는 84kWh이다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-10-01 · 영향 기간: 미상 · 출처: Kia Belgium (price & specifications from 01/10/2026, EV6-MY27), 2026-10-01 발표, 84 kWh RWD <https://www.kia.com/content/dam/kwcms/kme/be/price-specs/Kia-EV6-Pricelist.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-EV6-84_0KWH@2026-10-01#P2`
+  - 원문: “Spécifications techniques | Technische specificaties | 62,9 kWh RWD | 84 kWh RWD | 84 kWh AWD”
+- Škoda Storyboard 공식 사양 기준 Škoda Enyaq(유럽) Enyaq 60 / Enyaq Coupé 60의 배터리는 59kWh(가용용량)이다.
+  - 대상: 경쟁:Škoda Enyaq · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-05-09 · 영향 기간: 미상 · 출처: Škoda Storyboard, 2025-05-09 발표, Enyaq 60 / Enyaq Coupé 60 <https://cdn.skoda-storyboard.com/2025/06/Enyaq_rs_technical_data_EN_d0e03b1f.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-ENYAQ-59_0KWH@2025-05-09#P1`
+  - 원문: “Battery capacity gross (net) [kWh] 63 (59) 82 (77) 84 (79)”
+- Škoda Storyboard 공식 사양 기준 Škoda Enyaq(유럽) Enyaq 60 / Enyaq Coupé 60의 배터리는 63kWh(총용량)이다.
+  - 대상: 경쟁:Škoda Enyaq · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-05-09 · 영향 기간: 미상 · 출처: Škoda Storyboard, 2025-05-09 발표, Enyaq 60 / Enyaq Coupé 60 <https://cdn.skoda-storyboard.com/2025/06/Enyaq_rs_technical_data_EN_d0e03b1f.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-ENYAQ-63_0KWH@2025-05-09#P1`
+  - 원문: “Battery capacity gross (net) [kWh] 63 (59) 82 (77) 84 (79)”
+- Škoda Storyboard 공식 사양 기준 Škoda Enyaq(유럽) Enyaq 85, 85x / Coupé 85, 85x의 배터리는 77kWh(가용용량)이다.
+  - 대상: 경쟁:Škoda Enyaq · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-05-09 · 영향 기간: 미상 · 출처: Škoda Storyboard, 2025-05-09 발표, Enyaq 85, 85x / Coupé 85, 85x <https://cdn.skoda-storyboard.com/2025/06/Enyaq_rs_technical_data_EN_d0e03b1f.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-ENYAQ-77_0KWH@2025-05-09#P1`
+  - 원문: “Battery capacity gross (net) [kWh] 63 (59) 82 (77) 84 (79)”
+- Škoda Storyboard 공식 사양 기준 Škoda Enyaq(유럽) Enyaq RS / Enyaq Coupé RS의 배터리는 79kWh(가용용량)이다.
+  - 대상: 경쟁:Škoda Enyaq · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-05-09 · 영향 기간: 미상 · 출처: Škoda Storyboard, 2025-05-09 발표, Enyaq RS / Enyaq Coupé RS <https://cdn.skoda-storyboard.com/2025/06/Enyaq_rs_technical_data_EN_d0e03b1f.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-ENYAQ-79_0KWH@2025-05-09#P1`
+  - 원문: “Battery capacity gross (net) [kWh] 63 (59) 82 (77) 84 (79)”
+- Škoda Storyboard 공식 사양 기준 Škoda Enyaq(유럽) Enyaq 85, 85x / Coupé 85, 85x의 배터리는 82kWh(총용량)이다.
+  - 대상: 경쟁:Škoda Enyaq · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-05-09 · 영향 기간: 미상 · 출처: Škoda Storyboard, 2025-05-09 발표, Enyaq 85, 85x / Coupé 85, 85x <https://cdn.skoda-storyboard.com/2025/06/Enyaq_rs_technical_data_EN_d0e03b1f.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-ENYAQ-82_0KWH@2025-05-09#P1`
+  - 원문: “Battery capacity gross (net) [kWh] 63 (59) 82 (77) 84 (79)”
+- Škoda Storyboard 공식 사양 기준 Škoda Enyaq(유럽) Enyaq RS / Enyaq Coupé RS의 배터리는 84kWh(총용량)이다.
+  - 대상: 경쟁:Škoda Enyaq · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-05-09 · 영향 기간: 미상 · 출처: Škoda Storyboard, 2025-05-09 발표, Enyaq RS / Enyaq Coupé RS <https://cdn.skoda-storyboard.com/2025/06/Enyaq_rs_technical_data_EN_d0e03b1f.pdf>
+  - 근거: `F-EU-BAT-BATTERY_SPEC-ENYAQ-84_0KWH@2025-05-09#P1`
+  - 원문: “Battery capacity gross (net) [kWh] 63 (59) 82 (77) 84 (79)”
+- 현대차증권은 2026년 8월 27일 리포트에서 IONIQ 5가 40만 km를 주행한 차량의 배터리 수명이 평균 94.5% 이상이라고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.8 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-EU-BRD-BRAND_QUALITY-IONIQ5@2026-08#A2` · 문단 `fe13dbf371a79e19-p3-c031`
+  - 원문: “|∙ Cloud 기반 BMS|<br>|아이오닉5 40만km 주행 차량 수명 평균 94.5%+(HMG 전기차 유럽 실측 배터리 수명 99%·98% 1,2위),|”
+- 현대차증권은 2026년 8월 27일 리포트에서 유럽 실측 배터리 수명 조사에서 현대차그룹 전기차가 99%와 98%로 1위와 2위를 차지했다고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.8 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-EU-BRD-BRAND_QUALITY-IONIQ5@2026-08#A2` · 문단 `fe13dbf371a79e19-p3-c031`
+  - 원문: “|∙ Cloud 기반 BMS|<br>|아이오닉5 40만km 주행 차량 수명 평균 94.5%+(HMG 전기차 유럽 실측 배터리 수명 99%·98% 1,2위),|”
+- 현대차증권은 2026년 8월 27일 리포트에서 현대차의 Mid-Ni NCM 배터리가 동일 부피 기준으로 LFP 대비 에너지 탑재량이 30% 많고 저가 배터리 중 에너지밀도가 가장 높다고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.8 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-EU-BRD-BRAND_QUALITY-IONIQ5@2026-08#A2` · 문단 `fe13dbf371a79e19-p3-c031`
+  - 원문: “|∙ Mid-Ni NCM 배터리|<br>|동일 부피 기준 LFP 대비 30% 에너지 탑재 증가, 볼륨모델 Mid-Ni NCM 원가 30% 개선(2027, 2023년 대비),| |∙ Mid-Ni NCM 배터리|<br>|Low Cost 배터리 중 최고 에너지밀도|”
+- 현대자동차는 2026년 8월 26일 CEO 인베스터 데이에서 자체 개발 배터리 셀이 기존 하이니켈 셀보다 출력이 2배 이상이고 충전이 40% 더 빠르다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대자동차, 2026-08-26 발표, 01_현대자동차_2026_CEO_Investor_Day_공식발표문.pdf, p.2 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_ALL_NEW_B_SEGMENT_SUV_FOR_EURO@2026-08#A1` · 문단 `6602f459637248a5-p3-c004`
+  - 원문: “In-house battery cells deliver more than double the output of previous high-nickel cells with 40% faster charging;”
+- 현대자동차는 2026년 8월 26일 CEO 인베스터 데이에서 열폭주 방지(Thermal Runaway Protection) 기술이 제네시스 GV90에 처음 적용된다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대자동차, 2026-08-26 발표, 01_현대자동차_2026_CEO_Investor_Day_공식발표문.pdf, p.2 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_ALL_NEW_B_SEGMENT_SUV_FOR_EURO@2026-08#A1` · 문단 `6602f459637248a5-p3-c004`
+  - 원문: “new Thermal Runaway Protection technology debuts on the Genesis GV90”
+- iM증권은 2026년 8월 27일 보고서에서, 현대차가 CID 2026 유럽 발표에서 EV 경쟁력 강화 방안으로 현지 부품 조달 비중 확대와 배터리 원가 하락(HMMC 85%, HMTR 70%)을 제시했다고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: iM증권, 2026-08-27 발표, [현대차] CID 2026 Review: 자동차라는 본질에 집중, p.7 <https://m.stock.naver.com/research/company/95896>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_HYUNDAI@2026-08#A2` · 문단 `193d2695410d9c8a-p3-c008`
+  - 원문: “셋째, 구매 현지 부품 조달 비중 확대 및 배터리 원가 하락이다 (HMMC 85%, HMTR 70%).”
+- iM증권은 2026년 8월 27일 보고서에서, 현대차 IONIQ 3가 빠르면 2026년 3분기부터 유럽 현지에서 판매될 예정이며 사양은 주행거리 497km, 배터리 61kWh, 토크 249Nm, 충전 29분(10-80%)이라고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-07 ~ 종료 미정 · 출처: iM증권, 2026-08-27 발표, [현대차] CID 2026 Review: 자동차라는 본질에 집중, p.7 <https://m.stock.naver.com/research/company/95896>
+  - 근거: `F-EU-DEM-DEMAND_TREND-BRAND_HYUNDAI@2026-08#A2` · 문단 `193d2695410d9c8a-p3-c008`
+  - 원문: “IONIQ 3는 빠르면26.3Q부터 유럽 현지에서 판매가 시작될 예정에 있다 (497km 주행거리, 61kWh 배터리, 249Nm 토크, 29분 충전 (10-80%)의 사양에”
+- 현대차증권은 2026년 8월 27일 리포트에서 유럽에서 판매를 시작하는 현대차 IONIQ 3의 배터리 용량이 61kWh이고 10~80% 충전에 29분이 걸린다고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.6 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-EU-PRD-MODEL_LAUNCH-BRAND_HYUNDAI@2026-08#A2` · 문단 `fe13dbf371a79e19-p3-c023`
+  - 원문: “|∙ IONIQ 3 판매 개시||497km 주행·61kWh·249Nm·29분 충전(10-80%), 유럽 PLEOS Connect 최초 탑재 모델|”
+- 현대차증권은 2026년 8월 27일 리포트에서 현대차가 유럽 EV 경쟁력 항목으로 차세대 배터리 원가 30% 절감을 제시했다고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.6 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-EU-PRD-MODEL_LAUNCH-BRAND_HYUNDAI@2026-08#A2` · 문단 `fe13dbf371a79e19-p3-c023`
+  - 원문: “|∙ EV 경쟁력||유럽 EV 판매량 42만+(2030), 58만 대 현지 생산능력, BEV 생산 비중 50%+, 차세대 배터리 원가 30% 절감|”
+- Ford는 2022년 10월 27일 공시한 10-Q(2022년 9월 30일 마감 분기)에서, 전기차 배터리에 쓰이는 리튬·코발트·니켈 등 원자재 가격이 역사적으로 높은 수준을 유지하고 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-09 · 영향 기간: 2022-09 ~ 2022-09 · 출처: Ford (SEC filing), 2022-10-27 발표, FORD MOTOR CO 10-Q for period ended 2022-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000073/f-20220930.htm>
+  - 근거: `F-GB-OTH-OTHER-MARKET@2022-09#A1` · 문단 `520da8abde07d615-h2-c003`
+  - 원문: “raw materials that are used in batteries for electric vehicles (e.g., lithium, cobalt, and nickel for batteries) remain at historically elevated price levels.”
+- Ford는 2022년 10월 27일 공시한 10-Q에서, 배터리 등 핵심 부품용 원자재 공급을 확보하려고 다년 조달 계약을 맺었고 추가로 맺을 수 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-09 · 영향 기간: 2022-09 ~ 2022-09 · 출처: Ford (SEC filing), 2022-10-27 발표, FORD MOTOR CO 10-Q for period ended 2022-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000073/f-20220930.htm>
+  - 근거: `F-GB-OTH-OTHER-MARKET@2022-09#A1` · 문단 `520da8abde07d615-h2-c003`
+  - 원문: “To help ensure supply of raw materials for critical components (e.g., batteries), we, like others in the industry, have entered into multi-year sourcing agreements and may enter into additional agreements.”
+- Ford는 2022년 7월 28일 공시한 10-Q(2022년 6월 30일 마감 분기)에서, 전기차 배터리에 쓰이는 리튬·코발트·니켈 등 원자재 가격이 올랐다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-06 · 영향 기간: 2022-06 ~ 2022-06 · 출처: Ford (SEC filing), 2022-07-28 발표, FORD MOTOR CO 10-Q for period ended 2022-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000048/f-20220630.htm>
+  - 근거: `F-GB-MAC-INTEREST_RATE-MARKET@2022-06#A1` · 문단 `c27c90ce2b0e54f9-h2-c002`
+  - 원문: “recently we have experienced price increases for base metals (e.g., steel and aluminum), precious metals (e.g., palladium), and raw materials that are used in batteries for electric vehicles (e.g., lithium, cobalt, and nickel for batteries)…”
+- Ford는 2022년 7월 28일 공시한 10-Q에서, 배터리 등 핵심 부품용 원자재 공급을 확보하려고 다년 조달 계약을 맺었고 추가로 맺을 수 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-06 · 영향 기간: 2022-06 ~ 2022-06 · 출처: Ford (SEC filing), 2022-07-28 발표, FORD MOTOR CO 10-Q for period ended 2022-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000048/f-20220630.htm>
+  - 근거: `F-GB-MAC-INTEREST_RATE-MARKET@2022-06#A1` · 문단 `c27c90ce2b0e54f9-h2-c002`
+  - 원문: “To help ensure supply of raw materials for critical components (e.g., batteries), we, like others in the industry, have entered into multi-year sourcing agreements and may enter into additional agreements.”
+- 하나증권은 2022년 3월 3일 현대차 Investor Day Q&A에서, 현대차가 LFP 배터리를 중국뿐 아니라 유럽 등의 지역에도 적용하는 방안을 검토 중이며 제품 경쟁력 확보를 위해 연구개발을 진행하고 있다고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-03 · 영향 기간: 2022-03 ~ 2022-03 · 출처: 하나증권, 2022-03-03 발표, [현대차] 2022년 CEO Investor Day 핵심내용, p.7 <https://m.stock.naver.com/research/company/58669>
+  - 근거: `F-EU-SUP-INVENTORY-BRAND_HYUNDAI@2022-03#A1` · 문단 `217989d375861691-p3-c011`
+  - 원문: “답) 중국뿐 아니라 유럽 등의 지역에서도 적용하는 것을 검토 중이며, 제품 경쟁력 확 보를 위해 연구개발을 진행하고 있음”
+- 하나증권은 2022년 3월 3일 현대차가 인도네시아에서 LGES와 합작법인(JV)을 설립해 10GWh 규모의 배터리 생산을 계획 중이며, 다른 업체와의 협력과 장기공급계약으로 2030년 전기차 판매 목표에 필요한 배터리를 조달할 계획이라고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-03 · 영향 기간: 2022-03 ~ 2022-03 · 출처: 하나증권, 2022-03-03 발표, [현대차] 2022년 CEO Investor Day 핵심내용, p.7 <https://m.stock.naver.com/research/company/58669>
+  - 근거: `F-EU-SUP-INVENTORY-BRAND_HYUNDAI@2022-03#A1` · 문단 `217989d375861691-p3-c011`
+  - 원문: “답) 인도네시아에서 LGES와 JV를 설립하여 10GWh의 배터리 생산을 계획 중임. 다 른 업체들과도 협력 및 장기공급계약 등을 통해 2030년 187만대 목표에 차질 없이 배 터리를 조달할 계획”
+- 하나증권은 2022년 3월 3일 현대차가 E-GMP를 개선한 차세대 플랫폼에 대형 배터리를 탑재할 수 있는 모듈도 적용할 계획이라고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-03 · 영향 기간: 2022-03 ~ 2022-03 · 출처: 하나증권, 2022-03-03 발표, [현대차] 2022년 CEO Investor Day 핵심내용, p.7 <https://m.stock.naver.com/research/company/58669>
+  - 근거: `F-EU-SUP-INVENTORY-BRAND_HYUNDAI@2022-03#A1` · 문단 `217989d375861691-p3-c011`
+  - 원문: “예정이고, 대형 배터리를 탑재할 수 있는 모듈도 적용할 수 있게 할 계획임”
+- Ford는 2024년 4월 25일 공시한 10-Q에서, 2024년 1분기 Ford Model e의 비용 측면에서 배터리 원자재 비용 감소가 유리하게 작용했다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q1 · 영향 기간: 2024-01 ~ 2024-03 · 출처: Ford (SEC filing), 2024-04-25 발표, FORD MOTOR CO 10-Q for period ended 2024-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000075/f-20240331.htm>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_EXPLORER_EV@2024-04#A1` · 문단 `444bbe126af41095-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “Favorable cost performance included lower battery raw materials and engineering expense, offset partially by volume-related obligations of about $90 million for batteries and certain other commodities”
+- Ford는 2024년 4월 25일 공시한 10-Q에서, 2024년 1분기 Ford Model e에 배터리 및 일부 기타 원자재의 물량 관련 의무가 약 $90 million 있었다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q1 · 영향 기간: 2024-01 ~ 2024-03 · 출처: Ford (SEC filing), 2024-04-25 발표, FORD MOTOR CO 10-Q for period ended 2024-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000075/f-20240331.htm>
+  - 근거: `F-EU-CMP-COMPETITOR_LAUNCH-UNMAPPED_EXPLORER_EV@2024-04#A1` · 문단 `444bbe126af41095-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “Favorable cost performance included lower battery raw materials and engineering expense, offset partially by volume-related obligations of about $90 million for batteries and certain other commodities”
+- Tesla는 2023년 4월 24일 공시한 10-Q(2023년 3월 31일 마감 분기)에서, 배터리 셀 공급원을 늘리기 위해 자체 셀을 제조할 계획이며 이 셀은 대량 생산, 낮은 자본·생산 비용, 더 긴 주행거리를 목표로 개발 중이라고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q1 · 영향 기간: 2023-03 ~ 2023-03 · 출처: Tesla (SEC filing), 2023-04-24 발표, Tesla, Inc. 10-Q for period ended 2023-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000095017023013890/tsla-20230331.htm>
+  - 근거: `F-DE-SUP-PLANT_START-MODEL_Y@2023-04#A1` · 문단 `48142866f5710aae-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “as well as our ability to add to our available sources of battery cell supply by manufacturing our own cells that we are developing to have high-volume output, lower capital and production costs and longer range.”
+- BloombergNEF는 2026년에도 배터리 팩 가격이 다시 하락할 것으로 전망했으며, 원자재 가격 상승 압력에도 저가 LFP 채택 확산을 근거로 들었다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 C(T3·미검수·출처 1개) · 기준 시점: 2026 · 영향 기간: 2026-01 ~ 2026-12 · 출처: BloombergNEF, 2025-12-09 발표, Lithium-Ion Battery Pack Prices Fall to $108 Per Kilowatt-Hour, Despite Rising Metal Prices: BloombergNEF, p.2 <https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/>
+  - 근거: `F-EU-BAT-EV_BATTERY-MARKET@2025-01#A2` · 문단 `8799aeccdd6c7c7c-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “BNEF expects pack prices to decrease again in 2026, based on its near-term outlook, as raw material prices face upward pressure but adoption of low-cost LFP continues to spread.”
+- BloombergNEF는 2024년 12월 10일 발표에서 2025년 배터리 팩 가격이 3달러/kWh 하락할 것으로 전망했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 C(T3·미검수·출처 1개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: BloombergNEF, 2024-12-10 발표, Lithium-Ion Battery Pack Prices See Largest Drop Since 2017, Falling to $115 per Kilowatt-Hour: BloombergNEF, p.2 <https://about.bnef.com/insights/commodities/lithium-ion-battery-pack-prices-see-largest-drop-since-2017-falling-to-115-per-kilowatt-hour-bloombergnef/>
+  - 근거: `F-EU-BAT-EV_BATTERY-MARKET@2024-01#A1` · 문단 `66e0b1ae40108f10-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “BNEF expects pack prices to decrease by $3/kWh in 2025, based on its near-term outlook.”
+- BloombergNEF는 2023년 11월 27일 발표에서 평균 배터리 팩 가격이 2024년 133달러/kWh, 2025년 113달러/kWh, 2030년 80달러/kWh로 하락할 것으로 전망했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 C(T3·미검수·출처 1개) · 기준 시점: 2023 · 영향 기간: 2024-01 ~ 2030-12 · 출처: BloombergNEF, 2023-11-27 발표, Lithium-Ion Battery Pack Prices Hit Record Low of $139/kWh, p.2 <https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-hit-record-low-of-139-kwh/>
+  - 근거: `F-EU-BAT-EV_BATTERY-MARKET@2023-01#A1` · 문단 `912975e4d6cc1f68-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “Given this, BNEF expects average battery pack prices to drop again next year, reaching $133/kWh (in real 2023 dollars). Technological innovation and manufacturing improvement should drive further declines in battery pack prices in the comin…”

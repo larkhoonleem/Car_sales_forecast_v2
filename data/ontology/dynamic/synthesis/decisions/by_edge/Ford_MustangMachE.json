@@ -1,0 +1,58 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 2.5,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승 경로로, 공식 실측 (a)의 미반영 효과가 2026-11 +4.7%에서 2027-04 +2.1%로 약해진다. (b)의 글로벌 HEV +27%(chain 648721-2)는 간접 수치이므로 낮게 반영하고, DLinear의 강한 반등과 C_EVSHARE fit 68%를 고려해 +2.5%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_ELEC>C_EVSHARE": {
+  "rule": "V_ELEC>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 최근 미반영 변화가 +0.15%에 불과하고 과거 상관도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없으므로 전기요금 효과는 적용하지 않는다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 (a)는 지원액 변화가 없어 +0.0%이며, (b)는 미국 EV 비중이 1.9%p 하락했다는 직접 수치(chain t1-412e7226d950-6)와 2026년 현대차 미국 BEV -0.8% 전망(MI-c8682086, B등급)을 제시한다. 다만 세액공제 종료 충격은 최근 실적과 DLinear에 이미 반영됐고 MI 방향도 혼재해 추가 효과는 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 별도 (a)가 없지만, NEVI 지원이 2026년에 대부분 종료된다는 B등급 MI 2건과 미국 EV 소매 비중 전망이 12%에서 9%로 낮아진 수치(chain t1-075085fce4b7-10)를 참고했다. 다만 해당 수치는 충전 인프라만의 효과가 아니고 신규 충전소 개장은 이어지므로 -0.5%로 보수적으로 적용한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": -0.2,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 공식 실측 (a)는 미국 수입차 관세 → 신차 가격 상승의 미반영 효과를 2026-11 -0.3%에서 2027-04 -0.1%로 계산한다. (b)의 2025년 3~4월 17.3만대 선구매(chain t1-f702216f6706-1)와 +11.3% 판매(chain t1-7c66e4460504-8)는 과거 타이밍 효과이고 C_MARKET fit도 0%이므로 -0.2%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "E_TARIFF>C_SHARE": {
+  "rule": "E_TARIFF>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "E_TARIFF>C_SHARE의 (a)는 멕시코산 Mach-E의 관세 노출을 인정하면서도 2025-04 시행 이후 판매에 이미 반영돼 추가 효과를 0으로 본다. (b)의 미국 판매 -11.4%와 소매 -13.3%(chain t1-412e7226d950-1)는 전년 선구매 기저가 포함된 간접 수치이고 추가 MI도 C등급이므로 중복 보정하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "b",
+  "rationale": "V_INCENT>C_SHARE의 재고 → 인센티브 상류 신호는 합성 데이터여서 크기를 더하지 않으며, Ford 인센티브도 전년 대비 약 0%로 변화가 없다. 최대 2만5천 달러 할인 보도는 C등급 MI-b3a38278로 Mach-E 특정 수치가 아니고 관련 (b) 수치들도 간접적이므로 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에 제시된 C등급 MI-fb826d17은 경쟁차 할인이 아니라 Mach-E 자체 가격인 37,795달러·45,345달러를 설명하므로 이 edge의 크기로 사용할 수 없다. (b)의 리스 비중 24.2%(chain t1-6148bc1533e5-7)도 경쟁차 가격 효과를 분리하지 못해 0%로 적용한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

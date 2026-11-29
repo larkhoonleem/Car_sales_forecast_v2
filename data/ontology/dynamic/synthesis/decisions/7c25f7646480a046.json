@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 가격 상승에 따른 미반영 실측 효과가 2026-11 +4.7%에서 2027-04 +2.1%로 낮아지는 경로다. chain 648721-2의 고유가 관련 글로벌 HEV +27%는 간접 근거이므로 실측(a)을 더 신뢰하되, DLinear의 반등과 C_EVSHARE fit 68%를 감안해 +3.5%만 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 실측(a)은 최근 미반영 전기요금 변화가 +0.15%에 불과하고 과거 상관 방향도 가설과 반대여서 계산 효과가 0%다. 별도 애널리스트 수치도 없어 0%로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.4,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측(a)은 신규 지원 변화가 없어 0%지만, MI B chain MI-c8682086은 보조금 폐지로 현대차 미국 BEV 물량이 -0.8% 감소할 것으로 봤다. 세액공제 종료 충격이 최근 판매와 DLinear에 상당 부분 반영됐다고 판단해 절반인 -0.4%만 추가한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 chain t1-075085fce4b7-10의 미국 EV 소매점유율 전망 하향(12%→9%)이 있으나 충전 인프라만의 효과로 분리할 수 없고, MI B의 IONNA 20% 할인과 연방 지원 종료 신호도 상충한다. MI 등급 구성이 B 3건·C 6건으로 낮고 순방향도 약해 0%로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.1,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 실측(a)은 신차 가격의 미반영 상승에 따라 2026-11 -0.3%에서 2027-04 -0.1%이며, chain t1-f702216f6706-1은 관세발 가격 인상 우려가 2025년 3~4월 17.3만 대의 선구매를 만들었다고 제시한다. 다만 C_MARKET fit이 0%이고 관세 → 가격 상승도 대부분 이미 반영돼 -0.1%로 보수적으로 적용한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE는 아이오닉 9이 HMGMA 현지 생산이어서 실측(a)상 직접 관세 노출과 신규 정책 일정이 없다. chain t1-412e7226d950-1의 미국 전체 판매 -11.4%와 소매 -13.3%는 전년 선구매 기저에 관한 간접 수치로 차종 점유율 효과가 아니므로 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 2,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 합성 인센티브 수치를 크기에 사용하지 않고, 아이오닉 9 차량가격 10% 할인(MI C, chain MI-9b475124)과 Hyundai EV의 IONNA 충전 10% 할인(MI A, chain MI-102e6f66)을 근거로 한다. 직접 차량 할인 근거가 C등급이고 최근 급락에 대응한 판촉일 가능성이 커 +2.0%만 적용한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 6인승 Model Y L이 $61,990에 출시됐다는 MI B chain MI-86935e03이 3열 EV 고객의 직접 대안을 늘린다는 근거다. 다만 47건 중 43건이 C등급이고 2028년형 Highlander 등 예측 기간 밖 정보도 많아 -2.0%로 제한한다.)"
+  },
+  {
+   "rule": "V_AGE>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_AGE>C_SHARE의 실측(a)은 비교 차종 성숙곡선으로 +13.5%이며, chain 650805-2의 신차 효과 포함 유럽 판매 +9.7%도 방향은 같지만 아이오닉 9 직접 수치는 아니다. 실제 판매가 2026-05 1,145대에서 10월 169대로 연속 하락했고 DLinear가 이미 11월 509대 이후 반등을 반영하므로 추가 효과는 0%로 둔다."
+  }
+ ]
+}

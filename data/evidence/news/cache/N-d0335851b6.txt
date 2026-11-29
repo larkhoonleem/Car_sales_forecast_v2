@@ -1,0 +1,42 @@
+There is a wonderful sentence buried in one Hyundai IONIQ 9 towing discussion: "Taking the EV is funner."
+That answer came after someone suggested renting a gas truck for camping trips.
+The owner, posting as Dkazzed, has five kids. A tiny trailer was not going to work; many newer campers were too heavy for the vehicle or the family's budget, and the family has other financial priorities for the next five years. So they are keeping an older 23-foot camper until the teenagers stop camping with them.
+The family's constraints make the towing question more practical than a generic EV-versus-gas debate.
+The owner reports 540 Wh/km, or 1.15 mi/kWh, at 95 km/h, roughly 60 mph. The trailer was reported at 4,246 pounds as towed, with 484 pounds on the hitch and 3,762 pounds on its axles.
+The harder question is what those numbers do to a real family's route.
+The owner says the first fast charger available on one westbound route is 111 miles away.
+At the reported 1.15 mi/kWh, traveling 111 miles corresponds to about 96.5 kWh of vehicle-reported energy if efficiency stayed exactly the same. Hyundai lists a 110.3-kWh battery system capacity for the U.S. IONIQ 9, but system capacity is not the same thing as a guaranteed usable full-to-empty amount.
+So 111 miles should not be presented as a promised leg. It is the family's next engineering problem: can the IONIQ 9 cover that gap with a useful reserve when speed, wind, temperature, elevation, traffic, and the trailer all have a vote?
+The owner already understands the tradeoff. "I might have to make further speed adjustments," he wrote.
+Torque News has seen the same planning problem in a Cybertruck towing case where the truck showed 107 miles of predicted range, and the next Supercharger was 99 miles away . The useful number was the margin between the next charger and the range the driver was willing to trust.
+Five Kids Change What a Charging Stop Costs
+If the IONIQ 9 needs to stop every 80 or 90 miles while towing, a gas tow vehicle can usually travel farther between fuel stops. That matters for anyone trying to cover a long day quickly.
+This family has a different baseline. The owner says that even with a gas vehicle, towing more than 400 miles in a day was not appealing. With five children, stops are happening anyway. The camper also gives the family somewhere comfortable to sit during a charge.
+That does not make charging time free. A stop the family already wanted and a stop the vehicle forces are different costs.
+Hyundai says the U.S. IONIQ 9 can charge from 10% to 80% in about 24 minutes on a suitable 350-kW CCS charger using the included adapter, while a NACS V3 Supercharger is listed at roughly 40 minutes for the same window. Actual time depends on the vehicle and site.
+Charger geometry matters too. Another IONIQ 9 owner in the same discussion said a smaller 13-foot trailer frequently had to be unhitched because of the charge-port location and station layouts. That is not evidence that Dkazzed has the same problem, but it shows why "there is a charger" and "the tow combination can conveniently use it" are different claims.
+The Camper Uses About 2.7 Times the Energy Per Mile
+Dkazzed says the IONIQ 9 normally consumes about 200 Wh/km, or 3.1 mi/kWh, at the same 60-mph speed.
+At 540 Wh/km while towing, the camper increased reported energy use per distance by about 2.7 times. Towing efficiency was about 37% of the owner's usual efficiency at that speed.
+The owner's own history hints at the role of aerodynamics. He says a much smaller tent trailer that fit more closely behind the IONIQ 9's wake consumed about 350 Wh/km at 100 km/h. The big camper is not just 4,246 pounds. It is a large box pushing through the air.
+A Kia EV9 owner previously reported 1.3 mi/kWh with a travel trailer , while an earlier IONIQ 9 boat-towing account said the SUV pulled well but lost substantial range. Those are not matched tests. They are useful reminders that shape, speed, and frontal area belong beside scale weight.
+The Propane Tank Sentence Matters More Than It Looks
+One sentence in the original post deserves attention. The owner says one 30-pound propane tank was moved rearward "to make the tongue weight work."
+The reported hitch weight is 484 pounds, about 11.4% of the reported 4,246-pound as-towed trailer weight. That ratio is only a calculation from the owner's numbers. It does not establish that the setup is correctly loaded.
+Moving mass rearward reduces tongue weight, but trailer stability depends on more than reaching a convenient ratio. Exact axle loading, cargo distribution, tires, hitch hardware, vehicle payload and manufacturer instructions all matter.
+Five children, the driver, luggage, and a 484-pound hitch load also consume vehicle payload before the trailer's headline tow rating settles anything.
+In an earlier public post , Dkazzed identified the household's IONIQ 9 as a Canadian-market Preferred AWD with 19-inch wheels. Hyundai Canada rates that trim for 5,000 pounds of towing. The current towing post does not restate the trim, so that earlier identification is strong continuity evidence rather than a fresh vehicle-specific label.
+If it is the same IONIQ 9 , the reported 4,246-pound as-towed trailer sits 754 pounds below the trim's 5,000-pound headline tow rating. That is only a trailer-weight comparison. The door payload label, occupants, luggage, 484-pound hitch load, hitch limits, and vehicle axle weights still matter.
+The highest-value remaining checks are the door payload label, hitch/tongue limits, and travel-ready vehicle axle weights.
+The Better Tow Vehicle Is the One That Fits the Family's Stops
+The owner knows the efficiency hit. He knows a 111-mile charging gap could be uncomfortable. He knows renting a gas truck is an option.
+That preference only makes sense in the context of the family's actual job. For a driver trying to cross the country with minimum stops, repeated charging and trailer access could dominate the trip. For a family that already limits towing days, stops often, and values the IONIQ 9 the rest of the year, the equation changes.
+Our previous IONIQ 9 highway reporting showed how speed can erase a large chunk of range even without a trailer. Add a tall camper, and choosing 60 instead of 70 mph becomes part of route planning rather than just an efficiency choice.
+The next useful update is the westbound trip. If this family attempts the 111-mile charger gap, the meaningful evidence will be starting charge, arrival charge, speed, weather, elevation, trailer weight, whether they had to unhitch, and how much of each charging stop was time the family would have taken anyway.
+That would tell us something a tow rating cannot: whether the IONIQ 9 works for this family's version of camping.
+Noah Washington is an automotive journalist based in Atlanta, Georgia, covering sports cars, luxury vehicles, and performance culture. His reporting focuses on explaining the engineering, design philosophy, and real-world ownership experience behind modern vehicles.
+Noah has been immersed in the automotive world since his early teens, attending industry events and following the enthusiast communities that shape how cars are built and driven today. His work blends industry insight with enthusiastic storytelling, helping readers understand not just what a car is, but why it matters.
+Noah is also a member of the Southeast Automotive Media Association (SAMA), a professional organization for automotive journalists and industry media in the Southeast.
+His coverage regularly explores sports cars, luxury vehicles, and performance-driven segments of the automotive industry, including the evolving culture surrounding Formula Drift and enthusiast builds.
+Read more of Noah's work on his author profile page .
+Set Torque News as Preferred Source on Google

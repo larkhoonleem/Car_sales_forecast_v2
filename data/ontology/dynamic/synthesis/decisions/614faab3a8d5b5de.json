@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 4.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 (a)는 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 가격 상승의 미반영 효과를 2026-11 +4.7%에서 2027-04 +2.1%로 산출했다. (b)의 HEV 판매 +27%(648721-2)는 간접 수치이고 BEV 믹스 약 6%(t1-bfe2a2ae5a93-6)는 수준 전망이므로, EV 비중 fit 68%와 DLinear의 일부 추세 반영을 고려해 +4.0%만 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 실측 (a)는 최근 미반영 전기요금 변화가 +0.15%에 불과하고 과거 관계도 가설과 반대여서 효과를 +0.0%로 계산했다. 별도 (b) 수치가 없으므로 0%를 적용한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 (a)는 지원 규모가 추가로 변하지 않아 +0.0%지만, (b)는 미국 EV 판매가 2025년 하반기 대비 2026년 상반기 -19%(MI-801b2a67, MI C), 현대차 미국 BEV 전망 -0.8%(MI-c8682086, MI B) 등 하방을 제시한다. 다만 세액공제 종료 충격은 최근 실적과 DLinear에 대부분 반영됐고 MI 등급도 B/C 중심이므로 -0.5%만 남긴다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 정량 실측 (a)가 없고, (b)의 미국 EV 소매 비중 전망 12%→9%(t1-075085fce4b7-10)는 충전 인프라만의 효과가 아니다. NEVI 예산 종료는 하방이나 지원 충전소 개장은 계속된다는 MI B와 EV9의 NACS 접근 확대라는 MI C가 상쇄하므로 0%로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 실측 (a)는 미국 관세 → 신차 가격 상승의 추가 효과를 2026-11~-12 -0.3%, 이후 -0.2~-0.1%로 계산했다. (b)의 17.3만대 선구매(t1-f702216f6706-1)와 2025-04 판매 +11.3%(t1-7c66e4460504-8)는 가격 인상 전 타이밍 효과이므로 직접 전가하지 않고, C_MARKET fit 0%를 감안해 -0.2%로 보수 적용한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 실측 (a)는 EV9이 조지아 현지 생산이라 직접 관세 노출과 새 정책 일정이 없어 0%다. (b)의 미국 전체 판매 -11.4%와 소매판매 -13.3%(t1-412e7226d950-1)는 전년 선구매 기저에 대한 간접 수치이고 관련 MI도 C뿐이므로 EV9 점유율에 별도 적용하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 정량 실측 (a)가 없으며, (b)의 리스 비중 24.2%(t1-6148bc1533e5-7)는 EV9 경쟁차 할인 효과로 직접 환산할 수 없다. Lexus TZ 경쟁 보도(MI-2498e9e4) 등도 모두 MI C이고 구체적인 미국 가격 차이가 없어 -0.5%만 보수 반영한다.)"
+  }
+ ]
+}

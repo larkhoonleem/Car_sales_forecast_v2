@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 연료가격 추가 상승 +3.90%에도 과거 상관이 -0.01로 가설과 반대여서 +0.0%이며, (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 유럽 BEV가 아닌 간접 근거다. 이란 전쟁·호르무즈 봉쇄 → 연료가격 상승은 확인되지만 대부분 최근 실적에 반영됐고 C_EVSHARE fit도 24%로 낮아 추가 효과를 0%로 둔다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.1,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 2026-11 +0.2%, 이후 +0.1%이고, (b)는 유럽 EV 판매가 2026년 약 +20%라는 MI B 전망(chain MI-2a2c4fb4)과 영국 £1,500/£3,750 지원(MI-663d481f, A)이다. 다만 영국 비중은 유럽 BEV의 17.0%이고 지원 확대가 10월 실적과 DLinear에 상당 부분 반영됐으므로 +0.1%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a) 판매 탄력성이 없고, (b)의 영국 소켓당 £350·설치비 75%(최대 £500) 지원(MI-3725fd2e·MI-b02cbdbf, A)은 방향만 뒷받침한다. 영국 비중 17.0%와 이미 시행 후 경과한 시점을 고려하면 유럽 EV 비중에 대한 추가 크기를 계량할 수 없어 0%로 둔다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 미반영 변화가 0이고 과거 관계도 가설과 반대여서 +0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률 효과를 분리하지 못한 간접 수치이며 C_MARKET fit이 0%이므로 추가 효과를 0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격의 미반영 변화 -0.01%에 따른 추가 효과가 +0.0%이며, (b)의 미국 현대차 판매 +12.7%(chain 644021-1)는 지역·대상이 달라 가격 효과로 사용할 수 없다. C_MARKET fit 0%와 DLinear의 최근 흐름 반영 가능성을 감안해 0%를 적용한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 EV9의 한국 생산 사실과 별개로 예측 기간에 적용되는 유럽 관세 일정이 없어 측정값이 없고, (b)의 가격 10% 인상 시 미국 수출 -20%(chain 640156-3)는 미국 가정이라 유럽 EV9에 직접 적용할 수 없다. 관련 MI도 C등급 중심이고 순점수 -1로 약해 0%로 둔다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 파업 후 정상화를 +10.4%로 계산했지만, 근거 사건은 현대차 국내 생산차질 약 5.5만대(chain 653013-1)로 기아 광명 생산 EV9의 직접 노출이 확인되지 않는다. 잘못된 생산지 귀속 가능성이 크므로 해당 회복분을 EV9 공급에 더하지 않고 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터상 인센티브 -3%로 큰 변화가 아니며 합성 신호는 크기에 사용할 수 없고, 재고일수 → 인센티브의 상류 귀속도 별도로 더하지 않는다. (b)의 유럽 인센티브를 산업 평균의 약 70~80% 수준으로 높인다는 MI B 정보(MI-daddd2e4)는 EV9 판매 효과가 수치화되지 않아 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE의 (b)는 IONIQ 3 출시(MI-4c7e411e, A)와 2027년 BYD Atto 8 출시 예정(MI-1da5d640, B) 등 경쟁 강화 방향은 제시하지만 실제 가격·할인 수치가 없다. 또한 IONIQ 3는 EV9과 세그먼트가 다르고 다수 근거가 C등급이므로 가격 경로의 계량 효과는 0%로 둔다.)"
+  }
+ ]
+}

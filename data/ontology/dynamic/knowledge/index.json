@@ -1,0 +1,109 @@
+[
+ {
+  "snapshot": "6ac2de398ca2",
+  "built_at": "2026-11-28T02:57:49+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.3",
+  "items": 47,
+  "previous": null
+ },
+ {
+  "snapshot": "2075d4b4a00b",
+  "built_at": "2026-11-28T03:53:08+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.4",
+  "stage": 2,
+  "items": 85,
+  "previous": null
+ },
+ {
+  "snapshot": "6b64c0e858d8",
+  "built_at": "2026-11-28T06:15:08+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 232,
+  "previous": "2075d4b4a00b"
+ },
+ {
+  "snapshot": "7528eef2e278",
+  "built_at": "2026-11-28T06:33:38+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 232,
+  "previous": "6b64c0e858d8"
+ },
+ {
+  "snapshot": "59e5a5e354da",
+  "built_at": "2026-11-28T07:01:56+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 355,
+  "previous": "7528eef2e278"
+ },
+ {
+  "snapshot": "36f38f091220",
+  "built_at": "2026-11-28T07:03:49+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 355,
+  "previous": "59e5a5e354da"
+ },
+ {
+  "snapshot": "8bae37ae1cc8",
+  "built_at": "2026-11-28T07:47:19+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 317,
+  "previous": null
+ },
+ {
+  "snapshot": "b1158c13768e",
+  "built_at": "2026-11-28T07:49:39+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 317,
+  "previous": "8bae37ae1cc8"
+ },
+ {
+  "snapshot": "2bce57b43b40",
+  "built_at": "2026-11-28T08:23:41+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 323,
+  "previous": null
+ },
+ {
+  "snapshot": "400bcce1a48d",
+  "built_at": "2026-11-28T08:56:49+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 5,
+  "previous": null
+ },
+ {
+  "snapshot": "e457ab50435c",
+  "built_at": "2026-11-28T09:00:30+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 6,
+  "previous": "400bcce1a48d"
+ },
+ {
+  "snapshot": "8e3c70a3d61f",
+  "built_at": "2026-11-28T09:42:34+00:00",
+  "cutoff": "2026-10",
+  "engine": "onto-0.5",
+  "stage": 2,
+  "items": 50,
+  "previous": null
+ }
+]

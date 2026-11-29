@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 상관 -0.01로 방향이 반대여서 추가 효과가 0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%와 IEA의 EV 연료비 절감액 +35%(MI-8496a60b, C등급)는 소폭 상방을 지지한다. 유진투자증권의 HEV 판매 +27%(648721-2)는 간접 근거이고 유가 상승 대부분이 최근 실적과 DLinear에 반영됐다고 보아 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 2026-11 +0.2%, 이후 +0.1%이며, (b)는 유럽 EV 판매 약 +20% 전망(MI-2a2c4fb4, B등급)과 영국 £1,500/£3,750 보조금(MI-663d481f, A등급)을 제시한다. 다만 +20%는 지원만의 효과가 아니고 영국 비중도 17.0%이며 기존 +12.4% 효과가 대부분 반영돼 +0.5%로 제한한다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE의 (a)는 독일 대리 지표로 영국·프랑스 자격 효과를 측정하지 못해 0.0%이고, (b)의 기아 유럽 EV 증가 1.5만대(650565-1)는 EV3의 경쟁차 대비 지원 자격 효과를 분리하지 못한다. 경쟁차 대비 지원액 열위도 최근 확대됐지만 직접 수치가 없어 0.0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없지만 영국의 충전기 설치비 75%·최대 £500 지원(MI-b02cbdbf, A등급)과 사업장 소켓당 £350 지원(MI-3725fd2e, A등급)이 구매 장벽을 낮춘다. 영국의 유럽 BEV 비중이 17.0%이고 충전 지원의 판매 전환율을 계량할 수 없어 +0.2%만 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 최근 3개월 대비 변하지 않았고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률 효과를 분리한 수치가 아니며 C_MARKET fit도 0%이므로 추가 보정하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격의 미반영 변화가 -0.01%로 추가 효과가 0.0%이며, 기존 -0.7%는 최근 실적에 대부분 반영됐다. (b)의 미국 현대차 판매 +12.7%(644021-1)는 유럽 가격 효과와 무관하므로 DLinear에 별도 효과를 더하지 않는다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 -5.9%지만 기준 사건인 약 5.5만대 생산 차질(653013-1)은 현대차 파업으로 Kia EV3 생산 노출이 확인되지 않는다. (b)의 현대차 유럽 판매 -9.8%(651034-3)도 대상이 달라 인과 이전이 부적절하므로 0.0%로 축소한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE에서 합성 재고일수 → 인센티브라는 상류 귀속은 크기를 더하지 않으며, (a)의 인센티브 -3%도 합성 데이터라 방향만 참고한다. (b)의 글로벌 판매 +5%(t1-96547f185529-10)는 중국 폐차 인센티브 사례이고, 유럽 인센티브 상향 계획(MI-fc58f205, B등급)과도 방향이 상충해 0.0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE는 가격 인하 수치가 없지만 IONIQ 3의 2026년 8월 유럽 출시(MI-4c7e411e, A등급)가 EV3 점유율에 약한 하방 압력을 준다. 반면 EV3 유럽 판매 목표 5만대(MI-55a17463, B등급)와 기아 유럽 EV +60% 목표(MI-f8b91f66, B등급)가 상쇄하므로 -0.5%만 적용한다."
+  }
+ ]
+}

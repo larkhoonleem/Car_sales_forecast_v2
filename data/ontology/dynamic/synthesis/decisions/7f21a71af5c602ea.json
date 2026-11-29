@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 유럽의 과거 상관이 -0.01로 약해 추가 효과가 +0.0%였지만, (b) chain 648721-2의 고유가 국면 글로벌 HEV 판매 +27%는 전동화 수요의 방향성을 지지한다. 다만 최근 실적에 대부분 반영됐고 C_EVSHARE fit이 0%이며 (b)가 간접 근거여서 +2.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 측정된 (a)가 없지만 MI-2a2c4fb4가 2026년 유럽 EV 판매 약 +20%를 전망한다(MI B). 영국 보조금은 유럽 BEV의 17.0%에만 작용하고 가격·차량 자격 제한이 있으며, 전망 상당 부분이 DLinear와 최근 실적에 포함됐다고 보아 +2.0%로 축소한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 설치비 지원 등 방향성 근거는 A등급이지만, (a) 월별 실측 효과와 (b) 수치가 모두 없다. 정량 근거가 없고 영국 비중도 17.0%에 그치므로 이번 예측에는 0.0%를 적용한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 미반영 변화가 없어 +0.0%이고 과거 관계도 가설과 반대였으며, (b) chain t1-7c66e4460504-11의 서유럽 판매 -2.2%는 실업률 효과를 직접 분리하지 못한 간접 수치다. C_MARKET fit도 0%이므로 별도 하향 보정 없이 0.0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승에 따른 기존 기여 -0.7%가 대부분 최근 실적에 반영됐고 추가 효과는 +0.0%다. (b) chain 647190-3의 기아 유럽 판매 목표 +11.1%는 VW ID. Buzz의 가격 효과가 아니며 C_MARKET fit도 0%여서 0.0%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 VW 인센티브 +14%가 합성 데이터여서 크기에 쓰지 않았고, (b) chain t1-96547f185529-10의 +5%도 중국 폐차 인센티브가 글로벌 판매에 미친 간접 사례일 뿐이다. B등급 MI는 기아의 유럽 인센티브 확대에 관한 것으로 VW ID. Buzz의 상대 점유율 효과를 수치화할 수 없어 0.0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 IONIQ 3 출시라는 A등급 경쟁 강화 정보가 있지만 경쟁차 가격·할인에 대한 (a) 실측치나 (b) 수치가 없다. 신차 출시 효과를 가격 edge에 임의로 옮기지 않고 0.0%를 적용한다.)"
+  }
+ ]
+}

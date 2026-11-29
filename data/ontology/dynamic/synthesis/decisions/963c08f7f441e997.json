@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄에 따른 연료가격 +26.8%에도 유럽 과거 상관이 -0.01이라 추가 효과를 0.0%로 계산했지만, IEA는 연료비 절감액이 35% 확대됐다고 제시했다(MI-8496a60b, C). (b)의 HEV 판매 +27%(648721-2)는 간접 근거이고 C_EVSHARE 설명력도 24%에 불과해, 유가의 중요성은 인정하되 +0.5%만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 이미 반영된 기여가 +12.4%이고 미반영분은 월별 +0.1~0.2%다. (b)는 2026년 유럽 EV 판매 약 +20% 전망(MI-2a2c4fb4, B)과 영국 ECG 등 지원 확대를 제시하지만 DLinear와 최근 실적에 상당 부분 포함됐다고 보고 +0.5%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정된 (a)가 없지만, 영국의 가정용 충전기 설치비 75%·최대 £500 지원(MI-b02cbdbf, A)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B)이 방향을 뒷받침한다. 영국 비중이 유럽 BEV의 17.0%이고 인프라 효과가 점진적이므로 유럽 전체에는 +0.2%만 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 과거 관계가 가설과 반대이고 최근 3개월 추가 변화도 없어 효과가 0.0%다. (b)의 서·중부 유럽 시장 +0.1% 전망(t1-2478b6eb9548-5) 등은 실업률 효과를 직접 계량하지 못하며 C_MARKET fit도 0%이므로 0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고, 직전 3개월 대비 가격 변화 -0.01%의 추가 효과는 +0.0%다. (b)의 기아 유럽 판매목표 +11.1%(647190-3)는 가격 효과가 아닌 회사 목표이므로 전용하지 않고 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.3,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 Mercedes 인센티브 -6%라는 합성 신호로 방향만 참고했으며 크기 산정에는 쓰지 않았다. (b)의 중국 인센티브발 글로벌 판매 +5%(t1-96547f185529-10)는 간접적이고, 유럽 경쟁사의 인센티브 확대 정보도 B등급(MI-f57b7689)이므로 Mercedes 점유율에 -0.3%만 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에 붙은 시장 정보는 IONIQ 3 출시·주행거리 497km(MI-4c7e411e, A)와 생산 확대(MI-3495cefe, B)이지 경쟁차 가격 인하나 할인 수치가 아니다. 이는 본래 경쟁 신차 edge에 가까워 가격 edge의 크기로 전용하지 않고 0%로 둔다.)"
+  }
+ ]
+}

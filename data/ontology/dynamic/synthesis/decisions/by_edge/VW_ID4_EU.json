@@ -1,0 +1,51 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 0.5,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 상승 경로지만, (a)는 유럽의 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 0.0%이고 충격 대부분도 최근 실적에 반영됐다고 본다. 다만 (b)에서 EU의 EV 연료비 절감액이 35% 확대됐다는 MI-8496a60b(C)를 감안해 EV 비중에 +0.5%만 반영한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": 0.5,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 지원 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b)는 유럽 EV 판매 +20% 전망(MI-2a2c4fb4, B)을 제시한다. 다만 +20%는 보조금만의 효과가 아니고 DLinear와 최근 실적에 시장 성장 흐름이 상당 부분 포함됐으므로 EV 비중에는 +0.5%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.2,
+  "basis_used": "b",
+  "rationale": "V_CHARGE>C_EVSHARE는 (a) 실측치가 없지만 영국의 충전기 지원이 소켓당 £350(MI-3725fd2e, A), 가정용 설치비의 75%·최대 £500(MI-b02cbdbf, A)로 확인된다. 영국의 유럽 BEV 비중이 17.0%이고 충전 인프라 효과가 점진적이라는 점을 반영해 유럽 전체 EV 비중 효과를 +0.2%로 제한한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_UNEMP>C_MARKET": {
+  "rule": "V_UNEMP>C_MARKET",
+  "effect_pct": 0,
+  "basis_used": "both",
+  "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 최근 미반영 변화가 0.00이고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률의 직접 효과가 아닌 간접 시장 수치이며 C_MARKET fit도 0%이므로 별도 보정하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": 0,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격 하락의 미반영 효과가 +0.0%이고 기존 -0.7% 영향은 최근 실적에 대부분 반영됐다. (b)의 미국 판매 +12.7%(644021-1)는 지역과 인과 방향이 맞지 않는 간접 수치이고 C_MARKET fit이 0%여서 효과를 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 0,
+  "basis_used": "both",
+  "rationale": "V_INCENT>C_SHARE의 (a)는 VW 인센티브가 전년 대비 +14%라는 합성 데이터로 방향만 참고할 수 있으며, 상류의 재고일수 → 인센티브 효과는 별도로 더하지 않는다. (b)의 인센티브발 글로벌 판매 +5%(t1-96547f185529-10)는 중국 사례이고 유럽 MI도 Kia 경쟁사 정보여서 VW ID.4/ID.5 점유율 크기로 이전하지 않고 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 효과를 잴 (a) 값이나 (b) 효과 수치·chain이 없다. IONIQ 3 출시와 497km 주행거리(MI-4c7e411e, A)는 경쟁 압력의 방향만 보여 주므로 DLinear에 추가할 정량 효과는 0%로 둔다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

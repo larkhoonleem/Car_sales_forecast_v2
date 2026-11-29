@@ -1,0 +1,23 @@
+{
+ "key": [
+  "V_VPRICE>C_MARKET",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "644021-1",
+   "value_text": "+12.7%",
+   "value_pct": 12.7,
+   "period": "전년 대비",
+   "scope": "현대차 미국 판매량",
+   "relevance": "indirect",
+   "note": "차량 가격 인상 전 선구매 수요에 따른 판매 증가로, 가격과 수요의 관계를 간접적으로 설명함.",
+   "date": "2025-10-13",
+   "source": "SK증권",
+   "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

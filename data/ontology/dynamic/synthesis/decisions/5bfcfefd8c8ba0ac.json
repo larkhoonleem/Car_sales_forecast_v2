@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과는 2026-10 +8.1%에서 2027-03 +3.6%로 축소되지만, 지도 설명력이 0%이고 DLinear가 9월 609대에서 10월 1,861대로 이미 큰 반등을 반영해 +2.0%만 적용한다. 이란 전쟁·호르무즈 봉쇄 → 연료 가격 상승 경로이며, (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 고유가 수요가 BEV보다 HEV로도 분산됨을 보여 주는 간접 근거라 (a)를 더 신뢰했다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 (a)에서 최근 미반영 전기요금 변화가 +0.15%에 불과하고, 과거 관계도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없어 추가 보정하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 세액공제 종료 후 미국 EV 비중이 6.9%로 전년 대비 -1.9%p라는 직접 근거(chain t1-412e7226d950-6)와 OBBBA 종료 확인(MI-4d3d13ce, A등급)이 있으나, 종료가 2025-09에 발생해 2026-07~09 실적 급락과 DLinear에 이미 반영됐다고 판단한다. B등급 전망도 2026년 미국 BEV 물량 -0.8%(MI-c8682086)에 그쳐 이번 예측의 추가 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 NEVI 연방 예산이 대부분 2026년에 종료된다는 B등급 MI 2건이 하방이나, 지원 충전소는 향후 수년간 계속 개장해 충전망 자체가 축소되는 것은 아니다. (b)의 미국 EV 비중 전망 12%→9%(chain t1-075085fce4b7-10)는 충전 외 요인까지 포함한 수치이고 지도 설명력도 0%이므로 -1.0%만 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 미국 수입차 관세 → 신차 가격 상승에 따른 미반영 효과가 2026-10 -0.3%에서 2027-03 -0.1%로 작아 평균적인 -0.2%를 적용한다. (b)의 2025년 3월 미국 소매판매 +13.0%(chain t1-772a96d5f69d-3)는 관세발 가격 인상 전 선수요 수치로 현재 효과에 직접 전용하기 어려워 (a)를 더 신뢰했으며, C_MARKET fit 0%도 보수적 판단의 근거다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE는 멕시코 생산 Equinox EV의 관세 노출이 있으나 2025-04 시행 이후 가격과 최근 판매에 이미 반영됐고, 같은 관세 원인은 V_VPRICE>C_MARKET에서만 반영해 중복 계산하지 않는다. (b)의 미국 전체 판매 -11.4%·소매 -13.3%(chain t1-412e7226d950-1)는 전년 선수요 기저를 포함한 간접 수치여서 차종 점유율의 추가 효과는 0%로 둔다."
+  }
+ ]
+}

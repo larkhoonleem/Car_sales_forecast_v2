@@ -23,7 +23,7 @@ from app.models.schemas import (
     PersonaQuestion,
     ReportResearchRequest,
 )
-from app.agents import ontology, persona_agent, persona_backtest, report_reasoning
+from app.agents import dlinear, knowledge, onto_engine, ontology, synthesis, ontology_catalog, persona_agent, persona_backtest, report_reasoning
 from app.agents.report_reasoning import clean_report_text
 from app.agents.report_research import (
     AGENT_SPECS, EvidenceSubagent, MANIFEST_PATH, REPORTS_DIR, RESULTS_DIR,
@@ -338,6 +338,137 @@ async def get_ontology():
     return graph
 
 
+def _knowledge_view(k: dict) -> dict:
+    """Stage 2 knowledge without the per-month detail: the briefing and a qualitative summary per target."""
+    targets = {tid: {"label": t["label"], "market": t["market"], "role": t["role"], "data_last_month": t["data_last_month"],
+                     "outlook": {n: v["direction"] for n, v in t["outlook"].items()},
+                     "outlook_score": {n: v.get("score") for n, v in t["outlook"].items()},
+                     "top_paths": sorted(({"name": s_["name"], "edge": s_["edge"], "scope": s_.get("scope"),
+                                          "avg3": round(sum(s_["measured"]["by_month"].get(m, 0) for m in t["forecast_months"][:3]) / 3, 1)}
+                                         for s_ in t["signals"] if s_["measured"]["available"]), key=lambda x: -abs(x["avg3"]))[:4],
+                     "signals": [{"rule": s_["rule"], "name": s_["name"], "direction": s_["direction"], "strength": s_["strength"],
+                                  "months": [s_["months"][0], s_["months"][-1]], "measured": bool(s_["measured"]["available"]),
+                                  "analyst": len(s_.get("analyst", []))} for s_ in t["signals"]],
+                     "turning_points": len(t["turning_points"])} for tid, t in k["targets"].items()}
+    return {k_: k.get(k_) for k_ in ("stage", "snapshot", "engine", "built_at", "cutoff", "inputs", "uses", "previous", "briefing")} | {"targets": targets}
+
+
+@router.get("/stage1")
+async def get_stage1():
+    """Stage 1: the per-model DLinear models (training record, backtest) and their current forecasts."""
+    r = await asyncio.to_thread(dlinear.current)
+    return {k: r.get(k) for k in ("status", "data_version", "model_version", "trained_at", "torch", "settings", "note")} | {
+        "targets": {t: ({k: x.get(k) for k in ("status", "reason", "label", "market", "window", "last_month", "training", "backtest",
+                                                "channel_sources", "notes")} | {"next3": x.get("forecast", [])[:3]})
+                    for t, x in r["targets"].items()}}
+
+
+@router.get("/dlinear/diagnostics")
+async def get_dlinear_diagnostics():
+    """DLinear training results of every target (SK On cars and competitors) for review: training, fit, backtest."""
+    return await asyncio.to_thread(dlinear.diagnostics)
+
+
+@router.get("/synthesis")
+async def get_synthesis():
+    """Stage 3 summary per target: DLinear vs final, reliability weight, ontology signals, direction check."""
+    S = await asyncio.to_thread(synthesis.current)
+    rows = {}
+    for tid, t in S["targets"].items():
+        nxt = t["path"][:3]
+        rows[tid] = {"label": t["label"], "market": t["market"], "role": t["role"], "data_last_month": t["data_last_month"],
+                     "dlinear_next3": [p["dlinear"] for p in nxt], "final_next3": [p["final"] for p in nxt],
+                     "weight": t["reliability"]["weight"], "dlinear_ok": t["dlinear"]["ok"], "direction": t["direction"],
+                     "signals": [{"rule": s_["rule"], "effect_pct": s_["effect_pct"], "basis_used": s_["basis_used"]} for s_ in t["signals"]],
+                     "record_3m": t["reliability"]["record"]["3"]}
+    return {k: S[k] for k in ("id", "built_at", "cutoff", "stage1", "stage2", "llm")} | {"targets": rows}
+
+
+@router.get("/synthesis/{target}")
+async def get_synthesis_target(target: str):
+    """Stage 3 for one target: history, DLinear fit and forecast, final path, signals, annotations (for the chart)."""
+    S = await asyncio.to_thread(synthesis.current)
+    if target not in S["targets"]:
+        raise HTTPException(status_code=404, detail=f"대상 없음: {target}")
+    return {k: S[k] for k in ("id", "built_at", "cutoff", "stage1", "stage2", "llm")} | {"target": S["targets"][target]}
+
+
+@router.post("/synthesis/build")
+async def build_synthesis():
+    S = await asyncio.to_thread(synthesis.build)
+    return {k: S[k] for k in ("id", "built_at", "cutoff", "stage1", "stage2", "llm")}
+
+
+@router.get("/knowledge")
+async def get_knowledge():
+    """The secondary knowledge for the current data (built now if the data or ontology changed) and its briefing."""
+    return _knowledge_view(await asyncio.to_thread(knowledge.current))
+
+
+@router.get("/knowledge/history")
+async def get_knowledge_history():
+    return await asyncio.to_thread(knowledge.history)
+
+
+@router.get("/knowledge/{snapshot}")
+async def get_knowledge_snapshot(snapshot: str):
+    if not snapshot.isalnum():
+        raise HTTPException(status_code=400, detail="Invalid snapshot id")
+    found = await asyncio.to_thread(knowledge.load, snapshot)
+    if not found:
+        raise HTTPException(status_code=404, detail=f"2차 지식 {snapshot} 없음")
+    return _knowledge_view(found)
+
+
+@router.post("/knowledge/build")
+async def build_knowledge():
+    """Rebuild the secondary knowledge for the current data (normally automatic when the data changes)."""
+    return _knowledge_view(await asyncio.to_thread(knowledge.build))
+
+
+@router.post("/onto/ask/stream")
+async def onto_ask_stream(body: dict = Body(...)):
+    """The ontology answer as a stream of events (NDJSON): map, each path as it is passed, DLinear, decisions, synthesis."""
+    from fastapi.responses import StreamingResponse
+    question = str(body.get("question") or "").strip()
+    if not question:
+        raise HTTPException(status_code=400, detail="question이 필요합니다.")
+    return StreamingResponse(onto_engine.ask_stream(question), media_type="application/x-ndjson",
+                             headers={"Cache-Control": "no-cache", "X-Accel-Buffering": "no"})
+
+
+@router.post("/onto/ask")
+async def onto_ask(body: dict = Body(...)):
+    """Answer with the ontology engine: a deterministic trace, narrated (mode=llm, validated) or templated (mode=template)."""
+    question = str(body.get("question") or "").strip()
+    if not question:
+        raise HTTPException(status_code=400, detail="question이 필요합니다.")
+    mode = body.get("mode", "llm")
+    if mode not in ("llm", "template"):
+        raise HTTPException(status_code=400, detail="mode는 llm 또는 template")
+    return await onto_engine.ask(question, mode)
+
+
+@router.get("/ontology/catalog")
+async def get_ontology_catalog():
+    """The whole ontology by layer (semantic, kinetic, dynamic), the editable tables and their problems."""
+    return await asyncio.to_thread(ontology_catalog.catalog)
+
+
+@router.put("/ontology/tables/{name}")
+async def put_ontology_table(name: str, body: dict = Body(...)):
+    """Replace an editable table (targets, models, battery_supply, triggers). Refused with 422 if it breaks a reference."""
+    if name not in ontology_catalog.TABLES:
+        raise HTTPException(status_code=404, detail=f"편집할 수 없는 표: {name}")
+    columns, rows = body.get("columns"), body.get("rows")
+    if not isinstance(columns, list) or not isinstance(rows, list) or not columns:
+        raise HTTPException(status_code=400, detail="body에 columns(list)와 rows(list)가 필요합니다.")
+    issues = await asyncio.to_thread(ontology_catalog.save_table, name, [str(c) for c in columns], rows)
+    if any(i["level"] == "error" for i in issues):
+        raise HTTPException(status_code=422, detail={"message": "저장하지 않았습니다. 오류를 고치세요.", "issues": issues})
+    return {"saved": name, "issues": issues}
+
+
 @router.post("/ontology/run")
 async def run_ontology():
     if not report_reasoning.is_configured():
@@ -429,47 +560,21 @@ async def turning_point_research(target: str, points: list[dict] = Body(...)):
 
 @router.get("/forecast/{target}")
 async def get_forecast(target: str, date: str = None):
-    """
-    Return the latest 3-component forecast CSV for a car model.
-
-    Path parameter:
-        target : "Toyota_Camry"
-    Query parameter:
-        date   : output date string e.g. "20260302" (optional; uses latest if omitted)
-    """
-    if not target.replace("_", "").replace("-", "").isalnum():
-        raise HTTPException(status_code=400, detail="Invalid target name")
-    if target == "Hyundai_Ioniq5":
-        _ensure_ioniq5_forecast(target)
-    csv_path = OUTPUT_DIR / date / f"Dlinear_{target}.csv" if date else None
-    if csv_path is None:
-        dirs = sorted((d for d in OUTPUT_DIR.iterdir() if d.is_dir()), reverse=True) if OUTPUT_DIR.exists() else []
-        csv_path = next((d / f"Dlinear_{target}.csv" for d in dirs if (d / f"Dlinear_{target}.csv").exists()), None)
-    if csv_path is None or not csv_path.exists():
-        raise HTTPException(
-            status_code=404,
-            detail=f"Forecast not found for {target}. Run dlinear_forecast.py first."
-        )
-
-    forecast_df = pd.read_csv(csv_path, parse_dates=["date"])
-    sales_path = (_PROJECT_ROOT / "data" / "sales" / "hyundai_us_model_monthly.csv"
-                  if target == "Hyundai_Ioniq5" else _PROJECT_ROOT / "data" / "car_sales_monthly.csv")
-    if not sales_path.exists():
-        raise HTTPException(status_code=500, detail="Monthly sales dataset is missing")
-    sales_df = pd.read_csv(sales_path)
-    if target not in sales_df.columns:
-        raise HTTPException(status_code=404, detail=f"Unknown sales target: {target}")
-    sales_df["date"] = pd.to_datetime(sales_df["year_month"], format="%Y-%m")
-    actual = sales_df[["date", target]].copy()
-    actual[target] = pd.to_numeric(actual[target], errors="coerce")
-    # In the source data, zero-filled trailing months mean not yet observed.
-    actual.loc[actual[target].eq(0), target] = None
-    combined = actual.merge(forecast_df, on="date", how="outer").sort_values("date")
-    combined[f"{target}_pred"] = combined["forecast"]
-    combined["date"] = combined["date"].dt.strftime("%Y-%m")
-    records = json.loads(combined.to_json(orient="records"))
-    return {"target": target, "output_date": csv_path.parent.name,
-            "rows": len(records), "columns": list(combined.columns), "data": records}
+    """The stage 1 DLinear forecast of a car (the same model the ontology agent and the persona start from), with its
+    actual sales, for the chart on the general Q&A page. EU targets are in German KBA registrations (the proxy)."""
+    from app.agents import stage1_data as D
+    s1 = await asyncio.to_thread(dlinear.current)
+    d = s1["targets"].get(target)
+    if not d or d.get("status") != "ok":
+        raise HTTPException(status_code=404, detail=f"{target}: 1단계 DLinear 결과 없음 ({(d or {}).get('reason', '모델 없음')})")
+    inputs = await asyncio.to_thread(D.assemble)
+    src = inputs.get(target, {})
+    records = [{"date": m, target: float(v[0]) if v[0] else None, "forecast": None, "lower": None, "upper": None, f"{target}_pred": None}
+               for m, v in zip(src.get("months", []), src.get("values", []))]
+    for m, f, lo, hi in zip(d["months"], d["forecast"], d["lower"], d["upper"]):
+        records.append({"date": m, target: None, "forecast": f, "lower": lo, "upper": hi, f"{target}_pred": f})
+    return {"target": target, "output_date": s1.get("model_version"), "model": "stage1 DLinear", "rows": len(records),
+            "columns": ["date", target, "forecast", "lower", "upper", f"{target}_pred"], "data": records}
 
 
 # ---------------------------------------------------------------------------
@@ -489,6 +594,8 @@ async def get_forecast_components(target: str, date: str = None):
     Query parameter:
         date   : output date string (optional; uses latest if omitted)
     """
+    if target in (await asyncio.to_thread(dlinear.current))["targets"]:  # stage 1 targets: the old output/ files are another model
+        raise HTTPException(status_code=404, detail=f"{target}: 1단계 DLinear에는 이 파일이 없음")
     if date:
         output_dir = OUTPUT_DIR / date
         if not output_dir.exists():
@@ -618,6 +725,8 @@ async def get_gradcam(target: str, date: str = None):
 
     Each row = one forecast date, each column = one feature group's importance.
     """
+    if target in (await asyncio.to_thread(dlinear.current))["targets"]:  # stage 1 targets: the old output/ files are another model
+        raise HTTPException(status_code=404, detail=f"{target}: 1단계 DLinear에는 이 파일이 없음")
     if date:
         output_dir = OUTPUT_DIR / date
         if not output_dir.exists():

@@ -23,7 +23,6 @@ from collections import defaultdict
 from datetime import datetime, timezone
 from typing import Any
 
-from openai import AsyncOpenAI
 
 from app.agents import report_reasoning as rr
 from app.agents.persona import Context, shift
@@ -65,6 +64,7 @@ BUILD_PROMPT = """당신은 자동차 판매 예측 지식을 설명 가능한 �
    - rationale은 왜 연결되는지 한 문장, pattern_ids는 그 연결을 뒷받침하는 P#.
 3. heuristics: 각 H#가 어떤 메커니즘(1~3개)에 근거하는지.
 
+메커니즘 이름·설명과 연결 이유에는 특정 제조사·브랜드 이름(현대·기아·제네시스 등)을 쓰지 않는다. 모든 자동차 판매에 적용되는 일반 메커니즘으로 쓴다.
 설명은 한국어로 쓴다."""
 
 BUILD_SCHEMA = rr._object({
@@ -144,7 +144,7 @@ async def build_ontology() -> dict[str, Any]:
     source = json.loads(rr.PATTERNS_JSON.read_text(encoding="utf-8"))
     patterns = {p["id"]: p for p in source["patterns"]}
     heuristics = {h["id"]: h for h in source["heuristics"]}
-    client, model = AsyncOpenAI(api_key=get_settings().openai_api_key), rr.model_name()
+    client, model = None, rr.model_name()  # llm.py owns the Claude client
     payload = {"patterns": [_pattern_brief(p) for p in source["patterns"]],
                "heuristics": [{"id": h["id"], "rule": h["rule"]} for h in source["heuristics"]]}
     raw = await rr._json_call(client, model, BUILD_PROMPT, json.dumps(payload, ensure_ascii=False), "ontology", BUILD_SCHEMA)
@@ -162,6 +162,15 @@ async def build_ontology() -> dict[str, Any]:
     if missing:
         raise ValueError(f"패턴 {len(missing)}개를 메커니즘에 배정하지 못함: {', '.join(missing)}")
     result = _renumber(result, patterns)
+    # Mechanisms, links and rule mappings added by hand (origin "manual": oil, conflict, inflation, jobs) are kept
+    if MECHANISMS_JSON.exists():
+        old = json.loads(MECHANISMS_JSON.read_text(encoding="utf-8"))
+        have = {m["id"] for m in result["mechanisms"]}
+        result["mechanisms"] += [m for m in old["mechanisms"] if m.get("origin") == "manual" and m["id"] not in have]
+        result["links"] += [l for l in old["links"] if l.get("origin") == "manual"]
+        manual_rules = {h["id"] for h in source["heuristics"] if h.get("origin") == "manual"}
+        result["heuristics"] = [h for h in result["heuristics"] if h["id"] not in manual_rules] + \
+                               [h for h in old["heuristics"] if h["id"] in manual_rules]
     data = {"generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "model": model,
             "patterns_generated_at": source["generated_at"], **result}
     ONTOLOGY_DIR.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,34 @@
+{
+ "decisions": [
+  {
+   "rule": "MI1",
+   "effect_pct": 4,
+   "basis_used": "b",
+   "rationale": "실측은 없으며, B등급 IEA의 2026년 유럽 EV 판매 증가 전망 약 20%(chain_id: MI-2a2c4fb4)를 크기 기준으로 삼았다. 다만 A등급 보조금 사례가 영국 중심이라 독일 KBA 판매에는 간접적이고 DLinear에도 시장 성장세가 일부 반영됐다고 보아 +4%로 축소했다."
+  },
+  {
+   "rule": "MI2",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "실측은 없고, B등급 자료상 기아의 유럽 인센티브가 산업 평균의 약 70~80% 수준까지 높아질 계획(chain_id: MI-ebd1ccdd)이라는 경쟁 심화 신호를 반영했다. 해당 수치는 판매 감소율이 아니며 VW ID. Buzz에 대한 영향도 간접적이므로 -2%만 적용했다."
+  },
+  {
+   "rule": "MI3",
+   "effect_pct": -5,
+   "basis_used": "b",
+   "rationale": "실측은 없으며, A등급 사례에서 경쟁 신차 출시에도 Ford Model e 도매판매가 전년 대비 9% 감소한 간접 벤치마크(chain_id: MI-62033858)를 참고했다. IONIQ 3는 ID. Buzz와 차급이 달라 직접 대체성이 낮고 DLinear가 최근 경쟁 환경을 일부 반영했을 가능성을 고려해 -5%로 제한했다."
+  },
+  {
+   "rule": "MI4",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "실측 판매효과는 없지만 A등급 영국 충전기 지원이 설치비의 75%, 최대 £500라는 수치(chain_id: MI-b02cbdbf)를 근거로 충전 여건 개선 방향을 반영했다. 영국 정책은 독일 KBA 판매에 간접적이고 판매 탄력성 수치도 없어 +1%로 보수적으로 적용했다."
+  },
+  {
+   "rule": "MI5",
+   "effect_pct": -3,
+   "basis_used": "b",
+   "rationale": "리서치 수치상 현대차 유럽 도매판매는 26년 3분기 전년 대비 -18.1%(chain_id: 653523-9)였지만, B등급 독일 BEV 시장은 2026년 9월 +95%(chain_id: MI-ce6b7b4c)로 강해 상반된 신호다. 중국 업체 침투와 규제 완화의 하방 방향은 인정하되 시장 성장과 낮은 모델 직접성을 감안해 -3%만 반영했다."
+  }
+ ]
+}

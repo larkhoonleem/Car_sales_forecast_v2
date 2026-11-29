@@ -1,0 +1,58 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 3.3,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 가격 상승 경로이며, 실측 (a)의 2026-11~2027-04 효과 +4.7%→+2.1%를 평균해 반영했다. (b)의 글로벌 HEV +27%(chain 648721-2)는 방향은 지지하지만 BEV·아이오닉 5에 대한 간접 근거여서 추가 확대하지 않았고, C_EVSHARE fit 68%와 DLinear의 일부 반영 가능성을 감안했다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_ELEC>C_EVSHARE": {
+  "rule": "V_ELEC>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 최근 미반영 전기요금 변화가 +0.15%에 불과하고 과거 상관도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없어 전기요금 상승을 추가 하방으로 적용하지 않는다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": -0.4,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 (a)는 지원 규모 변화가 없어 0.0%지만, (b)는 보조금 폐지로 현대차 미국 BEV 물량이 -0.8% 감소할 것으로 본다(chain MI-c8682086, MI B). 세액공제 종료 충격이 최근 실적과 DLinear에 상당 부분 반영됐다고 보고 절반인 -0.4%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "b",
+  "rationale": "V_CHARGE>C_EVSHARE는 IONNA 충전요금 20% 할인(chain MI-6e0ca88c, MI B)과 2026년 연방 충전 지원 종료(chain MI-981321c7, MI B)가 상충하고, MI도 상승 5건·하강 5건으로 순효과가 0이다. 판매 효과를 계량할 직접 수치가 없어 0.0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": -0.2,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 (a)는 미국 수입차 관세 → 신차 가격 상승 귀속 아래 2026-11~-0.3%, 2027-04~-0.1%로 계산돼 평균 -0.2%를 적용한다. (b)의 관세 우려 선구매 17.3만대(chain t1-f702216f6706-1)는 과거 일시 효과이고 C_MARKET fit이 0%이므로 더 큰 하방으로 확대하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "E_TARIFF>C_SHARE": {
+  "rule": "E_TARIFF>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "E_TARIFF>C_SHARE의 (a)는 아이오닉 5가 HMGMA 현지 생산이라 직접 관세 노출과 예측기간 정책 일정이 없어 0.0%다. (b)의 미국 전체 판매 -11.4%(chain t1-412e7226d950-1)는 전년 선구매 기저에 따른 간접 수치이므로 아이오닉 5 점유율 효과로 전가하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 2.0,
+  "basis_used": "b",
+  "rationale": "V_INCENT>C_SHARE의 (a)는 합성 인센티브가 YoY +11%로 크기 적용에 쓸 수 없지만, 2026년형 IONIQ 5 N 가격을 $6,300 인하한 공식 정보(chain MI-f2126a46, MI A)와 IONNA 10% 충전 할인(chain MI-102e6f66, MI A)은 점유율 방어를 지지한다. 다만 N 트림 중심이고 최근 판매·DLinear에 일부 반영됐을 가능성이 있어 +2.0%로 제한한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 $31,385의 Kia EV3(chain MI-cd0a250d, MI B)와 경쟁 EV 할인 확대가 아이오닉 5 점유율에 하방 요인이다. 직접 판매 탄력성은 없고 관련 MI 48건 중 45건이 C등급인 만큼 보수적으로 -2.0%만 적용한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

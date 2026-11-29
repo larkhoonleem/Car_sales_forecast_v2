@@ -1,0 +1,34 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 공식 실측 (a)는 이란 전쟁·호르무즈 봉쇄 → 미국 연료가격 급등에 따른 미반영 효과를 2026-11 +4.7%에서 2027-04 +2.1%로 제시한다. 다만 (b)의 +27%(chain 648721-2)는 글로벌 HEV 판매라는 간접 수치이고 DLinear도 강한 반등을 예상하며 C_EVSHARE fit이 68%에 그쳐, 중복을 줄여 +2.0%만 반영한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 공식 실측 (a)는 최근 미반영 변화가 +0.15%에 불과하고 과거 상관 방향도 가설과 반대여서 계산 효과가 +0.0%다. 별도 (b) 수치가 없으므로 전기요금 상승의 추가 효과는 0%로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 (a)는 지원 규모의 최근 변화가 없어 +0.0%이며, (b)는 세액공제 폐지 후 미국 EV 비중이 6.9%, 전년 대비 -1.9%p였다고 제시한다(chain t1-412e7226d950-6). 그러나 이 충격은 최근 실적과 DLinear에 이미 반영됐고, 한화투자증권 MI B의 기아 전체 판매 +2.8%(chain MI-cd7b763b)도 EV6 추가 효과가 아니므로 0%로 판단한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 실측 (a)가 없지만, NEVI 예산이 대부분 2026년에 종료된다는 MI B 2건과 미국 EV 소매 비중 전망이 12%에서 9%로 낮아진 수치(chain t1-075085fce4b7-10)가 하방을 시사한다. 다만 NEVI 지원 충전소는 향후에도 개장하고 해당 전망 조정은 충전 외 요인도 포함하므로 -0.5%만 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 공식 실측 (a)는 미국 관세 → 신차가격 상승의 미반영 효과를 2026-11~-12 -0.3%에서 2027-04 -0.1%로 계산한다. (b)의 17.3만대 선구매(chain t1-f702216f6706-1)는 2025년 관세 시행 전 일회성이고 C_MARKET fit도 0%이므로, 추가 시장수요 효과는 보수적으로 -0.2%를 적용한다."
+  }
+ ]
+}

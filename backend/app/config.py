@@ -1,7 +1,7 @@
 """
 backend/app/config.py — Application settings.
 
-OpenAI is the only model provider: report reasoning, the persona and the backtest.
+Claude (Anthropic API) is the model provider for every LLM call: app/agents/llm.py.
 """
 
 from pydantic_settings import BaseSettings
@@ -9,11 +9,11 @@ from functools import lru_cache
 
 
 class Settings(BaseSettings):
-    # ── OpenAI (report reasoning, persona, backtest) ─────────────────────────
-    openai_api_key: str = ""
-    openai_model: str = "gpt-4o"
-    # Report reasoning extraction; empty falls back to openai_model
-    report_reasoning_model: str = ""
+    # ── Claude (all LLM calls go through app/agents/llm.py) ─────────────────
+    anthropic_api_key: str = ""
+    anthropic_model: str = "claude-opus-5-5"
+    # low | medium | high | xhigh | max; empty keeps the model's default (medium on Claude Opus 5.5)
+    anthropic_effort: str = ""
 
     # ── App Settings ──────────────────────────────────────────────────────────
     cors_origins: list[str] = [

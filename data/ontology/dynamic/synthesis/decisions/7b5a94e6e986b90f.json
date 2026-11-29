@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 유럽 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%와 MI C의 연료비 절감 확대 +35%(MI-8496a60b)는 EV 선택에 우호적이다. 다만 2026년 10월까지 대부분 반영됐고 HEV 판매 +27%(648721-2)는 간접 근거이며 C_EVSHARE fit도 24%에 그쳐 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 2026-11 +0.2%, 이후 +0.1%이며, (b)는 유럽 EV 판매가 2026년 약 +20% 증가한다는 MI B 전망(MI-2a2c4fb4)이다. 정책 상승세 상당 부분이 DLinear와 최근 실적에 반영됐고 영국·프랑스의 유럽 BEV 비중도 각각 17.0%·15.3%이므로 +1.0%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 (a) 실측치가 없지만 서유럽 xEV 비중 40%→49%(638523-6)와 영국 충전기 지원 MI A가 방향을 뒷받침한다. 다만 638523-6은 충전 인프라만의 효과가 아니고 영국 비중도 17.0%이므로 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 미반영 변화가 0.00이고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 과거의 간접 시장 수치이며 최근 C_MARKET fit이 0%이므로 별도 보정하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격 상승에 따른 -0.7%가 대부분 실적에 반영됐고 최근 미반영 효과는 +0.0%다. (b)의 미국 판매 +12.7%(644021-1)는 지역·원인이 달라 유럽 가격 효과로 옮기기 어렵고 C_MARKET fit도 0%이므로 0.0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 Tesla 인센티브 -11%가 합성 데이터라 크기에 사용할 수 없고, (b)의 글로벌 판매 +5%(t1-96547f185529-10)와 중국 판매 -30.3%(602209-6)는 지역과 제도가 달라 Model Y 점유율 효과로 환산하기 어렵다. 경쟁사의 인센티브 확대는 V_RIVAL_PRICE>C_SHARE와 중복될 수 있어 별도 효과를 적용하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 IONIQ 3 출시 사실(MI-4c7e411e, MI A)은 있으나 경쟁차 가격·할인에 관한 (a) 실측치와 (b) 수치가 모두 없다. 출시 사건을 가격 edge에 임의 환산하거나 V_INCENT>C_SHARE와 중복 반영하지 않고 0.0%로 둔다.)"
+  }
+ ]
+}

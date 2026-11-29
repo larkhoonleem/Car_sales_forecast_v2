@@ -1,0 +1,230 @@
+{
+  "report_idx": "653466",
+  "company": "Hyundai",
+  "date": "2026-10-30",
+  "brokerage": "유진투자증권",
+  "title": "현대차(005380) 3Q26 Review: 4분기 실적 반등 기대감 Up",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653466",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-28T02:42:01+00:00",
+  "input_chars": {
+    "raw": 14702,
+    "cleaned": 1273,
+    "sent": 1273
+  },
+  "usage": {
+    "completion_tokens": 2164,
+    "prompt_tokens": 2910,
+    "total_tokens": 5074,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 428,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 866,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 15,
+    "verified": 15
+  },
+  "volume_stance": "mixed",
+  "summary": "연간 글로벌 도매 목표는 400만대로 하향했지만, 4분기에는 국내 공장 정상화와 아반떼·투싼·GV90·GV80 HEV 출시로 생산 및 수출시장 공급이 회복될 것으로 전망한다.",
+  "chains": [
+    {
+      "claim": "4분기 생산이 확대될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "4분기",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "국내 공장 정상화",
+          "quote": "동사는 국내 공장 정상화와 아반떼, 투싼, GV90, GV80 HEV 등 주요 신차 효과를 통해 4분기 생산 확대와 주요 수출 시장 공급 회복이가능할 것으로 전망하였음.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "아반떼·투싼·GV90·GV80 HEV 등 주요 신차 효과",
+          "quote": "동사는 국내 공장 정상화와 아반떼, 투싼, GV90, GV80 HEV 등 주요 신차 효과를 통해 4분기 생산 확대와 주요 수출 시장 공급 회복이가능할 것으로 전망하였음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 공장 정상화 및 주요 신차 효과 → 생산 차질 완화 및 신차 생산 본격화 → 4분기 생산 확대",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능할 것으로 전망하였음",
+      "quote": "동사는 국내 공장 정상화와 아반떼, 투싼, GV90, GV80 HEV 등 주요 신차 효과를 통해 4분기 생산 확대와 주요 수출 시장 공급 회복이가능할 것으로 전망하였음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "4분기 주요 수출 시장의 공급이 회복될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "주요 수출 시장",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "국내 공장 정상화",
+          "quote": "동사는 국내 공장 정상화와 아반떼, 투싼, GV90, GV80 HEV 등 주요 신차 효과를 통해 4분기 생산 확대와 주요 수출 시장 공급 회복이가능할 것으로 전망하였음.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "아반떼·투싼·GV90·GV80 HEV 등 주요 신차 효과",
+          "quote": "동사는 국내 공장 정상화와 아반떼, 투싼, GV90, GV80 HEV 등 주요 신차 효과를 통해 4분기 생산 확대와 주요 수출 시장 공급 회복이가능할 것으로 전망하였음.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 공장 정상화 및 주요 신차 효과 → 생산 확대 → 주요 수출 시장 공급 회복",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "가능할 것으로 전망하였음",
+      "quote": "동사는 국내 공장 정상화와 아반떼, 투싼, GV90, GV80 HEV 등 주요 신차 효과를 통해 4분기 생산 확대와 주요 수출 시장 공급 회복이가능할 것으로 전망하였음.",
+      "quote_verified": true
+    },
+    {
+      "claim": "아반떼와 투싼 출시 본격화로 3분기까지의 판매 부진을 만회할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "아반떼·투싼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "투싼과 아반떼 출시 본격화",
+          "quote": "4분기 주요 신차(투싼, 아반떼, GV80 HEV, GV90) 출시 본격화로 3분기까지의 부진을 만회할 수 있을 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "투싼·아반떼 출시 본격화 → 신차 효과 확대 → 3분기까지의 판매 부진 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회할 수 있을 것으로 기대",
+      "quote": "4분기 주요 신차(투싼, 아반떼, GV80 HEV, GV90) 출시 본격화로 3분기까지의 부진을 만회할 수 있을 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GV80 HEV 출시 본격화로 3분기까지의 판매 부진을 만회할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "GV80 HEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "GV80 HEV 출시 본격화",
+          "quote": "4분기 주요 신차(투싼, 아반떼, GV80 HEV, GV90) 출시 본격화로 3분기까지의 부진을 만회할 수 있을 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV80 HEV 출시 본격화 → HEV·제네시스 신차 효과 확대 → 3분기까지의 판매 부진 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회할 수 있을 것으로 기대",
+      "quote": "4분기 주요 신차(투싼, 아반떼, GV80 HEV, GV90) 출시 본격화로 3분기까지의 부진을 만회할 수 있을 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GV90 출시 본격화로 3분기까지의 판매 부진을 만회할 것으로 기대된다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "4분기",
+      "region": "글로벌",
+      "segment": "GV90",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "GV90 출시 본격화",
+          "quote": "4분기 주요 신차(투싼, 아반떼, GV80 HEV, GV90) 출시 본격화로 3분기까지의 부진을 만회할 수 있을 것으로 기대.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GV90 출시 본격화 → 제네시스 신차 효과 확대 → 3분기까지의 판매 부진 만회",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "만회할 수 있을 것으로 기대",
+      "quote": "4분기 주요 신차(투싼, 아반떼, GV80 HEV, GV90) 출시 본격화로 3분기까지의 부진을 만회할 수 있을 것으로 기대.",
+      "quote_verified": true
+    },
+    {
+      "claim": "신차 출시를 통해 인센티브가 정상화될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "글로벌",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "신차 출시",
+          "quote": "원자재 가격 상승에 대응해 원가절감 프로그램 확대와 신차 출시를 통한 인센티브 정상화를 통해 수익성 개선 지속할 계획",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "신차 출시 → 신차 중심 판매 전환 → 인센티브 정상화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "계획",
+      "quote": "원자재 가격 상승에 대응해 원가절감 프로그램 확대와 신차 출시를 통한 인센티브 정상화를 통해 수익성 개선 지속할 계획",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2026",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "글로벌 도매 판매 목표를 기존 416만대에서 400만대로 하향 조정.",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

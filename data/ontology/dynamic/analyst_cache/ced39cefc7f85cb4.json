@@ -1,0 +1,68 @@
+{
+ "key": [
+  "V_ELIG>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "650565-1",
+   "value_text": "123% 증가",
+   "value_pct": 123,
+   "period": "전년 동기 대비 (2026년 리포트 기준)",
+   "scope": "기아 국내 EV 판매량 (EV3/EV5 신차 효과 + 국내 전기차 보조금 확대)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 한국 시장 보조금 확대 효과이며 신차 효과와 섞여 있음. EU 시장과 해당 차종 점유율에 대한 직접 근거는 아님.",
+   "date": "2026-07-08",
+   "source": "LS증권",
+   "claim": "국내 EV 판매량이 전년 동기 대비 123% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "650565-1",
+   "value_text": "1.5만대증가",
+   "value_pct": null,
+   "period": "전년 동기 대비 (2026년 리포트 기준)",
+   "scope": "기아 유럽 EV 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 유럽 수치이지만 주된 원인은 신차 효과이고 보조금 자격·금액 효과로 분리되지 않음. 증가율이 아닌 대수라서 pct는 null.",
+   "date": "2026-07-08",
+   "source": "LS증권",
+   "claim": "국내 EV 판매량이 전년 동기 대비 123% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "645007-2",
+   "value_text": "전기차 점유율 9월 12%에서 10 월 6%로 급락",
+   "value_pct": null,
+   "period": "2025-09 → 2025-10",
+   "scope": "미국 전기차 시장 점유율 (IRA 보조금 종료 전후)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). 보조금 종료가 EV 수요에 미친 효과를 보여주는 미국 사례. 증감률이 아닌 점유율 변화라서 pct는 null.",
+   "date": "2025-12-02",
+   "source": "SK증권",
+   "claim": "미국 전기차 판매가 IRA 보조금 중단 이후 급랭했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=645007",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "624587-2",
+   "value_text": "비중 8.4%, +5.2%p",
+   "value_pct": null,
+   "period": "2023년 3분기 (2023-10 리포트)",
+   "scope": "현대차 미국 판매 중 전기차 비중 (인센티브 활용, IRA 대응)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 인센티브로 지원액을 보전한 효과를 보여주는 미국 사례. %p 변화라서 pct는 null.",
+   "date": "2023-10-27",
+   "source": "한화투자증권",
+   "claim": "미국 전기차 판매 비중이 8.4%로 확대됐다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=624587",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

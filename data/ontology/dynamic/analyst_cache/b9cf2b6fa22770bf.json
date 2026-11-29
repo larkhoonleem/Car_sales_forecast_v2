@@ -1,0 +1,68 @@
+{
+ "key": [
+  "V_CPI>C_MARKET",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-4510bc54fec4-11",
+   "value_text": "12% decline",
+   "value_pct": -12,
+   "period": "2022-07 (전년 대비)",
+   "scope": "북미 경차 판매",
+   "relevance": "direct",
+   "note": "J.D. Power/GlobalData 리서치이며 MI 등급 표기는 없다. 공급 제약과 인플레이션 압력이 함께 작용한 결과로, 물가 효과만 분리되지 않는다. 북미는 미국을 포함한다.",
+   "date": "2022-08-24",
+   "source": "J.D. Power / GlobalData",
+   "claim": "공급 제약과 인플레이션 압력으로 2022년 7월 북미 판매가 전년 대비 12% 감소했다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2022-8-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2022",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-4510bc54fec4-11",
+   "value_text": "9% decline",
+   "value_pct": -9,
+   "period": "2022-07 (전년 대비)",
+   "scope": "서유럽 경차 판매",
+   "relevance": "indirect",
+   "note": "J.D. Power/GlobalData 리서치이며 MI 등급 표기는 없다. 같은 효과(공급 제약과 인플레이션 압력)이지만 미국이 아닌 서유럽 시장이다.",
+   "date": "2022-08-24",
+   "source": "J.D. Power / GlobalData",
+   "claim": "공급 제약과 인플레이션 압력으로 2022년 7월 북미 판매가 전년 대비 12% 감소했다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2022-8-24-jd-power-and-lmc-automotive-us-automotive-forecast-for-august-2022",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-ffae60c3f545-9",
+   "value_text": "a contraction of 4% year over year",
+   "value_pct": -4,
+   "period": "2022-12 (전망, 전년 대비)",
+   "scope": "글로벌 경차 판매",
+   "relevance": "indirect",
+   "note": "J.D. Power/GlobalData 리서치이며 MI 등급 표기는 없다. 공급 제약, 인플레이션발 수요 약화, 지정학 불확실성이 복합된 원인이다. 대상은 글로벌 시장이다.",
+   "date": "2022-12-21",
+   "source": "J.D. Power / GlobalData",
+   "claim": "12월 글로벌 경차 판매 전망이 전년 대비 감소한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2022-12-21-jd-power-lmc-automotive-us-automotive-forecast-for-december-2022",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-4ebcf717a3fd-16",
+   "value_text": "a 2% increase from 2024",
+   "value_pct": 2,
+   "period": "2025 (전망, 전년 대비)",
+   "scope": "글로벌 경차 판매 (90.8 million units)",
+   "relevance": "indirect",
+   "note": "J.D. Power/GlobalData 리서치이며 MI 등급 표기는 없다. 인플레이션 압력이 완화되는 환경에서의 글로벌 증가 전망으로, 물가 효과만 분리된 수치는 아니다.",
+   "date": "2024-12-19",
+   "source": "J.D. Power / GlobalData",
+   "claim": "인플레이션 압력 완화 환경에서 2025년 글로벌 경차 판매가 증가할 전망이다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-12-19-jd-power-globaldata-automotive-forecast-december-2024",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

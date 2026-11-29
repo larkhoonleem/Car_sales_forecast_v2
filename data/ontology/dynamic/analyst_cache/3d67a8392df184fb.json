@@ -1,0 +1,83 @@
+{
+ "key": [
+  "V_VPRICE>C_MARKET",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-f702216f6706-1",
+   "value_text": "17만3천 대",
+   "value_pct": null,
+   "period": "2025년 3~4월",
+   "scope": "미국 신차 판매 (관세발 가격 인상 우려에 따른 구매 증가)",
+   "relevance": "direct",
+   "note": "MI grade B(리서치). 가격 인상 예상이 수요를 앞당긴 효과이며, 이후 몇 달간 판매 둔화가 뒤따름.",
+   "date": "2025-12-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "관세발 가격 인상 우려로 2025년 3~4월 미국 신차 판매가 17만3천 대 증가했다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-12-26-jd-power-globaldata-forecast-december-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-cf30c7afedce-7",
+   "value_text": "약 17만3천 대",
+   "value_pct": null,
+   "period": "2025년 3~4월",
+   "scope": "미국 신차 판매 선행 구매분",
+   "relevance": "direct",
+   "note": "MI grade B. 앞 체인과 같은 수치이며 관세발 가격 인상을 앞둔 구매 선행 효과.",
+   "date": "2025-06-25",
+   "source": "J.D. Power / GlobalData",
+   "claim": "관세발 가격 인상 우려로 구매가 앞당겨지면서 2025년 3~4월 미국 판매가 약 17만3천 대 늘었다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-7c66e4460504-8",
+   "value_text": "11.3%",
+   "value_pct": 11.3,
+   "period": "2025년 4월 전년 대비",
+   "scope": "미국 신차 판매",
+   "relevance": "direct",
+   "note": "MI grade B. 관세발 가격 인상을 피하려는 구매 선행으로 판매 증가.",
+   "date": "2025-05-22",
+   "source": "J.D. Power / GlobalData",
+   "claim": "관세발 가격 인상을 피하려는 구매 선행으로 4월 미국 판매가 전년 대비 11.3% 증가했다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-5-22-jd-power-globaldata-automotive-forecast-may-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-772a96d5f69d-3",
+   "value_text": "13.0%",
+   "value_pct": 13.0,
+   "period": "2025년 3월 전년 대비",
+   "scope": "미국 소매 신차 판매",
+   "relevance": "direct",
+   "note": "MI grade B. 관세 관련 가격 인상 전 구매 가속 효과가 포함됨.",
+   "date": "2025-03-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "견조한 수요와 관세 관련 가격 인상 전 구매 선행으로 미국 소매 신차 판매가 전년 대비 13.0% 증가한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-3-26-jd-power-globaldata-automotive-forecast-march-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "644021-1",
+   "value_text": "+12.7%",
+   "value_pct": 12.7,
+   "period": "2025년 9월 전년 대비",
+   "scope": "현대차 미국 판매(26.1만대)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). 관세에 따른 차량 가격 인상 전 구매 수요가 반영된 개별 브랜드 수치.",
+   "date": "2025-10-13",
+   "source": "SK증권",
+   "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

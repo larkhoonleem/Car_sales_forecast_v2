@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄로 오른 연료 가격의 미반영 효과 (a) +4.7%에서 +2.1%와, 고유가 국면의 글로벌 HEV 판매 +27%(b, chain 648721-2)를 함께 봤다. 다만 (b)는 HEV 간접치이고 C_EVSHARE 지도 설명력이 0%로 실제 -18.9%와 반대였으므로, 유가를 핵심 변수로 인정하되 +1.5%만 반영한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 전기요금 최근 변화가 +0.15%에 불과하고 과거 상관 방향도 가설과 반대여서 계산 효과가 0.0%이며, 비교할 (b) 수치도 없다. 따라서 전기요금 상승분은 별도 반영하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE의 직접 (b)는 보조금 폐지에 따른 현대차 미국 BEV 물량 -0.8%(MI B, chain MI-c8682086)와 미국 EV 비중 -1.9%p(chain t1-412e7226d950-6)다. 그러나 세액공제는 2025-09에 이미 종료돼 2026-10까지의 실적과 DLinear에 반영됐고 예측 기간의 신규 정책 일정이 없으므로 추가 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정된 (a)가 없고, (b)는 미국 EV 비중 전망이 12%에서 9%로 낮아졌다는 수치(chain t1-075085fce4b7-10)와 연방 충전 지원의 2026년 종료 예정(MI B, chains MI-13891c37·MI-981321c7)을 제시한다. 다만 NEVI 지원 충전소는 이후에도 개장하고 해당 3%p가 충전 인프라만의 효과는 아니므로 -0.5%로 보수적으로 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 관세발 신차 가격 상승 미반영 효과 (a)는 -0.3%에서 -0.1%이고, (b)의 미국 판매 +11.3%(chain t1-7c66e4460504-8)는 2025년 관세 전 선구매여서 현재 가격 효과와 직접 비교하기 어렵다. C_MARKET 설명력이 0%이고 가격 상승 대부분이 이미 반영된 점을 감안해 (a)를 더 신뢰하여 -0.2%를 적용하며, 상류 관세 효과는 별도 가산하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 1.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 측정 가능한 (a)가 없지만 IONNA 충전비 10% 할인(MI A, chain MI-102e6f66)과 IONIQ 5 N 가격 6,300달러 인하(MI A, chain MI-f2126a46)가 점유율을 지지한다. 다만 N 트림과 충전 고객에 한정되고 2026-08 이후 실적 및 DLinear에 일부 반영됐으므로 +1.0%만 적용하며, 합성 재고에서 유래한 인센티브 신호는 따로 더하지 않는다."
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "decisions": [
+  {
+   "rule": "MI1",
+   "effect_pct": 2,
+   "basis_used": "b",
+   "rationale": "유럽 EV 판매가 약 20% 증가할 것이라는 B급 전망(chain_id MI-2a2c4fb4)은 상승 방향을 지지하지만, A급 보조금 사례는 영국 정책으로 독일 KBA 판매에는 간접적이다. 실측 (a)가 없고 DLinear가 시장 성장 일부를 반영했을 가능성을 고려해 +2%만 적용한다."
+  },
+  {
+   "rule": "MI2",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "기아의 유럽 인센티브가 산업 평균의 약 70~80% 수준까지 높아진다는 B급 근거(chain_id MI-ebd1ccdd)는 Audi Q4 e-tron의 가격 경쟁에 부정적이다. 다만 이는 판매 변화율이 아니며 기아 관련 간접 경쟁 신호이므로 -1%로 제한한다."
+  },
+  {
+   "rule": "MI3",
+   "effect_pct": -4,
+   "basis_used": "b",
+   "rationale": "A급 자료에서 유럽 신차 출시가 있었던 Ford Model e 도매판매가 전년 대비 -9%였다는 수치(chain_id MI-62033858)와 IONIQ 3 출시 신호를 함께 고려했다. 다만 -9%는 Audi의 직접 실적이 아니고 신차 효과와 전체 사업 부진이 혼재하므로 약 절반인 -4%를 적용한다."
+  },
+  {
+   "rule": "MI4",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "영국 충전기 설치비의 75%, 최대 £500 지원이라는 A급 수치(chain_id MI-b02cbdbf)는 EV 수요에 우호적이다. 그러나 영국 정책이고 판매 탄력성 수치가 없어 독일 KBA 기준에는 간접 효과만 인정해 +1%로 잡는다."
+  },
+  {
+   "rule": "MI5",
+   "effect_pct": -2,
+   "basis_used": "b",
+   "rationale": "중국 EV의 유럽 침투라는 B급 하방 신호와 현대차 유럽 도매판매 -18.1%(chain_id 653523-9)가 경쟁 부담을 시사하지만, 독일 BEV 판매 +95%라는 B급 수치(chain_id MI-ce6b7b4c)는 시장 수요가 강함을 보여준다. 상·하방 근거가 충돌하고 Audi 직접 수치가 아니므로 순효과를 -2%로 보수적으로 적용한다."
+  }
+ ]
+}

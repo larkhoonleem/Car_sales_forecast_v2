@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%에도 과거 상관이 -0.01로 반대여서 추가 효과가 0.0%다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 간접 근거이고 유럽 C_EVSHARE fit도 24%에 불과하므로, 유가의 중요성은 인정하되 +0.5%만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 효과가 2026-11 +0.2%, 2026-12~2027-04 +0.1%이며, (b)는 2026년 유럽 EV 판매 약 +20%(MI-2a2c4fb4, B등급)를 전망한다. 다만 전망치에는 정책 외 요인이 섞여 있고 DLinear와 최근 실적에 정책 효과 대부분이 반영됐다고 보아 +0.2%만 적용한다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE의 (a)는 경쟁차 대비 지원 차이가 +833유로로 12개월 전 +848유로와 거의 같아 추가 효과가 0.0%다. (b)의 국내 EV +123%(chain 650565-1)는 Puma Gen-E의 유럽 자격 효과와 직접 관련이 없고 영국·프랑스 자격도 독일 대리 지표에서 측정되지 않아 0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a) 수치가 없지만 영국 충전기 설치비 75%·최대 £500 지원(MI-b02cbdbf, A등급)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B등급)이 상승 방향을 지지한다. 영국의 유럽 BEV 비중이 17.0%이고 인프라 효과가 점진적인 점을 감안해 +0.3%로 보수적으로 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 최근 3개월 대비 변화가 없고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 과거의 간접 수치이며 C_MARKET fit이 0%이므로 별도 하향을 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고 미반영 변화는 0.0%다. (b)의 현대차 미국 판매 +12.7%(chain 644021-1)는 지역·대상이 달라 유럽 시장 가격 효과로 옮기기 어려우므로 0%로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 Puma Gen-E가 루마니아 크라이오바에서 생산되고 예측 기간에 적용될 신규 관세 일정도 없어 직접 노출이 없다. (b)의 중국산 EV 비중 20% 미만(MI-84881c20, C등급)은 시장 구성 수치일 뿐 Puma의 관세 효과가 아니므로 0%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 1,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 재고 데이터와 Ford 인센티브 +2% 신호이므로 크기에 사용하지 않았고, 재고일수 → 인센티브의 상류 귀속도 따로 더하지 않는다. 프랑스 무선납 리스(MI-6b8b09cc, A등급)와 영국 Puma Gen-E £7,000 할인(MI-c702647c, C등급), 간접적인 글로벌 인센티브 효과 +5%(chain t1-96547f185529-10)를 영국·프랑스 비중으로 축소해 +1.0%를 반영한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 (a) 수치가 없지만 IONIQ 3의 2026년 8월 유럽 출시(MI-4c7e411e, A등급)와 EV3 유럽 5만 대 계획(MI-55a17463, B등급)이 Puma Gen-E 점유율에 하방 압력을 준다. 다만 IONIQ 3 출시는 9~10월 판매 하락과 DLinear에 일부 반영됐고 MI 11건 중 C등급이 6건이어서 -1.5%로 제한한다.)"
+  }
+ ]
+}

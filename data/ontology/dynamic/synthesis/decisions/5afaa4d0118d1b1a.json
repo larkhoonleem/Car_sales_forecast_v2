@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%에도 과거 상관이 -0.01이라 추가 효과가 +0.0%다. 다만 유럽 EV 연료비 절감액이 35% 확대됐다는 MI-8496a60b(C)를 일부 신뢰하되, 이미 최근 실적과 DLinear에 반영됐고 C_EVSHARE fit도 0%여서 +2.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 2.5,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 측정된 (a)가 없지만 IEA가 유럽 EV 판매를 약 +20%로 전망한 MI-2a2c4fb4(B)와 영국의 £1,500·£3,750 보조금 MI-663d481f(A)가 상승을 지지한다. 다만 +20%는 정책 외 요인까지 포함하고 영국 비중도 유럽 BEV의 17.0%이며 DLinear가 완만한 증가를 이미 예상하므로 +2.5%만 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 설치비의 75%, 최대 £500 지원 MI-b02cbdbf(A)와 EU 충전 인프라 확충 계획 MI-5ddd8b87(B)을 근거로 한다. 영국 비중이 17.0%이고 인프라 효과는 장기적으로 나타나며 정량 효과치가 없어 +0.5%로 보수적으로 잡는다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 과거 관계의 방향이 가설과 반대이고 최근 3개월 대비 변화도 없어 추가 효과가 +0.0%다. 서유럽 판매 -2.2%라는 t1-7c66e4460504-11의 (b)는 간접 수치일 뿐 실업 효과를 분리하지 못하며 C_MARKET fit도 0%여서 0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고 미반영 변화는 +0.0%다. 기아 유럽 판매목표 +11.1%인 647190-3의 (b)는 Volvo EX30의 가격 효과로 이전할 수 없고 DLinear에도 가격 흐름이 반영된 것으로 판단해 0%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 Volvo 인센티브가 전년 대비 +0%라는 합성 신호여서 크기를 적용할 수 없고, 중국 인센티브발 글로벌 판매 +5%인 t1-96547f185529-10의 (b)도 지역·정책이 달라 직접성이 낮다. 재고일수 → 인센티브의 상류 귀속은 따로 더하지 않으며, 기아 등 경쟁사의 할인 확대는 V_RIVAL_PRICE>C_SHARE에서만 반영한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 2026년 8월 IONIQ 3 판매 개시와 497km 주행거리 MI-4c7e411e(A), 9월 터키 생산 본격화 MI-3495cefe(B)가 EX30의 유럽 소형 EV 점유율을 압박한다. 정량 가격·할인 수치가 없고 EX30의 9~10월 독일 등록이 오히려 증가했으며 fit도 낮아 -2.0%만 적용한다.)"
+  }
+ ]
+}

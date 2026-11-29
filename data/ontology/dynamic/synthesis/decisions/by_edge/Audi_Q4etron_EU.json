@@ -1,0 +1,51 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 1.0,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE의 실측 추가 효과는 +0.0%로, 과거 상관이 -0.01로 가설과 반대이고 유가 상승 대부분이 최근 실적에 반영됐다. 다만 이란 전쟁·호르무즈 봉쇄 → 연료 가격 상승과 HEV 판매 +27%(chain 648721-2)를 감안하되, 유럽에서는 정책 영향이 더 크고 해당 수치도 간접 근거이므로 +1.0%만 반영한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": 0.5,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 실측 미반영 효과는 2026-11 +0.2%, 이후 +0.1%이며, IEA는 유럽 EV 판매가 2026년 약 +20% 늘 것으로 전망했다(MI B, chain MI-2a2c4fb4). 영국 보조금은 유럽 BEV의 17.0%에만 작용하고 기존 정책 효과 대부분이 반영됐으며 C_EVSHARE fit도 24%에 그쳐 +0.5%로 제한한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.2,
+  "basis_used": "b",
+  "rationale": "V_CHARGE>C_EVSHARE는 측정된 실측 효과가 없지만, 영국의 충전기 설치 지원이 소켓당 £350까지 확대됐다는 공식 시장정보(A, chain MI-3725fd2e)가 방향을 뒷받침한다. 영국 비중 17.0%와 충전 인프라의 느린 판매 전환을 고려해 +0.2%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_UNEMP>C_MARKET": {
+  "rule": "V_UNEMP>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_UNEMP>C_MARKET의 실측 추가 효과는 +0.0%이고 최근 3개월 대비 실업률 변화도 0.00이며, 과거 관계도 가설과 반대였다. 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 오래된 간접 수치이고 C_MARKET fit이 0%이므로 별도 효과를 적용하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET는 신차 가격의 최근 미반영 변화가 -0.01%에 불과해 실측 추가 효과가 +0.0%다. 현대차 미국 판매 +12.7%(chain 644021-1)는 유럽 가격 효과와 직접 연결되지 않고 C_MARKET fit도 0%이므로 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_INCENT>C_SHARE의 Audi 인센티브 신호는 전년 대비 +3%로 큰 변화가 없고 합성 데이터이므로 크기에 사용하지 않는다. 경쟁사의 유럽 인센티브 상향 정보(B, MI-fc58f205)와 과거 글로벌 판매 +5%(chain t1-96547f185529-10)는 Audi 자체 점유율 효과로 이전하기 어려워 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에 배정된 IONIQ 3 출시 정보(MI-4c7e411e)는 가격·할인 수치나 Audi Q4 e-tron 잠식률을 제시하지 않으며, 별도의 실측 효과와 애널리스트 수치도 없다. edge 방향은 하락이지만 정량 근거가 없어 0%로 둔다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

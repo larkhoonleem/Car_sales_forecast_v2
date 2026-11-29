@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 4,
+   "basis_used": "a",
+   "rationale": "이란 전쟁·호르무즈 봉쇄(E_WAR>V_FUEL 귀속)로 미국 휘발유가 $3.06에서 $4.45(+45%)로 올랐습니다. V_FUEL>C_EVSHARE의 (a) 미반영 추가 효과는 2026-11 +4.7%에서 2027-04 +2.1%로 줄어듭니다. (b)의 t1-cf30c7afedce-10(HEV 점유율 +3.8%p)과 648721-2(HEV +27%)는 간접 근거이고, 전년 대비 기여 +38.5%는 대부분 실적에 이미 반영됐다고 보아 (a)보다 약간 낮은 +4.0%(2027-04까지 감쇠)를 적용합니다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금이 +4.4%로 평상 범위(-0.6σ) 안에 있고, 과거 관계의 방향이 가설과 반대여서 (a)가 0입니다. (b)도 없어 0으로 둡니다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 0입니다. 2025-09 IRA 세액공제 종료 충격(t1-412e7226d950-6 EV 비중 -1.9%p, MI-c8682086 B등급 BEV -0.8%)은 이미 최근 실적과 DLinear에 반영됐습니다. 캘리포니아 리베이트 등 C등급 상승 3건과 하강 2건이 상쇄돼(등급 가중 합 0) 0으로 둡니다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없습니다. NEVI 종료(MI-13891c37, MI-981321c7, B등급)는 하방 요인이고, EV9의 NACS 접근 확대(MI-20f6b82f, C등급)는 상방 요인입니다. 효과가 서서히 나타나고 등급이 낮아 -0.5%만 보수적으로 반영합니다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 -0.3%입니다. 원인은 관세 25%(한국산은 이후 15%)에 따른 신차 가격 +0.7%입니다. (b)의 t1-f702216f6706-1(선구매 17.3만대)은 과거 일회성입니다. C_MARKET은 지도 설명력이 0%여서 -0.2%로 축소합니다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE에서 EV9은 조지아(HMGMA) 현지 생산이라 관세 노출이 없고, 예측 기간에 걸친 정책 일정도 없어 (a)가 0입니다. MI 하강 근거(에어백 리콜 MI-8d66ce65 B등급, CAFE 완화 MI-bb01025c C등급)는 관세 경로가 아니고, 644467-6 등 (b) 수치는 과거 정책 구간이라 0으로 둡니다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 (a)가 없고 MI 가중 합이 -40으로 강한 하방입니다. 일부 EV9 트림보다 저렴한 Lexus TZ 450e($64,050, MI-773a10e7, B등급)가 직접 경쟁차입니다. Model Y L(MI-86935e03)은 2026-07 출시라 일부가 이미 실적에 반영됐고, Highlander EV(MI-96122914)는 2028년형이라 예측 기간 밖이어서 -2%로 제한합니다.)"
+  }
+ ]
+}

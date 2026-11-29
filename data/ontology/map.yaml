@@ -1,0 +1,450 @@
+# Ontology map: the single source of the stage 2 secondary knowledge.
+#
+# Nodes   E event (dated shock) · V variable (monthly measured quantity) · C sales component · T target (car × market)
+# Edges   source → target with sign, lag and a computation `method`. Two kinds:
+#           effect       into a component C or a target T: carries a size to the sales forecast
+#           attribution  into a variable V: explains where an observed change came from; carries no size of its
+#                        own (the variable's observed value already holds it), so nothing is counted twice
+#           compose      C → T: the identity  T sales = C_MARKET × C_EVSHARE × C_SHARE, capped by C_SUPPLY
+#         Each edge holds its causal statement, activation condition, falsification condition, exposure and the
+#         evidence it absorbs (old mechanisms M#, old rule chains, MI fact categories, report topics).
+# Actions what the engine (backend/app/agents/onto_map.py) does on the map, in order.
+# Targets are the rows of targets.csv (with models.csv, production.csv, battery_supply.csv as their properties).
+
+version: map-1
+
+nodes:
+  # --- events (data: kinetic/events.yaml; each event lists the edges that read it) ---
+  - {id: E_WAR, kind: event, name: 전쟁·분쟁, data: "events.yaml type conflict"}
+  - {id: E_EVPOL, kind: event, name: EV 지원 변경 (보조금·세액공제 신설·축소·자격 변화), data: "events.yaml type policy_change"}
+  - {id: E_EVPOL_END, kind: event, name: EV 지원 종료 예고, data: "events.yaml type policy_end"}
+  - {id: E_TARIFF, kind: event, name: 관세, data: "events.yaml type tariff"}
+  - {id: E_DISRUPT, kind: event, name: 생산 차질 (파업·화재·부품·물류), data: "events.yaml type supply_disruption"}
+  - {id: E_RIVAL_LAUNCH, kind: event, name: 같은 세그먼트 경쟁 신차 출시, data: "판매 데이터의 첫 판매월"}
+  - {id: E_OWN_LAUNCH, kind: event, name: 이 차종 출시·생산지 전환, data: "판매 데이터의 첫 판매월, production.csv"}
+  - {id: E_FLEET, kind: event, name: 플릿·B2B 공급 계약 (로보택시·렌터카·법인), observed_by: mi, grade: facts, data: "MI·뉴스 사실 중 이 차종의 플릿 공급"}
+  - {id: E_OWN_PROD, kind: event, name: 이 차종 생산 개시·증산·감산·중단, observed_by: mi, grade: facts, data: "MI·뉴스 사실 중 이 차종의 생산"}
+  - {id: E_OWN_PLAN, kind: event, name: 이 차종 판매 전략·가격·리콜·신형 계획, observed_by: mi, grade: facts, data: "MI·뉴스 사실 중 이 차종의 나머지 계획"}
+
+  # --- variables (data: data/signals/*.csv unless noted; grade = official / industry / synthetic / facts) ---
+  - {id: V_FUEL, kind: variable, name: 연료 가격, series: fuel_price, transform: yoy_pct, grade: official,
+     data: "미국 FRED 휘발유 소매가 · 유로권 HICP 연료"}
+  - {id: V_ELEC, kind: variable, name: 전기요금, series: elec_price, transform: yoy_pct, grade: official,
+     data: "미국 CPI 전기 · 유로권 HICP 전기"}
+  - {id: V_EVSUP, kind: variable, name: EV 구매 지원 규모, series: ev_support, transform: diff_12, grade: official, observed_by: mi, mi_categories: [1],
+     data: "ev_support.csv — 미국 max(30D, 45W) USD · 유럽 독일·프랑스·영국 보조금 × 나라 BEV 비중 EUR (MI 사실에서 생성, scripts/build_ev_support.py)"}
+  - {id: V_ELIG, kind: variable, name: 이 차종의 지원 자격·금액, series: ev_support_model, transform: diff_12, scope: target, grade: official,
+     data: "ev_support.csv — 미국 차종별 30D, 유럽 영국 ECG Band·프랑스 ADEME 목록 (MI 사실)"}
+  - {id: V_CHARGE, kind: variable, name: 충전 인프라, observed_by: mi, mi_categories: [4], grade: facts, data: "MI 사실 분류 4"}
+  - {id: V_SENT, kind: variable, name: 소비자 심리, series: consumer_sentiment, transform: diff_12, grade: official,
+     data: "미국 미시간대 · EU27 소비자신뢰 (Eurostat)"}
+  - {id: V_CPI, kind: variable, name: 물가 상승률, series: cpi, transform: yoy_pct, step_on: x, grade: official,
+     data: "미국 CPI · 유로권 HICP"}
+  - {id: V_UNEMP, kind: variable, name: 실업률, series: unemployment, transform: diff_12, grade: official,
+     data: "미국 BLS (FRED) · EU27 (Eurostat)"}
+  - {id: V_RATE, kind: variable, name: 자동차 금리, series: loan_rate, transform: diff_12, grade: official,
+     data: "미국 60개월 신차 대출 금리 · ECB 예금금리"}
+  - {id: V_VPRICE, kind: variable, name: 신차 가격, series: vehicle_price, transform: yoy_pct, grade: official,
+     data: "미국 CPI 신차 · 유로권 HICP 신차"}
+  - {id: V_INV, kind: variable, name: 재고일수, series: days_supply, scope: brand, grade: synthetic, data: "synthetic_supply.csv (합성)"}
+  - {id: V_INCENT, kind: variable, name: 인센티브, series: incentive_per_unit, scope: brand, grade: synthetic, observed_by: mi, mi_categories: [2],
+     data: "synthetic_supply.csv (합성) + MI 사실 분류 2"}
+  - {id: V_BACKORDER, kind: variable, name: 백오더, series: backorder_index, scope: brand, grade: synthetic, data: "synthetic_supply.csv (합성)"}
+  - {id: V_RIVAL_PRICE, kind: variable, name: 경쟁차 가격·할인, scope: target, observed_by: mi, mi_categories: [3], grade: facts, data: "MI 사실 분류 3"}
+  - {id: V_DAYS, kind: variable, name: 판매일, series: selling_days, transform: yoy_pct, grade: official, data: "selling_days.csv (달력)"}
+  - {id: V_SEASON, kind: variable, name: 계절 (달별 판매 수준), grade: official,
+     data: "지역 BEV 등록의 달별 계절 지수(전후 12개월 이동평균 대비, 정책 구간 제외, 최근 8년 중앙값) + selling_days.csv"}
+  - {id: V_AGE, kind: variable, name: 출시 후 경과, scope: target, grade: official, data: "판매 데이터 첫 판매월, production.csv 생산지 전환"}
+
+  # --- sales components (measured: Ember registrations; C_SHARE = target sales ÷ region BEV registrations) ---
+  - {id: C_MARKET, kind: component, name: 시장 신차 수요, measure: "Ember 전체 등록 전년 대비", outlook_mi: [5]}
+  - {id: C_EVSHARE, kind: component, name: EV 비중, measure: "Ember BEV ÷ 전체 등록 전년 대비", outlook_mi: [5]}
+  - {id: C_SHARE, kind: component, name: EV 안 이 차종 점유율, measure: "차종 판매 ÷ 지역 BEV 등록, 세그먼트 점유율"}
+  - {id: C_SUPPLY, kind: component, name: 공급 가능량, measure: "공급 차질 사건·재고 (직접 관측 없음)"}
+
+  # --- target (one node per targets.csv row) ---
+  - {id: T, kind: target, name: 차종 판매, data: "targets.csv (차종 × 시장 26개)"}
+
+edges:
+  # ===== attribution: where an observed variable's change came from =====
+  - id: E_WAR>V_FUEL
+    source: E_WAR
+    target: V_FUEL
+    kind: attribution
+    sign: 1
+    method: {name: event_change}
+    statement: 산유국·해상 운송로가 걸린 전쟁·분쟁은 원유 공급 우려로 연료 가격을 끌어올린다.
+    condition: 진행 중인 분쟁(종료 후 3개월 이내 포함)
+    falsify: 분쟁 시작 후 3개월 동안 연료 가격이 분쟁 전 수준에서 벗어나지 않으면 이 경로는 작다.
+    evidence: {mechanisms: [M32], topics: "(?<!무역)(?<!가격 )(?<!가격)전쟁|(?<!무역)분쟁|이란|호르무즈|중동 사태|우크라이나|홍해|지정학|유가 급등|Hormuz"}
+  - id: E_WAR>V_SENT
+    source: E_WAR
+    target: V_SENT
+    kind: attribution
+    sign: -1
+    method: {name: event_change}
+    statement: 전쟁 불확실성과 에너지 가격 상승은 소비자 심리를 낮춘다.
+    condition: 진행 중인 분쟁
+    falsify: 분쟁 후 소비자 심리가 분쟁 전 수준을 유지하면 이 경로는 작다.
+    evidence: {mechanisms: [M32], topics: "전쟁 장기화|이란 전쟁|중동 사태|매크로 환경 악화"}
+  - id: E_EVPOL>V_EVSUP
+    source: E_EVPOL
+    target: V_EVSUP
+    kind: attribution
+    sign: 1
+    method: {name: event_list, types: [policy_change]}
+    statement: EV 보조금·세액공제의 신설·축소·자격 변화가 EV 구매 지원 규모를 바꾼다.
+    condition: 시장에 정책 변경 사건이 있음
+    falsify: ""
+    evidence: {mechanisms: [M14], mi_categories: [1]}
+  - id: E_EVPOL>V_ELIG
+    source: E_EVPOL
+    target: V_ELIG
+    kind: attribution
+    sign: 1
+    method: {name: event_list, types: [policy_change, policy_end]}
+    statement: 정책의 자격 요건(생산지·가격 상한·배터리 요건)이 바뀌면 차종마다 받는 지원액이 달라진다.
+    condition: 시장에 정책 사건이 있음
+    falsify: ""
+    evidence: {mechanisms: [M14, M16], topics: "자격|적격|대상 차종|북미 조립|가격 상한|eligib"}
+  - id: V_CPI>V_RATE
+    source: V_CPI
+    target: V_RATE
+    kind: attribution
+    sign: 1
+    method: {name: variable_link, lag: 3}
+    statement: 물가가 오르면 금리 인상 압력이 커져 자동차 대출 금리가 오른다.
+    condition: 물가 상승률이 평상 범위 밖
+    falsify: 물가가 올라도 12개월 동안 금리가 오르지 않으면 이 경로는 약하다.
+    evidence: {mechanisms: [M33], topics: "물가.*금리|인플레이션.*금리|금리 인상"}
+  - id: E_TARIFF>V_VPRICE
+    source: E_TARIFF
+    target: V_VPRICE
+    kind: attribution
+    sign: 1
+    method: {name: event_change, series_node: V_VPRICE}
+    statement: 관세가 차량 가격과 부품 원가에 반영되어 신차 가격이 오른다.
+    condition: 시장에 관세 사건이 있음
+    falsify: 관세 시행 후 6개월 동안 신차 가격 지수가 오르지 않으면 가격 전가가 작다.
+    evidence: {mechanisms: [M11], topics: "관세.*가격|가격 인상.*관세|tariff.*price"}
+  - id: V_INV>V_INCENT
+    source: V_INV
+    target: V_INCENT
+    kind: attribution
+    sign: 1
+    method: {name: variable_link, lag: 2}
+    statement: 생산 정상화로 재고가 쌓이면 인센티브가 다시 늘어난다. 재고가 부족하면 인센티브가 줄어든다.
+    condition: 재고일수가 평상 범위 밖
+    falsify: 재고가 늘어도 인센티브가 늘지 않으면 이 경로는 약하다.
+    evidence: {mechanisms: [M5, M22], heuristics: [H4], topics: "재고.*인센티브|인센티브.*재고"}
+  - id: C_MARKET>V_INCENT
+    source: C_MARKET
+    target: V_INCENT
+    kind: attribution
+    sign: -1
+    method: {name: component_link, lag: 2}
+    statement: 시장 수요가 둔화하면 점유율 방어를 위해 인센티브와 판매비용이 늘어난다.
+    condition: 시장 신차 수요가 전년보다 감소
+    falsify: 수요가 줄어도 인센티브가 늘지 않으면 이 경로는 약하다.
+    evidence: {mechanisms: [M3], heuristics: [H5], topics: "수요 둔화.*인센티브|경쟁 심화.*인센티브|판촉"}
+  - id: E_OWN_LAUNCH>V_AGE
+    source: E_OWN_LAUNCH
+    target: V_AGE
+    kind: attribution
+    sign: 1
+    method: {name: launch_age}
+    statement: 출시(또는 새 생산지 가동)가 출시 후 경과 개월의 출발점이다.
+    condition: 항상
+    falsify: ""
+    evidence: {mechanisms: [M20], topics: "생산 개시|양산|가동"}
+
+  # ===== effect: sizes that reach the sales forecast =====
+  - id: V_FUEL>C_EVSHARE
+    source: V_FUEL
+    target: C_EVSHARE
+    kind: effect
+    sign: 1
+    lag: 1
+    method: {name: elasticity, response: ev_share}
+    statement: 연료 가격이 오르면 내연기관차 연료비 부담이 커져 EV 비중이 늘고, 내리면 EV의 연료비 이점이 줄어 EV 비중이 준다. EV 판매에 가장 큰 변수다.
+    condition: 연료 가격이 5년 평균 ±0.5σ 밖
+    falsify: 연료 가격이 크게 오른 뒤 3개월 동안 BEV 비중이 오르지 않으면 영향이 작다.
+    evidence: {mechanisms: [M31], heuristics: [H15], topics: "유가|휘발유|가솔린|연료비|기름값|oil price|gas price|gasoline|fuel price"}
+  - id: V_ELEC>C_EVSHARE
+    source: V_ELEC
+    target: C_EVSHARE
+    kind: effect
+    sign: -1
+    lag: 1
+    method: {name: elasticity, response: ev_share}
+    statement: 전기요금이 오르면 EV 충전 비용이 늘어 EV의 주행비 이점이 줄어든다.
+    condition: 전기요금이 5년 평균 ±0.5σ 밖
+    falsify: 전기요금이 크게 올라도 BEV 비중이 줄지 않으면 영향이 작다.
+    evidence: {mechanisms: [M31], topics: "전기요금|충전 요금|전기료|electricity price"}
+  - id: V_EVSUP>C_EVSHARE
+    source: V_EVSUP
+    target: C_EVSHARE
+    kind: effect
+    sign: 1
+    lag: 0
+    method: {name: combined, parts: [{name: elasticity, response: ev_share, exclude_policy: false}, {name: mi_evidence, categories: [1]}]}
+    statement: EV 보조금·세액공제가 확대되면 EV 비중이 높아지고, 줄거나 끝나면 EV 비중이 줄어든다(선구매·공백의 일시 효과는 E_EVPOL_END>C_EVSHARE).
+    condition: 지원 규모의 12개월 변화가 평상 범위 밖이거나, 향후 12개월에 작용하는 보조금·세제 사실이 있음
+    falsify: 자격 변화 후에도 리스·인센티브로 판매가 유지되면 영향이 작다.
+    exposure: "BEV, 정책 대상 생산국·가격대 (events.yaml scope)"
+    evidence: {mechanisms: [M14, M15, M16], heuristics: [H1], mi_categories: [1], topics: "보조금|세액공제|세제|IRA|tax credit|subsid|bonus|grant"}
+  - id: V_ELIG>C_SHARE
+    source: V_ELIG
+    target: C_SHARE
+    kind: effect
+    sign: 1
+    lag: 0
+    method: {name: relative_support}
+    statement: 이 차종이 경쟁차보다 지원을 더 받으면(또는 자격을 잃으면) 그 차이만큼 EV 안 점유율이 오르거나 내린다.
+    condition: 경쟁차 대비 지원액 차이가 12개월 전과 달라졌거나, 앞으로 달라질 예정
+    falsify: 자격이 바뀐 뒤 6개월 동안 이 차종의 점유율이 움직이지 않으면 영향이 작다.
+    exposure: "생산지·가격·배터리 요건 (미국 30D 북미 조립, 영국 ECG £37,000 상한·지속가능성 기준, 프랑스 환경점수)"
+    evidence: {mechanisms: [M14, M16], heuristics: [H1], mi_categories: [1], topics: "자격|적격|대상 차종|세액공제 제외|북미 조립|eligib"}
+  - id: E_EVPOL_END>C_EVSHARE
+    source: E_EVPOL_END
+    target: C_EVSHARE
+    kind: effect
+    sign: 1
+    method: {name: policy_timing, horizon: 3}
+    statement: 보조금·세액공제 종료가 예고되면 종료 전에는 선수요로 EV 비중이 늘고, 종료 후에는 수요 공백과 높은 기저로 줄어든다.
+    condition: 종료 전후 구간(events.yaml windows)이 예측 기간과 겹침
+    falsify: 예고된 종료 전 3개월 판매가 기준선을 넘지 않으면 선수요 가정이 틀렸다.
+    evidence: {mechanisms: [M4], heuristics: [H7], topics: "선구매|선수요|당겨|pull.?forward|종료 전|만료|expir"}
+  - id: V_CHARGE>C_EVSHARE
+    source: V_CHARGE
+    target: C_EVSHARE
+    kind: effect
+    sign: 1
+    method: {name: mi_evidence, categories: [4]}
+    statement: 충전 인프라와 충전 지원이 늘면 EV 구매 장벽이 낮아져 EV 비중이 늘어난다.
+    condition: 향후 12개월에 작용하는 충전 사실이 있음
+    falsify: 충전 지원이 바뀐 지역의 EV 판매 흐름이 다른 지역과 다르지 않으면 영향이 작다.
+    evidence: {mechanisms: [M15], mi_categories: [4], topics: "충전|charging|charger|NACS"}
+  - id: V_SENT>C_MARKET
+    source: V_SENT
+    target: C_MARKET
+    kind: effect
+    sign: 1
+    lag: 1
+    method: {name: elasticity, response: market}
+    statement: 경기와 소비자 심리가 나빠지면 내구재인 신차 구매를 미뤄 시장 수요가 줄고, 회복되면 미뤄 둔 수요가 돌아온다.
+    condition: 소비자 심리가 5년 평균 ±0.5σ 밖
+    falsify: 심리가 크게 나빠졌는데 3개월 동안 신차 등록이 줄지 않으면 영향이 작다.
+    evidence: {mechanisms: [M1, M12], heuristics: [H17], topics: "소비심리|소비 심리|경기 둔화|경기 침체|경기 회복|소비 부진|consumer sentiment|consumer confidence|recession"}
+  - id: V_CPI>C_MARKET
+    source: V_CPI
+    target: C_MARKET
+    kind: effect
+    sign: -1
+    lag: 2
+    method: {name: elasticity, response: market}
+    statement: 물가 상승률이 높으면 실질 구매력이 떨어져 신차 수요가 줄고, 물가가 안정되면 회복을 돕는다.
+    condition: 물가 상승률이 5년 평균 ±0.5σ 밖
+    falsify: 물가 상승률이 높아도 신차 등록이 전년 대비 줄지 않으면 영향이 작다.
+    evidence: {mechanisms: [M33], heuristics: [H18], topics: "물가|인플레이션(?! ?감축)|inflation(?! reduction)|CPI"}
+  - id: V_UNEMP>C_MARKET
+    source: V_UNEMP
+    target: C_MARKET
+    kind: effect
+    sign: -1
+    lag: 1
+    method: {name: elasticity, response: market}
+    statement: 실업률이 오르면 가계 소득과 신용이 약해져 신차 수요가 줄고, 고용이 개선되면 수요를 떠받친다.
+    condition: 실업률이 5년 평균 ±0.5σ 밖
+    falsify: 실업률이 올랐는데 신차 등록이 줄지 않으면 영향이 작다.
+    evidence: {mechanisms: [M34, M1], heuristics: [H19], topics: "실업|고용|일자리|unemployment|jobs|labor market"}
+  - id: V_RATE>C_MARKET
+    source: V_RATE
+    target: C_MARKET
+    kind: effect
+    sign: -1
+    lag: 1
+    method: {name: elasticity, response: market}
+    statement: 자동차 금리가 오르면 월 납입액이 늘어 구매여력이 약해지고 신차 수요가 준다. 금리가 내리면 수요가 늘어난다.
+    condition: 금리 12개월 변화가 5년 평균 ±0.5σ 밖
+    falsify: 금리가 오른 뒤 3개월 동안 신차 등록이 전년 대비 줄지 않으면 영향이 작다.
+    evidence: {mechanisms: [M10, M12], heuristics: [H9], topics: "금리|이자|할부|대출|interest rate|loan|APR"}
+  - id: V_VPRICE>C_MARKET
+    source: V_VPRICE
+    target: C_MARKET
+    kind: effect
+    sign: -1
+    lag: 1
+    method: {name: elasticity, response: market}
+    statement: 신차 가격이 오르면 구매여력이 약해져 신차 수요가 준다.
+    condition: 신차 가격 상승률이 5년 평균 ±0.5σ 밖
+    falsify: 가격이 올랐는데 신차 등록이 줄지 않으면 영향이 작다.
+    evidence: {mechanisms: [M10], heuristics: [H9], topics: "차량 가격|가격 인상|구매여력|affordab|transaction price"}
+  - id: E_TARIFF>C_SHARE
+    source: E_TARIFF
+    target: C_SHARE
+    kind: effect
+    sign: -1
+    method: {name: combined, parts: [{name: tariff_exposure}, {name: policy_timing, horizon: 3}, {name: mi_evidence, categories: [7]}]}
+    statement: 관세가 수입 차종의 가격에 반영되면 현지 생산 경쟁차 대비 점유율이 줄고, 시행 직전에는 선구매가 생긴다. 현지 생산 확대·공급 재배치가 대응 변수다.
+    condition: 대상이 관세 대상 국가에서 생산돼 수입되거나, 관세·규제 사실이 향후 12개월에 작용
+    falsify: 관세 노출 차종의 점유율이 현지 생산 경쟁차 대비 떨어지지 않으면 영향이 작다.
+    exposure: "production.csv 생산국 ≠ 판매 시장 (미국)"
+    evidence: {mechanisms: [M11, M17, M4], heuristics: [H8], mi_categories: [7], topics: "관세|tariff|리콜|recall"}
+  - id: E_DISRUPT>C_SUPPLY
+    source: E_DISRUPT
+    target: C_SUPPLY
+    kind: effect
+    sign: -1
+    method: {name: supply_disruption}
+    statement: 반도체·핵심부품·물류 부족이나 파업·화재·라인 중단은 해당 생산지 차량의 공급을 줄이고, 정상화가 확인되면 이후 판매가 반등한다.
+    condition: 대상의 생산지가 차질 사건 범위에 있음
+    falsify: 차질 종료 후 2개월 안에 판매가 차질 전 수준의 90%를 회복하지 못하면 반등 가정이 틀렸다.
+    exposure: "production.csv 생산국·공장"
+    evidence: {mechanisms: [M19, M21, M18], heuristics: [H2], topics: "파업|화재|생산 차질|부품|반도체|물류|strike|shortage"}
+  - id: V_INV>C_SUPPLY
+    source: V_INV
+    target: C_SUPPLY
+    kind: effect
+    sign: 1
+    method: {name: supply_signal, kind: inventory, low: 30, max_effect: 15}
+    statement: 딜러·차종 재고가 부족하면 수요가 강해도 실제 판매가 잠재수요를 밑돌고, 재고가 회복되면 판매가 늘어난다.
+    condition: 재고일수 30일 미만
+    falsify: 재고가 회복된 뒤에도 판매가 늘지 않으면 공급이 아니라 수요가 제약이다.
+    evidence: {mechanisms: [M22, M23, M24], heuristics: [H3], topics: "재고 부족|재고일수|inventory|days supply"}
+  - id: V_BACKORDER>C_SUPPLY
+    source: V_BACKORDER
+    target: C_SUPPLY
+    kind: effect
+    sign: 1
+    method: {name: supply_signal, kind: backorder, min_backorder: 50, max_effect: 10}
+    statement: 백오더와 초과수요가 충분할 때 부품 수급·생산·재고가 회복되면 늘어난 생산이 빠르게 판매로 전환된다.
+    condition: 백오더 지수 50 이상이고 재고일수가 회복 중
+    falsify: 재고가 회복됐는데 백오더가 판매로 이어지지 않으면 주문 취소가 많았던 것이다.
+    evidence: {mechanisms: [M2, M18], heuristics: [H12], topics: "백오더|backorder|대기 수요|주문 잔고|이연 수요"}
+  - id: V_INCENT>C_SHARE
+    source: V_INCENT
+    target: C_SHARE
+    kind: effect
+    sign: 1
+    method: {name: combined, parts: [{name: supply_signal, kind: incentive, min_change: 15, elasticity: 0.15}, {name: mi_evidence, categories: [2]}]}
+    statement: 인센티브를 늘리면 단기 판매와 점유율을 떠받치고, 줄이면 가격 민감 고객이 이탈한다.
+    condition: 인센티브가 전년 대비 ±15% 이상 변하거나, 인센티브 사실이 향후 12개월에 작용
+    falsify: 인센티브가 크게 늘었는데 판매 속도가 그대로면 효과가 작다.
+    evidence: {mechanisms: [M13, M3, M5], heuristics: [H4, H5], mi_categories: [2], topics: "인센티브|incentive|할인|리스 지원|APR"}
+  - id: C_EVSHARE>C_SHARE
+    source: C_EVSHARE
+    target: C_SHARE
+    kind: effect
+    sign: 1
+    method: {name: demand_capture, persistence: 0.5}
+    statement: EV 수요가 늘어도 그 증가분을 경쟁차가 가져가면 이 차종의 점유율은 떨어진다. 시장 EV 수요 증가가 이 차종 판매로 이어지는지는 증가분 중 이 차종이 가져간 몫으로 판단한다.
+    condition: 기준 기간(최근 EV 수요 충격 직전 3개월) 대비 최근 3개월의 지역 BEV 판매와 이 차종 판매가 모두 있음
+    falsify: 이 차종이 EV 증가분에서 자기 점유율만큼 가져가면 경쟁차로의 이탈은 없는 것이다.
+    exposure: "같은 시장의 EV 경쟁차(targets.csv)"
+    evidence: {mechanisms: [M3, M26], topics: "점유율|시장 점유율|판매 1위|가장 많이 팔린|best.?selling|market share|Model Y|모델 ?Y"}
+  - id: E_RIVAL_LAUNCH>C_SHARE
+    source: E_RIVAL_LAUNCH
+    target: C_SHARE
+    kind: effect
+    sign: -1
+    method: {name: segment_launch, months_back: 9, pass_through: 0.5}
+    statement: 같은 세그먼트에 경쟁 신차가 출시되면 그 차가 가져가는 판매만큼 기존 차종의 점유율이 줄어든다.
+    condition: 최근 9개월 안에 같은 세그먼트 경쟁차가 출시됨
+    falsify: 경쟁 신차 출시 후 3개월 동안 이 차종의 세그먼트 점유율이 떨어지지 않으면 잠식이 작다.
+    exposure: "targets.csv competes_with, 세그먼트"
+    evidence: {mechanisms: [M26], heuristics: [H6], topics: "신차|출시|신모델|launch|라인업"}
+  - id: V_RIVAL_PRICE>C_SHARE
+    source: V_RIVAL_PRICE
+    target: C_SHARE
+    kind: effect
+    sign: -1
+    method: {name: mi_evidence, categories: [3]}
+    statement: 경쟁차가 가격을 내리거나 할인을 늘리면 이 차종의 점유율이 줄어든다.
+    condition: 향후 12개월에 작용하는 경쟁차 가격·신차 사실이 있음
+    falsify: 경쟁차 가격 인하 뒤 이 차종 점유율이 떨어지지 않으면 영향이 작다.
+    evidence: {mechanisms: [M3], mi_categories: [3], topics: "가격 인하|가격 경쟁|price cut|할인 확대"}
+  - id: V_AGE>C_SHARE
+    source: V_AGE
+    target: C_SHARE
+    kind: effect
+    sign: 1
+    method: {name: combined, parts: [{name: launch_ramp, months: 12}, {name: launch_maturity, min_age: 6, max_age: 24, bounds: [-30, 30], min_peers: 3}]}
+    statement: 출시 초기에는 램프업으로 판매가 늘지만 초기 출하 기간이 짧으면 당기 기여는 제한적이고, 6–23개월에는 같은 시장 신차들의 성숙 곡선을 따르며, 오래되면 노후화로 줄어든다.
+    condition: 출시 후 24개월 이내(램프업·성숙 곡선)
+    falsify: 성숙 곡선 보정 후 3개월 실적이 보정 전 수준을 계속 웃돌면 성장 둔화 가정이 틀렸다.
+    evidence: {mechanisms: [M25, M26, M30], heuristics: [H13], topics: "램프업|ramp|출시 초기|노후화|생산 전환|신차 효과"}
+  - id: E_FLEET>T
+    source: E_FLEET
+    target: T
+    kind: effect
+    sign: 1
+    method: {name: mi_evidence, categories: [5], own_only: true, topics: "웨이모|waymo|로보택시|robo-?taxi|플릿|fleet|렌터카|렌털|rental|법인 ?판매|택시|공급 계약|supply (deal|agreement)|order(s|ed)? for"}
+    statement: 플릿(로보택시·렌터카·법인) 공급 계약은 소매 수요와 별개로 이 차종 판매 대수를 더한다. 계약이 끝나거나 취소되면 그만큼 빠진다.
+    condition: 향후 12개월에 시작되는 이 차종의 플릿 공급 사실이 있음
+    falsify: 공급 시작 달 이후 판매가 소매 추세보다 늘지 않으면 물량이 작거나 늦다.
+    exposure: "이 차종의 플릿 비중"
+    evidence: {mi_categories: [5], topics: "웨이모|waymo|로보택시|robo-?taxi|플릿|fleet|렌터카|렌털|rental|법인 ?판매|택시|공급 계약|supply (deal|agreement)|order(s|ed)? for"}
+  - id: E_OWN_PROD>C_SUPPLY
+    source: E_OWN_PROD
+    target: C_SUPPLY
+    kind: effect
+    sign: 1
+    method: {name: mi_evidence, categories: [5], own_only: true, topics: "생산|증산|감산|양산|가동|조립|production|produc|assembl|plant|공장", exclude: "웨이모|waymo|로보택시|robo-?taxi|플릿|fleet|렌터카|렌털|rental|법인 ?판매|택시|공급 계약|supply (deal|agreement)|order(s|ed)? for"}
+    statement: 이 차종의 생산 개시·증산은 공급 상한을 올리고, 감산·생산 중단은 판매를 공급 쪽에서 막는다.
+    condition: 향후 12개월에 작용하는 이 차종의 생산 변경 사실이 있음
+    falsify: 생산 변경 후 재고·판매가 움직이지 않으면 공급이 병목이 아니었다.
+    exposure: "이 차종의 생산지(production.csv)"
+    evidence: {mi_categories: [5], topics: "생산|증산|감산|양산|가동|조립|production|produc|assembl|plant|공장"}
+  - id: E_OWN_PLAN>C_SHARE
+    source: E_OWN_PLAN
+    target: C_SHARE
+    kind: effect
+    sign: 1
+    method: {name: mi_evidence, categories: [5], own_only: true, exclude: "웨이모|waymo|로보택시|robo-?taxi|플릿|fleet|렌터카|렌털|rental|법인 ?판매|택시|공급 계약|supply (deal|agreement)|order(s|ed)? for|생산|증산|감산|양산|가동|조립|production|produc|assembl|plant|공장"}
+    statement: 이 차종의 판매 전략·가격·신형·리콜 계획은 EV 안 점유율을 올리거나 내린다.
+    condition: 향후 12개월에 작용하는 이 차종의 계획 사실이 있음
+    falsify: 계획이 시작된 뒤 3개월 동안 점유율이 그 방향으로 움직이지 않으면 영향이 작다.
+    evidence: {mi_categories: [5]}
+  - id: V_DAYS>T
+    source: V_DAYS
+    target: T
+    kind: effect
+    sign: 1
+    method: {name: selling_days, min_pct: 3, default_elasticity: 0.8}
+    statement: 판매일이 늘거나 줄면 비조정 판매량이 그만큼 움직인다. 일수 차이로 생긴 변화는 수요 변화가 아니다.
+    condition: 예측 월의 판매일이 전년 같은 달과 3% 넘게 다름
+    falsify: 판매일이 적은 달의 일평균 판매가 평소보다 낮으면 일수가 아닌 수요 문제다.
+    evidence: {mechanisms: [M6, M8], heuristics: [H14], topics: "영업일|판매일|selling day|근무일|조업일"}
+
+  - id: V_SEASON>T
+    source: V_SEASON
+    target: T
+    kind: effect
+    sign: 1
+    method: {name: seasonal}
+    statement: 판매는 달마다 평소 수준이 다르다(판매일이 적은 달, 연말 효과, 분기말 효과, 비수기). 최근 3개월 평균에서 출발한 예측은 예측 월이 그 3개월보다 평소 얼마나 높거나 낮은지만큼 보정해야 한다.
+    condition: 지역 BEV 등록 이력으로 12개 달의 계절 지수를 낼 수 있음
+    falsify: 예측 월의 실적이 계절 지수가 말하는 방향으로 움직이지 않으면 올해의 계절 패턴이 평소와 다르다.
+    exposure: "3단계 기준 중 최근 실적 수준 몫(가중치)에만 적용 — DLinear 몫은 자기 판매 12개월로 계절을 이미 본다"
+    evidence: {mechanisms: [M6, M8], topics: "계절|비수기|성수기|연말|분기말|seasonal|year-end|holiday"}
+
+  # ===== compose: the identity that turns components into the target =====
+  - {id: C_MARKET>T, source: C_MARKET, target: T, kind: compose, sign: 1, method: {name: compose}, statement: 차종 판매는 시장 신차 수요에 비례한다.}
+  - {id: C_EVSHARE>T, source: C_EVSHARE, target: T, kind: compose, sign: 1, method: {name: compose}, statement: 차종 판매는 EV 비중에 비례한다.}
+  - {id: C_SHARE>T, source: C_SHARE, target: T, kind: compose, sign: 1, method: {name: compose}, statement: 차종 판매는 EV 안 이 차종 점유율에 비례한다.}
+  - {id: C_SUPPLY>T, source: C_SUPPLY, target: T, kind: compose, sign: 1, method: {name: compose}, statement: 공급 가능량이 판매의 상한이다.}
+
+actions:
+  - {id: observe, does: "변수·구성요소 노드의 최신 값, 평상 범위(5년 평균 ±0.5σ) 이탈 또는 전년 대비 기여 ±1% 이상, 최근 실적에 아직 반영되지 않은 변화를 계산. 시장 신차 수요(C_MARKET)의 실제 추세와 거시 edge의 기여를 함께 기록"}
+  - {id: estimate, does: "측정 가능한 effect edge의 탄력성 (a)를 기준월까지의 데이터로 추정 (전년 대비 회귀, 정책 구간 제외)"}
+  - {id: attribute, does: "attribution edge로 변수 변화의 원인을 귀속 (크기는 옮기지 않음: 이중 계산 방지)"}
+  - {id: propagate, does: "발동한 effect edge의 크기를 시차대로 구성요소에 전달하고 경로별 계산 기록을 남김"}
+  - {id: capture, does: "EV 수요 증가분을 이 차종과 경쟁차가 각각 얼마나 가져갔는지 계산 (C_EVSHARE>C_SHARE)"}
+  - {id: compose, does: "T = C_MARKET × C_EVSHARE × C_SHARE (C_SUPPLY 상한, V_DAYS·V_SEASON 보정)으로 월별 효과와 구성요소별 기여를 합성"}
+  - {id: normalize_base, does: "전년 같은 달이 사건 구간이면 전년 대비 비교의 기저 왜곡을 표시"}
+  - {id: explain_past, does: "과거 변곡점을 같은 edge로 되짚어 어느 경로가 설명하는지 찾음"}
+  - {id: check_fit, does: "최근 실적의 시장 수요·EV 비중 변화 중 지도의 edge가 설명한 몫과 남은 오차"}
+  - {id: attach_evidence, does: "보고서 체인·MI 사실을 edge에 배정 (흡수한 메커니즘·옛 규칙의 체인 + 주제어 + MI 분류)"}
+  - {id: extract_range, does: "edge별 (b) 애널리스트 수치 추출 (원문 대조 검증)"}
+  - {id: emit_packet, does: "3단계 LLM에 줄 생각의 재료: 발동 경로, 크기, 근거, 상충, 측정 불가, 데이터 등급, 지도 설명력"}

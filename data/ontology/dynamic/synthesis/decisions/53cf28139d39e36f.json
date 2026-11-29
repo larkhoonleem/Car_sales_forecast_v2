@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 가격 상승 경로이며, 실측 (a)의 2026-11~2027-04 추가 효과 +4.7%→+2.1%를 주로 신뢰한다. (b)의 현대차 HEV 판매 +27%(chain 648721-2)는 간접 범위라 낮게 가중하고, C_EVSHARE fit 68%와 DLinear의 일부 반영 가능성을 고려해 +3.0%만 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 미반영 전기요금 변화가 +0.15%에 불과하고 과거 상관 방향도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치가 없으므로 EV 비중 보정은 하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 지원 규모의 최근 추가 변화가 없어 0.0%이며, (b)의 현대차 미국 BEV 물량 -0.8%(MI-c8682086, B등급)와 미국 EV 판매 -19%(MI-801b2a67, C등급)는 세액공제 종료의 지속적 약세를 시사한다. 다만 종료 충격은 2025년 이후 실적과 DLinear에 이미 반영됐다고 판단해 중복 차감하지 않는다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정 가능한 (a)가 없고, 충전 인프라 제약을 포함한 미국 EV 소매 비중 전망 하향 12%→9%(chain t1-075085fce4b7-10)와 NEVI 예산 종료 관련 B등급 정보가 하방을 지지한다. 다만 기존 NEVI 충전소가 계속 개장하고 해당 수치가 충전 효과만 분리한 값은 아니므로 -0.5%로 보수적으로 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 수입차 관세 → 신차 가격 상승 경로로, (a)의 월별 추가 효과 -0.3%~-0.1%를 직접 근거로 삼는다. (b)의 관세 우려 선구매 약 17.3만대(chain t1-f702216f6706-1)는 가격 민감도를 확인하지만 정상기 효과와 다르며 C_MARKET fit이 0%이므로 -0.2%만 적용한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE에서 일본산 bZ4X의 관세 노출은 존재하지만 (a)는 2025-04 시행 이후 판매와 DLinear에 이미 반영돼 추가 효과를 0으로 본다. (b)의 미국 신차 판매 -11.4%(chain t1-412e7226d950-1)는 전년 관세 선구매의 높은 기저가 섞인 간접 수치이고 관련 MI도 C등급뿐이어서, V_VPRICE>C_MARKET에 반영한 동일 관세 원인을 점유율에 다시 더하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 재고 → 인센티브라는 상류 신호가 합성 데이터이고 Toyota 인센티브 +9%도 크기 적용에 사용할 수 없으며, (b)의 EV 리스 비중 54%(chain t1-c7011c30dea3-8)는 인센티브 효과 자체의 수치가 아니다. 최대 2.5만달러 할인 정보도 C등급이고 bZ4X 대상 여부가 불명확해 DLinear 외 추가 점유율 효과는 0%로 둔다."
+  }
+ ]
+}

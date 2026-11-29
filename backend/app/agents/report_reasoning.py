@@ -6,7 +6,7 @@ S&P Global Mobility; English text). Each document is tagged with a source group
 so the persona can compare viewpoints.
 
 Pipeline: rule-based cleanup (drop financial tables, chart axes, boilerplate)
--> OpenAI structured extraction of claim/evidence/mechanism chains
+-> Claude structured extraction of claim/evidence/mechanism chains (llm.py)
 -> verbatim-quote verification against the original text.
 Results are cached per document under data/evidence/report_reasoning/.
 """
@@ -23,7 +23,7 @@ from collections import Counter
 from datetime import datetime
 from typing import Any
 
-from openai import AsyncOpenAI
+from app.agents import llm
 
 from app.agents.pdf_text import extract_report_text
 from app.agents.report_research import MANIFEST_PATH, PROJECT_ROOT, REPORTS_DIR, _load_cached_text
@@ -422,12 +422,11 @@ def _annotate(result: dict[str, Any], *sources: str) -> dict[str, int]:
 
 
 def model_name() -> str:
-    settings = get_settings()
-    return settings.report_reasoning_model or settings.openai_model
+    return llm.model_name()
 
 
 def is_configured() -> bool:
-    return bool(get_settings().openai_api_key)
+    return llm.is_configured()
 
 
 def cached_reasoning(report_idx: str) -> dict[str, Any] | None:
@@ -435,29 +434,18 @@ def cached_reasoning(report_idx: str) -> dict[str, Any] | None:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
 
 
-async def extract_reasoning(report_idx: str, client: AsyncOpenAI | None = None) -> dict[str, Any]:
+async def extract_reasoning(report_idx: str, client: Any = None) -> dict[str, Any]:
     meta = document_meta(report_idx)
     raw_text, cleaned = await asyncio.to_thread(document_texts, report_idx)
     if not cleaned:
         raise ValueError("No text could be extracted from this report PDF.")
-    client = client or AsyncOpenAI(api_key=get_settings().openai_api_key)
     model = model_name()
     english = meta["language"] == "en"
-    response = await client.chat.completions.create(
-        model=model,
-        messages=[
-            {"role": "system", "content": SYSTEM_PROMPT_EN if english else SYSTEM_PROMPT},
-            {"role": "user", "content": (
-                f"{'Release' if english else '보고서'}: {meta['title']} | {meta['brokerage']} | {meta['analyst']} | {meta['date']}\n\n"
-                f"{cleaned[:MAX_INPUT_CHARS]}"
-            )},
-        ],
-        response_format={"type": "json_schema", "json_schema": {"name": "analyst_reasoning", "strict": True, "schema": SCHEMA}},
-    )
-    message = response.choices[0].message
-    if message.refusal:
-        raise ValueError(f"Model refused: {message.refusal}")
-    result = json.loads(message.content)
+    result = await llm.json_call(
+        SYSTEM_PROMPT_EN if english else SYSTEM_PROMPT,
+        f"{'Release' if english else '보고서'}: {meta['title']} | {meta['brokerage']} | {meta['analyst']} | {meta['date']}\n\n"
+        f"{cleaned[:MAX_INPUT_CHARS]}",
+        "analyst_reasoning", SCHEMA)
     verification = _annotate(result, cleaned, raw_text)
     payload = {
         "report_idx": report_idx,
@@ -471,7 +459,6 @@ async def extract_reasoning(report_idx: str, client: AsyncOpenAI | None = None) 
         "prompt_version": expected_version(report_idx),
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "input_chars": {"raw": len(raw_text), "cleaned": len(cleaned), "sent": min(len(cleaned), MAX_INPUT_CHARS)},
-        "usage": response.usage.model_dump() if response.usage else None,
         "verification": verification,
         **result,
     }
@@ -485,7 +472,7 @@ def is_current(doc_id: str, cached: dict[str, Any] | None) -> bool:
 
 
 async def run_extraction(doc_ids: list[str], force: bool = False, concurrency: int = 5) -> dict[str, Any]:
-    client = AsyncOpenAI(api_key=get_settings().openai_api_key)
+    client = None  # llm.py owns the Claude client
     semaphore = asyncio.Semaphore(concurrency)
 
     async def one(doc_id: str) -> tuple[str, str]:
@@ -564,25 +551,16 @@ DESCRIBE_PROMPT = """아래는 판매량 인과 패턴과 각 패턴에 속한 c
 대상(entity): hyundai, kia, hyundai_kia, industry(시장 전체).
 1. patterns: 각 패턴마다 애널리스트들이 이 인과를 어떻게 쓰는지 2~3문장으로 설명하고, 시기·지역·회사별 차이나 반대 사례, 그리고 한국 증권사와 미국 데이터 기관의 관점 차이가 chain에 보이면 variations에 쓰세요.
 2. heuristics: 판매 예측 애널리스트의 판단 규칙 10~14개. 여러 chain에서 반복 확인되는 '이런 상황이면 판매를 이렇게 본다' 형태로 쓰고, 근거 chain_ids를 3개 이상 다세요.
-   현대차·기아 판매를 예측할 때 쓸 수 있는 규칙을 우선하고, 시장 전체 규칙은 현대차·기아에 어떻게 전달되는지 chain에 근거가 있을 때 함께 쓰세요.
+   규칙은 특정 제조사·브랜드 이름(현대·기아·제네시스 등) 없이 모든 자동차 판매에 적용할 수 있는 일반 규칙으로 쓰세요.
+   chain이 특정 회사 사례라도 그 사례가 보여 주는 일반 원리(정책·공급·가격·수요·경쟁·거시 변수 → 판매)를 규칙으로 만드세요.
+   지역 합산처럼 판매 예측 방법이 아닌 집계 절차는 규칙으로 쓰지 마세요.
    예: '파업·화재 등 일시적 생산 차질이 생기면 그 분기 판매 감소를 차질 탓으로 돌리고, 다음 분기에는 생산 회복으로 판매 반등을 전망한다.'
 chain에 없는 내용은 쓰지 마세요. 한국어로."""
 
 
-async def _json_call(client: AsyncOpenAI, model: str, system: str, user: str, name: str, schema: dict[str, Any]) -> dict[str, Any]:
-    """Structured call that retries when the model returns empty or invalid JSON."""
-    last: Exception | None = None
-    for _ in range(3):
-        response = await client.chat.completions.create(
-            model=model,
-            messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
-            response_format=_strict(name, schema),
-        )
-        try:
-            return json.loads(response.choices[0].message.content or "")
-        except json.JSONDecodeError as exc:
-            last = exc
-    raise ValueError(f"{name}: no valid JSON after 3 attempts") from last
+async def _json_call(client: Any, model: str, system: str, user: str, name: str, schema: dict[str, Any]) -> dict[str, Any]:
+    """Structured call (kept for the existing call sites; `client` and `model` are unused: llm.py owns both)."""
+    return await llm.json_call(system, user, name, schema)
 
 
 def _assign_schema(n_patterns: int) -> dict[str, Any]:
@@ -592,7 +570,7 @@ def _assign_schema(n_patterns: int) -> dict[str, Any]:
     })}})
 
 
-async def _discover(client: AsyncOpenAI, model: str, compact: list[dict[str, Any]], existing: list[dict[str, Any]]) -> list[dict[str, Any]]:
+async def _discover(client: Any, model: str, compact: list[dict[str, Any]], existing: list[dict[str, Any]]) -> list[dict[str, Any]]:
     payload: dict[str, Any] = {"chains": compact}
     if existing:
         payload["existing_patterns"] = [p["name"] for p in existing]
@@ -600,7 +578,7 @@ async def _discover(client: AsyncOpenAI, model: str, compact: list[dict[str, Any
     return result["patterns"]
 
 
-async def _assign_chains(client: AsyncOpenAI, model: str, patterns: list[dict[str, Any]], compact: list[dict[str, Any]]) -> dict[str, int]:
+async def _assign_chains(client: Any, model: str, patterns: list[dict[str, Any]], compact: list[dict[str, Any]]) -> dict[str, int]:
     """Classify every chain against the pattern list in small batches so none is skipped."""
     menu = [{"pattern": i, "name": p["name"], "causal_path": p["causal_path"]} for i, p in enumerate(patterns)]
     assignments: dict[str, int] = {}
@@ -737,7 +715,7 @@ async def synthesize_patterns() -> dict[str, Any]:
          "claim": c["claim"], "causes": [e["text"] for e in c["evidence"]], "mechanism": c["mechanism"]}
         for c in chains
     ]
-    client = AsyncOpenAI(api_key=get_settings().openai_api_key)
+    client = None  # llm.py owns the Claude client
     model = model_name()
 
     # Per primary driver: discover patterns on a spread sample, assign all of that
@@ -800,8 +778,18 @@ async def synthesize_patterns() -> dict[str, Any]:
             h["source_groups"] = dict(Counter(by_id[i]["source_group"] for i in h["chain_ids"]))
             heuristics.append(h)
     heuristics.sort(key=lambda h: -len(h["chain_ids"]))
-    for n, heuristic in enumerate(heuristics, 1):
-        heuristic["id"] = f"H{n}"
+    # Rules added by hand (origin "manual", e.g. oil, conflict and macro rules H15-H19) survive a regeneration
+    previous = json.loads(PATTERNS_JSON.read_text(encoding="utf-8")) if PATTERNS_JSON.exists() else {}
+    manual = [h for h in previous.get("heuristics", []) if h.get("origin") == "manual"]
+    taken = {h["id"] for h in manual}
+    numbers = (f"H{n}" for n in range(1, 100) if f"H{n}" not in taken)
+    for heuristic in heuristics:
+        heuristic["id"] = next(numbers)
+    for h in manual:
+        for cid in h["chain_ids"]:
+            if cid in previous.get("chain_index", {}) and cid not in by_id:
+                by_id[cid] = previous["chain_index"][cid]
+    heuristics = sorted(heuristics + manual, key=lambda h: int(h["id"][1:]))
     assigned = {cid for p in patterns for cid in p["chain_ids"]}
 
     payload = {

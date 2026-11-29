@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%로 EV 경제성이 개선됐지만, (a)는 상관 -0.01과 가설 반대 방향 때문에 +0.0%로 계산됐다. (b)의 글로벌 HEV +27%(chain 648721-2)와 EU EV 연료비 절감액 +35%(MI-8496a60b, C)는 간접 근거이므로, EV 비중 설명력 24%와 DLinear의 추세 반영을 고려해 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 추가 효과가 2026-11 +0.2%, 이후 +0.1%이고, (b)는 2026년 유럽 EV 판매 약 +20%(chain MI-2a2c4fb4, B)를 전망한다. 다만 영국 보조금은 £37,000 상한으로 고가 IONIQ 9의 직접 수혜가 제한되고 영국 비중도 17.0%이므로 +0.5%로 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.3,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 (a) 정량값이 없지만 영국의 충전기 설치비 75%, 최대 £500 지원(MI-b02cbdbf, A)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B)이 EV 비중에 긍정적이다. 영국 비중 17.0%, 장기적 효과와 낮은 지도 설명력을 감안해 +0.3%만 적용한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률 +0.2%p에도 과거 관계가 가설과 반대이고 최근 추가 변화도 없어 +0.0%다. (b)의 서·중부 유럽 시장 +0.1%(chain t1-2478b6eb9548-5) 등은 실업의 직접 효과가 아니며 C_MARKET 지도 설명력도 0%이므로 별도 보정하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승에 따른 기존 기여 -0.7%가 대부분 실적에 반영됐고 최근 미반영 효과는 +0.0%다. (b)의 미국 현대차 판매 +12.7%(chain 644021-1)는 유럽 가격 효과로 전이하기 어려워 추가 효과를 0%로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE는 (a)상 IONIQ 9의 아산 생산이 이번 유럽 예측에 적용되는 신규 관세 일정에 노출되지 않아 측정 효과가 없다. (b)의 미국 가격 10% 인상 시 수출 -20%(chain 640156-3)와 EU 중국산 EV 비중 20% 미만(MI-84881c20, C)은 대상·생산국이 달라 적용하지 않는다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 8.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 파업 종료 후 차질 전 126대 대비 최근 103대의 정상화 효과를 +22.3%로 계산했고, (b)는 7~8월 파업으로 약 5.5만대 생산 차질을 확인한다(chain 653013-1). 다만 DLinear가 111~116대로 이미 일부 회복을 반영하므로, 정상 수준 126대에 근접시키는 잔여 효과만 +8.0% 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.3,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 재고 데이터에서 파생돼 크기로 쓰지 않으며, 상류의 재고일수 효과도 별도로 더하지 않는다. (b)의 영국 IONIQ 9 £1,000 추가 지원(MI-5edebc47, C)은 직접적이지만 영국 비중이 17.0%이고 등급이 낮아 +0.3%만 반영한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 (a) 정량값이 없고, (b)에서 영국 7인승 XPENG G9L이 £65,000에 출시됐다는 사실(MI-a732b994, C)이 IONIQ 9과 직접 경쟁한다. IONIQ 3 관련 A급 사실은 세그먼트가 달라 제외하고, 영국의 유럽 BEV 비중 17.0%와 C급 근거를 감안해 -0.4%만 적용한다.)"
+  }
+ ]
+}

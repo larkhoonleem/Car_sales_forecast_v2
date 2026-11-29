@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 상승(+26.8%) 경로지만, (a)는 유럽 과거 상관이 -0.01로 가설과 반대여서 추가 효과를 0.0%로 계산했다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 간접 근거이므로 유가의 중요성은 인정하되, 최근 실적 반영과 C_EVSHARE fit 24%를 고려해 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b)는 유럽 EV 판매가 2026년 약 +20% 증가한다는 전망(chain MI-2a2c4fb4, MI B)이다. 다만 연간 시장 전망의 상당 부분이 최근 실적과 DLinear에 반영됐고 지도 fit도 24%에 불과해 +0.2%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 지원 등 방향성 근거(A 4건·B 6건)는 있으나 (a) 월별 실측치와 (b) 정량 수치·chain id가 모두 없다. 영국 비중도 유럽 BEV의 17.0%에 그치므로 정량화하지 않고 0%로 둔다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률의 최근 미반영 변화가 0.00이고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률의 직접 효과가 아닌 간접 수치이며 C_MARKET fit이 0%이므로 0%를 적용한다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격의 최근 변화가 -0.01%에 불과해 추가 효과가 +0.0%이고, (b)의 기아 유럽 판매목표 +11.1%(chain 647190-3)는 가격 효과를 직접 측정한 수치가 아니다. DLinear 중복 반영과 C_MARKET fit 0%를 고려해 0%로 둔다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 파업 이전 수준 정상화 효과를 +22.3%로 계산했지만 이를 이미 기준선에 반영했다고 명시하며, (b)는 7~8월 파업에 따른 약 5.5만 대 생산 차질(chain 653013-1)을 확인한다. 정상화 방향은 타당하나 DLinear와 기준선에 포함된 회복을 다시 더하지 않기 위해 0%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 합성 데이터상 현대차 EU 인센티브가 전년 대비 +3%로 큰 변화가 없어 (a)로 크기를 적용할 수 없다. (b)의 인센티브 주도 글로벌 판매 +5%(chain t1-96547f185529-10)는 중국 사례이고, 현재 MI도 기아 중심의 B등급 간접 정보여서 아이오닉 9 점유율 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 경쟁차의 실제 가격·할인 변화에 대한 (a)와 정량 (b)가 모두 없다. IONIQ 3 출시 정보는 A등급이지만 아이오닉 9과 세그먼트가 다르고 가격 수치도 없어 0%로 둔다.)"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 0.5,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 +0.0%다. 다만 MI-8496a60b(C)의 EU EV 연료비 절감 이점 +35%와 648721-2의 고유가 관련 HEV 판매 +27%는 긍정 방향을 지지하므로, 낮은 C_EVSHARE 설명력(24%)과 간접성을 감안해 +0.5%만 반영한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": 0.2,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 추가 효과가 2026-11 +0.2%, 이후 +0.1%이며, MI-2a2c4fb4(B)는 2026년 유럽 EV 판매가 약 +20% 늘 것으로 전망한다. 정책 효과 대부분이 최근 실적과 DLinear에 반영됐고 영국 비중도 17.0%에 그치므로 (a)의 상단인 +0.2%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.2,
+  "basis_used": "b",
+  "rationale": "V_CHARGE>C_EVSHARE는 (a) 실측치가 없지만 MI-3725fd2e·MI-b02cbdf(A)의 영국 충전기 지원 확대와 MI-5ddd8b87(B)의 EU 충전 인프라 확충 계획이 채택 장벽을 낮춘다. 수치화된 판매 탄력성이 없고 영국의 유럽 BEV 비중이 17.0%인 점을 반영해 +0.2%로 보수적으로 잡는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_UNEMP>C_MARKET": {
+  "rule": "V_UNEMP>C_MARKET",
+  "effect_pct": 0,
+  "basis_used": "both",
+  "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년보다 0.2%p 높지만 최근 3개월 대비 변화가 없어 미반영 효과가 +0.0%이고, 과거 관계도 가설과 반대다. t1-7c66e4460504-11의 서유럽 판매 -2.2%는 간접·과거 수치일 뿐이며 C_MARKET fit이 0%이므로 별도 하향 효과를 적용하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": 0,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 (a)는 가격 상승이 만든 -0.7%가 대부분 최근 실적에 반영됐고 직전 3개월 대비 가격 변화도 -0.01%에 불과해 추가 효과가 +0.0%다. 644021-1의 미국 판매 +12.7%는 지역과 인과가 맞지 않는 간접 수치이고 C_MARKET fit도 0%여서 추가 보정은 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 0,
+  "basis_used": "b",
+  "rationale": "V_INCENT>C_SHARE는 합성 데이터상 Ford 인센티브가 전년 대비 +2%로 큰 변화가 없으며, 합성 신호는 방향만 참고하고 크기로 쓰지 않는다. t1-96547f185529-10의 +5%는 중국 시장 인센티브 사례이고 MI-fc58f205(B)의 유럽 인센티브 70~80% 수준도 기아 기준이므로 Ford Explorer EV에 별도 효과를 적용하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 MI-4c7e411e(A)와 MI-3495cefe(B)가 IONIQ 3의 2026년 8월 출시와 9월 생산 확대를 보여 경쟁 압력을 시사하지만, 가격·할인이나 Explorer 점유율 잠식의 수치가 없다. 출시 영향은 2026년 9~10월 실적과 DLinear에 이미 반영됐다고 보고 추가 효과는 0%로 둔다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

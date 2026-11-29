@@ -1,0 +1,124 @@
+{
+  "report_idx": "653512",
+  "company": "Hyundai",
+  "date": "2026-10-30",
+  "brokerage": "유안타증권",
+  "title": "현대차(005380) 3Q26 Re: 왜 서프를 내고 주가는 하락했는가",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653512",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-28T02:42:03+00:00",
+  "input_chars": {
+    "raw": 10796,
+    "cleaned": 996,
+    "sent": 996
+  },
+  "usage": {
+    "completion_tokens": 1859,
+    "prompt_tokens": 2730,
+    "total_tokens": 4589,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1259,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 2727,
+      "cached_tokens": 0,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 6,
+    "verified": 6
+  },
+  "volume_stance": "not_discussed",
+  "summary": "직접적인 판매량 전망은 제시하지 않았으며, 신차 효과에 따른 인센티브 절감과 IONIQ 3 출시의 부정적 믹스 영향을 언급했다.",
+  "chains": [
+    {
+      "claim": "해외시장 신차 효과로 딜러 인센티브가 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "4분기",
+      "region": "해외시장",
+      "segment": "신차",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "해외시장 신차 효과",
+          "quote": "3) 해외시장 신차효과를 통한 딜러 인센티브 절감.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "해외시장 신차 효과 → 딜러 인센티브 절감",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "추가적으로 나아질 요인",
+      "quote": "3) 해외시장 신차효과를 통한 딜러 인센티브 절감.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IONIQ 3 출시로 인센티브가 감소한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "inventory_incentive",
+      "horizon": "미명시",
+      "region": "미명시",
+      "segment": "IONIQ 3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "IONIQ 3 출시",
+          "quote": "IONIQ 3의 출시는 인센티브 절감인 동시에 믹스 관점에서 부정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IONIQ 3 출시 → 인센티브 절감",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "",
+      "quote": "IONIQ 3의 출시는 인센티브 절감인 동시에 믹스 관점에서 부정적.",
+      "quote_verified": true
+    },
+    {
+      "claim": "IONIQ 3 출시가 차종 믹스에 부정적으로 작용한다.",
+      "causal_type": "forecast",
+      "direction": "down",
+      "metric": "mix",
+      "horizon": "미명시",
+      "region": "미명시",
+      "segment": "IONIQ 3·BEV",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "IONIQ 3 출시",
+          "quote": "IONIQ 3의 출시는 인센티브 절감인 동시에 믹스 관점에서 부정적.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "IONIQ 3 출시 → BEV 판매비중 확대 → 믹스 악화",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부정적",
+      "quote": "IONIQ 3의 출시는 인센티브 절감인 동시에 믹스 관점에서 부정적.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [],
+  "dropped_chains": []
+}

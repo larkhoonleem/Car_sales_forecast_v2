@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.3,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승 경로로, 공식 실측 (a)의 미반영 효과가 2026-11 +4.7%에서 2027-04 +2.1%로 낮아진다. (b)의 현대차 글로벌 HEV 판매 +27%(chain 648721-2)는 간접 근거이므로 제한적으로만 참고하고, DLinear의 일부 추세 반영과 C_EVSHARE fit 68%를 감안해 평균보다 보수적인 +3.3%를 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 공식 실측 (a)는 최근 미반영 전기요금 변화가 +0.15%에 불과하고, 과거 관계도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없으므로 0%를 적용한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.3,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 (a)는 지원 규모의 추가 변화가 없어 0.0%지만, MI B인 한화투자증권은 보조금 폐지로 현대차 미국 BEV 물량이 -0.8% 감소할 것으로 전망했다(chain MI-c8682086). 세액공제 종료 충격은 최근 실적과 DLinear에 상당 부분 반영됐다고 보고 -0.3%만 추가 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 MI B에서 NEVI의 2022~2026년 배정액 50억 달러와 향후 충전소 개장을 제시하지만(chain MI-13891c37), 동시에 연방 지원의 대부분이 2026년에 끝난다는 MI B 근거(chain MI-981321c7)가 상충한다. J.D. Power의 EV 점유율 전망 하향 12%→9%(chain t1-075085fce4b7-10)도 충전망만의 효과가 아니므로 직접 크기를 인정하지 않고 0%로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 공식 실측 (a)는 미국 수입차 관세 → 신차 가격 상승의 미반영 효과를 2026-11~-12 -0.3%, 이후 -0.2~-0.1%로 계산한다. (b)의 관세 우려 선구매 17.3만 대(chain t1-f702216f6706-1)는 가격 민감도를 뒷받침하지만 현재 효과와는 시점이 달라, C_MARKET fit 0%를 감안해 -0.2%만 적용한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 실측 (a)는 아이오닉 5가 HMGMA에서 현지 생산돼 직접 관세 노출과 예측 기간 정책 일정이 모두 없으므로 0%다. (b)의 미국 신차 판매 -11.4%(chain t1-412e7226d950-1)와 MI C의 한국산 관세 25%→15%(chain MI-faf70851)는 수입차·시장 전체 수치여서 현지 생산 아이오닉 5의 점유율 효과로 더하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.4,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 MI A에서 IONIQ 5 N 가격을 6,300달러 인하한 사실(chain MI-f2126a46)과 IONNA 충전요금 10% 할인(chain MI-102e6f66)이 확인된다. 다만 가격 인하는 N 트림에 한정되고 두 조치 모두 2026년 7~8월 이후 실적과 DLinear에 이미 일부 반영됐으므로 +0.4%만 적용하며, 합성 인센티브 신호는 크기에 쓰지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 경쟁 할인 확대 방향이지만, 정량 근거는 MI C의 미국 철수 예정 Polestar 최대 2만5,000달러 할인(chain MI-ba27d1ab)처럼 적용 범위가 좁고 일회성인 사례가 중심이다. 낮은 MI 등급과 아이오닉 5에 대한 제한적인 경쟁 노출을 반영해 -0.5%로 보수적으로 적용한다.)"
+  }
+ ]
+}

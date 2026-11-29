@@ -1,0 +1,2599 @@
+# MV/ME_US EV 사실 (북미, 2026-11 기준)
+
+
+## 1. 국가·지자체 EV 보조금·세제(확대·축소·신규 프로그램·세액공제)
+
+- IEA는 2026년 8월 보고서에서 캘리포니아 주지사가 2026년 7월 13일 무공해차(zero-emissions car) 구매에 대한 새 즉시 리베이트 프로그램을 만드는 법안에 서명했으며, 이 법안이 6억 달러 규모 청정 교통 투자의 일부라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2026-07-13 · 영향 기간: 2026-07 ~ 종료 미정 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.13 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-US-SUB-REGIONAL_SUBSIDY-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c035` (같은 원문 문단의 다른 사실)
+  - 원문: “|California,<br>United States|13 July|<br> <br>|The Governor of California signed a bill that creates a new instant rebate| |California,<br>United States|13 July|<br> <br>|<br>programme for zero-emissions cars and is part of a broader| |Cal…”
+- EV6은 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV6@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV6의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2022년 8월 17일 $0 (없음) → 2025년 1월 9일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV6@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV6의 경쟁 차종인 IONIQ 5는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV6의 경쟁 차종인 IONIQ 5의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2022년 8월 17일 $0 (없음) → 2025년 5월 1일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV6의 경쟁 차종인 Ford Mustang Mach-E는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV6의 경쟁 차종인 Ford Mustang Mach-E의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2023년 4월 18일 $3,750 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV6의 경쟁 차종인 Tesla Model Y는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV6의 경쟁 차종인 Tesla Model Y의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $0 (없음) → 2023년 4월 18일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 같다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV9는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV9의 미국 연방 구매 세액공제(30D) 최대액은 2025년 1월 1일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV9의 경쟁 차종인 IONIQ 9는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV9의 경쟁 차종인 IONIQ 9의 미국 연방 구매 세액공제(30D) 최대액은 2025년 5월 12일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV9의 경쟁 차종인 Rivian R1S는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-R1S@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- EV9의 경쟁 차종인 Rivian R1S의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2023년 4월 18일 $3,750 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-R1S@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5의 경쟁 차종인 EV6은 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV6@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5의 경쟁 차종인 EV6의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2022년 8월 17일 $0 (없음) → 2025년 1월 9일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV6@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2022년 8월 17일 $0 (없음) → 2025년 5월 1일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5의 경쟁 차종인 Ford Mustang Mach-E는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5의 경쟁 차종인 Ford Mustang Mach-E의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2023년 4월 18일 $3,750 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5의 경쟁 차종인 Tesla Model Y는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 5의 경쟁 차종인 Tesla Model Y의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $0 (없음) → 2023년 4월 18일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 같다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 9의 경쟁 차종인 EV9는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 9의 경쟁 차종인 EV9의 미국 연방 구매 세액공제(30D) 최대액은 2025년 1월 1일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 9는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 9의 미국 연방 구매 세액공제(30D) 최대액은 2025년 5월 12일 $7,500 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 9의 경쟁 차종인 Rivian R1S는 2025년 10월 1일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-R1S@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- IONIQ 9의 경쟁 차종인 Rivian R1S의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2023년 4월 18일 $3,750 → 2025년 10월 1일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: fueleconomy.gov, 2025-10-01 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/cmbc/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-R1S@2025-10-01#1`
+  - 원문: “IRS: 30D not available for vehicles acquired after Sept 30, 2025.”
+- 미국 연방 리스·상업용 세액공제(45W) 최대액은 2021년 11월 1일 $0 (종료) → 2023년 1월 1일 $7,500 → 2025년 10월 1일 $0 (종료)로 바뀌었다.
+  - 대상: EV 시장 공통 · 신뢰 A(T1·확정·출처 5개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: home.treasury.gov, 2025-10-01 발표 <https://home.treasury.gov/news/press-releases/jy1179>
+  - 근거: `F-US-SUB-TAX_CREDIT_LEASE-MARKET@2025-10-01#1`
+  - 원문: “IRS: no 45W credit for vehicles acquired after Sept 30, 2025.”
+- 미국 연방 구매 세액공제(30D) 최대액은 2022년 8월 16일 $7,500 → 2025년 10월 1일 $0 (종료)로 바뀌었다.
+  - 대상: EV 시장 공통 · 신뢰 A(T1·확정·출처 16개) · 기준 시점: 2025-10-01 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: irs.gov, 2025-10-01 발표 <https://www.irs.gov/credits-deductions/credits-for-new-clean-vehicles-purchased-in-2023-or-after>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2025-10-01#1`
+  - 원문: “IRS: New Clean Vehicle Credit not available for vehicles acquired after Sept 30, 2025 (binding contract + payment by 9/30 still qualifies).”
+- Rivian은 2025년 8월 5일 제출한 10-Q에서 2025년 7월 4일 서명된 OBBBA가 2025년 9월 30일 이후 취득하는 EV 구매 또는 리스에 대한 30D 및 45W 세액공제를 종료한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-09-30 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: Rivian (SEC filing), 2025-08-05 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2025-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417825000036/rivn-20250630.htm>
+  - 근거: `F-US-MAC-INTEREST_RATE-MARKET@2025-08#A1` · 문단 `b32b853ef6a9b16b-h2-c022`
+  - 원문: “While the OBBBA that was signed into law on July 4, 2025, ends certain such incentives, such as 30D and 45W tax credits for EV purchases or leases acquired after September 30, 2025”
+- General Motors는 2026년 1월 27일 제출한 2025년 10-K에서, 2025년 7월 4일 서명된 One Big Beautiful Bill Act가 청정차 등 세액공제의 단계적 폐지를 앞당겼다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 5개) · 기준 시점: 2025-07-04 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: General Motors (SEC filing), 2026-01-27 발표, General Motors Co 10-K for period ended 2025-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm>
+  - 근거: `F-NA-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `385af54cd0d5b66f-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “The One Big Beautiful Bill Act (the Act), which was signed into law on July 4, 2025, extends and modifies certain key provisions of the U.S. Tax Cuts and Jobs Act of 2017, modifies certain IRA incentives, accelerates the phase-out of clean …”
+- EV6의 경쟁 차종인 Toyota bZ4X는 2022년 8월 17일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2022-08-17 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: fueleconomy.gov, 2022-08-17 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BZ@2022-08-17#1`
+  - 원문: “fueleconomy.gov data: bZ4X meetsAssemblyRule=N (needed after Aug 16, 2022 per IRS); Toyota also in 50% phase-out from 2022-10-01. Not in 2023+ list.”
+- EV9의 경쟁 차종인 BMW iX는 2022년 8월 17일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2022-08-17 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: fueleconomy.gov, 2022-08-17 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BMW_IX@2022-08-17#1`
+  - 원문: “fueleconomy.gov data: iX meetsAssemblyRule=N (needed after Aug 16, 2022 per IRS). No iX in 2023+ 30D list (only BMW X5 xDrive50e).”
+- EV9의 경쟁 차종인 BMW iX의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2022년 8월 17일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2022-08-17 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: fueleconomy.gov, 2022-08-17 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BMW_IX@2022-08-17#1`
+  - 원문: “fueleconomy.gov data: iX meetsAssemblyRule=N (needed after Aug 16, 2022 per IRS). No iX in 2023+ 30D list (only BMW X5 xDrive50e).”
+- IONIQ 5의 경쟁 차종인 Toyota bZ4X는 2022년 8월 17일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2022-08-17 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: fueleconomy.gov, 2022-08-17 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BZ@2022-08-17#1`
+  - 원문: “fueleconomy.gov data: bZ4X meetsAssemblyRule=N (needed after Aug 16, 2022 per IRS); Toyota also in 50% phase-out from 2022-10-01. Not in 2023+ list.”
+- IONIQ 9의 경쟁 차종인 BMW iX는 2022년 8월 17일 기준 미국 연방 구매 세액공제(30D) 대상이 아니다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2022-08-17 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: fueleconomy.gov, 2022-08-17 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BMW_IX@2022-08-17#1`
+  - 원문: “fueleconomy.gov data: iX meetsAssemblyRule=N (needed after Aug 16, 2022 per IRS). No iX in 2023+ 30D list (only BMW X5 xDrive50e).”
+- IONIQ 9의 경쟁 차종인 BMW iX의 미국 연방 구매 세액공제(30D) 최대액은 2021년 11월 1일 $7,500 → 2022년 8월 17일 $0 (없음)으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2022-08-17 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: fueleconomy.gov, 2022-08-17 발표 <https://fueleconomy.gov/ws/rest/tax/incentives/public>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BMW_IX@2022-08-17#1`
+  - 원문: “fueleconomy.gov data: iX meetsAssemblyRule=N (needed after Aug 16, 2022 per IRS). No iX in 2023+ 30D list (only BMW X5 xDrive50e).”
+- 미국의 인플레이션 감축법(IRA)은 2022년 8월 16일 서명되어 전기차 구매 소비자 세액공제를 포함한 청정에너지 세제를 개정하고, 상업용 전기차 구매와 청정에너지 생산·공급망·제조시설 투자에 대한 기업 세액공제를 새로 추가했다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-08-16 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: General Motors (SEC filing), 2023-04-25 발표, General Motors Co 10-Q for period ended 2023-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785823000075/gm-20230331.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2023-04#A1` · 문단 `8d05cb1c72346c64-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “On August 16, 2022, the Inflation Reduction Act of 2022 (the "Act") was signed into law. The Act modified climate and clean energy tax provisions, including the consumer credit for EV purchases, and added new corporate tax credits for comme…”
+- 한화투자증권은 2026년 1월 6일 보고서에서 미국 전기차 보조금 폐지 영향으로 현대차의 BEV 물량이 감소(-0.8%)할 것으로 예상했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-12 · 출처: 한화투자증권, 2026-01-06 발표, [현대차] [4Q25 Preview] 수익성 저점 통과, 밸류 리레이팅 준비, p.1 <https://m.stock.naver.com/research/company/88934>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2026-01#A2` · 문단 `e05e256cf92ff5e1-p3-c011`
+  - 원문: “의 경우 미국 전기차 보조금 폐지 영향으로 BEV 물량은 감소(-0.8%) 예상”
+- 한화투자증권은 2026년 1월 6일 보고서에서 전기차 보조금 폐지에 따른 BEV 물량 감소 등으로 수요 둔화가 나타나고 있으며, 기아는 신차 출시와 스포티지 HEV의 HMGMA 양산 등으로 그 영향을 최소화해 판매 증가세(+2.8%)를 유지할 것으로 전망했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-12 · 출처: 한화투자증권, 2026-01-06 발표, [기아] [4Q25 Preview] 신차 효과 통해 증익 흐름으로 전환, p.1 <https://m.stock.naver.com/research/company/88935>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2026-01#A2` · 문단 `8e4071a2489eeae7-p3-c011`
+  - 원문: “출시 및 스포티지 HEV의 HMGMA 양산 등을 통해 전기차 보조금 폐지에”
+- Hyundai Motor North America 사장 Randy Parker는 2025년 11월 1일 연방 세액공제 만료를 앞두고 EV 수요가 강했으며 그 이동이 시장을 일시적으로 교란했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Hyundai Motor America, 2025-11-01 발표, Hyundai Motor America Reports October 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-october-2025-sales-302601598.html>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_HYUNDAI@2025-11#A1` · 문단 `565b1f4296d4341d-h2-c001`
+  - 원문: “We saw strong EV demand leading up to the expiration of federal tax credits, and while that shift has temporarily disrupted the market, we're confident it will reset.”
+- Hyundai Motor North America 사장 Randy Parker는 2025년 11월 1일 세액공제 만료 이후의 시장이 재조정될 것이라고 확신한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-11 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-11-01 발표, Hyundai Motor America Reports October 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-october-2025-sales-302601598.html>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_HYUNDAI@2025-11#A1` · 문단 `565b1f4296d4341d-h2-c001`
+  - 원문: “We saw strong EV demand leading up to the expiration of federal tax credits, and while that shift has temporarily disrupted the market, we're confident it will reset.”
+- 미국에서는 OBBBA(One Big Beautiful Bill Act)에 따라 신차와 중고 전기차 구매 세액공제가 2025년 9월 이후 종료됐다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2025-09 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.23 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c062` (같은 원문 문단의 다른 사실)
+  - 원문: “The OBBBA also terminated tax credits for new and used electric car purchases after September 2025.”
+- Ford는 2025년 7월 31일 제출한 10-Q에서 미국의 정책 변화로 EV 구매를 위한 일부 수요측 인센티브가 현재 단계적으로 폐지되고 있어 EV 도입이 더 느려지거나 EV 시장이 교란될 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Ford (SEC filing), 2025-07-31 발표, FORD MOTOR CO 10-Q for period ended 2025-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000147/f-20250630.htm>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-07#A1` · 문단 `2aeb5d28c7820d59-h2-c003`
+  - 원문: “policy changes in the United States are currently phasing out certain demand-side incentives to purchase EVs and may further reduce supply-side benefits to produce EVs, all of which may result in slower adoption of EVs or otherwise disrupt …”
+- Ford는 2025년 7월 31일 제출한 10-Q에서 업계 전체의 전기차 도입률이 예상보다 낮고 단기 가격 압박이 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Ford (SEC filing), 2025-07-31 발표, FORD MOTOR CO 10-Q for period ended 2025-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000147/f-20250630.htm>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-07#A1` · 문단 `2aeb5d28c7820d59-h2-c003`
+  - 원문: “we have observed lower-than-anticipated industrywide electric vehicle adoption rates and near-term pricing pressures”
+- General Motors는 2025년 7월 22일 제출한 분기보고서(10-Q)에서 2025년 7월 4일 서명된 미국 법이 IRA 인센티브 일부를 수정하고 청정차 및 기타 청정에너지 세액공제의 단계적 폐지를 앞당긴다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: General Motors (SEC filing), 2025-07-22 발표, General Motors Co 10-Q for period ended 2025-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785825000121/gm-20250630.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2025-07#A1` · 문단 `bcc3966082e9cc02-h2-c004`
+  - 원문: “On July 4, 2025, the Act was signed into law that includes the extension and modification of certain key provisions of the TCJA, modification of certain IRA incentives, acceleration of the phase-out of clean vehicle and other clean energy c…”
+- General Motors는 2025년 7월 22일 제출한 분기보고서(10-Q)에서 이 법의 재무 영향을 아직 추정할 수 없으며 EV 수익성에 불리하게 작용할 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-07 · 영향 기간: 미상 · 출처: General Motors (SEC filing), 2025-07-22 발표, General Motors Co 10-Q for period ended 2025-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785825000121/gm-20250630.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2025-07#A1` · 문단 `bcc3966082e9cc02-h2-c004`
+  - 원문: “We are currently unable to estimate the financial impacts of the Act which could be material and may adversely affect EV profitability.”
+- 메리츠증권은 2025년 6월 27일 보고서에서 IRA 세액공제가 폐기된 뒤 현대차 미국 신공장 메타플랜트(HMGMA)의 주력 생산 모델인 IONIQ 5와 IONIQ 9의 판매 부진이 심화될 것으로 예상했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2025-06 · 영향 기간: 미상 · 출처: 메리츠증권, 2025-06-27 발표, [현대차] 관세 해결, 가치평가 정상화의 시작점, p.1 <https://m.stock.naver.com/research/company/83941>
+  - 근거: `F-US-SUP-INVENTORY-BRAND_HYUNDAI@2025-06#A1` · 문단 `aa6b62b0da333288-p3-c001`
+  - 원문: “30% 이하 가동률을 기록 중이며, 초기 가동 손실 약 1,300억원 발생을 추정한다.”
+- Hyundai Motor America는 2025년 5월 2일 미국에서 2026년형 IONIQ 9이 구매 시 연방 세액공제 7,500달러 전액 대상이라고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-05-02 발표, Assembled-In-America 2026 Hyundai IONIQ 9 EV Delivers 300+ Miles of Range From $58,955, p.1 <https://www.prnewswire.com/news-releases/assembled-in-america-2026-hyundai-ioniq-9-ev-delivers-300-miles-of-range-from-58-955--302444667.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-IONIQ9@2025-05#A1` · 문단 `2af5a5eff3db6dd0-h2-c003`
+  - 원문: “HMGMA) facility in Bryan County, Georgia. IONIQ 9 is eligible for today's full $7,500 federal tax credit with purchase. The 2026 IONIQ 9 is set to arrive at dealerships by early May.”
+- Hyundai Motor America는 2025년 5월 2일 2026년형 IONIQ 9이 2025년 5월 초까지 미국 딜러에 도착할 예정이라고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-05-02 발표, Assembled-In-America 2026 Hyundai IONIQ 9 EV Delivers 300+ Miles of Range From $58,955, p.1 <https://www.prnewswire.com/news-releases/assembled-in-america-2026-hyundai-ioniq-9-ev-delivers-300-miles-of-range-from-58-955--302444667.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-IONIQ9@2025-05#A1` · 문단 `2af5a5eff3db6dd0-h2-c003`
+  - 원문: “IONIQ 9 is eligible for today's full $7,500 federal tax credit with purchase. The 2026 IONIQ 9 is set to arrive at dealerships by early May.”
+- Kia America는 2025년 5월 1일 발표에서 미국 조지아 공장에서 생산하는 EV6와 EV9 두 차종이 모두 연방 세제 혜택 대상이라고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: Kia America, 2025-05-01 발표, KIA AMERICA'S RECORD-BREAKING SALES RUN CONTINUES IN APRIL, p.1 <https://www.prnewswire.com/news-releases/kia-americas-record-breaking-sales-run-continues-in-april-302443823.html>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV6@2025-05#A1` · 문단 `8f8c182d712cfe50-h2-c002`
+  - 원문: “Kia has officially commenced production of EV6 and EV9 at our manufacturing facility in Georgia, where both models qualify for federal tax incentives.”
+- 캐나다의 iZEV 전기차 보조금 프로그램은 2025년 초에 종료됐으며, 이 프로그램은 대상 BEV에 최대 5,000캐나다달러(3,500달러)를 지원했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.25 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-CA-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c066`
+  - 원문: “In Canada, electric car sales in 2025 were more than 30% lower than in 2024, due in part to the ending of the iZEV rebate programme at the beginning of the year. This programme offered up to CAD 5 000 (Canadian dollars) (USD 3 500) for elig…”
+- 캐나다의 2025년 전기차 판매는 2024년보다 30% 넘게 줄었으며, IEA는 그 이유의 일부를 iZEV 보조금 종료로 설명했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.25 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-CA-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c066`
+  - 원문: “In Canada, electric car sales in 2025 were more than 30% lower than in 2024, due in part to the ending of the iZEV rebate programme at the beginning of the year.”
+- 미국 정부는 2025년 초 행정명령 14154호로 금전적 인센티브와 연비 규제 관련 조치를 포함한 전기차 지원을 끝내도록 지시했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.23 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c062`
+  - 원문: “the result of several policy shifts. At the beginning of 2025, Executive Order 14154 directed the government to end support for EVs, including measures related to financial incentives and fuel econom”
+- 한화투자증권은 2025년 1월 24일 보고서에서 트럼프 정부의 향후 보편관세 적용 가능성과 IRA 폐지 등이 현대차 손익에 영향을 줄 수 있는 외부환경 변화 요인이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 미상 · 출처: 한화투자증권, 2025-01-24 발표, [현대차] [4Q24 Review] 대외 불확실성과 고비용 구조 해소가 관건, p.1 <https://m.stock.naver.com/research/company/80196>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_HYUNDAI@2025-01#A1` · 문단 `1dd4cabdbbc69e28-p3-c011`
+  - 원문: “그러나, 트럼프 정부의 향후 보편관세 적용 가능성, IRA 폐지 등 동사의 (pt) (원) 현대차 350,000 200 손익에 영향을 줄 수 있는 외부환경 변화 요인 속에서 동사의 제한적인”
+- General Motors는 2026년 4월 28일 제출한 분기보고서(10-Q)에서 2025년 미국 정부의 정책 변경으로 일부 전기차 구매 소비자 세제 혜택이 종료되고 배출 규제 강도가 낮아진 뒤 북미 업계 전체의 전기차 소비자 수요가 둔화하기 시작했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: General Motors (SEC filing), 2026-04-28 발표, General Motors Co 10-Q for period ended 2026-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785826000035/gm-20260331.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2025-01#A2` · 문단 `7394c45efe20a965-h2-c004`
+  - 원문: “Following U.S. Government policy changes in 2025, including the termination of certain consumer tax incentives for EV purchases and the reduction in the stringency of emissions regulations, industry-wide consumer demand for EVs in North Ame…”
+- 유안타증권은 2023년 9월 19일 리포트에서, 미국 전기차 전용 공장이 완공되는 2024년 말~2025년 초 이후에는 현대차가 지켜온 점유율을 기반으로 IRA 혜택을 누릴 수 있다고 전망했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 종료 미정 · 출처: 유안타증권, 2023-09-19 발표, [현대차] ''Peak out'' 그 다음은, p.1 <https://m.stock.naver.com/research/company/67854>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2024-12#A1` · 문단 `a50cf96bbea51182-p3-c002`
+  - 원문: “미국 전기차 전용 공장이 완공되는 시기인 '24년말~'25년초 이후에는 지켜온 점유율을 기반으로 IRA 혜택을 누릴 수 있기 때문.”
+- 키움증권은 2024년 8월 13일 보고서에서 IRA 보조금 정책에 큰 변화가 없다고 가정할 때, 현대차가 2024 CEO Investor Day에서 HMGMA에서 향후 생산될 BEV 라인업과 $7,500 전액 전기차 세액공제 적용 예상 시기를 제시하길 기대한다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2024-08 · 영향 기간: 미상 · 출처: 키움증권, 2024-08-13 발표, [현대차] 2024 CEO Investor Day Preview, p.5 <https://m.stock.naver.com/research/company/76517>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_HYUNDAI@2024-08#A1` · 문단 `ce02e0d12ac71de5-p3-c024`
+  - 원문: “①IRA 수혜 강도: EV tax credit, AMPC 등 주요 IRA 보조금 정책에 큰 변화가 없다고 가정할 경우 HMGMA에서 향후 생산될 BEV 라인업과 $7,500 full EV tax credit 적용 예상 시기”
+- 키움증권은 2024년 8월 13일 보고서에서 현대차가 이를 통해 미국 시장 인센티브 인상 억제 효과와 손익 개선 효과를 제시하길 기대한다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2024-08 · 영향 기간: 미상 · 출처: 키움증권, 2024-08-13 발표, [현대차] 2024 CEO Investor Day Preview, p.5 <https://m.stock.naver.com/research/company/76517>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_HYUNDAI@2024-08#A1` · 문단 `ce02e0d12ac71de5-p3-c024`
+  - 원문: “예상 시기, 이에 따른 미국시장 인센티브 인상 억제 효과 및 손익개선 효과 제시 기대.”
+- Rivian은 2024년 8월 6일 제출한 분기보고서(10-Q)에서 미국의 2022년 인플레이션 감축법(IRA)이 전기차 구매 또는 리스에 대해 가격 상한, 소비자 소득 상한, 조립·제조·소싱 요건을 조건으로 세액공제를 제공한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2024-08 · 영향 기간: 2022-01 ~ 2022-12 · 출처: Rivian (SEC filing), 2024-08-06 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2024-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000057/rivn-20240630.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2024-08#A1` · 문단 `841c73b946b7e853-h2-c013` (같은 원문 문단의 다른 사실)
+  - 원문: “the Inflation Reduction Act of 2022 offers a tax credit for EV purchases or leases contingent upon pricing limits, customer income limits, and assembly, manufacturing, and sourcing requirements.”
+- Rivian은 2024년 8월 6일 제출한 분기보고서(10-Q)에서 이러한 보조 프로그램이 앞으로도 유지된다는 보장이 없으며, 축소나 폐지는 자사 차량 수요에 직접 영향을 줄 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2024-08 · 영향 기간: 미상 · 출처: Rivian (SEC filing), 2024-08-06 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2024-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000057/rivn-20240630.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2024-08#A1` · 문단 `841c73b946b7e853-h2-c013`
+  - 원문: “There is no guarantee these incentive programs will be available in the future.”
+- Rivian은 2024년 2월 26일 10-K에서 미국 인플레이션감축법(IRA)이 가격 상한, 고객 소득 상한, 조립·제조·소싱 요건을 조건으로 전기차 구매·리스에 세액공제를 제공한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-02 · 영향 기간: 2024-02 ~ 2024-02 · 출처: Rivian (SEC filing), 2024-02-26 발표, Rivian Automotive, Inc. / DE 10-K for period ended 2023-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000014/rivn-20231231.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_LEASE-MARKET@2024-02#A1` · 문단 `520ada14b4106906-h2-c013`
+  - 원문: “the Inflation Reduction Act of 2022 offers a tax credit for EV purchases or leases contingent upon pricing limits, customer income limits, and assembly, manufacturing, and sourcing requirements.”
+- Rivian은 2024년 2월 26일 10-K에서 이러한 전기차 인센티브 프로그램이 앞으로도 유지된다는 보장이 없으며, 축소나 폐지는 자사 차량 수요에 직접 영향을 줄 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-02 · 영향 기간: 2024-02 ~ 2024-02 · 출처: Rivian (SEC filing), 2024-02-26 발표, Rivian Automotive, Inc. / DE 10-K for period ended 2023-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000014/rivn-20231231.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_LEASE-MARKET@2024-02#A1` · 문단 `520ada14b4106906-h2-c013`
+  - 원문: “There is no guarantee these incentive programs will be available in the future. Any reduction or elimination of these incentive programs could have a direct impact on demand for our vehicles.”
+- Rivian은 2024년 2월 26일 10-K에서 세액공제 자격 요건을 충족하지 못하면 자사 차량이 가격 면에서 불리해질 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-02 · 영향 기간: 2024-02 ~ 2024-02 · 출처: Rivian (SEC filing), 2024-02-26 발표, Rivian Automotive, Inc. / DE 10-K for period ended 2023-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000014/rivn-20231231.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_LEASE-MARKET@2024-02#A1` · 문단 `520ada14b4106906-h2-c013`
+  - 원문: “In addition, failure to meet the tax credit eligibility requirements may place our vehicles at a price disadvantage”
+- 삼성증권은 2023년 7월 보고서에서 기아가 2024년 미국 전기차 공장을 가동하고 기존 조지아 공장에서도 전기차를 생산하면, EV6 등 미국 생산 전기차가 3,750달러의 세액공제를 받게 될 것으로 전망했다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 종료 미정 · 출처: 삼성증권, 2023-07-07 발표, [기아] 2Q23 Preview: 전기차 시대 , Toyota 보다 비싸게 판다, p.2 <https://m.stock.naver.com/research/company/65944>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV6@2024-01#A1` · 문단 `bb396316b8c8315a-p3-c007`
+  - 원문: “되면서, 판매는 월 2천 대 수 준에 머무르고 있음. 2024년 미국 시장에서 전기차 공장 가동과 기존 조지아 공장에서 전기차를 생산 하면서, 3,750달러의 Tax Credit을 받게 될 전망. 현지 생산을 앞두고 2H23에는 인센티브 확대(7,500 달러)로, 전기차 판매를 증가시킬 계획. Samsung Securities (Korea) www.sams”
+- 유안타증권은 2023년 9월 19일 리포트에서, 미국 현지에서 판매되는 현대차 EV 중 약 40~50%는 리스 등으로 IRA 혜택이 반영되는 물량으로 관측된다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 2023-09 · 출처: 유안타증권, 2023-09-19 발표, [현대차] ''Peak out'' 그 다음은, p.1 <https://m.stock.naver.com/research/company/67854>
+  - 근거: `F-US-SUB-TAX_CREDIT_LEASE-BRAND_HYUNDAI@2023-09#A1` · 문단 `a50cf96bbea51182-p3-c002`
+  - 원문: “최근 현지 판매되는 EV 중 약 40~50%는 리스 등 IRA 혜택이 반영되는 물량으로 관측.”
+- 유안타증권은 2023년 9월 19일 리포트에서, 현대차가 2023년 9월 현재 미국에서 판매하는 EV는 IRA 조건을 충족하지 못해 IRA 혜택을 누리지 못하고 있다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 종료 미정 · 출처: 유안타증권, 2023-09-19 발표, [현대차] ''Peak out'' 그 다음은, p.1 <https://m.stock.naver.com/research/company/67854>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_HYUNDAI@2023-09#A2` · 문단 `a50cf96bbea51182-p3-c002`
+  - 원문: “현재 동사가 미국에서 판매하는 EV는 IRA 조건을 충족하지 못해 혜택을 누리지 못하고 있는 실정.”
+- 삼성증권은 2023년 7월 보고서에서 기아 EV6가 미국 IRA 세액공제 대상에서 제외되면서 미국 판매가 월 2천 대 수준에 머물고 있다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-07 · 출처: 삼성증권, 2023-07-07 발표, [기아] 2Q23 Preview: 전기차 시대 , Toyota 보다 비싸게 판다, p.2 <https://m.stock.naver.com/research/company/65944>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-EV6@2023-07#A2` · 문단 `bb396316b8c8315a-p3-c007`
+  - 원문: “2024년 전기차 미국 시장 생산: EV6는 IRA의 Tax Credit 대상에서 제외되면서, 판매는 월 2천 대 수 준에 머무르고 있음.”
+- 삼성증권은 2023년 7월 보고서에서 미국 소형 SUV 전기차 시장의 EV6, 토요타 bZ4X, 아이오닉 5 세 모델이 모두 7,500달러 세액공제 대상에서 제외돼 있다고 주석으로 밝혔다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-07 · 출처: 삼성증권, 2023-07-07 발표, [기아] 2Q23 Preview: 전기차 시대 , Toyota 보다 비싸게 판다, p.3 <https://m.stock.naver.com/research/company/65944>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5@2023-07#A2` · 문단 `bb396316b8c8315a-p3-c016`
+  - 원문: “'23.04 참고: 3개 모델 모두 7,500달러 Tax Credit에서 제외 자료: Autonews, 삼성증권”
+- Rivian은 2023년 8월 8일 10-Q 공시에서 2023년 6월 30일로 끝난 3개월과 6개월 동안 IRA가 영업 실적에 미친 영향은 크지 않았다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-06 · 영향 기간: 2023-01 ~ 2023-06 · 출처: Rivian (SEC filing), 2023-08-08 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2023-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417823000041/rivn-20230630.htm>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2022-08#A1` · 문단 `80662abc786e3b30-h2-c011` (같은 원문 문단의 다른 사실)
+  - 원문: “For the three and six months ended June 30, 2023, the impact of the IRA on our results of operations was not material.”
+- 산업통상부는 2023년 5월 16일 발표에서 한국의 상업용 차량이 북미 조립·배터리 요건과 관계없이 미국 인플레이션감축법(IRA) 혜택(최대 7,500달러)을 받게 되었다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2023-05 · 영향 기간: 미상 · 출처: 산업통상부, 2023-05-16 발표, 4월까지 자동차 수출액, 232억달러로 사상 최고, p.1 <https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/167213/view>
+  - 근거: `F-US-SUB-TAX_CREDIT_LEASE-MARKET@2023-05#A1` · 문단 `d322cfbec433d11f-p3-c001`
+  - 원문: “특히, 우리나라의 상업용 차량이 북미조립, 배터리 요건에 관계없이 인플레이션감축법(IRA) 혜택(최대 7,500달러)을 받게 되어”
+- General Motors는 2023년 4월 25일 10-Q 공시에서 배터리 부품 생산에서 나오는 세액공제와 상업용 전기차 세액공제로 순이익이 늘고, 원자재 비용 감소 효과도 볼 것으로 예상한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-04 · 영향 기간: 미상 · 출처: General Motors (SEC filing), 2023-04-25 발표, General Motors Co 10-Q for period ended 2023-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785823000075/gm-20230331.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2023-04#A1` · 문단 `8d05cb1c72346c64-h2-c006`
+  - 원문: “We expect to generate credits from our production of battery components and commercial EV tax credits that will increase net income and impact income tax cash payments. We also expect to benefit from the Act through lower raw material costs…”
+- 하이투자증권은 2023년 2월 21일 현대차 보고서에서, 미국 정부가 리스·렌터카를 보조금 지급 대상으로 인정해 전기차 리스 시장에서의 경쟁이 심화될 전망이라고 적었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-02 · 영향 기간: 2023-01 ~ 종료 미정 · 출처: 하이투자증권, 2023-02-21 발표, [현대차] 나는 더 똑똑해질 거다, p.1 <https://m.stock.naver.com/research/company/63085>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2023-02#A1` · 문단 `365a1ff1b64227ab-p3-c012`
+  - 원문: “대상으로 인정해주었기에 전기차 리스 시장에서의 경쟁이 심화될 전망이다. 동사는”
+- 미국에서 2022년 8월 16일 서명된 인플레이션감축법(IRA)은 전기차 구매에 대한 소비자 세액공제를 개정했고, 2023년부터 상업용 전기차 구매와 청정에너지 생산·공급망·제조 시설 투자에 대한 새 세액공제가 시행되었다고 GM이 2023년 1월 31일 10-K에서 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 4개) · 기준 시점: 2023-01 · 영향 기간: 2023-01 ~ 종료 미정 · 출처: General Motors (SEC filing), 2023-01-31 발표, General Motors Co 10-K for period ended 2022-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/gm-20221231.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2023-01#A1` · 문단 `45f065bce552e66a-h2-c008` (같은 원문 문단의 다른 사실)
+  - 원문: “The Act also modified climate and clean energy corporate tax provisions, including the consumer credit for EV purchases, and beginning in 2023, new tax credits for commercial EV purchases and investments in clean energy production, supply c…”
+- GM은 2023년 1월 31일 10-K에서 상업용 전기차 세액공제와 배터리 부품 생산 세액공제로 순이익이 늘어날 것으로 예상하지만, 재무부 세부 지침을 기다리는 중이라 최종 영향은 평가 중이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 4개) · 기준 시점: 2023-01 · 영향 기간: 2023-01 ~ 2023-12 · 출처: General Motors (SEC filing), 2023-01-31 발표, General Motors Co 10-K for period ended 2022-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/gm-20221231.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2023-01#A1` · 문단 `45f065bce552e66a-h2-c008`
+  - 원문: “We expect to generate commercial EV tax credits and credits from our production of battery components that will increase net income and impact income tax cash payments. While waiting on pending Department of Treasury regulatory guidance, we…”
+- 하이투자증권은 2022년 11월 24일 전기차 경쟁이 본격적으로 시작되는 미국 시장에서 IRA 법안으로 인한 보조금 배제 이슈가 부정적이라고 평가했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-11 · 영향 기간: 2022-11 ~ 종료 미정 · 출처: 하이투자증권, 2022-11-24 발표, [현대차] 미국 산업시찰 후기: 왔노라, 보았노라, 이기겠노라 , p.13 <https://m.stock.naver.com/research/company/61526>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_HYUNDAI@2022-11#A2` · 문단 `645a6857d2c7a2c0-p3-c026`
+  - 원문: “또한 본격적으로 전기차 경쟁이 시작되는 미국 시장에서 IRA 법안으로 인한 보조금 배제 이슈도 부정적이다.”
+- 기아는 2022년 10월 26일 하나증권 질의응답에서 미국 IRA 대응과 관련해 정부 차원에서 적극적으로 조정 중이며, 별도로 생산지와 배터리 공급 라인을 다각화하고 신설 공장과 기존 공장 활용까지 다각도로 접근 중이라고 답했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-10 · 영향 기간: 2022-10 ~ 2022-10 · 출처: 하나증권, 2022-10-26 발표, [기아] 3Q22 리뷰: 낮은 인센티브에 대한 기대 , p.8 <https://m.stock.naver.com/research/company/60663>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_KIA@2022-10#A1` · 문단 `9f2614c62cadf284-p3-c016`
+  - 원문: “답) 정부 차원에서 적극적으로 조정 중이나, 별도로 생산지 및 배터리 공급 라인 다각 화 노력, 신설 공장 및 기존 공장 활용까지 다각도로 접근 중인 상황.”
+- 기아는 2022년 10월 26일 하나증권 질의응답에서 IRA 관련 차종 결정 시 수익성과 브랜드를 고려해 신중하게 검토할 예정이라고 답했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-10 · 영향 기간: 2022-10 ~ 2022-10 · 출처: 하나증권, 2022-10-26 발표, [기아] 3Q22 리뷰: 낮은 인센티브에 대한 기대 , p.8 <https://m.stock.naver.com/research/company/60663>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-BRAND_KIA@2022-10#A1` · 문단 `9f2614c62cadf284-p3-c016`
+  - 원문: “접근 중인 상황. 차종 결정 시 수 익성/브랜드 고려하여 신중하게 검토 할 예정.”
+- 미국에서 2022년 8월 16일 제정된 인플레이션 감축법(IRA)에는 배터리 부품 생산 관련 인센티브를 포함한 여러 청정에너지 인센티브가 들어 있다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-08 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: Rivian (SEC filing), 2023-08-08 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2023-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417823000041/rivn-20230630.htm>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2022-08#A1` · 문단 `80662abc786e3b30-h2-c011`
+  - 원문: “On August 16, 2022, the Inflation Reduction Act of 2022 (the “IRA”) was enacted and includes multiple clean energy incentives, including an incentive related to battery component production.”
+- General Motors는 2023년 7월 25일 제출한 10-Q에서, 2022년 8월 16일 제정된 인플레이션감축법(IRA)이 상업용 전기차 구매와 청정에너지 생산, 공급망, 제조시설 투자에 대한 신규 법인 세액공제를 추가했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 4개) · 기준 시점: 2022-08 · 영향 기간: 2022-08 ~ 종료 미정 · 출처: General Motors (SEC filing), 2023-07-25 발표, General Motors Co 10-Q for period ended 2023-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785823000098/gm-20230630.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_LEASE-MARKET@2022-08#A1` · 문단 `42b821f8b802b264-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “On August 16, 2022, the Inflation Reduction Act (IRA) was enacted. The IRA modified climate and clean energy tax provisions and added new corporate tax credits for commercial EV purchases and investments in clean energy production, supply c…”
+- IEA는 2026년 8월 보고서에서 미국의 2026년 2분기 전기차 판매가 2025년 2분기보다 약 4분의 1 적었으며, 그 이유의 일부로 2025년 3분기 말 미국 연방 세액공제가 종료된 점을 들었다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2026-Q2 · 영향 기간: 2026-04 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.11 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2026-08#A1` · 문단 `4e7388e4d5e846fe-p3-c031` (같은 원문 문단의 다른 사실)
+  - 원문: “However, sales were about a quarter lower than Q2 2025, in part due to the ending of the US federal tax credit at the end of the third quarter of 2025.”
+- General Motors는 2026년 4월 28일 제출한 분기보고서(10-Q)에서 예상 소비자 수요에 맞춰 EV 생산능력과 제조 거점을 재평가해 2025년에 GMNA에서 총 79억 달러의 비용을 반영했고, 2026년 1~3월에 추가로 11억 달러를 반영했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-Q1 · 영향 기간: 2025-01 ~ 2026-03 · 출처: General Motors (SEC filing), 2026-04-28 발표, General Motors Co 10-Q for period ended 2026-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785826000035/gm-20260331.htm>
+  - 근거: `F-US-SUB-TAX_CREDIT_PURCHASE-MARKET@2025-01#A2` · 문단 `7394c45efe20a965-h2-c004`
+  - 원문: “As a result, in 2025, we reassessed our EV capacity and manufacturing footprint to align to expected consumer demand and recorded total charges in GMNA of $7.9 billion. In the three months ended March 31, 2026, we recorded additional charge…”
+- General Motors는 2025년 5월 1일 제출한 분기보고서(10-Q)에서 연비 기준, 온실가스 배출 규제, 법인세, 전기차 인센티브 등 규제 환경의 변화 가능성을 주시하고 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q1 · 영향 기간: 2025-01 ~ 2025-03 · 출처: General Motors (SEC filing), 2025-05-01 발표, General Motors Co 10-Q for period ended 2025-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785825000096/gm-20250331.htm>
+  - 근거: `F-NA-SUB-NATIONAL_SUBSIDY-MARKET@2025-05#A1` · 문단 `339255ee4ce270b6-h2-c002`
+  - 원문: “We are monitoring industry pricing pressures, changing interest rates, inflation, warranty claims, consumer demand trends, potential changes to the regulatory environment, including with respect to fuel economy standards, GHG emissions regu…”
+- 캐나다의 전기차 판매 비중은 2024년 약 17%에서 2025년 11%로 낮아졌다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.25 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-CA-SUB-NATIONAL_SUBSIDY-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c066` (같은 원문 문단의 다른 사실)
+  - 원문: “The sales share of electric cars decreased from nearly 17% in 2024 to 11% in 2025.”
+- General Motors는 2026년 1월 27일 제출한 2025년 10-K에서, 전기차 구매 소비자 세제 혜택 종료 등 미국 정부 정책 변경으로 북미 전기차 업계 전체의 소비자 수요가 2025년에 둔화되기 시작했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 5개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: General Motors (SEC filing), 2026-01-27 발표, General Motors Co 10-K for period ended 2025-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785826000013/gm-20251231.htm>
+  - 근거: `F-NA-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `385af54cd0d5b66f-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “Because of these recent U.S. Government policy changes, including the termination of consumer tax incentives for EV purchases and the reduction in stringency of emissions regulations, industry-wide consumer demand for EVs in North America b…”
+
+## 2. OEM 인센티브(캐시 보너스·리스 지원·APR·디포짓·컨트리뷰션)
+
+- EV9의 경쟁 차종인 IONIQ 9의 미국 리스 월 납입 오퍼(S)는 2026년 10월 11일 기준 $419이다.
+  - 대상: EV9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-11 · 영향 기간: 2026-10 ~ 2026-11 · 출처: electrek.co, 2026-10-11 발표 <https://electrek.co/best-electric-vehicle-leases/>
+  - 근거: `F-US-OEM-LEASE_OFFER-IONIQ9-S@2026-10-11#1`
+  - 원문: “MY2026 factory offer; 36mo/10k mi; expires 2026-11-02”
+- IONIQ 9의 미국 리스 월 납입 오퍼(S)는 2026년 10월 11일 기준 $419이다.
+  - 대상: IONIQ 9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-11 · 영향 기간: 2026-10 ~ 2026-11 · 출처: electrek.co, 2026-10-11 발표 <https://electrek.co/best-electric-vehicle-leases/>
+  - 근거: `F-US-OEM-LEASE_OFFER-IONIQ9-S@2026-10-11#1`
+  - 원문: “MY2026 factory offer; 36mo/10k mi; expires 2026-11-02”
+- EV9의 경쟁 차종인 IONIQ 9의 미국 저금리 할부는 2026년 10월 9일 기준 1.9%이다.
+  - 대상: EV9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2026/10/09/hyundai-offers-10-discount-ioniq-5-ioniq-9-evs/>
+  - 근거: `F-US-OEM-APR_OFFER-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to 60mo”
+- EV9의 경쟁 차종인 IONIQ 9의 미국 저금리 할부는 2025년 5월 9일 1.99% → 2026년 1월 9일 0% → 2026년 10월 9일 1.9%로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2025/05/09/hyundai-2026-ioniq-9-ev-lease-incentives/>
+  - 근거: `F-US-OEM-APR_OFFER-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to 60mo”
+- EV9의 경쟁 차종인 IONIQ 9의 미국 현금 할인은 2026년 10월 9일 기준 $7,000이다.
+  - 대상: EV9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2026/10/09/hyundai-offers-10-discount-ioniq-5-ioniq-9-evs/>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to $7,000 off”
+- 2026년 10월 9일 기준 EV9의 경쟁 차종인 IONIQ 9의 미국 저금리 할부 1.9%는 EV9의 0%보다 1.9%p 높다.
+  - 대상: EV9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2026/10/02/kia-sweetens-ev-deals-10000-off/>
+  - 근거: `F-US-OEM-APR_OFFER-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to 60mo”
+- 2026년 10월 9일 기준 EV9의 경쟁 차종인 IONIQ 9의 미국 현금 할인 $7,000은 EV9의 $10,000보다 $3,000 낮다.
+  - 대상: EV9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2026/10/02/kia-sweetens-ev-deals-10000-off/>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to $7,000 off”
+- IONIQ 9의 미국 저금리 할부는 2026년 10월 9일 기준 1.9%이다.
+  - 대상: IONIQ 9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2026/10/09/hyundai-offers-10-discount-ioniq-5-ioniq-9-evs/>
+  - 근거: `F-US-OEM-APR_OFFER-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to 60mo”
+- IONIQ 9의 미국 저금리 할부는 2025년 5월 9일 1.99% → 2026년 1월 9일 0% → 2026년 10월 9일 1.9%로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2025/05/09/hyundai-2026-ioniq-9-ev-lease-incentives/>
+  - 근거: `F-US-OEM-APR_OFFER-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to 60mo”
+- IONIQ 9의 미국 현금 할인은 2026년 10월 9일 기준 $7,000이다.
+  - 대상: IONIQ 9 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-09 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-09 발표 <https://electrek.co/2026/10/09/hyundai-offers-10-discount-ioniq-5-ioniq-9-evs/>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-IONIQ9@2026-10-09#1`
+  - 원문: “MY2026; up to $7,000 off”
+- Hyundai Motor America는 2026년 8월 활동으로 미국 Hyundai EV 고객에게 IONNA 급속충전소 충전 할인 혜택을 한시적 보너스로 20%까지 늘려 2026년 9월까지 제공한다고 2026년 9월 1일 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-09 · 출처: Hyundai Motor America, 2026-09-01 발표, Hyundai Motor America Reports August 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2026-sales-302865933.html>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2026-09#A2` · 문단 `919e8d05adcd6bb7-h2-c003`
+  - 원문: “Hyundai announced a new ownership benefit for eligible EV customers, providing an automatic 10% charging discount at all IONNA fast-charging stations nationwide, with a limited-time bonus offer increasing savings to 20% through September.”
+- Hyundai Motor America는 2026년 8월 활동으로 미국 내 대상 Hyundai EV 고객이 전국 모든 IONNA 급속충전소에서 자동으로 10% 충전 할인을 받는 소유 혜택을 발표했다고 2026년 9월 1일 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: Hyundai Motor America, 2026-09-01 발표, Hyundai Motor America Reports August 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2026-sales-302865933.html>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2026-09#A3` · 문단 `919e8d05adcd6bb7-h2-c003`
+  - 원문: “Hyundai announced a new ownership benefit for eligible EV customers, providing an automatic 10% charging discount at all IONNA fast-charging stations nationwide, with a limited-time bonus offer increasing savings to 20% through September.”
+- Hyundai Motor America는 2026년 8월 1일 발표에서 2026년 7월 2026년형 IONIQ 5 N의 시작 가격을 6,300달러 낮춰 59,900달러로 책정했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 종료 미정 · 출처: Hyundai Motor America, 2026-08-01 발표, Hyundai Motor America Reports Record-Breaking July 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-july-2026-sales-302840523.html>
+  - 근거: `F-US-OEM-APR_OFFER-BRAND_HYUNDAI@2026-07#A1` · 문단 `30a369ef3410d55b-h2-c004`
+  - 원문: “July Product and Corporate Activities 2026 Hyundai IONIQ 5 N Gets $6,300 Price Cut: Hyundai has lowered the 2026 IONIQ 5 N's starting price to $59,900, making its 641-horsepower performan”
+- Hyundai Motor America는 2026년 8월 1일 발표에서 2026년형 IONIQ 5 N에 순정 NACS 충전 포트가 추가되고 충전 어댑터가 포함된다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 종료 미정 · 출처: Hyundai Motor America, 2026-08-01 발표, Hyundai Motor America Reports Record-Breaking July 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-july-2026-sales-302840523.html>
+  - 근거: `F-US-OEM-APR_OFFER-BRAND_HYUNDAI@2026-07#A1` · 문단 `30a369ef3410d55b-h2-c004`
+  - 원문: “while adding a native NACS charging port, enhanced N Drift Optimizer features, included charging adapters, and a new Performance Blue Pearl exterior color.”
+- 신한투자증권은 2026년 5월 28일 보고서에서 미국에서 현대차의 BEV는 대당 약 1만~1.5만달러의 인센티브가 필요하다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: 신한투자증권, 2026-05-28 발표, [현대차] 현대차의 PER은 왜 달라져야 하는가, p.1 <https://m.stock.naver.com/research/company/93327>
+  - 근거: `F-US-SUP-INVENTORY-BRAND_HYUNDAI@2026-01#A2` · 문단 `b04a13dcd6a4e596-p3-c005`
+  - 원문: “미국에서 BEV는 대당 약 1만~1.5만달러의 인센”
+- Kia America는 2026년 5월 4일 2026년형 EV6에 듀얼 전압 충전 케이블을 전 트림 기본으로 추가하고, DC 급속충전 어댑터는 ZEV 주에서만 제공한다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 종료 미정 · 출처: Kia America, 2026-05-04 발표, KIA ANNOUNCES PRICING FOR 2026 EV6, p.1 <https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2026-ev6-302760758.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2026-05#A1` · 문단 `43a47708fcd9930e-h2-c001`
+  - 원문: “The most significant change for MY26 is the addition of the dual voltage charging cable (standard across all trims) and the DC fast-charger adapter (ZEV states only).”
+- Kia America는 2026년 5월 4일 2026년형 EV6에 Plug & Charge 기능이 새로 적용돼 호환 충전기에 연결하면 인증과 결제가 Kia Charge Pass로 자동 처리된다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 종료 미정 · 출처: Kia America, 2026-05-04 발표, KIA ANNOUNCES PRICING FOR 2026 EV6, p.1 <https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2026-ev6-302760758.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2026-05#A1` · 문단 `43a47708fcd9930e-h2-c001`
+  - 원문: “Also new for 2026, the EV6 now features Kia Plug & Charge—enabling drivers to connect to a compatible charger. Linked to Kia Charge Pass, authentication and billing are handled automatically”
+- Hyundai Motor America는 2025년 10월 1일 2026년형 IONIQ 5 가격을 모델별로 7,600달러에서 9,800달러까지 낮추며 평균 인하액은 9,155달러라고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-10-01 발표, Hyundai Lowers Price on 2026 IONIQ 5 EV Lineup, p.1 <https://www.prnewswire.com/news-releases/hyundai-lowers-price-on-2026-ioniq-5-ev-lineup-302572865.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-10#A1` · 문단 `8cb900911c1545a3-h2-c001`
+  - 원문: “Average price reduction for all 2026 IONIQ 5 models is $9,155”
+- Hyundai Motor America는 2025년 10월 1일 2026년형 IONIQ 5 SE의 가격이 MSRP 35,000달러부터 시작한다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-10-01 발표, Hyundai Lowers Price on 2026 IONIQ 5 EV Lineup, p.1 <https://www.prnewswire.com/news-releases/hyundai-lowers-price-on-2026-ioniq-5-ev-lineup-302572865.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-10#A1` · 문단 `8cb900911c1545a3-h2-c001`
+  - 원문: “Pricing for the exceptionally well-equipped 2026 IONIQ 5 SE begins at $35,000 MSRP”
+- Hyundai Motor America는 2025년 10월 1일 2025년형 IONIQ 5에는 7,500달러 현금 인센티브가 계속 적용된다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-10-01 발표, Hyundai Lowers Price on 2026 IONIQ 5 EV Lineup, p.1 <https://www.prnewswire.com/news-releases/hyundai-lowers-price-on-2026-ioniq-5-ev-lineup-302572865.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-10#A1` · 문단 `8cb900911c1545a3-h2-c001`
+  - 원문: “$7,500 cash incentive carries over for 2025 IONIQ 5 models”
+- Hyundai Motor America는 2025년 10월 1일 2026년형 IONIQ 5 전 모델에 Level 1과 Level 2 겸용 듀얼 암페어 충전기를 기본 포함한다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-10-01 발표, Hyundai Lowers Price on 2026 IONIQ 5 EV Lineup, p.1 <https://www.prnewswire.com/news-releases/hyundai-lowers-price-on-2026-ioniq-5-ev-lineup-302572865.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-IONIQ5@2025-10#A1` · 문단 `8cb900911c1545a3-h2-c001`
+  - 원문: “Dual amperage Level 1 / Level 2 combination charger now included with all models”
+- Hyundai Motor America는 2025년 8월 1일 발표에서, 신규 고객 혜택 프로그램 'Hyundai Rewards'를 출시한다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-08-01 발표, 04_HMA_2025년_7월_미국판매실적_공식보도자료.pdf, p.3 <https://www.hyundainews.com/releases/4524>
+  - 근거: `F-US-OEM-LOYALTY_CONQUEST-BRAND_HYUNDAI@2025-07#A1` · 문단 `7706d327a179ce08-p3-c007`
+  - 원문: “Hyundai Launches New Customer Rewards Program: As part of its commitment to an excellent customer experience, Hyundai Motor America is launching a new customer benefits program, Hyundai Rewards.”
+- Hyundai Rewards 프로그램은 현대차의 신규 및 기존 소유자에게 신차와 블루링크(Bluelink) 서비스 할인을 제공한다고 Hyundai Motor America가 2025년 8월 1일 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-08-01 발표, 04_HMA_2025년_7월_미국판매실적_공식보도자료.pdf, p.3 <https://www.hyundainews.com/releases/4524>
+  - 근거: `F-US-OEM-LOYALTY_CONQUEST-BRAND_HYUNDAI@2025-07#A1` · 문단 `7706d327a179ce08-p3-c007` (같은 원문 문단의 다른 사실)
+  - 원문: “The new program offers new and current Hyundai owners discounts on new vehicles and Bluelink™ services.”
+- Hyundai Motor America는 2025년 5월 2일 2026년형 IONIQ 9을 새로 구매하거나 리스하는 고객에게 ChargePoint Home Flex Level 2 충전기 또는 400달러 충전 크레딧 중 하나를 선택해 제공한다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-05-02 발표, Assembled-In-America 2026 Hyundai IONIQ 9 EV Delivers 300+ Miles of Range From $58,955, p.1 <https://www.prnewswire.com/news-releases/assembled-in-america-2026-hyundai-ioniq-9-ev-delivers-300-miles-of-range-from-58-955--302444667.html>
+  - 근거: `F-US-SUP-PLANT_START-IONIQ9@2025-05#A1` · 문단 `2af5a5eff3db6dd0-h2-c003`
+  - 원문: “Customers who purchase or lease any new 2026 Hyundai IONIQ 9 model are eligible for their choice of a ChargePoint® Home Flex Level 2iv charger or a $400 charging credit.”
+- Hyundai Motor America는 2025년 4월 1일 발표에서 무상 ChargePoint 가정용 충전기 또는 400달러 충전 크레딧 제공 혜택을 2025년형 IONIQ 6, 2024년형 IONIQ 6, 2024년형 IONIQ 5로 확대했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-04-01 발표, Hyundai Motor America Reports Record-Breaking March 2025 and Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-march-2025-and-q1-sales-302416683.html>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-IONIQ5@2025-04#A1` · 문단 `fad7cc0adb9a72ef-h2-c006`
+  - 원문: “Hyundai Expands Complimentary ChargePoint® Home Charger or $400 Charging Credit Offer: Hyundai announced the expansion of its complimentary home charger and charging credit offers to the 2025 IONIQ 6, 2024 IONIQ 6, and 2024 IONIQ 5 models.”
+- Hyundai Motor America는 2025년 2월 1일 발표한 자료에서 2025년형 IONIQ 5 전 라인업으로 무료 가정용 충전기와 충전 크레딧 제공을 확대했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-02-01 발표, Hyundai Motor America Reports Record-Breaking January 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-january-2025-sales-302365786.html>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-IONIQ5@2025-02#A1` · 문단 `1af4ce300cbc5523-h2-c005`
+  - 원문: “2025 IONIQ 5 Offers Customers Complimentary ChargePoint Charger or $400 Charging Credit: Hyundai announced the expansion of complimentary home charger and charging credit offers to the entire 2025 IONIQ 5 lineup.”
+- Hyundai Motor America는 새 2025년형 IONIQ 5를 구매하거나 리스하는 미국 고객이 ChargePoint Home Flex 레벨 2 충전기 또는 400달러 충전 크레딧 중 하나를 받을 수 있다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-02-01 발표, Hyundai Motor America Reports Record-Breaking January 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-january-2025-sales-302365786.html>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-IONIQ5@2025-02#A1` · 문단 `1af4ce300cbc5523-h2-c005`
+  - 원문: “Customers who purchase or lease any new 2025 Hyundai IONIQ 5 model are eligible for of a ChargePoint Home Flex Level 2 charger or a $400 charging credit.”
+- 삼성증권은 2024년 7월 30일 보고서에서 기아가 전기차 판매를 늘리기 위해 2024년 하반기 미국 시장 인센티브를 1,600~1,700달러 수준까지 확대할 것으로 전망했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-07 · 영향 기간: 2024-07 ~ 2024-12 · 출처: 삼성증권, 2024-07-30 발표, [기아] 2Q24 Review: 미국 M/S로 성장성을 입증해야 하는 시기, p.1 <https://m.stock.naver.com/research/company/75907>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_KIA@2024-07#A2` · 문단 `059116894851316a-p3-c004`
+  - 원문: “8.5% → 1H24: 54%. 2Q24에 미국 시장 인센티브는 1,300달러 수준(+200달러 QoQ), 하반기에는 전기차 판매 증가를 위해 1,600~1,700달러 수준까지 확대할 전망. • 미국 M/S 확대에 달린 주가: 하이브리드는 공급 여력이 제한되어 있고, 전기차는 수요둔 화로 인센티브 증가가 수요 확대로 이어지지 않는 상황. 8월에 카니발 하이”
+- 유진투자증권은 2024년 3월 20일 기아 기업 설명 요약에서 경쟁 심화와 가격 인하 등으로 기아의 EV 인센티브가 증가했다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: 유진투자증권, 2024-03-20 발표, [기아] Corporate Day 후기 : EV 빼고 다 좋다, p.1 <https://m.stock.naver.com/research/company/72286>
+  - 근거: `F-US-SUP-INVENTORY-BRAND_KIA@2024-03#A1` · 문단 `c4c568c47cf1d129-p3-c002`
+  - 원문: “| **인센티브:** 경쟁 심화와 가격 인하 등으로 EV 인센티브는 증가. 단, EV에 한해 인센티브 사용 중으로 판매대수 비중|”
+- 유진투자증권은 2024년 3월 20일 기아 기업 설명 요약에서 기아가 EV 판매 확대를 위해 인센티브를 EV에 한해 적극 사용하고 있으며 무리한 전기차 판매 확대 계획은 없다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: 유진투자증권, 2024-03-20 발표, [기아] Corporate Day 후기 : EV 빼고 다 좋다, p.1 <https://m.stock.naver.com/research/company/72286>
+  - 근거: `F-US-SUP-INVENTORY-BRAND_KIA@2024-03#A1` · 문단 `c4c568c47cf1d129-p3-c002`
+  - 원문: “| **Q4. 전기차 인센티브 전략의 변화 가능성과 현재 마진율은?** A4. 무리한 전기차 판매 확대 계획은 없음. 적정 수준|”
+- 유진투자증권은 2023년 12월 19일 현대차 Corporate Day 후기에서, 미국 인센티브가 4분기 계절성으로 상승 추세이며 전기차는 1만달러, 내연기관차는 1~2천달러 내외라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-12 · 영향 기간: 2023-10 ~ 2023-12 · 출처: 유진투자증권, 2023-12-19 발표, [현대차] Corporate Day 후기 : 유연 생산/하이브리드 판매 확대로 성장 지속, p.1 <https://m.stock.naver.com/research/company/70179>
+  - 근거: `F-NA-SUP-PLANT_START-BRAND_HYUNDAI@2023-12#A1` · 문단 `a8f8348fc438c4d4-p3-c002`
+  - 원문: “| 미국 인센티브 : 4분기 계절성으로 인해 상승 추세지만 전기차 1만달러, 내연기관차 1~2천달러 내외로 아직 판매|”
+- 유진투자증권은 2023년 12월 19일 현대차가 미국 전기차 시장점유율 확대보다 수익성을 제1 목표로 두고 과도한 인센티브를 지급하면서까지 판매를 늘리는 전략은 취하지 않을 계획이라고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-12 · 영향 기간: 2023-12 ~ 2023-12 · 출처: 유진투자증권, 2023-12-19 발표, [현대차] Corporate Day 후기 : 유연 생산/하이브리드 판매 확대로 성장 지속, p.1 <https://m.stock.naver.com/research/company/70179>
+  - 근거: `F-NA-SUP-PLANT_START-BRAND_HYUNDAI@2023-12#A1` · 문단 `a8f8348fc438c4d4-p3-c002`
+  - 원문: “| 미국 전기차 M/S 전략 : M/S 늘리는 것도 중요하지만 제1 목표는 수익성. 과도한 인센티브를 지급하면서까지 판매| |를 늘리는 전략을 취하지 않을 계획|”
+- 유안타증권은 2023년 9월 19일 리포트에서, 현대차가 미국에서 판매하는 EV 중 리스 등 IRA 혜택이 반영되는 물량을 제외한 나머지 약 50%에 대해 IRA 혜택에 상응하는 수준의 인센티브를 지급하는 것으로 추정했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 2023-09 · 출처: 유안타증권, 2023-09-19 발표, [현대차] ''Peak out'' 그 다음은, p.1 <https://m.stock.naver.com/research/company/67854>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2023-09#A1` · 문단 `a50cf96bbea51182-p3-c002`
+  - 원문: “최근 현지 판매되는 EV 중 약 40~50%는 리스 등 IRA 혜택이 반영되는 물량으로 관측. 나머지 약 50%에 대해서는 IRA 혜택에 상응하는 수준의 인센티브 지급이 이뤄지고 있는 것으로 추정.”
+- Hyundai Motor America는 2023년 10월 3일 발표에서 2023년 9월 활동으로 일부 현대 전기차를 구매하거나 리스하는 미국 고객에게 ChargePoint Home Flex 레벨 2 충전기를 무료로 주고 Hyundai Home Marketplace를 통한 설치 비용을 최대 600달러 깎아 준다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 종료 미정 · 출처: Hyundai Motor America, 2023-10-03 발표, Hyundai Motor America Reports September and Q3 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-september-and-q3-2023-sales-301945499.html>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2023-10#A1` · 문단 `00164a6c465a2991-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai is now offering customers who purchase or lease select Hyundai EVs a complimentary ChargePoint Home Flex Level 2 charger and up to $600 off installation using the Hyundai Home Marketplace.”
+- 한화투자증권은 2023년 10월 30일 보고서에서 기아의 2023년 3분기 영업이익 개선 요인으로 IRA 대응을 위한 하반기 북미 전기차 인센티브 증가 우려가 최소화된 효과(64억원)를 들었다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-12 · 출처: 한화투자증권, 2023-10-30 발표, [기아] [3Q23 Review] 시장 기대를 실적으로 증명하는 기업, p.1 <https://m.stock.naver.com/research/company/68806>
+  - 근거: `F-NA-OEM-CASH_ALLOWANCE-BRAND_KIA@2023-07#A2` · 문단 `7071c5e11d8d1360-p3-c001`
+  - 원문: “특히, 2Q까지 원가 상승 요인이었던 원자재 가격이 안정화되면서 재료비 감소 효과 (19.4억원) 및 IRA 대응 위한 하반기 북미 전기차 인센티브 증가 우려 최소화(64억원)로 4Q22부터 4개 분기 연속 두 자 릿수 영업이익률을 기록.”
+- 삼성증권은 2023년 7월 보고서에서 기아가 2023년 하반기에 미국 전기차 인센티브를 7,500달러로 확대해 전기차 판매를 늘릴 계획이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-12 · 출처: 삼성증권, 2023-07-07 발표, [기아] 2Q23 Preview: 전기차 시대 , Toyota 보다 비싸게 판다, p.2 <https://m.stock.naver.com/research/company/65944>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-EV6@2023-07#A1` · 문단 `bb396316b8c8315a-p3-c007`
+  - 원문: “존 조지아 공장에서 전기차를 생산 하면서, 3,750달러의 Tax Credit을 받게 될 전망. 현지 생산을 앞두고 2H23에는 인센티브 확대(7,500 달러)로, 전기차 판매를 증가시킬 계획. Samsung Securities (Korea) www.samsungpop.com 2”
+- 대신증권은 2023년 8월 7일 보고서에서 북미에서 IRA 보조금이 지급되지 않는 영향으로 현대차의 전기차 자체 인센티브가 확대되었다고 보았다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-07 · 출처: 대신증권, 2023-08-07 발표, [현대차] 과한 우려엔 실적이 약, p.1 <https://m.stock.naver.com/research/company/66992>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2023-08#A1` · 문단 `0bb242e25f5f2dcd-p3-c001`
+  - 원문: “특히, IRA 보조금 미지급에 따른 전기차 자체 인센 확대 영향 감안 시, ICE 인센티브 상승 움직임은 제한적.”
+- Kia America는 2023년 6월 1일 발표에서, 우량 구매 고객이 신형 2023 Kia EV6를 구매할 때 Kia Finance America를 통해 표준 금리 할부 보너스 캐시를 최대 3,750달러 받을 수 있다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-07 · 출처: Kia America, 2023-06-01 발표, KIA AMERICA'S GROWTH CONTINUES WITH TENTH STRAIGHT YEAR-OVER-YEAR MONTHLY SALES INCREASES, p.1 <https://www.prnewswire.com/news-releases/kia-americas-growth-continues-with-tenth-straight-year-over-year-monthly-sales-increases-301839678.html>
+  - 근거: `F-US-OEM-APR_OFFER-EV6@2023-06#A1` · 문단 `af4ac03cfe0fbd47-h2-c005`
+  - 원문: “lternatively, for well-qualified buyers, Kia Finance America is offering up to $3,750 in standard-rate finance bonus cash towards the purchase of a new 2023 Kia EV63.”
+- Kia America는 2023년 6월 1일 발표에서, 신형 2023 EV6를 리스하는 우량 고객에게 2023년 7월 5일까지 7,500달러의 EV 리스 보너스(자본화 비용 차감 방식)를 제공한다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-07 · 출처: Kia America, 2023-06-01 발표, KIA AMERICA'S GROWTH CONTINUES WITH TENTH STRAIGHT YEAR-OVER-YEAR MONTHLY SALES INCREASES, p.1 <https://www.prnewswire.com/news-releases/kia-americas-growth-continues-with-tenth-straight-year-over-year-monthly-sales-increases-301839678.html>
+  - 근거: `F-US-OEM-LEASE_CASH-EV6@2023-06#A1` · 문단 `af4ac03cfe0fbd47-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “A $7,500 EV lease bonus on the lease of a new 2023 EV6. The bonus is applied as a capitalized cost reduction and is available to well-qualified lessees from now until July 5, 2023.”
+- Kia America는 2023년 6월 1일 발표에서, Kia Finance 승인을 받은 우량 고객이 2023 EV6 Wind RWD를 36개월 동안 월 499달러에 리스할 수 있으며 계약 시점에 4,999달러를 낸다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-07 · 출처: Kia America, 2023-06-01 발표, KIA AMERICA'S GROWTH CONTINUES WITH TENTH STRAIGHT YEAR-OVER-YEAR MONTHLY SALES INCREASES, p.1 <https://www.prnewswire.com/news-releases/kia-americas-growth-continues-with-tenth-straight-year-over-year-monthly-sales-increases-301839678.html>
+  - 근거: `F-US-OEM-LEASE_OFFER-EV6@2023-06#A1` · 문단 `af4ac03cfe0fbd47-h2-c005`
+  - 원문: “ll-qualified lessees approved by Kia Finance can lease a 2023 EV6 Wind RWD for $499 a month for 36 months with $4,999 due at lease inception2. Alternatively, for well-qualified buyers, Kia Finance Ame”
+- 하이투자증권은 2023년 2월 21일 현대차 보고서에서, 현대차가 미국 전기차 리스 시장 경쟁 심화에 대응하려고 전기차를 월 단위로 구독할 수 있는 이볼브 플러스를 출시했다고 적었다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-02 · 영향 기간: 2023-02 ~ 종료 미정 · 출처: 하이투자증권, 2023-02-21 발표, [현대차] 나는 더 똑똑해질 거다, p.1 <https://m.stock.naver.com/research/company/63085>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2023-02#A1` · 문단 `365a1ff1b64227ab-p3-c012`
+  - 원문: “이에 대응하기 위해 전기차를 월 단위로 구독할 수 있는 이볼브 플러스를 출시하였다.”
+- Kia America는 2022년 11월 9일 2023년형 EV6 가격 발표에서, 신형 EV6 구매자 모두에게 Electrify America 충전망에서 쓸 수 있는 1,000kWh 무료 충전을 제공한다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-11 · 영향 기간: 2022-11 ~ 종료 미정 · 출처: Kia America, 2022-11-09 발표, Kia America announces 2023 EV6 pricing, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-2023-ev6-pricing-301672688.html>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-EV6@2022-11#A1` · 문단 `f9ca0eef0fd48e00-h2-c002`
+  - 원문: “As an added benefit, all buyers of a new EV6 will receive 1,000 kWh of complimentary charging through the Electrify America network of public charging stations,”
+
+## 3. 경쟁 차종 가격 경쟁력(가격 인하·할인 확대·신형 출시)
+
+- EV6의 경쟁 차종인 Ford Mustang Mach-E의 미국 시작가(MSRP)는 2026년 10월 22일 기준 $39,995이다.
+  - 대상: EV6 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-22 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-22 발표 <https://electrek.co/2026/10/22/2027-ford-mustang-mach-e-adds-range-starts-40000/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MACH_E@2026-10-22#1`
+  - 원문: “MY2027 announced; excl. $2,045 destination per source; Standard Range battery dropped; on-sale date later”
+- EV6의 경쟁 차종인 Ford Mustang Mach-E의 미국 시작가(MSRP)는 2021년 12월 8일 $43,895 → 2022년 8월 26일 $46,895 → 2023년 1월 31일 $45,995 → 2023년 5월 2일 $42,995 → 2024년 2월 20일 $39,895 → 2024년 3월 28일 $39,995 → 2024년 10월 21일 $36,495 → 2025년 5월 2일 $37,995 → 2025년 12월 4일 $37,795 → 2026년 10월 22일 $39,995로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV6 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-22 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-22 발표 <https://electrek.co/2023/05/02/ford-cuts-mustang-mach-e-prices-as-it-reopens-orders/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MACH_E@2026-10-22#1`
+  - 원문: “MY2027 announced; excl. $2,045 destination per source; Standard Range battery dropped; on-sale date later”
+- IONIQ 5의 경쟁 차종인 Ford Mustang Mach-E의 미국 시작가(MSRP)는 2026년 10월 22일 기준 $39,995이다.
+  - 대상: IONIQ 5 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-22 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-22 발표 <https://electrek.co/2026/10/22/2027-ford-mustang-mach-e-adds-range-starts-40000/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MACH_E@2026-10-22#1`
+  - 원문: “MY2027 announced; excl. $2,045 destination per source; Standard Range battery dropped; on-sale date later”
+- IONIQ 5의 경쟁 차종인 Ford Mustang Mach-E의 미국 시작가(MSRP)는 2021년 12월 8일 $43,895 → 2022년 8월 26일 $46,895 → 2023년 1월 31일 $45,995 → 2023년 5월 2일 $42,995 → 2024년 2월 20일 $39,895 → 2024년 3월 28일 $39,995 → 2024년 10월 21일 $36,495 → 2025년 5월 2일 $37,995 → 2025년 12월 4일 $37,795 → 2026년 10월 22일 $39,995로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 5 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10-22 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: electrek.co, 2026-10-22 발표 <https://electrek.co/2023/05/02/ford-cuts-mustang-mach-e-prices-as-it-reopens-orders/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MACH_E@2026-10-22#1`
+  - 원문: “MY2027 announced; excl. $2,045 destination per source; Standard Range battery dropped; on-sale date later”
+- EV6의 경쟁 차종인 Toyota bZ4X의 미국 시작가(MSRP)는 2026년 8월 18일 기준 $34,980이다.
+  - 대상: EV6 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08-18 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: electrek.co, 2026-08-18 발표 <https://electrek.co/2026/08/18/2027-toyota-bz-now-on-sale-how-much-it-costs/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-BZ@2026-08-18#1`
+  - 원문: “MY2027; on-sale report; +$80 vs MY2026; excl. $1,595 delivery fee per source”
+- EV6의 경쟁 차종인 Toyota bZ4X의 미국 시작가(MSRP)는 2022년 4월 15일 $42,000 → 2023년 11월 29일 $43,070 → 2024년 12월 17일 $37,070 → 2025년 8월 21일 $34,900 → 2026년 8월 18일 $34,980으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV6 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08-18 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: electrek.co, 2026-08-18 발표 <https://electrek.co/2023/11/29/toyota-raises-2024-bz4x-price-with-special-financing-offer/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-BZ@2026-08-18#1`
+  - 원문: “MY2027; on-sale report; +$80 vs MY2026; excl. $1,595 delivery fee per source”
+- IONIQ 5의 경쟁 차종인 Toyota bZ4X의 미국 시작가(MSRP)는 2026년 8월 18일 기준 $34,980이다.
+  - 대상: IONIQ 5 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08-18 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: electrek.co, 2026-08-18 발표 <https://electrek.co/2026/08/18/2027-toyota-bz-now-on-sale-how-much-it-costs/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-BZ@2026-08-18#1`
+  - 원문: “MY2027; on-sale report; +$80 vs MY2026; excl. $1,595 delivery fee per source”
+- IONIQ 5의 경쟁 차종인 Toyota bZ4X의 미국 시작가(MSRP)는 2022년 4월 15일 $42,000 → 2023년 11월 29일 $43,070 → 2024년 12월 17일 $37,070 → 2025년 8월 21일 $34,900 → 2026년 8월 18일 $34,980으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 5 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08-18 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: electrek.co, 2026-08-18 발표 <https://electrek.co/2023/11/29/toyota-raises-2024-bz4x-price-with-special-financing-offer/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-BZ@2026-08-18#1`
+  - 원문: “MY2027; on-sale report; +$80 vs MY2026; excl. $1,595 delivery fee per source”
+- 2026년 8월 18일 기준 IONIQ 5의 경쟁 차종인 Toyota bZ4X의 미국 시작가(MSRP) $34,980은 IONIQ 5의 $35,250보다 $270 낮다.
+  - 대상: IONIQ 5 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08-18 · 영향 기간: 2026-08 ~ 종료 미정 · 출처: electrek.co, 2026-08-18 발표 <https://electrek.co/2026/08/18/2027-toyota-bz-now-on-sale-how-much-it-costs/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-BZ@2026-08-18#1`
+  - 원문: “MY2027; on-sale report; +$80 vs MY2026; excl. $1,595 delivery fee per source”
+- EV6의 미국 시작가(MSRP)는 2026년 5월 4일 기준 $37,900이다.
+  - 대상: EV6 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-05-04 · 영향 기간: 2026-05 ~ 종료 미정 · 출처: kiamedia.com, 2026-05-04 발표 <https://www.kiamedia.com/us/en/media/pressreleases/24658/kia-announces-pricing-for-2026-ev6>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV6@2026-05-04#1`
+  - 원문: “MY2026; dest $1,545; announced price; date per Carscoops coverage 4 May 2026”
+- EV6의 미국 시작가(MSRP)는 2022년 1월 25일 $40,900 → 2022년 11월 7일 $48,500 → 2023년 10월 19일 $42,600 → 2025년 4월 21일 $42,900 → 2026년 5월 4일 $37,900으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV6 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-05-04 · 영향 기간: 2026-05 ~ 종료 미정 · 출처: electrek.co, 2026-05-04 발표 <https://electrek.co/2022/11/07/2023-kia-ev6-price-starts-at-49795-7k-more-than-2022s-base-price/>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV6@2026-05-04#1`
+  - 원문: “MY2026; dest $1,545; announced price; date per Carscoops coverage 4 May 2026”
+- IONIQ 5의 경쟁 차종인 EV6의 미국 시작가(MSRP)는 2026년 5월 4일 기준 $37,900이다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-05-04 · 영향 기간: 2026-05 ~ 종료 미정 · 출처: kiamedia.com, 2026-05-04 발표 <https://www.kiamedia.com/us/en/media/pressreleases/24658/kia-announces-pricing-for-2026-ev6>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV6@2026-05-04#1`
+  - 원문: “MY2026; dest $1,545; announced price; date per Carscoops coverage 4 May 2026”
+- IONIQ 5의 경쟁 차종인 EV6의 미국 시작가(MSRP)는 2022년 1월 25일 $40,900 → 2022년 11월 7일 $48,500 → 2023년 10월 19일 $42,600 → 2025년 4월 21일 $42,900 → 2026년 5월 4일 $37,900으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 5 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-05-04 · 영향 기간: 2026-05 ~ 종료 미정 · 출처: electrek.co, 2026-05-04 발표 <https://electrek.co/2022/11/07/2023-kia-ev6-price-starts-at-49795-7k-more-than-2022s-base-price/>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV6@2026-05-04#1`
+  - 원문: “MY2026; dest $1,545; announced price; date per Carscoops coverage 4 May 2026”
+- EV6의 경쟁 차종인 Tesla Model Y의 미국 시작가(MSRP)는 2025년 10월 7일 기준 $39,990이다.
+  - 대상: EV6 · 신뢰 B(T3·미검수·출처 2개) · 기준 시점: 2025-10-07 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: electrek.co, 2025-10-07 발표 <https://electrek.co/2025/10/07/tesla-releases-new-more-affordable-model-y-3-2k-more-than-last-week/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MODEL_Y@2025-10-07#1`
+  - 원문: “MY2026; Model Y Standard launched 2025-10-07; destination not stated in source. No change to $39,990 base found through Aug 2026 (May 2026 increase applied to Premium trims only per CNBC/Teslarati)”
+- EV6의 경쟁 차종인 Tesla Model Y의 미국 시작가(MSRP)는 2021년 11월 4일 $57,990 → 2021년 11월 12일 $58,990 → 2022년 3월 15일 $62,990 → 2022년 6월 15일 $65,990 → 2023년 1월 12일 $52,990 → 2023년 1월 24일 $53,490 → 2023년 2월 5일 $54,990 → 2023년 4월 6일 $49,990 → 2023년 4월 19일 $46,990 → 2023년 5월 12일 $47,490 → 2023년 6월 14일 $47,740 → 2023년 10월 3일 $43,990 → 2024년 2월 11일 $42,990 → 2024년 3월 1일 $43,990 → 2024년 4월 1일 $44,990 → 2024년 4월 19일 $42,990 → 2024년 5월 4일 $44,990 → 2025년 4월 9일 $48,990 → 2025년 5월 6일 $44,990 → 2025년 10월 7일 $39,990으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: EV6 · 신뢰 B(T3·미검수·출처 2개) · 기준 시점: 2025-10-07 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: electrek.co, 2025-10-07 발표 <https://electrek.co/2021/11/04/tesla-increases-model-3-y-prices-again-new-standard-paint/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MODEL_Y@2025-10-07#1`
+  - 원문: “MY2026; Model Y Standard launched 2025-10-07; destination not stated in source. No change to $39,990 base found through Aug 2026 (May 2026 increase applied to Premium trims only per CNBC/Teslarati)”
+- IONIQ 5의 경쟁 차종인 Tesla Model Y의 미국 시작가(MSRP)는 2025년 10월 7일 기준 $39,990이다.
+  - 대상: IONIQ 5 · 신뢰 B(T3·미검수·출처 2개) · 기준 시점: 2025-10-07 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: electrek.co, 2025-10-07 발표 <https://electrek.co/2025/10/07/tesla-releases-new-more-affordable-model-y-3-2k-more-than-last-week/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MODEL_Y@2025-10-07#1`
+  - 원문: “MY2026; Model Y Standard launched 2025-10-07; destination not stated in source. No change to $39,990 base found through Aug 2026 (May 2026 increase applied to Premium trims only per CNBC/Teslarati)”
+- IONIQ 5의 경쟁 차종인 Tesla Model Y의 미국 시작가(MSRP)는 2021년 11월 4일 $57,990 → 2021년 11월 12일 $58,990 → 2022년 3월 15일 $62,990 → 2022년 6월 15일 $65,990 → 2023년 1월 12일 $52,990 → 2023년 1월 24일 $53,490 → 2023년 2월 5일 $54,990 → 2023년 4월 6일 $49,990 → 2023년 4월 19일 $46,990 → 2023년 5월 12일 $47,490 → 2023년 6월 14일 $47,740 → 2023년 10월 3일 $43,990 → 2024년 2월 11일 $42,990 → 2024년 3월 1일 $43,990 → 2024년 4월 1일 $44,990 → 2024년 4월 19일 $42,990 → 2024년 5월 4일 $44,990 → 2025년 4월 9일 $48,990 → 2025년 5월 6일 $44,990 → 2025년 10월 7일 $39,990으로 바뀌어, 처음 기록보다 낮아졌다.
+  - 대상: IONIQ 5 · 신뢰 B(T3·미검수·출처 2개) · 기준 시점: 2025-10-07 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: electrek.co, 2025-10-07 발표 <https://electrek.co/2021/11/04/tesla-increases-model-3-y-prices-again-new-standard-paint/>
+  - 근거: `F-US-CMP-COMPETITOR_PRICE-MODEL_Y@2025-10-07#1`
+  - 원문: “MY2026; Model Y Standard launched 2025-10-07; destination not stated in source. No change to $39,990 base found through Aug 2026 (May 2026 increase applied to Premium trims only per CNBC/Teslarati)”
+- EV9의 미국 시작가(MSRP)는 2025년 5월 27일 기준 $54,900이다.
+  - 대상: EV9 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05-27 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: kiamedia.com, 2025-05-27 발표 <https://www.kiamedia.com/us/en/media/pressreleases/23308/kia-america-announces-2026-ev9-pricing>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV9@2025-05-27#1`
+  - 원문: “MY2026; dest $1,645 per Kia release/pricing page (InsideEVs implies $1,495); announced price 27 May 2025; base unchanged, other trims cut”
+- IONIQ 9의 경쟁 차종인 EV9의 미국 시작가(MSRP)는 2025년 5월 27일 기준 $54,900이다.
+  - 대상: IONIQ 9 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05-27 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: kiamedia.com, 2025-05-27 발표 <https://www.kiamedia.com/us/en/media/pressreleases/23308/kia-america-announces-2026-ev9-pricing>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV9@2025-05-27#1`
+  - 원문: “MY2026; dest $1,645 per Kia release/pricing page (InsideEVs implies $1,495); announced price 27 May 2025; base unchanged, other trims cut”
+- EV9의 경쟁 차종인 IONIQ 9의 미국 시작가(MSRP)는 2025년 4월 30일 기준 $58,955이다.
+  - 대상: EV9 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-04-30 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: hyundainews.com, 2025-04-30 발표 <https://www.hyundainews.com/assets/documents/original/65977-2026MYIONIQ930APR20251.pdf>
+  - 근거: `F-US-PRC-MSRP_CHANGE-IONIQ9@2025-04-30#1`
+  - 원문: “MY2026; dest $1,600; price sheet 2026A effective date; press release ~1-2 May 2025 ($60,555 incl. dest)”
+- IONIQ 9의 미국 시작가(MSRP)는 2025년 4월 30일 기준 $58,955이다.
+  - 대상: IONIQ 9 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-04-30 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: hyundainews.com, 2025-04-30 발표 <https://www.hyundainews.com/assets/documents/original/65977-2026MYIONIQ930APR20251.pdf>
+  - 근거: `F-US-PRC-MSRP_CHANGE-IONIQ9@2025-04-30#1`
+  - 원문: “MY2026; dest $1,600; price sheet 2026A effective date; press release ~1-2 May 2025 ($60,555 incl. dest)”
+- Kia America는 2025년형 EV9의 미국 MSRP(목적지 요금 1,495달러 제외)를 Light SR 54,900달러, Light LR 59,900달러, Wind 63,900달러, Land 69,900달러, GT-Line 73,900달러로 발표했다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-10-22 · 영향 기간: 2024-10 ~ 종료 미정 · 출처: Kia America, 2024-10-23 발표, KIA ANNOUNCES 2025 EV9 PRICING, p.1 <https://www.prnewswire.com/news-releases/kia-announces-2025-ev9-pricing-302282585.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV9@2024-10#A1` · 문단 `7fe02358a9f29c1d-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “| Pricing (excludes $1,495.00 destination)1 | | |---|---| | EV9 Light SR | $54,900 | | EV9 Light LR | $59,900 | | EV9 Wind | $63,900 | | EV9 Land | $69,900 | | EV9 GT-Line | $73,900 |”
+- Kia America는 2022년 11월 9일 발표에서, 2023년형 Kia EV6의 미국 시작 MSRP가 48,500달러(배송료 1,295달러 별도)라고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-11-09 · 영향 기간: 2022-11 ~ 종료 미정 · 출처: Kia America, 2022-11-09 발표, Kia America announces 2023 EV6 pricing, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-2023-ev6-pricing-301672688.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2022-11#A1` · 문단 `f9ca0eef0fd48e00-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Kia America today announced pricing for the 2023 Kia EV6. Entering its second model year, the EV6 CUV starts at an MSRP $48,500 (excludes $1,295 destination fee).”
+- Kia America는 2022년 11월 9일 발표에서, 2023년형 EV6의 기본형이 된 Wind RWD의 MSRP가 전년보다 1,000달러 오르는 데 그쳤다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-11-09 · 영향 기간: 2022-11 ~ 종료 미정 · 출처: Kia America, 2022-11-09 발표, Kia America announces 2023 EV6 pricing, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-2023-ev6-pricing-301672688.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2022-11#A1` · 문단 `f9ca0eef0fd48e00-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “the Wind RWD becomes the base EV6 for the 2023 model year, replacing the Light RWD. With just a $1,000 MSRP increase from last year,”
+- Kia America는 2026년 10월 26일 2027년형 EV6의 미국 시작가를 MSRP $37,900(별도 목적지 비용 $1,545)으로 발표했고, MSRP는 전년과 같다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-10 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: Kia America, 2026-10-26 발표, KIA ANNOUNCES PRICING FOR 2027 EV6, p.1 <https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2027-ev6-302918552.html>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV6@2026-10#A1` · 문단 `124ad6782fa7aca8-h2-c001`
+  - 원문: “- EV6 pricing starts at $37,9001 MSRP (plus $1,545 destination) - MSRP remains unchanged year-over-year”
+- Kia America는 2026년 10월 26일 EV6 MSRP 동결과 신형 EV3 전기 SUV 출시로 전기차를 더 구입하기 쉽게 만들고 있다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-10 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: Kia America, 2026-10-26 발표, KIA ANNOUNCES PRICING FOR 2027 EV6, p.1 <https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2027-ev6-302918552.html>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV6@2026-10#A1` · 문단 `124ad6782fa7aca8-h2-c001`
+  - 원문: “With the EV6 MSRP pricing unchanged and the launch of the all-new EV3 all-electric SUV, Kia is making EVs more attainable for those who embrace the fully electric lifestyle.”
+- Kia America가 2026년 10월 26일 발표한 2027년형 EV6의 트림별 MSRP는 Light SR RWD $37,900부터 GT-Line AWD $53,000까지다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-10 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: Kia America, 2026-10-26 발표, KIA ANNOUNCES PRICING FOR 2027 EV6, p.1 <https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2027-ev6-302918552.html>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV6@2026-10#A1` · 문단 `124ad6782fa7aca8-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “| Pricing – MSRP (excludes $1,545 destination)1 | | |---|---| | EV6 Light SR RWD | $37,900 | | EV6 Light LR RWD | $41,200 | | EV6 Light LR AWD | $45,200 | | EV6 Wind RWD | $44,800 | | EV6 Wind AWD | $48,800 | | GT-Line RWD | $48,700 | | GT-…”
+- Kia America는 2025년 4월 21일 2025년형 EV6의 미국 MSRP(목적지 요금 1,475달러 제외)를 Light 42,900달러, Light Long Range RWD 46,200달러, Light Long Range AWD 50,300달러, Wind 50,300달러, GT-Line 54,200달러, Wind AWD 54,300달러, GT-Line AWD 58,900달러, GT 63,800달러로 발표했다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Kia America, 2025-04-21 발표, KIA ANNOUNCES PRICING FOR 2025 EV6, p.1 <https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2025-ev6-302433669.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2025-04#A1` · 문단 `7227bbfa5f4dc6c2-h2-c001`
+  - 원문: “| EV6 Light | $42,900 | | EV6 Light Long Range RWD | $46,200 | | EV6 Light Long Range AWD | $50,300 | | EV6 Wind | $50,300 | | EV6 GT-Line | $54,200 | | EV6 Wind AWD | $54,300 | | EV6 GT-Line AWD | $58,900 | | EV6 GT | $63,800 |”
+- Kia America는 2025년 4월 21일 2025년형 EV6가 앞뒤 디자인을 크게 바꾸고 실내 완성도를 높였으며 트림을 재구성했다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Kia America, 2025-04-21 발표, KIA ANNOUNCES PRICING FOR 2025 EV6, p.1 <https://www.prnewswire.com/news-releases/kia-announces-pricing-for-2025-ev6-302433669.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2025-04#A1` · 문단 `7227bbfa5f4dc6c2-h2-c001`
+  - 원문: “Significantly refreshed for the new model year, the 2025 EV6 boasts updates to its front and rear design, elevated interior refinement, and thoughtfully repackaged trim levels”
+- Kia America는 2024년 10월 22일 2025년형 전기 3열 SUV EV9의 미국 가격을 발표하며, Light Long Range 트림만 700달러 오르고 나머지 트림은 2024년형과 같다고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-10 · 영향 기간: 2024-10 ~ 종료 미정 · 출처: Kia America, 2024-10-23 발표, KIA ANNOUNCES 2025 EV9 PRICING, p.1 <https://www.prnewswire.com/news-releases/kia-announces-2025-ev9-pricing-302282585.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV9@2024-10#A1` · 문단 `7fe02358a9f29c1d-h2-c001`
+  - 원문: “Kia America has announced pricing for the award-winning all-electric 2025 Kia EV9 three-row EV SUV, with only the Light Long Range trim seeing a modest increase of just $700. Pricing for all other trims remains a carryover from 2024.”
+- 유진투자증권은 2023년 12월 19일 기아 Corporate Day 후기에서 EV9이 한국 시장의 가격 저항으로 흥행에 실패했으나 미국 시장에 중점을 둔 차량으로 시작 가격 54,900달러의 합리적인 가격대로 출시해 판매를 끌어올리려 노력 중이라고 전했다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-12 · 영향 기간: 2023-12 ~ 2023-12 · 출처: 유진투자증권, 2023-12-19 발표, [기아] Corporate Day 후기 : 2024년 판매 증가/두 자릿수 수익성 유지할 계획, p.1 <https://m.stock.naver.com/research/company/70181>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV9@2023-12#A1` · 문단 `86d29e10b0676d6f-p3-c002`
+  - 원문: “EV9은 국내 시장의 가격 저항으로 흥행에 실패. 하지만, EV9은 미국 시장에 중점**| |**을 둔 차량으로 스타팅 가격 54,900달러로 합리적인 가격대로 출시해 판매 끌어올리기 위해 노력 중”
+- 교보증권은 2023년 7월 27일 보고서에서 현대차가 북미 전기차 업체들로 인한 전기차 가격 경쟁을 우려하면서도 이를 인센티브로 조절할 수 있다고 언급했다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-12 · 출처: 교보증권, 2023-07-27 발표, [현대차] 2Q23 Review: 연간 가이던스 상향, p.1 <https://m.stock.naver.com/research/company/66496>
+  - 근거: `F-NA-CMP-COMPETITOR_PRICE-MARKET@2023-07#A1` · 문단 `7c3eeff2fa66b094-p3-c001`
+  - 원문: “북미 EV업체로 인한 전기차 가격 경쟁 우려되나 인센티브로 조절 가능 언급.”
+- 하이투자증권은 2023년 2월 21일 현대차 보고서에서, 미국 시장의 가장 큰 변수는 IRA이며 2023년부터 경쟁사의 다양한 전기차 라인업 출시가 예정되어 있다고 적었다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-02 · 영향 기간: 2023-01 ~ 2023-12 · 출처: 하이투자증권, 2023-02-21 발표, [현대차] 나는 더 똑똑해질 거다, p.1 <https://m.stock.naver.com/research/company/63085>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-MARKET@2023-01#A1` · 문단 `365a1ff1b64227ab-p3-c012`
+  - 원문: “미국 시장에서의 가장 큰 변수는 역시 IRA 이다. 2023 년부터 경쟁사의 다양한 전기차”
+- 하나증권은 2022년 7월 25일 보고서에서 기아가 내년 상반기 출시할 EV9의 MSRP를 $5만~$7만 수준으로 생각 중이라고 정리했다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-07 · 영향 기간: 미상 · 출처: 하나증권, 2022-07-25 발표, [기아] 와우, 두 자릿수 이익률이네요, p.7 <https://m.stock.naver.com/research/company/59769>
+  - 근거: `F-US-PRC-MSRP_CHANGE-EV9@2022-07#A1` · 문단 `1fd014a49d95874c-p3-c013`
+  - 원문: “내년 상반기 출시될 EV9에 큰 기 대를 걸고 있음. MSRP 기준 $5만~$7만 수준을 생각 중인 차량임.”
+- Kia America는 2022년 2월 1일 발표에서, 미국에서 완전 신형 올전기 Kia EV6의 시작 가격이 40,900달러로 발표되었다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 종료 미정 · 출처: Kia America, 2022-02-01 발표, KIA AMERICA ANNOUNCES JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-january-sales-811140934.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-BRAND_KIA@2022-02#A1` · 문단 `1108663c01e1e8a3-h2-c002`
+  - 원문: “Pricing for the all-new, all-electric Kia EV6 was announced to start at $40,900.”
+- 하나증권은 2022년 7월 22일 현대차 2Q22 컨퍼런스콜 정리에서, 현대차가 2022년 상반기에 EV 차량 가격 인상으로 수익성을 개선했고 하반기에도 수익성 제고를 추진할 계획이라고 적었다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-06 · 출처: 하나증권, 2022-07-22 발표, [현대차] 와우, 분기 영업이익이 3조원, p.7 <https://m.stock.naver.com/research/company/59754>
+  - 근거: `F-US-PRC-MSRP_CHANGE-BRAND_HYUNDAI@2022-01#A1` · 문단 `637727bf45108801-p3-c015`
+  - 원문: “상반기 EV 차량 가 격 인상을 통해 수익성을 개선할 수 있었고, 하반기에도 수익성 제고를 추진할 계획 임.”
+- Rivian은 2024년 11월 7일 제출한 2024년 3분기 10-Q에서, 2024년 2분기에 2세대 R1 차량 판매를 시작했고 더 높은 효율과 성능을 위해 재설계됐다고 밝혔다.
+  - 대상: 경쟁:Rivian R1S · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q2 · 영향 기간: 2024-04 ~ 종료 미정 · 출처: Rivian (SEC filing), 2024-11-07 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000063/rivn-20240930.htm>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-UNMAPPED_SECOND_GENERATION_R1@2024-04#A1` · 문단 `930f0dc4c5752e21-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “In the second quarter of 2024, we began offering our second generation R1 vehicles, which have been reengineered for more efficiency and higher performance.”
+- Ford는 2023년 10월 27일 제출한 2023년 3분기 10-Q에서, 2023년 3분기 Ford Model e의 도매 판매량이 전년 같은 분기보다 44% 늘었고 이는 Mustang Mach-E 생산능력 확대를 반영한다고 밝혔다.
+  - 대상: 경쟁:Ford Mustang Mach-E · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q3 · 영향 기간: 2023-07 ~ 2023-09 · 출처: Ford (SEC filing), 2023-10-27 발표, FORD MOTOR CO 10-Q for period ended 2023-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799623000068/f-20230930.htm>
+  - 근거: `F-NA-SUP-PLANT_START-MACH_E@2023-07#A1` · 문단 `e84a5397cfee6de6-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “In the third quarter of 2023, Ford Model e’s wholesales increased 44% from a year ago, reflecting increased production capacity for Mustang Mach-E.”
+- Rivian은 2023년 11월 7일 제출한 2023년 3분기 10-Q에서, 인도된 차량에 대한 긍정적 반응과 주문 잔량(order bank)을 볼 때 R1T, R1S, EDV가 고객에게 호응을 얻는 것으로 보인다고 밝혔다.
+  - 대상: 경쟁:Rivian R1S · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q3 · 영향 기간: 2023-11 ~ 2023-11 · 출처: Rivian (SEC filing), 2023-11-07 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2023-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417823000058/rivn-20230930.htm>
+  - 근거: `F-NA-DEM-DEMAND_TREND-R1S@2023-11#A1` · 문단 `fabaa6369bb0ba27-h2-c002`
+  - 원문: “The R1T, R1S, and EDV appear to resonate with customers based on positive responses to vehicles delivered and our order bank.”
+- Tesla는 2023년 4월 24일 10-Q에서 원가 절감 노력, 원가 혁신 전략, 현지화 조달·생산이 자사 차량의 가격 경쟁력의 핵심이며 이를 통해 차량 가격을 경쟁력 있게 책정할 수 있었다고 밝혔다.
+  - 대상: 경쟁:Tesla Model Y · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q1 · 영향 기간: 2023-04 ~ 2023-04 · 출처: Tesla (SEC filing), 2023-04-24 발표, Tesla, Inc. 10-Q for period ended 2023-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000095017023013890/tsla-20230331.htm>
+  - 근거: `F-US-SUP-PLANT_START-MODEL_Y@2023-04#A1` · 문단 `48142866f5710aae-h2-c002`
+  - 원문: “Our cost reduction efforts, cost innovation strategies, and additional localized procurement and manufacturing are key to our vehicles’ affordability, and for example, have allowed us to competitively price our vehicles.”
+- Tesla는 2023년 4월 24일 10-Q에서 2023년 1분기까지 소비자 차량 440,808대를 생산하고 422,875대를 인도했다고 밝혔다.
+  - 대상: 경쟁:Tesla Model Y · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q1 · 영향 기간: 2023-01 ~ 2023-03 · 출처: Tesla (SEC filing), 2023-04-24 발표, Tesla, Inc. 10-Q for period ended 2023-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000095017023013890/tsla-20230331.htm>
+  - 근거: `F-US-SUP-PLANT_START-MODEL_Y@2023-04#A1` · 문단 `48142866f5710aae-h2-c002`
+  - 원문: “In 2023, we produced 440,808 consumer vehicles and delivered 422,875 consumer vehicles through the first quarter.”
+
+## 4. 충전 인프라·충전 정책
+
+- Hyundai Motor North America는 2023년 11월 1일 발표에서 미국과 캐나다에서 판매하는 전기차에 북미충전표준(NACS) 포트를 채택하며, 미국에서는 2024년 4분기부터 신형·부분변경 현대 전기차에 NACS 포트만 장착한다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-11-01 · 영향 기간: 2024-10 ~ 종료 미정 · 출처: Hyundai Motor America, 2023-11-01 발표, Hyundai Motor America Reports October 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-october-2023-sales-301974018.html>
+  - 근거: `F-NA-PRD-MODEL_YEAR_CHANGE-BRAND_HYUNDAI@2024-10#A1` · 문단 `ba4343c6c78ede77-h2-c004`
+  - 원문: “Hyundai Motor North America announced that it is adopting North American Charging Standard (NACS) ports for its electric vehicles (EVs) in the United States and Canada. In the United States, all-new or refreshed Hyundai EVs will come exclus…”
+- 미국의 대체연료 급유설비 세액공제는 적격 가정용 충전기 설치에 충전 포트당 최대 1,000달러를 주며, 2026년 6월 이후 종료된다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026-06 · 영향 기간: 2026-06 ~ 2026-06 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.202 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-REG-EMISSION_REGULATION-MARKET@2026-02#A1` · 문단 `7f0e1575fa3679fe-p3-c552` (같은 원문 문단의 다른 사실)
+  - 원문: “Following the OBBBA, the Alternative Fuel Vehicle Refuelling Property Credit, which provides a tax credit of up to USD 1 000 per charging port for the installation of eligible residential chargers, will end after June 2026.”
+- 2026년 4월 기준 미국 19개 주에서 NEVI 지원 급속 충전기 약 550기가 가동 중이며, 1,000기는 FY2022~25 예산으로 지원이 확정됐고 42개 주가 FY2026 계획을 승인받았다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-04 · 영향 기간: 2026-04 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.112 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-02#A1` · 문단 `7f0e1575fa3679fe-p3-c310` (같은 원문 문단의 다른 사실)
+  - 원문: “As of April 2026, around 550 NEVI-funded fast charging points were operational across 19 states, representing only a small share of public charging points. However, another 1 000 charging points have already been fully awarded funding from …”
+- Kia America는 2026년 4월 1일 발표에서 완성차 8개사가 만든 전기차 충전 합작사 IONNA가 설립 2주년을 맞았고, 24개월 동안 미국 전역에서 4,700개 넘는 충전 베이를 계약했다고 밝혔다.
+  - 대상: EV시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 미상 · 출처: Kia America, 2026-04-01 발표, KIA AMERICA POSTS HIGHEST FIRST QUARTER SALES TOTAL IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-quarter-sales-total-in-company-history-302731099.html>
+  - 근거: `F-US-OTH-OTHER-MARKET@2026-04#A2` · 문단 `d3ba692d22988820-h2-c003`
+  - 원문: “IONNA, the EV Charging joint venture born of eight leading automakers celebrated its second anniversary. In just 24 months, IONNA has more than 4,700 bays contracted nationwide, with nearly 1,500 currently in construction.”
+- Kia America는 2026년 4월 1일 발표에서 IONNA의 미국 충전 베이 중 약 1,500개가 건설 중이라고 밝혔다.
+  - 대상: EV시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 미상 · 출처: Kia America, 2026-04-01 발표, KIA AMERICA POSTS HIGHEST FIRST QUARTER SALES TOTAL IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-quarter-sales-total-in-company-history-302731099.html>
+  - 근거: `F-US-OTH-OTHER-MARKET@2026-04#A2` · 문단 `d3ba692d22988820-h2-c003`
+  - 원문: “IONNA, the EV Charging joint venture born of eight leading automakers celebrated its second anniversary. In just 24 months, IONNA has more than 4,700 bays contracted nationwide, with nearly 1,500 currently in construction.”
+- Hyundai Motor America는 2026년 4월 1일 발표에서 8개 완성차 업체가 만든 전기차 충전 합작사 IONNA가 2026년 3월 출범 2주년을 맞았으며, 2년간 전국 운전자가 쓸 수 있는 도로 여행용 충전 네트워크를 구축해 확장하고 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: Hyundai Motor America, 2026-04-01 발표, Hyundai Motor America Reports March 2026 and Record-Breaking Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-march-2026-and-record-breaking-q1-sales-302731430.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ9@2026-04#A1` · 문단 `346d357ca469ac3d-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “IONNA Celebrates Second Anniversary: IONNA, the EV charging joint venture formed by eight automakers, marked its second anniversary by highlighting that, in two years, it has built a live, expanding road‑trip-ready charging network serving …”
+- IEA는 미국 연방 정부의 전기차 충전 인프라 지원 예산이 대부분 2026년에 끝날 예정이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.202 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-REG-EMISSION_REGULATION-MARKET@2026-02#A1` · 문단 `7f0e1575fa3679fe-p3-c552`
+  - 원문: “In addition, US federal government funding for EV charging infrastructure is largely due to end in 2026.”
+- 미국 NEVI 프로그램은 2026년이 마지막 해이며 2022~2026 회계연도 배정액은 50억 달러이고, IEA는 NEVI 지원 신규 충전소가 앞으로 몇 년간 계속 문을 열 것이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.202 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-REG-EMISSION_REGULATION-MARKET@2026-02#A1` · 문단 `7f0e1575fa3679fe-p3-c552`
+  - 원문: “In addition, 2026 will be the final year of the National Electric Vehicle Infrastructure (NEVI) Funding Program, which has an allocation of USD 5 billion (from fiscal year 2022 to 2026) to support the deployment of EV charging infrastructur…”
+- 미국의 2025년 말 공공 충전기 1기당 전기 경량차는 33대이며, 2020년의 20대 미만에서 계속 늘었다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-12 · 영향 기간: 2025-12 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.112 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-02#A1` · 문단 `7f0e1575fa3679fe-p3-c310`
+  - 원문: “By the end of 2025, the United States had 33 electric LDVs per public charging point, a value that has continued growing steadily this decade, from less than 20 electric LDVs per charging point in 2020.”
+- 미국 연방도로청(FHWA)은 2025년 8월에 새 NEVI 임시 지침을 내 충전 인프라 설치의 유연성을 높였고 50마일 간격 요구를 없앴다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.243 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-OTH-OTHER-MARKET@2025-08#A1` · 문단 `7f0e1575fa3679fe-p3-c679`
+  - 원문: “In August 2025, the Federal Highway Administration (FHWA) issued new, interim NEVI guidance giving states more flexibility for the charging infrastructure deployment, including removing the 50-mile spacing requirement.”
+- 미국 주 정부는 대체연료 회랑이 경량차 충전 범위를 충분히 갖췄다고 판단하면 NEVI 자금을 중·대형차용 충전기와 기존 충전소 개선에도 쓸 수 있다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.243 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-OTH-OTHER-MARKET@2025-08#A1` · 문단 `7f0e1575fa3679fe-p3-c679`
+  - 원문: “States also may now choose to use NEVI funding for medium- and heavy-duty chargers and upgrades to existing stations, once the state has concluded that alternative fuel corridors have sufficient LDV charging coverage.”
+- 미국 OBBBA는 전기차와 전기차 충전 인프라를 지원하던 여러 연방 프로그램을 끝냈다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.202 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-REG-EMISSION_REGULATION-MARKET@2026-02#A1` · 문단 `7f0e1575fa3679fe-p3-c552`
+  - 원문: “The One Big Beautiful Bill Act (OBBBA) ended several federal programmes supporting EVs and EV charging infrastructure.”
+- Kia America는 2025년 5월 1일 발표에서 기아가 CCS와 NACS 충전 표준을 모두 채택해 미국 전역 40,000개 이상의 충전 지점을 이용할 수 있게 됐다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: Kia America, 2025-05-01 발표, KIA AMERICA'S RECORD-BREAKING SALES RUN CONTINUES IN APRIL, p.1 <https://www.prnewswire.com/news-releases/kia-americas-record-breaking-sales-run-continues-in-april-302443823.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2025-05#A1` · 문단 `8f8c182d712cfe50-h2-c002`
+  - 원문: “since Kia adopted both CCS and NACS charging standards, which opens access to more than 40,000 charging points nationwide”
+- Hyundai Motor America는 2025년 4월 1일 발표에서 CCS 포트를 갖춘 미국 현대차 KONA Electric, IONIQ Electric 해치백, IONIQ 5, IONIQ 6 소유자가 NACS 어댑터로 미국 내 Tesla Supercharger 20,000기를 이용할 수 있게 된다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-04-01 발표, Hyundai Motor America Reports Record-Breaking March 2025 and Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-march-2025-and-q1-sales-302416683.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-04#A1` · 문단 `fad7cc0adb9a72ef-h2-c006`
+  - 원문: “models equipped with a Combined Charging System (CCS) port will gain access to 20,000 Tesla Superchargers in the United States using a North American Charging Standard (NACS) adapter. Current owners”
+- Hyundai Motor America는 2025년 4월 1일 발표에서 2025년 1월 31일 이전에 전기차를 구입한 현대차 소유자에게 4월 7일 주간부터 NACS 어댑터 수령 안내 이메일을 보내기 시작한다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-04-01 발표, Hyundai Motor America Reports Record-Breaking March 2025 and Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-march-2025-and-q1-sales-302416683.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-04#A1` · 문단 `fad7cc0adb9a72ef-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “Current owners of Hyundai EVs who bought their vehicles on or before January 31, 2025, will begin receiving emails with instructions on how to redeem their adapters starting the week of April 7.”
+- Kia America는 2025년 4월 1일 발표에서 Wallbox가 Quasar 2 양방향 충전기의 사전 주문을 시작했으며, 이는 기아 EV9과 호환되는 최초의 양방향 충전기라고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Kia America, 2025-04-01 발표, KIA AMERICA ACHIEVES HIGHEST MARCH AND FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-achieves-highest-march-and-first-quarter-sales-in-company-history-302416718.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV9@2025-04#A1` · 문단 `29a7f89f56d3b992-h2-c003`
+  - 원문: “Wallbox announced preorder availability of the Quasar 2 (including the accompanying Power Recovery Unit), the first compatible bidirectional charger to work with the Kia EV9.”
+- Kia America는 2025년 4월 1일 발표에서 자격을 갖춘 미국 EV9 소유자와 리스 고객이 Quasar 2와 Power Recovery Unit을 선착순으로 사전 주문할 수 있다고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Kia America, 2025-04-01 발표, KIA AMERICA ACHIEVES HIGHEST MARCH AND FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-achieves-highest-march-and-first-quarter-sales-in-company-history-302416718.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV9@2025-04#A1` · 문단 `29a7f89f56d3b992-h2-c003`
+  - 원문: “Eligible EV9 owners and lessees are now able to pre-order the Quasar 2 and Power Recovery Unit on a first-come, first-served basis.”
+- Hyundai Motor America는 2025년 3월 1일 발표에서, BMW, GM, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis, Toyota가 설립한 충전망 합작사 IONNA가 공개 베타에서 전국 단위 정식 출시 단계로 전환한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 종료 미정 · 출처: Hyundai Motor America, 2025-03-01 발표, Hyundai Motor America Reports Record-Breaking February 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2025-sales-302389264.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ5@2025-01#A1` · 문단 `6a4ecd7d1912c1d2-h2-c004`
+  - 원문: “IONNA Enters National Release Phase: IONNA, the joint venture founded by the world's leading automakers - BMW, General Motors, Honda, Hyundai, Kia, Mercedes-Benz, Stellantis, and Toyota - announced its transition from public beta to full-sc…”
+- Kia America는 2025년 3월 1일 발표에서, 완성차 업체들이 세운 합작사 이오나(Ionna)의 충전 네트워크가 베타 접근에서 전국 정식 출시로 전환한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 종료 미정 · 출처: Kia America, 2025-03-01 발표, BEST-EVER FEBRUARY LIFTS KIA AMERICA TO FIFTH CONSECUTIVE MONTHLY SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/best-ever-february-lifts-kia-america-to-fifth-consecutive-monthly-sales-record-302389243.html>
+  - 근거: `F-US-OTH-OTHER-MARKET@2025-01#A2` · 문단 `097e673848056028-h2-c003`
+  - 원문: “Kia celebrated the national expansion of the Ionna charging network as the joint venture founded by the world's leading automakers announced its transition from beta access to full-scale national release.”
+- 이오나(Ionna)는 2025년 중 고속 충전이 가능한 충전 베이 1,000개 이상을 가동할 계획이라고 Kia America가 2025년 3월 1일 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-01 ~ 2025-12 · 출처: Kia America, 2025-03-01 발표, BEST-EVER FEBRUARY LIFTS KIA AMERICA TO FIFTH CONSECUTIVE MONTHLY SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/best-ever-february-lifts-kia-america-to-fifth-consecutive-monthly-sales-record-302389243.html>
+  - 근거: `F-US-OTH-OTHER-MARKET@2025-01#A2` · 문단 `097e673848056028-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “With plans to bring over 1,000 high speed capable charging bays online in 2025, Ionna is delivering on its mission to provide the coverage drivers need, the reliability they deserve, and the amenities they desire.”
+- 미국 연방 NEVI 충전 인프라 지원 프로그램의 의무 이행은 2025년 2월부터 2026년 1월까지 중단됐다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 2026-01 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.112 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-02#A1` · 문단 `7f0e1575fa3679fe-p3-c310`
+  - 원문: “Program, one of the major government funding programmes for public fast charging points deployment along highway corridors, for which obligations were paused from February 2025 to January 2026.”
+- 미국의 2025년 공공 충전기 신규 설치는 사상 최대였으며 전년보다 20% 많았고, 급속·초급속 충전기는 30% 늘어 약 7만 기에 가까워졌다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 2026-01 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.112 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-MARKET@2025-02#A1` · 문단 `7f0e1575fa3679fe-p3-c310`
+  - 원문: “The United States saw a record number of public charging points added in 2025, with 20% more added than in the previous year.”
+- Tesla는 2025년 1월 30일 제출한 2024년 10-K에서, 다른 완성차 업체들이 북미충전표준(NACS) 채택과 Tesla 슈퍼차저 이용 계약을 발표했기 때문에 슈퍼차저 네트워크를 그에 맞춰 확장해야 한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: Tesla (SEC filing), 2025-01-30 발표, Tesla, Inc. 10-K for period ended 2024-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000162828025003063/tsla-20241231.htm>
+  - 근거: `F-NA-OTH-OTHER-MARKET@2025-01#A1` · 문단 `789f427eef70f047-h2-c007`
+  - 원문: “In particular, as other automotive manufacturers have announced their adoption of the North American Charging Standard (“NACS”) and agreements with us to utilize our Superchargers, we must correspondingly expand our network in order to ensu…”
+- Hyundai Motor America는 2025년 1월 3일 발표에서, 2025년 1월 31일 이전에 EV를 구매하거나 리스한 기존·신규 Hyundai EV 소유자가 MyHyundai 포털에서 무료 NACS DC 충전 어댑터(배송 포함)를 신청할 수 있다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-01 · 출처: Hyundai Motor America, 2025-01-03 발표, Hyundai Motor America Reports All-Time December, Q4 and 2024 Sales Records, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-december-q4-and-2024-sales-records-302341746.html>
+  - 근거: `F-US-OEM-LOYALTY_CONQUEST-BRAND_HYUNDAI@2025-01#A1` · 문단 `d57b6d975ab28c9e-h2-c004`
+  - 원문: “Current and new Hyundai EV owners who have purchased or leased their vehicle on or before January 31, 2025 will be able to request a free NACS adapter (shipping included) through the MyHyundai owner portal.”
+- Kia America는 2023년 11월 1일 발표에서, Kia 전기차 고객이 미국·캐나다·멕시코의 테슬라 슈퍼차저 12,000기를 이용할 수 있게 된다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-10 · 영향 기간: 2024-10 ~ 종료 미정 · 출처: Kia America, 2023-11-01 발표, KIA AMERICA POSTS HIGHEST OCTOBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-october-sales-in-company-history-301973832.html>
+  - 근거: `F-NA-DEM-DEMAND_TREND-BRAND_KIA@2024-10#A1` · 문단 `337b67302f2c4793-h2-c003`
+  - 원문: “Kia America announced that its electric vehicle customers1 will have access to 12,000 Tesla Superchargers across the U.S., Canada and Mexico. Starting from Q4 2024, Kia plans to build the North Ameri”
+- Kia는 2023년 11월 1일 발표에서, 2024년 4분기부터 미국·캐나다·멕시코에서 판매하는 신규 전기차에 북미 충전 표준(NACS) 포트를 탑재할 계획이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-10 · 영향 기간: 2024-10 ~ 종료 미정 · 출처: Kia America, 2023-11-01 발표, KIA AMERICA POSTS HIGHEST OCTOBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-october-sales-in-company-history-301973832.html>
+  - 근거: `F-NA-DEM-DEMAND_TREND-BRAND_KIA@2024-10#A1` · 문단 `337b67302f2c4793-h2-c003`
+  - 원문: “Starting from Q4 2024, Kia plans to build the North American Charging Standard (NACS) port into new electric vehicles sold in the U.S., Canada and Mexico”
+- Kia America는 2024년 10월 1일 발표에서 2024년 9월 4일 이후 신형 2024·2025년형 EV9 또는 2024년형 EV6를 인도받는 미국 고객에게 NACS 어댑터를 무상으로 제공한다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-09 · 영향 기간: 2024-09 ~ 종료 미정 · 출처: Kia America, 2024-10-01 발표, RECORD-BREAKING SEPTEMBER FOR KIA AMERICA'S ALL-ELECTRIC AND PLUG-IN HYBRID MODELS, p.1 <https://www.prnewswire.com/news-releases/record-breaking-september-for-kia-americas-all-electric-and-plug-in-hybrid-models-302263666.html>
+  - 근거: `F-US-OTH-OTHER-EV6@2024-09#A1` · 문단 `b6d692ad5f6fd596-h2-c002`
+  - 원문: “Customers who take delivery of a new 2024 or 2025 Kia EV9 or 2024 Kia EV6 after September 4, 2024, will receive an adapter free of charge”
+- Kia America는 2024년 10월 1일 발표에서 EV6·EV9 고객이 NACS 어댑터로 미국 내 16,500기 이상의 NACS 급속충전기(DC)를 쓸 수 있게 되며, 해당 충전기 이용은 2025년 1월 15일부터로 계획돼 있다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-09 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: Kia America, 2024-10-01 발표, RECORD-BREAKING SEPTEMBER FOR KIA AMERICA'S ALL-ELECTRIC AND PLUG-IN HYBRID MODELS, p.1 <https://www.prnewswire.com/news-releases/record-breaking-september-for-kia-americas-all-electric-and-plug-in-hybrid-models-302263666.html>
+  - 근거: `F-US-OTH-OTHER-EV9@2024-09#A1` · 문단 `b6d692ad5f6fd596-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “will receive an adapter free of charge that will allow them access to more than 16,500 NACS DC fast chargers in the U.S.”
+- Kia America는 2024년 10월 1일 발표에서 2024년 9월 4일 이전에 EV6·EV9·Niro EV를 인도받은 고객은 이후 공식 기아 딜러에서 NACS 어댑터를 구매할 수 있다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-09 · 영향 기간: 2024-09 ~ 종료 미정 · 출처: Kia America, 2024-10-01 발표, RECORD-BREAKING SEPTEMBER FOR KIA AMERICA'S ALL-ELECTRIC AND PLUG-IN HYBRID MODELS, p.1 <https://www.prnewswire.com/news-releases/record-breaking-september-for-kia-americas-all-electric-and-plug-in-hybrid-models-302263666.html>
+  - 근거: `F-US-OTH-OTHER-EV9@2024-09#A1` · 문단 `b6d692ad5f6fd596-h2-c002`
+  - 원문: “Kia EV6, EV9 and Niro EV customers who took delivery prior to September 4, 2024, will have the opportunity to purchase an adapter from an authorized Kia dealer at a later date.”
+- BMW 그룹, GM, 혼다, 현대차, 기아, 메르세데스-벤츠 그룹, 스텔란티스 7개 완성차 업체는 2023년 7월 북미에서 고출력 충전 접근을 크게 넓힐 새 충전 네트워크 합작회사를 만들기로 했다고 Hyundai Motor America가 2023년 8월 1일 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 종료 미정 · 출처: Hyundai Motor America, 2023-08-01 발표, Hyundai Motor America Reports Record-Breaking Retail July 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-retail-july-2023-sales-301890245.html>
+  - 근거: `F-NA-OTH-OTHER-MARKET@2023-08#A1` · 문단 `3fc914a70503ca69-h2-c003`
+  - 원문: “Seven major global automakers – BMW Group, General Motors, Honda, Hyundai, Kia, MercedesBenz Group, Stellantis NV – will create an unprecedented new charging network joint venture that will significantly expand access to high-powered chargi…”
+- 삼성증권은 2023년 6월 22일 현대차 보고서에서, 현대차가 북미에서 테슬라 슈퍼차저를 사용하면 단기 판매에는 도움이 될 수 있지만 충전 데이터와 부가서비스 기회(충전 앱, 결제 앱, 소프트웨어)를 잃을 수 있다고 분석했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-06 · 영향 기간: 미상 · 출처: 삼성증권, 2023-06-22 발표, [현대차] CEO Investor Day : 수소 기가 팩토리에서 EV를 생산한다, p.3 <https://m.stock.naver.com/research/company/65620>
+  - 근거: `F-US-OTH-OTHER-BRAND_HYUNDAI@2023-06#A1` · 문단 `47ae9d702881b565-p3-c010`
+  - 원문: “테슬라 슈퍼차저를 사용할 경우, 단기 판매에는 도움이 될 수 있지만, 충전 데이터, 부가서비스 기회(충전 앱, 결제 앱, 소프트웨어)를 잃게 될 수 있음.”
+- 삼성증권은 2023년 6월 22일 현대차 보고서에서, 현대차·기아의 상품경쟁력인 800V 고속충전이 테슬라 슈퍼차저와 Magic Duck 조합에서는 충전 속도가 느려져 차별화가 어렵다고 분석했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-06 · 영향 기간: 미상 · 출처: 삼성증권, 2023-06-22 발표, [현대차] CEO Investor Day : 수소 기가 팩토리에서 EV를 생산한다, p.3 <https://m.stock.naver.com/research/company/65620>
+  - 근거: `F-US-OTH-OTHER-BRAND_HYUNDAI@2023-06#A1` · 문단 `47ae9d702881b565-p3-c010`
+  - 원문: “또한 현대차/기아의 상품경쟁력인 800V 고속충전이 ‘테슬 라 슈퍼차저+Magic Duck’에서는 충전 속도가 느려 지면서 차별화가 어려움.”
+- Rivian은 2026년 4월 30일 제출한 2026년 1분기 10-Q에서 북미 전역에 자체 설계·제조한 직류(DC) 급속충전기 Rivian Adventure Network를 운영한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-Q1 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Rivian (SEC filing), 2026-04-30 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2026-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417826000035/rivn-20260331.htm>
+  - 근거: `F-US-CMP-COMPETITOR_OTHER-UNMAPPED_R1_GEN_2@2025-12#A1` · 문단 `c1b64bdb1e2ab1b4-h2-c007` (같은 원문 문단의 다른 사실)
+  - 원문: “We design, develop, and manufacture Rivian Adventure Network Direct Current fast chargers which we operate at sites across North America”
+- Rivian은 2026년 4월 30일 제출한 2026년 1분기 10-Q에서 Rivian Adventure Network의 95% 넘는 부분이 Rivian 이외 EV에도 개방돼 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-Q1 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Rivian (SEC filing), 2026-04-30 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2026-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417826000035/rivn-20260331.htm>
+  - 근거: `F-US-CMP-COMPETITOR_OTHER-UNMAPPED_R1_GEN_2@2025-12#A1` · 문단 `c1b64bdb1e2ab1b4-h2-c007` (같은 원문 문단의 다른 사실)
+  - 원문: “Over 95% of our Rivian Adventure Network is open to non-Rivian EVs, allowing increased utilization of our network.”
+- Kia는 2023년 11월 1일 발표에서, 거의 모든 Kia 전기차가 테슬라 네트워크에서 충전할 수 있도록 CCS1-to-NACS 어댑터를 2025년 1분기부터 Kia 딜러를 통해 제공할 예정이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q1 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: Kia America, 2023-11-01 발표, KIA AMERICA POSTS HIGHEST OCTOBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-october-sales-in-company-history-301973832.html>
+  - 근거: `F-NA-DEM-DEMAND_TREND-BRAND_KIA@2024-10#A1` · 문단 `337b67302f2c4793-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “Further, the company expects to make available *CCS1-to-NACS (Combined Charging System)2 adapters to enable nearly all Kia EVs1 to charge on Tesla's network. Adapters are expected to be made available through Kia dealers starting in Q1 2025”
+- Tesla는 2024년 4월 24일 제출한 2024년 1분기 10-Q에서, 다른 완성차 업체들이 북미충전표준(NACS) 채택과 Tesla 슈퍼차저 이용 계약을 발표했기 때문에 슈퍼차저 네트워크를 그에 맞춰 확장해야 한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-Q1 · 영향 기간: 2024-04 ~ 2024-04 · 출처: Tesla (SEC filing), 2024-04-24 발표, Tesla, Inc. 10-Q for period ended 2024-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000162828024017503/tsla-20240331.htm>
+  - 근거: `F-NA-OTH-OTHER-MARKET@2024-04#A1` · 문단 `dfeba037fa4996c9-h2-c007`
+  - 원문: “In particular, as other automotive manufacturers have announced their adoption of the North American Charging Standard (“NACS”) and agreements with us to utilize our Superchargers, we must correspondingly expand our network in order to ensu…”
+- Tesla는 2023년 7월 24일 제출한 2023년 2분기 10-Q에서, 다른 완성차 업체들이 북미충전표준(NACS) 채택과 Tesla 슈퍼차저 이용 계약을 발표했기 때문에 슈퍼차저 네트워크를 그에 맞춰 확장해야 한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q2 · 영향 기간: 2023-07 ~ 2023-07 · 출처: Tesla (SEC filing), 2023-07-24 발표, Tesla, Inc. 10-Q for period ended 2023-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000095017023033872/tsla-20230630.htm>
+  - 근거: `F-NA-OTH-OTHER-MARKET@2023-07#A1` · 문단 `6c3a5049a7695782-h2-c006`
+  - 원문: “as other automotive manufacturers have announced their adoption of the North American Charging Standard (“NACS”) and agreements with us to utilize our Superchargers, we must correspondingly expand our network in order to ensure adequate ava…”
+- 미국 NEVI Formula Program은 2021년 초당적 인프라법에 따라 주 정부가 고속도로 회랑을 따라 공공 전기차 충전기를 설치하도록 자금을 지원하려고 만들어졌고, 초기 지침은 대체연료 회랑을 따라 최소 50마일(80km)마다 충전소를 짓는 데 초점을 맞췄다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2021 · 영향 기간: 2021-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.243 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-OTH-OTHER-MARKET@2025-08#A1` · 문단 `7f0e1575fa3679fe-p3-c679` (같은 원문 문단의 다른 사실)
+  - 원문: “Under the 2021 US Bipartisan Infrastructure Law, the National EV Infrastructure (NEVI) Formula Program was created to provide funding to states to strategically deploy public EV chargers along highway corridors. The initial guidance focused…”
+
+## 5. EV 시장 심리·수요 전망(EV 판매 전망·OEM 생산 계획·신차 출시·시장 성장률)
+
+- Rivian은 2026년 2월 12일 제출한 2025년 연간 10-K에서 R2 생산을 확대하며 고객 인도가 2026년 2분기에 시작될 것으로 예상한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-02-12 · 영향 기간: 2026-04 ~ 종료 미정 · 출처: Rivian (SEC filing), 2026-02-12 발표, Rivian Automotive, Inc. / DE 10-K for period ended 2025-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417826000008/rivn-20251231.htm>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-UNMAPPED_R2@2026-04#A1` · 문단 `b798d1ac80b3402e-h2-c020` (같은 원문 문단의 다른 사실)
+  - 원문: “as we ramp R2 production and increase our car parc with customer deliveries expected to begin in the second quarter of 2026”
+- Hyundai Motor Europe는 2025년 3월 6일 보도자료에서 IONIQ 9가 한국에서 판매 중이며 2025년 상반기 미국과 캐나다에서 출시될 예정이라고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-03-06 · 영향 기간: 2025-01 ~ 2025-06 · 출처: Hyundai Motor Europe, 2025-03-06 발표, Hyundai IONIQ 9: Game-changing Electric SUV Offers Long Range and Next-level Comfort, Features and Capabilities, p.2 <https://www.hyundai.news/eu/articles/press-releases/ioniq-9-game-changing-electric-suv.html>
+  - 근거: `F-NA-PRD-MODEL_LAUNCH-IONIQ9@2025-01#A1` · 문단 `7cb27fbe2a74f7b0-h2-c002`
+  - 원문: “IONIQ 9 on sale now in Korea; set to launch in the U.S. and Canada in the first half of 2025, with phased rollout in Europe and additional markets to follow”
+- 현대차증권은 2026년 8월 27일 보고서에서 Motional이 IONIQ 5 기반 로보택시로 2026년 말 라스베가스에서 무인 자율주행을 출시하고 2027년 도시를 확대한다고 정리했다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-12 · 영향 기간: 2026-12 ~ 종료 미정 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.7 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-OTH-OTHER-IONIQ5@2026-10#A1` · 문단 `fe13dbf371a79e19-p3-c026`
+  - 원문: “Motional 로보택시 우버에서 이용 가능, 2026년 말 라스베가스 무인 자율주행 출시·2027년 도시 확대, IONIQ 5 기반,”
+- 한화투자증권은 2026년 10월 8일 보고서에서 북미 현지에서 기존 아이오닉5와 아이오닉9 등 BEV 중심 차종의 수요가 낮은 반면 HEV 수요는 상대적으로 높게 지속된다고 평가했다.
+  - 대상: IONIQ 9 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-10 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: 한화투자증권, 2026-10-08 발표, 05_한화투자증권_자동차_3Q26프리뷰_및_HMGMA가동률전망_20261008.pdf, p.9 <https://m.stock.naver.com/research/industry/46398>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-10#A1` · 문단 `742e8550bdd2c535-p3-c031`
+  - 원문: “기존 아이오닉5와 아이오닉9 등 BEV중심 차종의 낮은 현지 수요 고려 시 상대적으로 높은 수요가 지속되는 HEV 중심의 현지 생 산 비중 확대에 따라”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 2026년 IONIQ 5 기반 Waymo Driver 차량 공급을 시작하며 미국 현지에서 생산한다고 정리했다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-10 · 영향 기간: 2026-10 ~ 종료 미정 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.7 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-OTH-OTHER-IONIQ5@2026-10#A1` · 문단 `fe13dbf371a79e19-p3-c026`
+  - 원문: “IONIQ 5 기반 Waymo Driver 출시, 미국 주요 도시 9개월 실도로 테스트,<br>올해 Waymo 차량 공급 개시·미국 현지 생산”
+- Kia America에 따르면 2026년 9월 미국 EV6 판매는 835대로 전년 같은 달(2,116대)보다 줄었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Kia America, 2026-10-01 발표, KIA AMERICA POSTS BEST SEPTEMBER AND BEST QUARTERLY SALES TOTALS IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-september-and-best-quarterly-sales-totals-in-company-history-302895671.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-01#A3` · 문단 `c0beddd4870dbff8-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV6 | 835 | 2,116 | 6,264 | 11,077 |”
+- Kia America에 따르면 2026년 9월 미국 EV9 판매는 1,955대로 전년 같은 달(3,094대)보다 줄었다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Kia America, 2026-10-01 발표, KIA AMERICA POSTS BEST SEPTEMBER AND BEST QUARTERLY SALES TOTALS IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-september-and-best-quarterly-sales-totals-in-company-history-302895671.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-09#A1` · 문단 `c0beddd4870dbff8-h2-c005`
+  - 원문: “SEPTEMBER YEAR-TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,955 | 3,094 | 12,429 | 12,448 | | EV6 | 835 | 2,116 | 6,264 | 11,077 | | EV3 | 514 | 0 | 520 | 0 | | K4/Forte | 12,658”
+- Kia America에 따르면 2026년 1~9월 누적 미국 EV9 판매는 12,429대로 전년 같은 기간(12,448대)과 비슷했다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Kia America, 2026-10-01 발표, KIA AMERICA POSTS BEST SEPTEMBER AND BEST QUARTERLY SALES TOTALS IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-september-and-best-quarterly-sales-totals-in-company-history-302895671.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-09#A1` · 문단 `c0beddd4870dbff8-h2-c005`
+  - 원문: “TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,955 | 3,094 | 12,429 | 12,448 | | EV6 | 835 | 2,116 | 6,264 | 11,077 | | EV3 | 514 | 0 | 520 | 0 | | K4/Forte | 12,658 | 8,829 | 111,2”
+- Hyundai Motor America는 2026년 10월 1일 발표에서 IONIQ 5의 2026년 9월 미국 판매가 2,928대로 2025년 9월 8,408대보다 65% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Hyundai Motor America, 2026-10-01 발표, Hyundai Motor America Reports Record-Breaking September 2026 and Q3 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-september-2026-and-q3-sales-302895757.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-09#A3` · 문단 `1474fb0e6ded8913-h2-c006`
+  - 원문: “,808 | +1 % | 48,764 | 41,444 | +18 % | 128,603 | 116,212 | +11 % | | Ioniq 5 | 2,928 | 8,408 | -65 % | 10,382 | 21,999 | -53 % | 31,112 | 41,091 | -24 % | | Ioniq 6 | 3 | 814 | -100 % | 107 | 2,810 |”
+- Hyundai Motor America는 2026년 10월 1일 발표에서 IONIQ 5의 2026년 3분기 미국 판매가 10,382대로 2025년 3분기 21,999대보다 53% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Hyundai Motor America, 2026-10-01 발표, Hyundai Motor America Reports Record-Breaking September 2026 and Q3 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-september-2026-and-q3-sales-302895757.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-09#A3` · 문단 `1474fb0e6ded8913-h2-c006`
+  - 원문: “1,444 | +18 % | 128,603 | 116,212 | +11 % | | Ioniq 5 | 2,928 | 8,408 | -65 % | 10,382 | 21,999 | -53 % | 31,112 | 41,091 | -24 % | | Ioniq 6 | 3 | 814 | -100 % | 107 | 2,810 | -96 % | 1,348 | 9,132 |”
+- Hyundai Motor America는 2026년 10월 1일 발표에서 IONIQ 5의 2026년 1~9월 누적 미국 판매가 31,112대로 2025년 1~9월 누적 41,091대보다 24% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Hyundai Motor America, 2026-10-01 발표, Hyundai Motor America Reports Record-Breaking September 2026 and Q3 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-september-2026-and-q3-sales-302895757.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-09#A3` · 문단 `1474fb0e6ded8913-h2-c006`
+  - 원문: “116,212 | +11 % | | Ioniq 5 | 2,928 | 8,408 | -65 % | 10,382 | 21,999 | -53 % | 31,112 | 41,091 | -24 % | | Ioniq 6 | 3 | 814 | -100 % | 107 | 2,810 | -96 % | 1,348 | 9,132 | -85 % | | Ioniq 9 | 374 |”
+- Hyundai Motor America는 2026년 10월 1일 발표에서 IONIQ 9의 2026년 9월 미국 판매가 374대로 2025년 9월 1,075대보다 65% 줄었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Hyundai Motor America, 2026-10-01 발표, Hyundai Motor America Reports Record-Breaking September 2026 and Q3 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-september-2026-and-q3-sales-302895757.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-09#A3` · 문단 `1474fb0e6ded8913-h2-c006`
+  - 원문: “| 3 | 814 | -100 % | 107 | 2,810 | -96 % | 1,348 | 9,132 | -85 % | | Ioniq 9 | 374 | 1,075 | -65 % | 1,663 | 3,164 | -47 % | 6,521 | 4,177 | +56 % | | Kona | 4,574 | 4,078 | +12 % | 16,779 | 17,450 |”
+- Hyundai Motor America는 2026년 10월 1일 발표에서 IONIQ 9의 2026년 3분기 미국 판매가 1,663대로 2025년 3분기 3,164대보다 47% 줄었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Hyundai Motor America, 2026-10-01 발표, Hyundai Motor America Reports Record-Breaking September 2026 and Q3 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-september-2026-and-q3-sales-302895757.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-09#A3` · 문단 `1474fb0e6ded8913-h2-c006`
+  - 원문: “107 | 2,810 | -96 % | 1,348 | 9,132 | -85 % | | Ioniq 9 | 374 | 1,075 | -65 % | 1,663 | 3,164 | -47 % | 6,521 | 4,177 | +56 % | | Kona | 4,574 | 4,078 | +12 % | 16,779 | 17,450 | -4 % | 52,948 | 57,27”
+- Hyundai Motor America는 2026년 10월 1일 발표에서 IONIQ 9의 2026년 1~9월 누적 미국 판매가 6,521대로 2025년 1~9월 누적 4,177대보다 56% 늘었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Hyundai Motor America, 2026-10-01 발표, Hyundai Motor America Reports Record-Breaking September 2026 and Q3 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-september-2026-and-q3-sales-302895757.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-09#A3` · 문단 `1474fb0e6ded8913-h2-c006`
+  - 원문: “348 | 9,132 | -85 % | | Ioniq 9 | 374 | 1,075 | -65 % | 1,663 | 3,164 | -47 % | 6,521 | 4,177 | +56 % | | Kona | 4,574 | 4,078 | +12 % | 16,779 | 17,450 | -4 % | 52,948 | 57,278 | -8 % | | Palisade |”
+- Kia America에 따르면 2026년 9월 미국 EV3 판매는 514대였고 전년 같은 달은 0대였다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: Kia America, 2026-10-01 발표, KIA AMERICA POSTS BEST SEPTEMBER AND BEST QUARTERLY SALES TOTALS IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-september-and-best-quarterly-sales-totals-in-company-history-302895671.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-EV9@2026-10#A1` · 문단 `c0beddd4870dbff8-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV3 | 514 | 0 | 520 | 0 |”
+- Kia America에 따르면 2026년 1~9월 누적 미국 EV3 판매는 520대였고 전년 같은 기간은 0대였다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-01 ~ 2026-09 · 출처: Kia America, 2026-10-01 발표, KIA AMERICA POSTS BEST SEPTEMBER AND BEST QUARTERLY SALES TOTALS IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-september-and-best-quarterly-sales-totals-in-company-history-302895671.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-EV9@2026-10#A1` · 문단 `c0beddd4870dbff8-h2-c004`
+  - 원문: “| EV3 | 514 | 0 | 520 | 0 |”
+- Kia America의 판매운영 부사장 Eric Watson은 2026년 8월 1일 발표에서, 완전 전기 신차이자 합리적 가격의 EV3를 올해 안에 출시할 예정이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-12 · 출처: Kia America, 2026-08-01 발표, KIA AMERICA POSTS RECORD JULY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-july-sales-302840529.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2026-07#A1` · 문단 `3fbf6e983f0b68bb-h2-c001`
+  - 원문: “With the all-new Seltos now in showrooms, continued high consumer interest in the redesigned Telluride, and the launch of the all-new, all-electric and affordable EV3 later this year”
+- Kia America의 판매운영 부사장 Eric Watson은 2026년 9월 1일 발표에서, 최근 출시한 EV3를 EV 시장에 처음 진입하는 고객을 위한 합리적 가격의 전기 SUV라고 설명했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Kia America, 2026-09-01 발표, KIA AMERICA SETS ALL-TIME MONTHLY SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-all-time-monthly-sales-record-302866636.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2026-08#A1` · 문단 `1ac1df66937d6b1c-h2-c001`
+  - 원문: “When the recently launched EV3, an affordable all-electric SUV option for customers entering the EV market, is added to the mix Kia is well positioned to maintain the record-breaking sales momentum”
+- Kia America는 2026년 9월 1일 발표에서, 미국에서 EV6의 2026년 8월 판매가 712대로 2025년 8월의 1,796대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Kia America, 2026-09-01 발표, KIA AMERICA SETS ALL-TIME MONTHLY SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-all-time-monthly-sales-record-302866636.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-08#A1` · 문단 `1ac1df66937d6b1c-h2-c005`
+  - 원문: “| 2026 | 2025 | 2026 | 2025 | | EV9 | 1,789 | 2,679 | 10,474 | 9,354 | | EV6 | 712 | 1,796 | 5,429 | 8,961 | | EV3 | 6 | 0 | 6 | 0 | | K4/Forte | 12,881 | 12,091 | 98,554 | 98,814 | | K5 | 7,523 | 6,”
+- Kia America는 2026년 9월 1일 발표에서, 미국에서 EV6의 2026년 1~8월 누적 판매가 5,429대로 2025년 같은 기간의 8,961대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Kia America, 2026-09-01 발표, KIA AMERICA SETS ALL-TIME MONTHLY SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-all-time-monthly-sales-record-302866636.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-08#A1` · 문단 `1ac1df66937d6b1c-h2-c005`
+  - 원문: “| 2026 | 2025 | | EV9 | 1,789 | 2,679 | 10,474 | 9,354 | | EV6 | 712 | 1,796 | 5,429 | 8,961 | | EV3 | 6 | 0 | 6 | 0 | | K4/Forte | 12,881 | 12,091 | 98,554 | 98,814 | | K5 | 7,523 | 6,847 | 52,611 |”
+- Kia America는 2026년 9월 1일 발표에서, 미국에서 EV9의 2026년 8월 판매가 1,789대로 2025년 8월의 2,679대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Kia America, 2026-09-01 발표, KIA AMERICA SETS ALL-TIME MONTHLY SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-all-time-monthly-sales-record-302866636.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-08#A1` · 문단 `1ac1df66937d6b1c-h2-c005`
+  - 원문: “T | AUGUST YEAR-TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,789 | 2,679 | 10,474 | 9,354 | | EV6 | 712 | 1,796 | 5,429 | 8,961 | | EV3 | 6 | 0 | 6 | 0 | | K4/Forte | 12,881 | 12,”
+- Kia America는 2026년 9월 1일 발표에서, 미국에서 EV9의 2026년 1~8월 누적 판매가 10,474대로 2025년 같은 기간의 9,354대보다 많았다고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Kia America, 2026-09-01 발표, KIA AMERICA SETS ALL-TIME MONTHLY SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-all-time-monthly-sales-record-302866636.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-08#A1` · 문단 `1ac1df66937d6b1c-h2-c005`
+  - 원문: “TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,789 | 2,679 | 10,474 | 9,354 | | EV6 | 712 | 1,796 | 5,429 | 8,961 | | EV3 | 6 | 0 | 6 | 0 | | K4/Forte | 12,881 | 12,091 | 98,554 | 9”
+- Hyundai Motor America는 2026년 8월 미국에서 IONIQ 5를 3,818대 판매했으며, 이는 2025년 8월의 7,773대보다 51% 적다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Hyundai Motor America, 2026-09-01 발표, Hyundai Motor America Reports August 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2026-sales-302865933.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-08#A2` · 문단 `919e8d05adcd6bb7-h2-c005`
+  - 원문: “| | Elantra | 17,747 | 15,282 | +16 % | 114,701 | 102,404 | +12 % | | Ioniq 5 | 3,818 | 7,773 | -51 % | 28,184 | 32,683 | -14 % | | Ioniq 6 | 28 | 1,047 | -97 % | 1,345 | 8,318 | -84 % | | Ioniq 9 | 5”
+- Hyundai Motor America의 미국 IONIQ 5 2026년 1~8월 누계 판매는 28,184대로, 2025년 같은 기간의 32,683대보다 14% 적다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Hyundai Motor America, 2026-09-01 발표, Hyundai Motor America Reports August 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2026-sales-302865933.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-08#A2` · 문단 `919e8d05adcd6bb7-h2-c005`
+  - 원문: “5,282 | +16 % | 114,701 | 102,404 | +12 % | | Ioniq 5 | 3,818 | 7,773 | -51 % | 28,184 | 32,683 | -14 % | | Ioniq 6 | 28 | 1,047 | -97 % | 1,345 | 8,318 | -84 % | | Ioniq 9 | 589 | 1,016 | -42 % | 6,1”
+- Hyundai Motor America는 2026년 8월 미국에서 IONIQ 9를 589대 판매했으며, 이는 2025년 8월의 1,016대보다 42% 적다.
+  - 대상: IONIQ 9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Hyundai Motor America, 2026-09-01 발표, Hyundai Motor America Reports August 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2026-sales-302865933.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-08#A1` · 문단 `919e8d05adcd6bb7-h2-c005`
+  - 원문: “| -14 % | | Ioniq 6 | 28 | 1,047 | -97 % | 1,345 | 8,318 | -84 % | | Ioniq 9 | 589 | 1,016 | -42 % | 6,147 | 3,102 | +98 % | | Kona | 6,165 | 7,083 | -13 % | 48,374 | 53,200 | -9 % | | Palisade | 12,”
+- Hyundai Motor North America의 Randy Parker 사장 겸 CEO는 2026년 9월 1일 발표에서, 2025년 8월에 있었던 EV 선구매(EV pull-ahead)와 노동절이 8월 판매월에 포함된 영향으로 2026년 8월 미국 판매의 전년 대비 비교 기준이 높았다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: Hyundai Motor America, 2026-09-01 발표, Hyundai Motor America Reports August 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2026-sales-302865933.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2026-08#A2` · 문단 `919e8d05adcd6bb7-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Despite a challenging comparison created by the EV pull-ahead and Labor Day falling within the August sales month last year”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 일부 경쟁사와 마찬가지로 전동화 투자를 중단한 것이 아니라 시장 현실에 맞춰 조정한 것이라고 설명했다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.12 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-SUP-INVENTORY-BRAND_HYUNDAI@2026-08#A1` · 문단 `fe13dbf371a79e19-p3-c039`
+  - 원문: “일부 경쟁사와 마찬가지로 전동화 투자를 중단한 것이 아니라 시장 현실에 맞춰 조정한”
+- Kia America는 2026년 8월 1일 발표에서, 미국에서 EV6의 2026년 7월 판매가 674대로 2025년 7월의 1,290대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Kia America, 2026-08-01 발표, KIA AMERICA POSTS RECORD JULY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-july-sales-302840529.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-07#A1` · 문단 `3fbf6e983f0b68bb-h2-c004`
+  - 원문: “l | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,650 | 1,737 | 8,685 | 6,675 | | EV6 | 674 | 1,290 | 4,717 | 7,165 | | K4/Forte | 12,094 | 11,188 | 85,673 | 86,723 | | K5 | 6,694 | 5,879 | 45,088 | 40,444 |”
+- Kia America는 2026년 8월 1일 발표에서, 미국에서 EV6의 2026년 1~7월 누적 판매가 4,717대로 2025년 같은 기간의 7,165대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Kia America, 2026-08-01 발표, KIA AMERICA POSTS RECORD JULY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-july-sales-302840529.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-07#A1` · 문단 `3fbf6e983f0b68bb-h2-c004`
+  - 원문: “5 | 2026 | 2025 | | EV9 | 1,650 | 1,737 | 8,685 | 6,675 | | EV6 | 674 | 1,290 | 4,717 | 7,165 | | K4/Forte | 12,094 | 11,188 | 85,673 | 86,723 | | K5 | 6,694 | 5,879 | 45,088 | 40,444 | | Soul | 0 | 4”
+- Kia America는 2026년 8월 1일 발표에서, 미국에서 EV9의 2026년 7월 판매가 1,650대로 2025년 7월의 1,737대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Kia America, 2026-08-01 발표, KIA AMERICA POSTS RECORD JULY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-july-sales-302840529.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-07#A1` · 문단 `3fbf6e983f0b68bb-h2-c004`
+  - 원문: “OF JULY | YEAR-TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,650 | 1,737 | 8,685 | 6,675 | | EV6 | 674 | 1,290 | 4,717 | 7,165 | | K4/Forte | 12,094 | 11,188 | 85,673 | 86,723 | |”
+- Kia America는 2026년 8월 1일 발표에서, 미국에서 EV9의 2026년 1~7월 누적 판매가 8,685대로 2025년 같은 기간의 6,675대보다 많았다고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Kia America, 2026-08-01 발표, KIA AMERICA POSTS RECORD JULY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-july-sales-302840529.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-07#A1` · 문단 `3fbf6e983f0b68bb-h2-c004`
+  - 원문: “TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,650 | 1,737 | 8,685 | 6,675 | | EV6 | 674 | 1,290 | 4,717 | 7,165 | | K4/Forte | 12,094 | 11,188 | 85,673 | 86,723 | | K5 | 6,694 | 5,”
+- Hyundai Motor America는 2026년 8월 1일 발표에서 IONIQ 5의 2026년 7월 미국 판매가 3,636대로, 2025년 7월 5,818대보다 38% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Hyundai Motor America, 2026-08-01 발표, Hyundai Motor America Reports Record-Breaking July 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-july-2026-sales-302840523.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-07#A2` · 문단 `30a369ef3410d55b-h2-c008`
+  - 원문: “--| | Elantra | 17,115 | 12,354 | +39 % | 96,954 | 87,122 | +11 % | | Ioniq 5 | 3,636 | 5,818 | -38 % | 24,366 | 24,910 | -2 % | | Ioniq 6 | 76 | 949 | -92 % | 1,317 | 7,271 | -82 % | | Ioniq 9 | 700”
+- Hyundai Motor America는 2026년 8월 1일 발표에서 IONIQ 5의 2026년 1~7월 미국 누적 판매가 24,366대로, 2025년 같은 기간 24,910대보다 2% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Hyundai Motor America, 2026-08-01 발표, Hyundai Motor America Reports Record-Breaking July 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-july-2026-sales-302840523.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-07#A2` · 문단 `30a369ef3410d55b-h2-c008`
+  - 원문: “12,354 | +39 % | 96,954 | 87,122 | +11 % | | Ioniq 5 | 3,636 | 5,818 | -38 % | 24,366 | 24,910 | -2 % | | Ioniq 6 | 76 | 949 | -92 % | 1,317 | 7,271 | -82 % | | Ioniq 9 | 700 | 1,073 | -35 % | 5,558”
+- Hyundai Motor America는 2026년 8월 1일 발표에서 IONIQ 9의 2026년 7월 미국 판매가 700대로, 2025년 7월 1,073대보다 35% 줄었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Hyundai Motor America, 2026-08-01 발표, Hyundai Motor America Reports Record-Breaking July 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-july-2026-sales-302840523.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-07#A2` · 문단 `30a369ef3410d55b-h2-c008`
+  - 원문: “910 | -2 % | | Ioniq 6 | 76 | 949 | -92 % | 1,317 | 7,271 | -82 % | | Ioniq 9 | 700 | 1,073 | -35 % | 5,558 | 2,086 | +166 % | | Kona | 6,040 | 6,289 | -4 % | 42,209 | 46,117 | -8 % | | Palisade | 12,”
+- Hyundai Motor America는 2026년 8월 1일 발표에서 IONIQ 9의 2026년 1~7월 미국 누적 판매가 5,558대로, 2025년 같은 기간 2,086대보다 166% 늘었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: Hyundai Motor America, 2026-08-01 발표, Hyundai Motor America Reports Record-Breaking July 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-july-2026-sales-302840523.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-07#A2` · 문단 `30a369ef3410d55b-h2-c008`
+  - 원문: “| 76 | 949 | -92 % | 1,317 | 7,271 | -82 % | | Ioniq 9 | 700 | 1,073 | -35 % | 5,558 | 2,086 | +166 % | | Kona | 6,040 | 6,289 | -4 % | 42,209 | 46,117 | -8 % | | Palisade | 12,173 | 13,235 | -8 % |”
+- 현대차는 2026년 3분기 실적 컨퍼런스콜 Q&A에서, 금융부문 수익성 부진 요인으로 중고차 지수 하락(EV 중심)에 따른 반납 차량 매각손실이 반영됐다고 밝혔다(하나증권 2026년 10월 30일 보고서).
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-09 · 출처: 하나증권, 2026-10-30 발표, [현대차] 4분기 판매 반등, 로보틱스는 실행 국면 진입, p.5 <https://m.stock.naver.com/research/company/97375>
+  - 근거: `F-US-OTH-OTHER-BRAND_HYUNDAI@2026-07#A1` · 문단 `b9639f18f6b69a8f-p3-c051`
+  - 원문: “답) 이자비용 증가가 핵심. 자산과 부채를 동일 만기로 매칭하는 구조상 장기금리 상승이 조 달비용에 영향. 중고차 지수 하락(EV 중심)에 따른 반납 차량 매각손실 반영.”
+- Hyundai Motor America는 2026년 6월 미국에서 IONIQ 5를 2,335대 판매했으며, 이는 2025년 6월의 3,172대보다 26% 적다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 2026-06 ~ 2026-06 · 출처: Hyundai Motor America, 2026-07-01 발표, Hyundai Motor America Reports Record June, Q2 and First-Half 2026 Total Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-june-q2-and-first-half-2026-total-sales-302815599.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-06#A1` · 문단 `4fb9e8339d45fa04-h2-c007`
+  - 원문: “12,412 | +22 % | 46,776 | 41,278 | +13 % | 79,839 | 74,768 | +7 % | | Ioniq 5 | 2,335 | 3,172 | -26 % | 10,940 | 10,481 | +4 % | 20,730 | 19,092 | +9 % | | Ioniq 6 | 38 | 701 | -95 % | 412 | 3,004 | -”
+- Hyundai Motor America는 2026년 6월 미국에서 IONIQ 9를 857대 판매했으며, 이는 2025년 6월의 711대보다 21% 많다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 2026-06 ~ 2026-06 · 출처: Hyundai Motor America, 2026-07-01 발표, Hyundai Motor America Reports Record June, Q2 and First-Half 2026 Total Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-june-q2-and-first-half-2026-total-sales-302815599.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-06#A1` · 문단 `4fb9e8339d45fa04-h2-c007`
+  - 원문: “| 38 | 701 | -95 % | 412 | 3,004 | -86 % | 1,241 | 6,322 | -80 % | | Ioniq 9 | 857 | 711 | +21 % | 2,868 | 1,013 | +183 % | 4,858 | 1,013 | +380 % | | Kona | 6,036 | 7,117 | -15 % | 18,778 | 22,810 |”
+- Hyundai Motor America는 2026년 2분기(4~6월) 미국에서 IONIQ 9를 2,868대 판매했으며, 이는 2025년 2분기의 1,013대보다 183% 많다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 2026-06 ~ 2026-06 · 출처: Hyundai Motor America, 2026-07-01 발표, Hyundai Motor America Reports Record June, Q2 and First-Half 2026 Total Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-june-q2-and-first-half-2026-total-sales-302815599.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-06#A1` · 문단 `4fb9e8339d45fa04-h2-c007`
+  - 원문: “| 412 | 3,004 | -86 % | 1,241 | 6,322 | -80 % | | Ioniq 9 | 857 | 711 | +21 % | 2,868 | 1,013 | +183 % | 4,858 | 1,013 | +380 % | | Kona | 6,036 | 7,117 | -15 % | 18,778 | 22,810 | -18 % | 36,169 | 39”
+- Hyundai Motor America는 2026년 6월 2일 발표에서, 미국 Hyundai 전기차 판매가 2026년 5월에 전체 카테고리 기준 10% 증가해 5월 기록을 세웠다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Hyundai Motor America, 2026-06-02 발표, Hyundai Motor America Reports May 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-may-2026-sales-302788253.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2026-05#A1` · 문단 `80a0705bec6335eb-h2-c001`
+  - 원문: “Hyundai's electric vehicles also posted gains, up 10% across the category and a new May record.”
+- Kia America는 2026년 6월 2일 발표에서, 미국에서 EV6의 2026년 5월 판매가 708대로 2025년 5월의 801대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Kia America, 2026-06-02 발표, KIA AMERICA ANNOUNCES RECORD MAY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-record-may-sales-302788151.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-05#A1` · 문단 `375a4de4d0b4eff3-h2-c004`
+  - 원문: “odel | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,647 | 37 | 5,736 | 4,025 | | EV6 | 708 | 801 | 3,459 | 5,195 | | K4/Forte | 12,592 | 13,870 | 63,026 | 63,971 | | K5 | 6,673 | 6,957 | 32,016 | 28,952 | |”
+- Kia America는 2026년 6월 2일 발표에서, 미국에서 EV6의 2026년 1~5월 누적 판매가 3,459대로 2025년 같은 기간의 5,195대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Kia America, 2026-06-02 발표, KIA AMERICA ANNOUNCES RECORD MAY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-record-may-sales-302788151.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-05#A1` · 문단 `375a4de4d0b4eff3-h2-c004`
+  - 원문: “| 2025 | 2026 | 2025 | | EV9 | 1,647 | 37 | 5,736 | 4,025 | | EV6 | 708 | 801 | 3,459 | 5,195 | | K4/Forte | 12,592 | 13,870 | 63,026 | 63,971 | | K5 | 6,673 | 6,957 | 32,016 | 28,952 | | Soul | 7 | 5”
+- Kia America는 2026년 6월 2일 발표에서, 미국에서 EV9의 2026년 5월 판매가 1,647대로 2025년 5월의 37대보다 많았다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Kia America, 2026-06-02 발표, KIA AMERICA ANNOUNCES RECORD MAY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-record-may-sales-302788151.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-05#A1` · 문단 `375a4de4d0b4eff3-h2-c004`
+  - 원문: “May | May Year-to-Date | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,647 | 37 | 5,736 | 4,025 | | EV6 | 708 | 801 | 3,459 | 5,195 | | K4/Forte | 12,592 | 13,870 | 63,026 | 63,971 | | K5 |”
+- Kia America는 2026년 6월 2일 발표에서, 미국에서 EV9의 2026년 1~5월 누적 판매가 5,736대로 2025년 같은 기간의 4,025대보다 많았다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Kia America, 2026-06-02 발표, KIA AMERICA ANNOUNCES RECORD MAY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-record-may-sales-302788151.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-05#A1` · 문단 `375a4de4d0b4eff3-h2-c004`
+  - 원문: “ar-to-Date | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,647 | 37 | 5,736 | 4,025 | | EV6 | 708 | 801 | 3,459 | 5,195 | | K4/Forte | 12,592 | 13,870 | 63,026 | 63,971 | | K5 | 6,673 | 6,95”
+- Hyundai Motor America는 2026년 6월 2일 발표에서, 미국 IONIQ 5의 2026년 5월 판매가 전년 동월보다 28% 증가해 역대 최고의 5월 실적을 기록했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Hyundai Motor America, 2026-06-02 발표, Hyundai Motor America Reports May 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-may-2026-sales-302788253.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-05#A1` · 문단 `80a0705bec6335eb-h2-c001`
+  - 원문: “IONIQ 5 (+28%) also established its best May ever, reflecting the benefits of Hyundai's continued commitment to the EV market.”
+- Hyundai Motor America는 2026년 6월 2일 발표에서, 미국 IONIQ 9의 2026년 5월 판매가 전년 동월보다 279% 증가했다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Hyundai Motor America, 2026-06-02 발표, Hyundai Motor America Reports May 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-may-2026-sales-302788253.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-05#A1` · 문단 `80a0705bec6335eb-h2-c001`
+  - 원문: “%), Tucson (+3%), Santa Fe (+2%), Palisade (+17%), IONIQ 5 (+28%) and IONIQ 9 (+279%). Electrified vehicle sales continued to drive overall growth, highlighted by the best ever hybrid vehicle sales mo”
+- Hyundai Motor North America의 Randy Parker 사장 겸 CEO는 2026년 6월 2일 발표에서, 미국의 EV 수요가 2026년 5월에도 계속 개선되고 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-05 · 영향 기간: 2026-05 ~ 2026-05 · 출처: Hyundai Motor America, 2026-06-02 발표, Hyundai Motor America Reports May 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-may-2026-sales-302788253.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2026-05#A1` · 문단 `80a0705bec6335eb-h2-c002`
+  - 원문: “The market remains resilient, with solid underlying demand even as customers continue to navigate affordability pressures. Our hybrid portfolio is seeing strong traction, while EV demand continues to improve, leading to a new May sales reco…”
+- Kia America는 2026년 5월 1일 발표에서, 미국에서 2026년 4월 EV6 판매가 11% 증가했다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Kia America, 2026-05-01 발표, FAST-GROWING KIA AMERICA EXTENDS RECORD ANNUAL SALES PACE THROUGH APRIL, p.1 <https://www.prnewswire.com/news-releases/fast-growing-kia-america-extends-record-annual-sales-pace-through-april-302760008.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-04#A1` · 문단 `39f0e38a1e28c569-h2-c001`
+  - 원문: “Electrified models posted significant gains, led by EV9 (+481 percent) and EV6 (+11 percent).”
+- Kia America는 2026년 5월 1일 발표에서, 미국에서 2026년 4월 EV9 판매가 481% 증가했다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Kia America, 2026-05-01 발표, FAST-GROWING KIA AMERICA EXTENDS RECORD ANNUAL SALES PACE THROUGH APRIL, p.1 <https://www.prnewswire.com/news-releases/fast-growing-kia-america-extends-record-annual-sales-pace-through-april-302760008.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-04#A1` · 문단 `39f0e38a1e28c569-h2-c001`
+  - 원문: “est-ever April sales. Electrified models posted significant gains, led by EV9 (+481 percent) and EV6 (+11 percent). Hybrid sales rose 97 percent, while total electrified sales increased 71 percent, bo”
+- Hyundai Motor America는 2026년 5월 1일 발표에서, 미국 IONIQ 5의 2026년 4월 판매가 3,603대로 2025년 4월의 3,411대보다 6% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Hyundai Motor America, 2026-05-01 발표, Hyundai Motor America Reports April 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2026-sales-302760002.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-04#A1` · 문단 `3a0f49fa12832bc2-h2-c008`
+  - 원문: “---| | Elantra | 14,778 | 13,125 | +13 % | 47,841 | 46,615 | +3 % | | Ioniq 5 | 3,603 | 3,411 | +6 % | 13,393 | 12,022 | +11 % | | Ioniq 6 | 198 | 1,106 | -82 % | 1,027 | 4,424 | -77 % | | Ioniq 9 | 8”
+- Hyundai Motor America는 2026년 5월 1일 발표에서, 미국 IONIQ 5의 2026년 1~4월 누적 판매가 13,393대로 2025년 같은 기간의 12,022대보다 11% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Hyundai Motor America, 2026-05-01 발표, Hyundai Motor America Reports April 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2026-sales-302760002.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-04#A1` · 문단 `3a0f49fa12832bc2-h2-c008`
+  - 원문: “| 13,125 | +13 % | 47,841 | 46,615 | +3 % | | Ioniq 5 | 3,603 | 3,411 | +6 % | 13,393 | 12,022 | +11 % | | Ioniq 6 | 198 | 1,106 | -82 % | 1,027 | 4,424 | -77 % | | Ioniq 9 | 866 | 0 | - | 2,856 | 0”
+- Hyundai Motor America는 2026년 5월 1일 발표에서, 미국 IONIQ 9의 2026년 4월 판매가 866대로 2025년 4월의 0대보다 늘었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Hyundai Motor America, 2026-05-01 발표, Hyundai Motor America Reports April 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2026-sales-302760002.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-04#A1` · 문단 `3a0f49fa12832bc2-h2-c008`
+  - 원문: “| +11 % | | Ioniq 6 | 198 | 1,106 | -82 % | 1,027 | 4,424 | -77 % | | Ioniq 9 | 866 | 0 | - | 2,856 | 0 | - | | Kona | 6,706 | 7,914 | -15 % | 24,097 | 24,932 | -3 % | | Palisade | 11,324 | 10,502 | +”
+- Hyundai Motor America는 2026년 5월 1일 발표에서, 미국 IONIQ 9의 2026년 1~4월 누적 판매가 2,856대로 2025년 같은 기간의 0대보다 늘었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-04 · 영향 기간: 2026-04 ~ 2026-04 · 출처: Hyundai Motor America, 2026-05-01 발표, Hyundai Motor America Reports April 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2026-sales-302760002.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-04#A1` · 문단 `3a0f49fa12832bc2-h2-c008`
+  - 원문: “niq 6 | 198 | 1,106 | -82 % | 1,027 | 4,424 | -77 % | | Ioniq 9 | 866 | 0 | - | 2,856 | 0 | - | | Kona | 6,706 | 7,914 | -15 % | 24,097 | 24,932 | -3 % | | Palisade | 11,324 | 10,502 | +8 % | 39,028 |”
+- Kia America에 따르면 2026년 3월 미국 EV6 판매는 883대로 전년 같은 달(921대)보다 줄었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: Kia America, 2026-04-01 발표, KIA AMERICA POSTS HIGHEST FIRST QUARTER SALES TOTAL IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-quarter-sales-total-in-company-history-302731099.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-01#A2` · 문단 `d3ba692d22988820-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV6 | 883 | 921 | 2,023 | 3,738 |”
+- Kia America에 따르면 2026년 3월 미국 EV9 판매는 1,247대로 전년 같은 달(1,164대)보다 늘었다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: Kia America, 2026-04-01 발표, KIA AMERICA POSTS HIGHEST FIRST QUARTER SALES TOTAL IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-quarter-sales-total-in-company-history-302731099.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-01#A2` · 문단 `d3ba692d22988820-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV9 | 1,247 | 1,164 | 2,740 | 3,756 |”
+- Hyundai Motor America는 2026년 4월 1일 발표에서 IONIQ 5의 2026년 3월 미국 판매가 4,425대로, 2025년 3월 3,919대보다 13% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: Hyundai Motor America, 2026-04-01 발표, Hyundai Motor America Reports March 2026 and Record-Breaking Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-march-2026-and-record-breaking-q1-sales-302731430.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-03#A1` · 문단 `346d357ca469ac3d-h2-c007`
+  - 원문: “|---| | Elantra | 13,883 | 14,461 | -4 % | 33,063 | 33,490 | -1 % | | Ioniq 5 | 4,425 | 3,919 | +13 % | 9,790 | 8,611 | +14 % | | Ioniq 6 | 256 | 1,435 | -82 % | 829 | 3,318 | -75 % | | Ioniq 9 | 905”
+- Hyundai Motor America는 2026년 4월 1일 발표에서 IONIQ 5의 2026년 1~3월 미국 누적 판매가 9,790대로, 2025년 같은 기간 8,611대보다 14% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: Hyundai Motor America, 2026-04-01 발표, Hyundai Motor America Reports March 2026 and Record-Breaking Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-march-2026-and-record-breaking-q1-sales-302731430.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-03#A1` · 문단 `346d357ca469ac3d-h2-c007`
+  - 원문: “| 14,461 | -4 % | 33,063 | 33,490 | -1 % | | Ioniq 5 | 4,425 | 3,919 | +13 % | 9,790 | 8,611 | +14 % | | Ioniq 6 | 256 | 1,435 | -82 % | 829 | 3,318 | -75 % | | Ioniq 9 | 905 | 0 | - | 1,990 | 0 | -”
+- Hyundai Motor America는 2026년 4월 1일 발표에서 IONIQ 9의 2026년 3월 미국 판매가 905대(2025년 3월은 0대)라고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: Hyundai Motor America, 2026-04-01 발표, Hyundai Motor America Reports March 2026 and Record-Breaking Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-march-2026-and-record-breaking-q1-sales-302731430.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-03#A1` · 문단 `346d357ca469ac3d-h2-c007`
+  - 원문: “1 | +14 % | | Ioniq 6 | 256 | 1,435 | -82 % | 829 | 3,318 | -75 % | | Ioniq 9 | 905 | 0 | - | 1,990 | 0 | - | | Kona | 6,424 | 7,024 | -9 % | 17,391 | 17,018 | +2 % | | Palisade | 9,075 | 11,742 | -23”
+- Hyundai Motor America는 2026년 4월 1일 발표에서 IONIQ 9의 2026년 1~3월 미국 누적 판매가 1,990대(2025년 같은 기간은 0대)라고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: Hyundai Motor America, 2026-04-01 발표, Hyundai Motor America Reports March 2026 and Record-Breaking Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-march-2026-and-record-breaking-q1-sales-302731430.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-03#A1` · 문단 `346d357ca469ac3d-h2-c007`
+  - 원문: “Ioniq 6 | 256 | 1,435 | -82 % | 829 | 3,318 | -75 % | | Ioniq 9 | 905 | 0 | - | 1,990 | 0 | - | | Kona | 6,424 | 7,024 | -9 % | 17,391 | 17,018 | +2 % | | Palisade | 9,075 | 11,742 | -23 % | 27,704 |”
+- SK증권은 2026년 2월 4일 보고서에서 Kia가 미국에서 EV 보조금 폐지 등으로 EV 수익성이 낮아짐에 따라 EV 판매 비중 목표를 4% 미만으로 낮췄다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-01 ~ 2026-12 · 출처: SK증권, 2026-02-04 발표, [기아] 26년은 미국 HEV와 유럽 EV가 성장의 축, p.2 <https://m.stock.naver.com/research/company/89847>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_KIA@2025-10#A1` · 문단 `b41bb7d1d182a328-p3-c005`
+  - 원문: “전기차(EV) 전략 축소: 보조금 폐지 등으로 미국 내 EV 수익성이 낮아짐 에 따라, EV 판매 비중 목표를 4% 미만으로 낮춤.”
+- SK증권은 2026년 2월 4일 보고서에서 Kia가 미국에서 EV를 무리한 인센티브로 판매하지 않고 혼류 생산을 통해 유연하게 대응할 계획이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-01 ~ 2026-12 · 출처: SK증권, 2026-02-04 발표, [기아] 26년은 미국 HEV와 유럽 EV가 성장의 축, p.2 <https://m.stock.naver.com/research/company/89847>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_KIA@2025-10#A1` · 문단 `b41bb7d1d182a328-p3-c005`
+  - 원문: “EV 판매 비중 목표를 4% 미만으로 낮춤. 무리하게 인센티브를 써서 판매하지 않고, 혼류 생산을 통해 유연하게 대응할 계획”
+- Hyundai Motor America는 2026년 3월 3일 발표에서, 미국 Hyundai 전기차 판매가 2026년 2월에 전년 동월보다 6% 증가해 2월 기록을 세웠다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Hyundai Motor America, 2026-03-03 발표, Hyundai Motor America Reports Record-Breaking February 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2026-sales-302702203.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2026-02#A1` · 문단 `2f5e8fe5dbbf8818-h2-c001`
+  - 원문: “Electric and hybrid vehicle sales increased a combined 56%, with electric vehicles growing by 6% and hybrids surging 79%, all February records.”
+- Kia America는 2026년 3월 3일 발표에서 EV6의 2026년 2월 미국 판매가 600대로, 2025년 2월 1,275대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Kia America, 2026-03-03 발표, KIA AMERICA POSTS RECORD FEBRUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-february-sales-302702187.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-02#A1` · 문단 `2d0217cd06da9152-h2-c004`
+  - 원문: “del | 2026 | 2025 | 2026 | 2025 | | EV9 | 819 | 1,360 | 1,493 | 2,592 | | EV6 | 600 | 1,275 | 1,140 | 2,817 | | K4/Forte | 11,864 | 11,669 | 23,506 | 23,285 | | K5 | 6,053 | 4,991 | 12,329 | 9,348 | |”
+- Kia America는 2026년 3월 3일 발표에서 EV6의 2026년 1~2월 미국 누적 판매가 1,140대로, 2025년 같은 기간 2,817대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Kia America, 2026-03-03 발표, KIA AMERICA POSTS RECORD FEBRUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-february-sales-302702187.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-02#A1` · 문단 `2d0217cd06da9152-h2-c004`
+  - 원문: “025 | 2026 | 2025 | | EV9 | 819 | 1,360 | 1,493 | 2,592 | | EV6 | 600 | 1,275 | 1,140 | 2,817 | | K4/Forte | 11,864 | 11,669 | 23,506 | 23,285 | | K5 | 6,053 | 4,991 | 12,329 | 9,348 | | Soul | 1,025”
+- Kia America는 2026년 3월 3일 발표에서 EV9의 2026년 2월 미국 판매가 819대로, 2025년 2월 1,360대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Kia America, 2026-03-03 발표, KIA AMERICA POSTS RECORD FEBRUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-february-sales-302702187.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-02#A1` · 문단 `2d0217cd06da9152-h2-c004`
+  - 원문: “| FEBRUARY YEAR TO DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 819 | 1,360 | 1,493 | 2,592 | | EV6 | 600 | 1,275 | 1,140 | 2,817 | | K4/Forte | 11,864 | 11,669 | 23,506 | 23,285 | | K”
+- Kia America는 2026년 3월 3일 발표에서 EV9의 2026년 1~2월 미국 누적 판매가 1,493대로, 2025년 같은 기간 2,592대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Kia America, 2026-03-03 발표, KIA AMERICA POSTS RECORD FEBRUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-record-february-sales-302702187.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-02#A1` · 문단 `2d0217cd06da9152-h2-c004`
+  - 원문: “R TO DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 819 | 1,360 | 1,493 | 2,592 | | EV6 | 600 | 1,275 | 1,140 | 2,817 | | K4/Forte | 11,864 | 11,669 | 23,506 | 23,285 | | K5 | 6,053 | 4,”
+- Hyundai Motor America는 2026년 3월 3일 발표에서, 미국 IONIQ 5의 2026년 2월 판매가 3,239대로 2025년 2월 2,442대보다 33% 많았다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Hyundai Motor America, 2026-03-03 발표, Hyundai Motor America Reports Record-Breaking February 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2026-sales-302702203.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-02#A1` · 문단 `2f5e8fe5dbbf8818-h2-c007`
+  - 원문: “|---| | Elantra | 10,089 | 10,163 | -1 % | 19,180 | 19,029 | +1 % | | Ioniq 5 | 3,239 | 2,442 | +33 % | 5,365 | 4,692 | +14 % | | Ioniq 6 | 229 | 1,012 | -77 % | 573 | 1,883 | -70 % | | Ioniq 9 | 505”
+- Hyundai Motor America는 2026년 3월 3일 발표에서, 미국 IONIQ 5의 2026년 1~2월 누계 판매가 5,365대로 2025년 1~2월 누계 4,692대보다 14% 많았다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Hyundai Motor America, 2026-03-03 발표, Hyundai Motor America Reports Record-Breaking February 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2026-sales-302702203.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-02#A1` · 문단 `2f5e8fe5dbbf8818-h2-c007`
+  - 원문: “| 10,163 | -1 % | 19,180 | 19,029 | +1 % | | Ioniq 5 | 3,239 | 2,442 | +33 % | 5,365 | 4,692 | +14 % | | Ioniq 6 | 229 | 1,012 | -77 % | 573 | 1,883 | -70 % | | Ioniq 9 | 505 | 0 | - | 1,085 | 0 | -”
+- Hyundai Motor America는 2026년 3월 3일 발표에서, 미국 IONIQ 9의 2026년 2월 판매가 505대였고 2025년 2월은 0대였다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Hyundai Motor America, 2026-03-03 발표, Hyundai Motor America Reports Record-Breaking February 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2026-sales-302702203.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-02#A1` · 문단 `2f5e8fe5dbbf8818-h2-c007`
+  - 원문: “2 | +14 % | | Ioniq 6 | 229 | 1,012 | -77 % | 573 | 1,883 | -70 % | | Ioniq 9 | 505 | 0 | - | 1,085 | 0 | - | | Kona | 5,646 | 5,629 | +0 % | 10,967 | 9,994 | +10 % | | Palisade | 10,025 | 7,806 | +28”
+- Hyundai Motor America는 2026년 3월 3일 발표에서, 미국 IONIQ 9의 2026년 1~2월 누계 판매가 1,085대였고 2025년 1~2월 누계는 0대였다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-02 · 영향 기간: 2026-02 ~ 2026-02 · 출처: Hyundai Motor America, 2026-03-03 발표, Hyundai Motor America Reports Record-Breaking February 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2026-sales-302702203.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-02#A1` · 문단 `2f5e8fe5dbbf8818-h2-c007`
+  - 원문: “Ioniq 6 | 229 | 1,012 | -77 % | 573 | 1,883 | -70 % | | Ioniq 9 | 505 | 0 | - | 1,085 | 0 | - | | Kona | 5,646 | 5,629 | +0 % | 10,967 | 9,994 | +10 % | | Palisade | 10,025 | 7,806 | +28 % | 18,629 |”
+- Kia America에 따르면 2026년 1월 미국 EV6 판매는 540대로 전년 같은 달(1,542대)보다 줄었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-01 · 출처: Kia America, 2026-02-03 발표, KIA AMERICA CONTINUES WINNING STREAK WITH RECORD JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-continues-winning-streak-with-record-january-sales-302677378.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-01#A1` · 문단 `2546fda13c335df8-h2-c004`
+  - 원문: “Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 674 | 1,232 | 674 | 1,232 | | EV6 | 540 | 1,542 | 540 | 1,542 | | K4/Forte | 11,642 | 11,616 | 11,642 | 11,616 | | K5 | 6,276 | 4,357 | 6,276 | 4,357 | | So”
+- Kia America에 따르면 2026년 1~3월 누적 미국 EV6 판매는 2,023대로 전년 같은 기간(3,738대)보다 줄었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-03 · 출처: Kia America, 2026-04-01 발표, KIA AMERICA POSTS HIGHEST FIRST QUARTER SALES TOTAL IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-quarter-sales-total-in-company-history-302731099.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-01#A2` · 문단 `d3ba692d22988820-h2-c004`
+  - 원문: “025 | 2026 | 2025 | | EV9 | 1,247 | 1,164 | 2,740 | 3,756 | | EV6 | 883 | 921 | 2,023 | 3,738 | | K4/Forte | 13,714 | 13,719 | 37,220 | 37,004 | | K5 | 6,477 | 6,399 | 18,806 | 15,747 | | Soul | 543 |”
+- Kia America에 따르면 2026년 1~9월 누적 미국 EV6 판매는 6,264대로 전년 같은 기간(11,077대)보다 줄었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-09 · 출처: Kia America, 2026-10-01 발표, KIA AMERICA POSTS BEST SEPTEMBER AND BEST QUARTERLY SALES TOTALS IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-september-and-best-quarterly-sales-totals-in-company-history-302895671.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2026-01#A3` · 문단 `c0beddd4870dbff8-h2-c005`
+  - 원문: “| 2026 | 2025 | | EV9 | 1,955 | 3,094 | 12,429 | 12,448 | | EV6 | 835 | 2,116 | 6,264 | 11,077 | | EV3 | 514 | 0 | 520 | 0 | | K4/Forte | 12,658 | 8,829 | 111,212 | 107,643 | | K5 | 6,070 | 5,290 | 58”
+- Kia America에 따르면 2026년 1월 미국 EV9 판매는 674대로 전년 같은 달(1,232대)보다 줄었다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-01 · 출처: Kia America, 2026-02-03 발표, KIA AMERICA CONTINUES WINNING STREAK WITH RECORD JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-continues-winning-streak-with-record-january-sales-302677378.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-01#A1` · 문단 `2546fda13c335df8-h2-c004`
+  - 원문: “JANUARY | YEAR-TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 674 | 1,232 | 674 | 1,232 | | EV6 | 540 | 1,542 | 540 | 1,542 | | K4/Forte | 11,642 | 11,616 | 11,642 | 11,616 | | K5 |”
+- Kia America에 따르면 2026년 1~3월 누적 미국 EV9 판매는 2,740대로 전년 같은 기간(3,756대)보다 줄었다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-03 · 출처: Kia America, 2026-04-01 발표, KIA AMERICA POSTS HIGHEST FIRST QUARTER SALES TOTAL IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-quarter-sales-total-in-company-history-302731099.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2026-01#A2` · 문단 `d3ba692d22988820-h2-c004`
+  - 원문: “TO-DATE | | |---| | Model | 2026 | 2025 | 2026 | 2025 | | EV9 | 1,247 | 1,164 | 2,740 | 3,756 | | EV6 | 883 | 921 | 2,023 | 3,738 | | K4/Forte | 13,714 | 13,719 | 37,220 | 37,004 | | K5 | 6,477 | 6,39”
+- Hyundai Motor America는 2026년 2월 3일 발표에서 2026년 1월 미국 IONIQ 5 판매가 2,126대로 2025년 1월의 2,250대보다 6% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-01 · 출처: Hyundai Motor America, 2026-02-03 발표, Hyundai Motor America Reports Record-Breaking January 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-january-2026-sales-302677498.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-01#A4` · 문단 `50ebbea88555bf21-h2-c006`
+  - 원문: “g | |---| | Elantra | 9,091 | 8,866 | +3 % | 9,091 | 8,866 | +3 % | | Ioniq 5 | 2,126 | 2,250 | -6 % | 2,126 | 2,250 | -6 % | | Ioniq 6 | 344 | 871 | -61 % | 344 | 871 | -61 % | | Ioniq 9 | 580 | 0 |”
+- Hyundai Motor America는 2026년 2월 3일 발표에서 2026년 1월 미국 IONIQ 9 판매가 580대로 2025년 1월의 0대보다 늘었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-01 · 출처: Hyundai Motor America, 2026-02-03 발표, Hyundai Motor America Reports Record-Breaking January 2026 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-january-2026-sales-302677498.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2026-01#A2` · 문단 `50ebbea88555bf21-h2-c006`
+  - 원문: “2,250 | -6 % | | Ioniq 6 | 344 | 871 | -61 % | 344 | 871 | -61 % | | Ioniq 9 | 580 | 0 | - | 580 | 0 | - | | Kona | 5,321 | 4,365 | +22 % | 5,321 | 4,365 | +22 % | | Palisade | 8,604 | 6,687 | +29 %”
+- IEA는 2026년 8월 보고서에서 미국의 2026년 전기차 판매 점유율이 평균 7%로 2025년 평균 10%보다 낮았다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.11 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2026-01#A3` · 문단 `4e7388e4d5e846fe-p3-c031`
+  - 원문: “While monthly sales picked up in March 2026, compared to in January and February, sales shares averaged 7%, lower than the average of 10% across 2025.”
+- Kia America는 2026년 1월 3일 발표에서, 미국 EV6의 2025년 12월 한 달 판매가 745대로 2024년 12월 2,111대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-12 · 영향 기간: 2025-12 ~ 2025-12 · 출처: Kia America, 2026-01-03 발표, KIA AMERICA POSTS HIGHEST EVER ANNUAL SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-ever-annual-sales-in-company-history-302652032.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A6` · 문단 `9240c7467723aa0a-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV6 | 745 | 2,111 | 12,933 | 21,715 |”
+- Kia America는 2026년 1월 3일 발표에서, 미국 EV9의 2025년 12월 한 달 판매가 1,019대로 2024년 12월 1,951대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-12 · 영향 기간: 2025-12 ~ 2025-12 · 출처: Kia America, 2026-01-03 발표, KIA AMERICA POSTS HIGHEST EVER ANNUAL SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-ever-annual-sales-in-company-history-302652032.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A6` · 문단 `9240c7467723aa0a-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV9 | 1,019 | 1,951 | 15,051 | 22,017 |”
+- Hyundai Motor America에 따르면 2025년 12월 미국 아이오닉 5 판매는 2,279대로 전년 같은 달(4,595대)보다 50% 감소했다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-12 · 영향 기간: 2025-12 ~ 2025-12 · 출처: Hyundai Motor America, 2026-01-03 발표, Hyundai Motor America Achieves Record December and Fifth Consecutive Year of Record Retail Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-achieves-record-december-and-fifth-consecutive-year-of-record-retail-sales-302652033.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-10#A3` · 문단 `b823a40ab4631127-h2-c007` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 2,279 | 4,595 | -50 % | 5,948 | 14,082 | -58 % | 47,039 | 44,400 | +6 % |”
+- Kia America는 2025년 12월 2일 발표에서, 미국에서 EV6의 2025년 11월 판매가 603대로 2024년 11월의 1,887대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-11 · 영향 기간: 2025-11 ~ 2025-11 · 출처: Kia America, 2025-12-02 발표, KIA AMERICA POSTS BEST-EVER NOVEMBER SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-november-sales-302630146.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-11#A2` · 문단 `b0d2da864e3bb644-h2-c004`
+  - 원문: “del | 2025 | 2024 | 2025 | 2024 | | EV9 | 918 | 2155 | 14,032 | 20066 | | EV6 | 603 | 1,887 | 12,188 | 19,604 | | K4/Forte | 9,321 | 11,005 | 126,919 | 127,867 | | K5 | 6,430 | 6,378 | 66,642 | 40,672”
+- Kia America는 2025년 12월 2일 발표에서, 미국에서 EV6의 2025년 1~11월 누적 판매가 12,188대로 2024년 같은 기간의 19,604대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-11 · 영향 기간: 2025-11 ~ 2025-11 · 출처: Kia America, 2025-12-02 발표, KIA AMERICA POSTS BEST-EVER NOVEMBER SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-november-sales-302630146.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-11#A2` · 문단 `b0d2da864e3bb644-h2-c004`
+  - 원문: “024 | 2025 | 2024 | | EV9 | 918 | 2155 | 14,032 | 20066 | | EV6 | 603 | 1,887 | 12,188 | 19,604 | | K4/Forte | 9,321 | 11,005 | 126,919 | 127,867 | | K5 | 6,430 | 6,378 | 66,642 | 40,672 | | Soul | 3,”
+- Kia America는 2025년 12월 2일 발표에서, 미국에서 EV9의 2025년 11월 판매가 918대로 2024년 11월의 2,155대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-11 · 영향 기간: 2025-11 ~ 2025-11 · 출처: Kia America, 2025-12-02 발표, KIA AMERICA POSTS BEST-EVER NOVEMBER SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-november-sales-302630146.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-11#A2` · 문단 `b0d2da864e3bb644-h2-c004`
+  - 원문: “NOVEMBER | NOVEMBER YTD | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 918 | 2155 | 14,032 | 20066 | | EV6 | 603 | 1,887 | 12,188 | 19,604 | | K4/Forte | 9,321 | 11,005 | 126,919 | 127,867 |”
+- Kia America는 2025년 12월 2일 발표에서, 미국에서 EV9의 2025년 1~11월 누적 판매가 14,032대로 2024년 같은 기간의 20,066대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-11 · 영향 기간: 2025-11 ~ 2025-11 · 출처: Kia America, 2025-12-02 발표, KIA AMERICA POSTS BEST-EVER NOVEMBER SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-november-sales-302630146.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-11#A2` · 문단 `b0d2da864e3bb644-h2-c004`
+  - 원문: “VEMBER YTD | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 918 | 2155 | 14,032 | 20066 | | EV6 | 603 | 1,887 | 12,188 | 19,604 | | K4/Forte | 9,321 | 11,005 | 126,919 | 127,867 | | K5 | 6,430”
+- Hyundai Motor America는 2025년 12월 2일 IONIQ 5의 2025년 11월 미국 판매가 2,027대로 전년 같은 달(4,989대)보다 59% 줄었다고 발표했다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-11 · 영향 기간: 2025-11 ~ 2025-11 · 출처: Hyundai Motor America, 2025-12-02 발표, Hyundai Motor America Reports November 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-november-2025-sales-302630138.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-11#A2` · 문단 `fc65c7e4d3dd15ce-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 2,027 | 4,989 | -59 % | 44,760 | 39,805 | +12 % |”
+- Hyundai Motor America는 2025년 12월 2일 IONIQ 5의 2025년 1~11월 누적 미국 판매가 44,760대로 전년 같은 기간(39,805대)보다 12% 늘었다고 발표했다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-11 · 영향 기간: 2025-01 ~ 2025-11 · 출처: Hyundai Motor America, 2025-12-02 발표, Hyundai Motor America Reports November 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-november-2025-sales-302630138.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-11#A2` · 문단 `fc65c7e4d3dd15ce-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 2,027 | 4,989 | -59 % | 44,760 | 39,805 | +12 % |”
+- Hyundai Motor America는 2025년 12월 2일 IONIQ 9의 2025년 11월 미국 판매가 315대이고 2025년 1~11월 누적 판매가 4,809대라고 발표했다(전년 비교 대상 없음).
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-11 · 영향 기간: 2025-01 ~ 2025-11 · 출처: Hyundai Motor America, 2025-12-02 발표, Hyundai Motor America Reports November 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-november-2025-sales-302630138.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ9@2025-12#A1` · 문단 `fc65c7e4d3dd15ce-h2-c005`
+  - 원문: “| Ioniq 9 | 315 | 0 | - | 4,809 | 0 | - |”
+- Kia America는 2025년 11월 1일 발표에서, 미국에서 EV6의 2025년 10월 판매가 508대로 2024년 10월의 1,732대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Kia America, 2025-11-01 발표, KIA AMERICA POSTS ALL-TIME OCTOBER YEAR-TO-DATE SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-october-year-to-date-sales-record-302601597.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-10#A2` · 문단 `4a939ccbc4e5ad1e-h2-c004`
+  - 원문: “del | 2025 | 2024 | 2025 | 2024 | | EV9 | 666 | 1941 | 13,114 | 17911 | | EV6 | 508 | 1,732 | 11,585 | 17,717 | | K4/Forte | 9,955 | 12,858 | 117,598 | 116,862 | | K5 | 7,631 | 5,818 | 60,212 | 34,294”
+- Kia America는 2025년 11월 1일 발표에서, 미국에서 EV6의 2025년 1~10월 누적 판매가 11,585대로 2024년 같은 기간의 17,717대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Kia America, 2025-11-01 발표, KIA AMERICA POSTS ALL-TIME OCTOBER YEAR-TO-DATE SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-october-year-to-date-sales-record-302601597.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-10#A2` · 문단 `4a939ccbc4e5ad1e-h2-c004`
+  - 원문: “024 | 2025 | 2024 | | EV9 | 666 | 1941 | 13,114 | 17911 | | EV6 | 508 | 1,732 | 11,585 | 17,717 | | K4/Forte | 9,955 | 12,858 | 117,598 | 116,862 | | K5 | 7,631 | 5,818 | 60,212 | 34,294 | | Soul | 3,”
+- Kia America는 2025년 11월 1일 발표에서, 미국에서 EV9의 2025년 10월 판매가 666대로 2024년 10월의 1,941대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Kia America, 2025-11-01 발표, KIA AMERICA POSTS ALL-TIME OCTOBER YEAR-TO-DATE SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-october-year-to-date-sales-record-302601597.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-10#A2` · 문단 `4a939ccbc4e5ad1e-h2-c004`
+  - 원문: “| OCTOBER YEAR TO DATE | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 666 | 1941 | 13,114 | 17911 | | EV6 | 508 | 1,732 | 11,585 | 17,717 | | K4/Forte | 9,955 | 12,858 | 117,598 | 116,862 |”
+- Kia America는 2025년 11월 1일 발표에서, 미국에서 EV9의 2025년 1~10월 누적 판매가 13,114대로 2024년 같은 기간의 17,911대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Kia America, 2025-11-01 발표, KIA AMERICA POSTS ALL-TIME OCTOBER YEAR-TO-DATE SALES RECORD, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-october-year-to-date-sales-record-302601597.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-10#A2` · 문단 `4a939ccbc4e5ad1e-h2-c004`
+  - 원문: “AR TO DATE | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 666 | 1941 | 13,114 | 17911 | | EV6 | 508 | 1,732 | 11,585 | 17,717 | | K4/Forte | 9,955 | 12,858 | 117,598 | 116,862 | | K5 | 7,631”
+- Hyundai Motor America에 따르면 2025년 4분기 미국 아이오닉 5 판매는 5,948대로 전년 같은 분기(14,082대)보다 58% 감소했다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-12 · 출처: Hyundai Motor America, 2026-01-03 발표, Hyundai Motor America Achieves Record December and Fifth Consecutive Year of Record Retail Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-achieves-record-december-and-fifth-consecutive-year-of-record-retail-sales-302652033.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-10#A3` · 문단 `b823a40ab4631127-h2-c007`
+  - 원문: “35,080 | -9 % | 148,200 | 136,698 | +8 % | | Ioniq 5 | 2,279 | 4,595 | -50 % | 5,948 | 14,082 | -58 % | 47,039 | 44,400 | +6 % | | Ioniq 6 | 459 | 1,209 | -62 % | 1,346 | 3,167 | -57 % | 10,478 | 12,”
+- Hyundai Motor America는 2025년 11월 1일 IONIQ 9의 2025년 10월 미국 판매가 317대이고 2025년 1~10월 누적 판매가 4,494대라고 발표했다(전년 비교 대상 없음).
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Hyundai Motor America, 2025-11-01 발표, Hyundai Motor America Reports October 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-october-2025-sales-302601598.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2025-10#A2` · 문단 `565b1f4296d4341d-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “16 | +23 % | | Ioniq 6 | 398 | 837 | -52 % | 9,530 | 9,934 | -4 % | | Ioniq 9 | 317 | 0 | - | 4,494 | 0 | - | | Kona | 4,969 | 5,685 | -13 % | 62,247 | 70,193 | -11 % | | Nexo | 2 | 4 | -50 % | 5 | 93”
+- General Motors는 2025년 10월 21일 제출한 2025년 3분기 10-Q에서 소비자 EV 구매 세액공제 종료와 배출 규제 강도 완화 등 최근 미국 정부 정책 변화에 따라 미국 EV 보급 속도가 둔화될 것으로 예상한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: General Motors (SEC filing), 2025-10-21 발표, General Motors Co 10-Q for period ended 2025-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785825000143/gm-20250930.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-10#A1` · 문단 `7724b5967a0c5449-h2-c005`
+  - 원문: “Following these recent U.S. Government policy changes, including the termination of consumer tax incentives for EV purchases and the reduction in stringency of emissions regulations, we expect the adoption rate of EVs to slow.”
+- General Motors는 2025년 10월 21일 제출한 10-Q에서 현재 생산 중인 Chevrolet, GMC, Cadillac EV 라인업은 이번 재조정의 영향을 받지 않고 계속 판매될 것으로 예상한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: General Motors (SEC filing), 2025-10-21 발표, General Motors Co 10-Q for period ended 2025-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785825000143/gm-20250930.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-10#A1` · 문단 `7724b5967a0c5449-h2-c005`
+  - 원문: “Our strategic realignment of EV capacity does not impact today's retail portfolio of Chevrolet, GMC, and Cadillac EVs currently in production, and we expect these models to remain available to consumers.”
+- 미국의 2025년 전기차 판매는 약 150만 대로 2024년보다 약간 낮았다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.23 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-10#A2` · 문단 `7f0e1575fa3679fe-p3-c062`
+  - 원문: “Electric car sales in the United States in 2025 were slightly lower than in 2024, at around 1.5 million.”
+- 미국의 2025년 4분기 신차 전기차 판매는 2024년 4분기보다 45% 낮았고, 2025년 1~3분기 판매는 전년 같은 기간보다 약 15% 늘어 이를 상쇄하지 못했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.23 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-10#A2` · 문단 `7f0e1575fa3679fe-p3-c062`
+  - 원문: “As a result, new electric car sales in the fourth quarter of 2025 were 45% lower than in the fourth quarter of 2024, offsetting the almost 15% increase in Q1-Q3 sales in 2025 compared to the same period the previous year.”
+- 미국에서 전기차는 2025년 4분기 신차 판매의 6~7%였고 2025년 연간으로는 약 10%였다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-10 · 영향 기간: 2025-10 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.23 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-10#A2` · 문단 `7f0e1575fa3679fe-p3-c062`
+  - 원문: “Although electric cars made up only 6-7% of car sales in Q4 2025, they represented around 10% of sales across the full year, only slightly less than in 2024.”
+- Kia America는 2025년 10월 1일 발표에서, 미국에서 EV9이 2025년 9월 3,094대로 월간 최고 기록을 세웠다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-09 · 영향 기간: 2025-09 ~ 2025-09 · 출처: Kia America, 2025-10-01 발표, KIA AMERICA POSTS BEST QUARTER AND HIGHEST YEAR-TO-DATE SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-quarter-and-highest-year-to-date-sales-in-company-history-302572129.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-07#A1` · 문단 `342f1abf9e0f7dd8-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “EV9 achieves best any month and best any quarter records, with 3,094 and 7,510 units sold, respectively”
+- Hyundai Motor America는 2025년 9월 3일 2025년 8월 현대차 EV 판매가 2024년 8월보다 72% 늘어 EV 월간 판매 기록을 세웠다고 발표했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 2025-08 · 출처: Hyundai Motor America, 2025-09-03 발표, Hyundai Motor America Reports Record-Breaking August 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-august-2025-sales-302544863.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2025-08#A1` · 문단 `b2a8ef25513c7830-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “EV sales reached new heights, jumping 72% compared with August 2024. Total sales records for EV, HEV, and electrified vehicles reinforce Hyundai's momentum in sustainable mobility.”
+- Kia America는 2025년 9월 3일 EV6의 2025년 8월 미국 판매가 전월보다 39% 늘었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 2025-08 · 출처: Kia America, 2025-09-03 발표, KIA AMERICA POSTS HIGHEST MONTHLY SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-monthly-sales-in-company-history-302544791.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-08#A1` · 문단 `760de5c0dba0aedb-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The EV6 and Niro EV also posted month-over-month growth of 39 percent and 57 percent, respectively, extending Kia's streak of strong EV sales for the fourth consecutive month.”
+- Kia America는 2025년 9월 3일 기아 EV 판매가 2025년 8월까지 4개월 연속 강세를 이어갔다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-08 · 영향 기간: 2025-05 ~ 2025-08 · 출처: Kia America, 2025-09-03 발표, KIA AMERICA POSTS HIGHEST MONTHLY SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-monthly-sales-in-company-history-302544791.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-08#A1` · 문단 `760de5c0dba0aedb-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The EV6 and Niro EV also posted month-over-month growth of 39 percent and 57 percent, respectively, extending Kia's streak of strong EV sales for the fourth consecutive month.”
+- Kia America는 2025년 9월 3일 EV9의 2025년 8월 미국 판매가 2,679대로 전월보다 54% 늘었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 2025-08 · 출처: Kia America, 2025-09-03 발표, KIA AMERICA POSTS HIGHEST MONTHLY SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-monthly-sales-in-company-history-302544791.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-08#A2` · 문단 `760de5c0dba0aedb-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Notably, the Kia EV9 achieved sales of 2,679 units in August, marking a 54 percent increase compared to the previous month.”
+- Kia America는 2025년 9월 3일 EV9이 2025년 8월 전년 같은 달보다 12% 늘며 역대 최고 월판매를 기록했다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 2025-08 · 출처: Kia America, 2025-09-03 발표, KIA AMERICA POSTS HIGHEST MONTHLY SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-monthly-sales-in-company-history-302544791.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-08#A2` · 문단 `760de5c0dba0aedb-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Key models including Carnival (+29 percent); Telluride (+19 percent); Sportage (+19 percent); K5 (+13 percent); and EV9 (+12 percent), each posted significant sales increases over the same period last year. The EV9 and Sportage achieved bes…”
+- Hyundai Motor America는 2025년 9월 3일 2025년 8월 IONIQ 5 소매판매가 전년 같은 달보다 60% 늘었다고 발표했다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 2025-08 · 출처: Hyundai Motor America, 2025-09-03 발표, Hyundai Motor America Reports Record-Breaking August 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-august-2025-sales-302544863.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-08#A1` · 문단 `b2a8ef25513c7830-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Electrified vehicles accounted for 32% of the retail sales mix, with IONIQ 5 retail sales climbing 60% year-over-year.”
+- Hyundai Motor America는 2025년 9월 3일 IONIQ 5가 2025년 8월 월간 총판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-08 · 영향 기간: 2025-08 ~ 2025-08 · 출처: Hyundai Motor America, 2025-09-03 발표, Hyundai Motor America Reports Record-Breaking August 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-august-2025-sales-302544863.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-08#A1` · 문단 `b2a8ef25513c7830-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai set total sales records in August for Elantra N, Elantra HEV, Santa Fe HEV, Palisade, IONIQ 5, and Santa Fe family.”
+- Kia America는 2025년 8월 1일 EV6와 Niro EV 등 전기 모델이 2025년 7월 미국에서 강한 모멘텀을 이어갔다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Kia America, 2025-08-01 발표, KIA AMERICA POSTS 12 PERCENT YEAR-OVER-YEAR SALES INCREASE IN JULY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-12-percent-year-over-year-sales-increase-in-july-302519516.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-07#A1` · 문단 `ec34c13847386abb-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Other electric models such as the EV6 and Niro EV also maintained strong momentum, driving growth across Kia's entire electrified lineup.”
+- Kia America는 2025년 10월 1일 발표에서, 미국에서 EV9이 2025년 3분기 7,510대로 분기 최고 기록을 세웠다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-09 · 출처: Kia America, 2025-10-01 발표, KIA AMERICA POSTS BEST QUARTER AND HIGHEST YEAR-TO-DATE SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-quarter-and-highest-year-to-date-sales-in-company-history-302572129.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-07#A1` · 문단 `342f1abf9e0f7dd8-h2-c001`
+  - 원문: “ercent EV9 achieves best any month and best any quarter records, with 3,094 and 7,510 units sold, respectively IRVINE, Calif., Oct. 1, 2025 /PRNewswire/ -- Kia America delivered 65,507 units in Septem”
+- Hyundai Motor America는 2025년 8월 1일 발표에서, 미국에서 2025년 7월 IONIQ 5 소매 판매가 71% 증가했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Hyundai Motor America, 2025-08-01 발표, 04_HMA_2025년_7월_미국판매실적_공식보도자료.pdf, p.1 <https://www.hyundainews.com/releases/4524>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-07#A1` · 문단 `7706d327a179ce08-p3-c001`
+  - 원문: “Retail sales of electrified vehicles represented 32% of the retail sales mix, with IONIQ 5 retail sales increasing 71%.”
+- Hyundai Motor America는 2025년 8월 1일 발표에서, 미국에서 IONIQ 5가 2025년 7월 월간 판매 최고 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Hyundai Motor America, 2025-08-01 발표, 04_HMA_2025년_7월_미국판매실적_공식보도자료.pdf, p.1 <https://www.hyundainews.com/releases/4524>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-07#A1` · 문단 `7706d327a179ce08-p3-c001`
+  - 원문: “Hyundai set total sales records in July for Elantra HEV, Elantra N, Santa Fe HEV, Palisade, IONIQ 5, and Santa Fe family.”
+- Hyundai Motor America는 2025년 8월 1일 발표에서, 미국에서 2025년 7월 EV 총 판매가 월간 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Hyundai Motor America, 2025-08-01 발표, Hyundai Motor America Reports Record-Breaking July 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-july-2025-sales-302519453.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-07#A2` · 문단 `bbe89ee4aa3241c3-h2-c001`
+  - 원문: “Electrified vehicle sales reached new heights, jumping 50% compared with July 2024. Total sales records for EV, HEV, and electrified vehicles reinforce Hyundai's momentum in sustainable mobility.”
+- Hyundai Motor America는 2025년 8월 1일 공개한 판매표에서, 미국 IONIQ 9의 2025년 7월 판매가 1,073대로 2024년 7월의 0대보다 늘었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Hyundai Motor America, 2025-08-01 발표, 04_HMA_2025년_7월_미국판매실적_공식보도자료.pdf, p.3 <https://www.hyundainews.com/releases/4524>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2025-07#A1` · 문단 `7706d327a179ce08-p3-c008` (같은 원문 문단의 다른 사실)
+  - 원문: “|Ioniq 6|949|778|+22%|7,271|7,690|-5%| |Ioniq 9|1,073|0|-|2,086|0|-|”
+- Hyundai Motor America는 2025년 8월 1일 공개한 판매표에서, 미국 IONIQ 9의 2025년 1~7월 누적 판매가 2,086대로 2024년 같은 기간의 0대보다 늘었다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-07 · 영향 기간: 2025-01 ~ 2025-07 · 출처: Hyundai Motor America, 2025-08-01 발표, 04_HMA_2025년_7월_미국판매실적_공식보도자료.pdf, p.3 <https://www.hyundainews.com/releases/4524>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ9@2025-07#A1` · 문단 `7706d327a179ce08-p3-c008` (같은 원문 문단의 다른 사실)
+  - 원문: “|Ioniq 6|949|778|+22%|7,271|7,690|-5%| |Ioniq 9|1,073|0|-|2,086|0|-|”
+- Kia America는 2025년 8월 1일 신형 2026년형 EV9의 2025년 7월 미국 판매가 1,737대로 전월보다 90% 늘었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: Kia America, 2025-08-01 발표, KIA AMERICA POSTS 12 PERCENT YEAR-OVER-YEAR SALES INCREASE IN JULY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-12-percent-year-over-year-sales-increase-in-july-302519516.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV9@2025-07#A2` · 문단 `ec34c13847386abb-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The newly launched 2026 EV9 recorded strong performance in July with 1,737 units sold – marking a 90 percent increase compared to the previous month.”
+- Kia America는 2025년 6월 미국에서 EV6를 680대 판매했으며, 이는 2024년 6월의 2,171대보다 적다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-06 · 영향 기간: 2025-06 ~ 2025-06 · 출처: Kia America, 2025-07-01 발표, KIA AMERICA POSTS HIGHEST FIRST-HALF SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-half-sales-in-company-history-302495458.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A4` · 문단 `28c25de0357f84be-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 913 | 1905 | 4,938 | 9671 | | EV6 | 680 | 2,171 | 5,875 | 10,941 |”
+- Kia America는 2025년 6월 미국에서 EV9을 913대 판매했으며, 이는 2024년 6월의 1,905대보다 적다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-06 · 영향 기간: 2025-06 ~ 2025-06 · 출처: Kia America, 2025-07-01 발표, KIA AMERICA POSTS HIGHEST FIRST-HALF SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-half-sales-in-company-history-302495458.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A4` · 문단 `28c25de0357f84be-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 913 | 1905 | 4,938 | 9671 | | EV6 | 680 | 2,171 | 5,875 | 10,941 |”
+- Hyundai Motor America는 2025년 7월 1일 IONIQ 5의 2025년 6월 미국 판매가 3,172대로 전년 같은 달(3,755대)보다 16% 줄었다고 발표했다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-06 · 영향 기간: 2025-06 ~ 2025-06 · 출처: Hyundai Motor America, 2025-07-01 발표, Hyundai Motor America Reports June and Q2 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2025-sales-302495454.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-06#A2` · 문단 `86a62c296dd482d8-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 3,172 | 3,755 | -16 % | 10,481 | 11,906 | -12 % | 19,092 | 18,728 | +2 % |”
+- Hyundai Motor America는 2025년 7월 1일 IONIQ 5의 2025년 1~6월 누적 미국 판매가 19,092대로 전년 같은 기간(18,728대)보다 2% 늘었다고 발표했다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-06 · 영향 기간: 2025-01 ~ 2025-06 · 출처: Hyundai Motor America, 2025-07-01 발표, Hyundai Motor America Reports June and Q2 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2025-sales-302495454.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-06#A2` · 문단 `86a62c296dd482d8-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 3,172 | 3,755 | -16 % | 10,481 | 11,906 | -12 % | 19,092 | 18,728 | +2 % |”
+- Hyundai Motor America는 2025년 7월 1일 IONIQ 9의 2025년 6월 미국 판매가 711대, 2025년 2분기 판매가 1,013대라고 발표했다(전년 비교 대상 없음).
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-06 · 영향 기간: 2025-04 ~ 2025-06 · 출처: Hyundai Motor America, 2025-07-01 발표, Hyundai Motor America Reports June and Q2 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2025-sales-302495454.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ9@2025-07#A1` · 문단 `86a62c296dd482d8-h2-c005`
+  - 원문: “| Ioniq 9 | 711 | 0 | - | 1,013 | 0 | - | 1,013 | 0 | - |”
+- Kia America에 따르면 2025년 5월 미국 EV6 판매는 801대로 전년 같은 달(2,660대)보다 줄었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 2025-05 · 출처: Kia America, 2025-06-03 발표, KIA AMERICA POSTS EIGHTH CONSECUTIVE MONTH OF YEAR-OVER-YEAR SALES GROWTH, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-eighth-consecutive-month-of-year-over-year-sales-growth-302471632.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A3` · 문단 `92673199700247eb-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV6 | 801 | 2,660 | 5,190 | 8,770 |”
+- Kia America에 따르면 2025년 5월 미국 EV9 판매는 37대로 전년 같은 달(2,187대)보다 줄었다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 2025-05 · 출처: Kia America, 2025-06-03 발표, KIA AMERICA POSTS EIGHTH CONSECUTIVE MONTH OF YEAR-OVER-YEAR SALES GROWTH, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-eighth-consecutive-month-of-year-over-year-sales-growth-302471632.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A3` · 문단 `92673199700247eb-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV9 | 37 | 2187 | 4,016 | 7766 |”
+- Kia America는 2025년 5월 1일 발표에서 미국 조지아 공장에서 EV6와 EV9 생산을 공식 개시했다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-05 · 영향 기간: 2025-05 ~ 종료 미정 · 출처: Kia America, 2025-05-01 발표, KIA AMERICA'S RECORD-BREAKING SALES RUN CONTINUES IN APRIL, p.1 <https://www.prnewswire.com/news-releases/kia-americas-record-breaking-sales-run-continues-in-april-302443823.html>
+  - 근거: `F-US-SUP-PLANT_START-EV6@2025-05#A1` · 문단 `8f8c182d712cfe50-h2-c002`
+  - 원문: “Kia has officially commenced production of EV6 and EV9 at our manufacturing facility in Georgia, where both models qualify for federal tax incentives.”
+- 유안타증권은 2025년 9월 2일 보고서에서 2025년 2분기 미국 EV6 소매판매가 2,137대라고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 2025-06 · 출처: 유안타증권, 2025-09-02 발표, [기아] 잘 달려왔다. 더 달릴 수 있을까?, p.6 <https://m.stock.naver.com/research/company/86195>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-04#A1` · 문단 `ba8c0833343512fd-p3-c038`
+  - 원문: “한국| |EV6 GT|-|0%|90%|한국|Sportage PHEV|3,602|0%|90%|한국| |K5|18,818|0%|95%|한국|EV6|2,137|80%|15%|미국| |Niro Electric|1,701|1%|70%|한국|EV9 Electric|591|30%|미국| |Niro HEV|4,230|1%|90%|한국|EV9 Electric|591|60%”
+- 유안타증권은 2025년 9월 2일 보고서에서 2025년 2분기 미국 판매 EV6의 조립 국가는 미국이며 미국산 부품 비중 80%, 한국산 부품 비중 15%라고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 2025-06 · 출처: 유안타증권, 2025-09-02 발표, [기아] 잘 달려왔다. 더 달릴 수 있을까?, p.6 <https://m.stock.naver.com/research/company/86195>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-04#A1` · 문단 `ba8c0833343512fd-p3-c038`
+  - 원문: “|EV6|2,137|80%|15%|미국|”
+- 유안타증권은 2025년 9월 2일 보고서에서 2025년 2분기 미국 EV9 소매판매가 1,182대라고 밝혔다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 2025-06 · 출처: 유안타증권, 2025-09-02 발표, [기아] 잘 달려왔다. 더 달릴 수 있을까?, p.5 <https://m.stock.naver.com/research/company/86195>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-04#A2` · 문단 `ba8c0833343512fd-p3-c033`
+  - 원문: “<br>,|가격 (천 불)<br>48| |---| |EV6| |Sportage|33,002|34| |Sorento|20,612|40| |EV9|1,182|63| |Telluride<br>**총합(가격은 가중평균치)**|31,659<br>**88,592**|45<br>**40**|”
+- 유안타증권은 2025년 9월 2일 보고서에서 2025년 2분기 미국 EV9 가격(최상위·최하위 트림 MSRP의 중위값)을 63천 달러로 제시했다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 2025-06 · 출처: 유안타증권, 2025-09-02 발표, [기아] 잘 달려왔다. 더 달릴 수 있을까?, p.5 <https://m.stock.naver.com/research/company/86195>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-04#A2` · 문단 `ba8c0833343512fd-p3-c033`
+  - 원문: “|EV9|1,182|63|”
+- Kia America의 Eric Watson 판매운영 부사장은 2025년 4월 1일 발표에서 EV6와 EV9이 미국 조지아주 West Point 공장에서 본격 생산에 들어갔고, 개선된 제품과 공급망이 기아 전기차 판매 성장을 더 가속할 것으로 기대한다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-04 · 영향 기간: 2025-04 ~ 종료 미정 · 출처: Kia America, 2025-04-01 발표, KIA AMERICA ACHIEVES HIGHEST MARCH AND FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-achieves-highest-march-and-first-quarter-sales-in-company-history-302416718.html>
+  - 근거: `F-US-SUP-PLANT_START-EV6@2025-04#A1` · 문단 `29a7f89f56d3b992-h2-c002`
+  - 원문: “Moreover, EV6 and EV9 have commenced full-scale production at our factory in West Point, Georgia, where an improved product and supply chain is anticipated to further accelerate the growth of Kia's electric vehicle sales.”
+- Kia America는 2025년 4월 1일 발표에서 미국 EV6 판매가 2025년 3월 921대로 2024년 3월의 1,537대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-03 · 영향 기간: 2025-03 ~ 2025-03 · 출처: Kia America, 2025-04-01 발표, KIA AMERICA ACHIEVES HIGHEST MARCH AND FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-achieves-highest-march-and-first-quarter-sales-in-company-history-302416718.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A2` · 문단 `29a7f89f56d3b992-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 1,164 | 1281 | 3,756 | 4007 | | EV6 | 921 | 1,537 | 3,738 | 4,059 |”
+- Kia America는 2025년 4월 1일 발표에서 미국 EV9 판매가 2025년 3월 1,164대로 2024년 3월의 1,281대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-03 · 영향 기간: 2025-03 ~ 2025-03 · 출처: Kia America, 2025-04-01 발표, KIA AMERICA ACHIEVES HIGHEST MARCH AND FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-achieves-highest-march-and-first-quarter-sales-in-company-history-302416718.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A2` · 문단 `29a7f89f56d3b992-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 1,164 | 1281 | 3,756 | 4007 | | EV6 | 921 | 1,537 | 3,738 | 4,059 |”
+- Hyundai Motor America는 2025년 4월 1일 발표에서 2025년 3월 미국 IONIQ 5 판매가 전년 같은 달보다 17% 늘어 월간 판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-03 · 영향 기간: 2025-03 ~ 2025-03 · 출처: Hyundai Motor America, 2025-04-01 발표, Hyundai Motor America Reports Record-Breaking March 2025 and Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-march-2025-and-q1-sales-302416683.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-03#A2` · 문단 `fad7cc0adb9a72ef-h2-c001`
+  - 원문: “Total sales records in March were set for Elantra (+25%), Santa Fe (+25%), Tucson (+28%), IONIQ 5 (+17%) and Palisade (+20%).”
+- Hyundai Motor America는 2025년 3월 1일 발표에서, 2025년 2월 현대차 미국 전기차(EV) 판매가 6% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 2025-02 · 출처: Hyundai Motor America, 2025-03-01 발표, Hyundai Motor America Reports Record-Breaking February 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2025-sales-302389264.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2025-02#A2` · 문단 `6a4ecd7d1912c1d2-h2-c001`
+  - 원문: “Electrified sales up 35%; HEV sales jump 57%; EV sales Increased 6%”
+- Hyundai Motor America는 2025년 3월 1일 발표에서, IONIQ 6가 2025년 2월 미국 월 판매 기록을 세웠으며 증가율은 +12%라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 2025-02 · 출처: Hyundai Motor America, 2025-03-01 발표, Hyundai Motor America Reports Record-Breaking February 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2025-sales-302389264.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2025-02#A2` · 문단 `6a4ecd7d1912c1d2-h2-c001`
+  - 원문: “All time total sales records in February were set for Santa Fe HEV (+194%), Tucson (+2%) and IONIQ 6 (+12%).”
+- Hyundai Motor America 발표에 따르면 미국에서 IONIQ 5의 2025년 2월 판매량은 2,442대로, 2024년 2월의 1,996대보다 22% 많았다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 2025-02 · 출처: Hyundai Motor America, 2025-03-01 발표, Hyundai Motor America Reports Record-Breaking February 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2025-sales-302389264.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-02#A1` · 문단 `6a4ecd7d1912c1d2-h2-c006`
+  - 원문: “---| | Elantra | 10,163 | 8,432 | +21 % | 19,029 | 15,332 | +24 % | | Ioniq 5 | 2,442 | 1,996 | +22 % | 4,692 | 3,461 | +36 % | | Ioniq 6 | 1,012 | 902 | +12 % | 1,883 | 1,662 | +13 % | | Kona | 5,629”
+- Hyundai Motor America 발표에 따르면 미국에서 IONIQ 5의 2025년 1~2월 누계 판매량은 4,692대로, 2024년 같은 기간의 3,461대보다 36% 많았다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-02 · 영향 기간: 2025-02 ~ 2025-02 · 출처: Hyundai Motor America, 2025-03-01 발표, Hyundai Motor America Reports Record-Breaking February 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2025-sales-302389264.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-02#A1` · 문단 `6a4ecd7d1912c1d2-h2-c006`
+  - 원문: “| 8,432 | +21 % | 19,029 | 15,332 | +24 % | | Ioniq 5 | 2,442 | 1,996 | +22 % | 4,692 | 3,461 | +36 % | | Ioniq 6 | 1,012 | 902 | +12 % | 1,883 | 1,662 | +13 % | | Kona | 5,629 | 7,024 | -20 % | 9,994”
+- 멕시코의 2025년 전기차 판매는 2024년의 3배로 늘었으며, 이 중 플러그인 하이브리드는 7배로 늘었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.29 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-MX-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c080`
+  - 원문: “Electric car sales in Mexico tripled in 2025, with sales of plug-in hybrid electric cars increasing sevenfold.”
+- 멕시코의 2025년 전기차 판매 중 85%는 중국산 수입 차량이었으며, 2024년에는 이 비중이 60%를 약간 넘는 수준이었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.29 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-MX-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c080`
+  - 원문: “Imports from China increased significantly, with 85% of electric car sales in 2025 being imports from China, up from just over 60% in 2024”
+- Hyundai Motor Europe는 2025년 3월 6일 보도자료에서 IONIQ 9 롱레인지 후륜구동 모델(19인치 휠)의 EPA 예상 주행거리가 335마일이라고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-06 · 출처: Hyundai Motor Europe, 2025-03-06 발표, Hyundai IONIQ 9: Game-changing Electric SUV Offers Long Range and Next-level Comfort, Features and Capabilities, p.2 <https://www.hyundai.news/eu/articles/press-releases/ioniq-9-game-changing-electric-suv.html>
+  - 근거: `F-NA-PRD-MODEL_LAUNCH-IONIQ9@2025-01#A1` · 문단 `7cb27fbe2a74f7b0-h2-c002`
+  - 원문: “llow 1 Long-range RWD model with 19-inch wheels, EPA-projected driving range is 335 miles 2 Under optimal conditions, may differ by market”
+- Hyundai Motor Europe는 2025년 3월 6일 보도자료에서 IONIQ 9가 800V 초급속 충전으로 최적 조건에서 10%에서 80%까지 24분에 충전된다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-06 · 출처: Hyundai Motor Europe, 2025-03-06 발표, Hyundai IONIQ 9: Game-changing Electric SUV Offers Long Range and Next-level Comfort, Features and Capabilities, p.2 <https://www.hyundai.news/eu/articles/press-releases/ioniq-9-game-changing-electric-suv.html>
+  - 근거: `F-NA-PRD-MODEL_LAUNCH-IONIQ9@2025-01#A1` · 문단 `7cb27fbe2a74f7b0-h2-c002`
+  - 원문: “p to 620 km 1 WLTP-estimated range Sleek aerodynamics with active air flaps and 800V ultra-fast charging that allows recharging from 10% to 80% in just 24 minutes 2 Spacious, versatile interior with a”
+- Hyundai Motor America는 2026년 1월 3일 발표에서 2025년 연간 미국 소매 판매의 30%를 전동화 차량이 차지했으며, 그중 전기차(EV)는 전년 대비 7% 증가했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: Hyundai Motor America, 2026-01-03 발표, Hyundai Motor America Achieves Record December and Fifth Consecutive Year of Record Retail Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-achieves-record-december-and-fifth-consecutive-year-of-record-retail-sales-302652033.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2025-01#A2` · 문단 `b823a40ab4631127-h2-c002`
+  - 원문: “Electrified vehicles accounted for 30% of the retail mix, with HEVs jumping 36% and EVs increasing 7% year-over-year.”
+- Hyundai Motor America는 2025년 4월 1일 발표에서 2025년 1분기 미국 현대차 전기차 총판매가 전년 같은 기간보다 3% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-03 · 출처: Hyundai Motor America, 2025-04-01 발표, Hyundai Motor America Reports Record-Breaking March 2025 and Q1 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-march-2025-and-q1-sales-302416683.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2025-01#A3` · 문단 `fad7cc0adb9a72ef-h2-c002`
+  - 원문: “Electrified total sales were up 38% with hybrid-electric total sales jumping 68%. Hyundai electric vehicle total sales increased by 3%.”
+- Kia America는 2025년 1월 미국에서 EV6 판매가 전년 같은 달보다 27% 늘어 1월 기준 역대 최고 판매를 기록했다고 2025년 2월 1일 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-01 · 출처: Kia America, 2025-02-01 발표, KIA AMERICA EXTENDS GROWTH INTO 2025 WITH BEST-EVER JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-extends-growth-into-2025-with-best-ever-january-sales-302365780.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A1` · 문단 `1b6f8faad370a75d-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Five Kia models set all-time January sales records: Forte/K4 (+29-percent); EV6 (+27-percent); Carnival (+22-percent); Telluride (+16-percent) and Sportage (+14-percent).”
+- Kia America는 2025년 4월 1일 발표에서 미국 EV6 판매가 2025년 1~3월 누계 3,738대로 2024년 같은 기간의 4,059대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-03 · 출처: Kia America, 2025-04-01 발표, KIA AMERICA ACHIEVES HIGHEST MARCH AND FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-achieves-highest-march-and-first-quarter-sales-in-company-history-302416718.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A2` · 문단 `29a7f89f56d3b992-h2-c004`
+  - 원문: “024 | 2025 | 2024 | | EV9 | 1,164 | 1281 | 3,756 | 4007 | | EV6 | 921 | 1,537 | 3,738 | 4,059 | | K4/Forte | 13,719 | 13,417 | 37,004 | 33,623 | | K5 | 6,399 | 1,174 | 15,747 | 6,753 | | Soul | 3,717”
+- Kia America에 따르면 2025년 1~5월 누적 미국 EV6 판매는 5,190대로 전년 같은 기간(8,770대)보다 줄었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-05 · 출처: Kia America, 2025-06-03 발표, KIA AMERICA POSTS EIGHTH CONSECUTIVE MONTH OF YEAR-OVER-YEAR SALES GROWTH, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-eighth-consecutive-month-of-year-over-year-sales-growth-302471632.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A3` · 문단 `92673199700247eb-h2-c004`
+  - 원문: “| 2024 | 2025 | 2024 | | EV9 | 37 | 2187 | 4,016 | 7766 | | EV6 | 801 | 2,660 | 5,190 | 8,770 | | K4/Forte | 13,870 | 13,132 | 63,970 | 59,115 | | K5 | 6,957 | 1,950 | 28,951 | 9,036 | | Soul | 5,043”
+- Kia America의 미국 EV6 2025년 1~6월 누계 판매는 5,875대로, 2024년 같은 기간의 10,941대보다 적다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-06 · 출처: Kia America, 2025-07-01 발표, KIA AMERICA POSTS HIGHEST FIRST-HALF SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-half-sales-in-company-history-302495458.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A4` · 문단 `28c25de0357f84be-h2-c004`
+  - 원문: “2024 | 2025 | 2024 | | EV9 | 913 | 1905 | 4,938 | 9671 | | EV6 | 680 | 2,171 | 5,875 | 10,941 | | K4/Forte | 11,564 | 11,358 | 75,535 | 70,473 | | K5 | 5,613 | 3,771 | 34,565 | 12,807 | | Soul | 4,73”
+- Kia America는 2026년 1월 3일 발표에서, 미국 EV6의 2025년 연간 판매가 12,933대로 2024년 연간 21,715대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: Kia America, 2026-01-03 발표, KIA AMERICA POSTS HIGHEST EVER ANNUAL SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-ever-annual-sales-in-company-history-302652032.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2025-01#A6` · 문단 `9240c7467723aa0a-h2-c004`
+  - 원문: “| 2025 | 2024 | | EV9 | 1,019 | 1,951 | 15,051 | 22,017 | | EV6 | 745 | 2,111 | 12,933 | 21,715 | | K4/Forte | 13,595 | 11,911 | 140,514 | 139,778 | | K5 | 6,109 | 5,639 | 72,751 | 46,311 | | Soul | 2”
+- Kia America는 2025년 4월 1일 발표에서 미국 EV9 판매가 2025년 1~3월 누계 3,756대로 2024년 같은 기간의 4,007대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-03 · 출처: Kia America, 2025-04-01 발표, KIA AMERICA ACHIEVES HIGHEST MARCH AND FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-achieves-highest-march-and-first-quarter-sales-in-company-history-302416718.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A2` · 문단 `29a7f89f56d3b992-h2-c004`
+  - 원문: “ARCH YTD | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 1,164 | 1281 | 3,756 | 4007 | | EV6 | 921 | 1,537 | 3,738 | 4,059 | | K4/Forte | 13,719 | 13,417 | 37,004 | 33,623 | | K5 | 6,399 | 1,1”
+- Kia America에 따르면 2025년 1~5월 누적 미국 EV9 판매는 4,016대로 전년 같은 기간(7,766대)보다 줄었다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-05 · 출처: Kia America, 2025-06-03 발표, KIA AMERICA POSTS EIGHTH CONSECUTIVE MONTH OF YEAR-OVER-YEAR SALES GROWTH, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-eighth-consecutive-month-of-year-over-year-sales-growth-302471632.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A3` · 문단 `92673199700247eb-h2-c004`
+  - 원문: “Y | MAY YTD | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 37 | 2187 | 4,016 | 7766 | | EV6 | 801 | 2,660 | 5,190 | 8,770 | | K4/Forte | 13,870 | 13,132 | 63,970 | 59,115 | | K5 | 6,957 | 1,9”
+- Kia America의 미국 EV9 2025년 1~6월 누계 판매는 4,938대로, 2024년 같은 기간의 9,671대보다 적다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-06 · 출처: Kia America, 2025-07-01 발표, KIA AMERICA POSTS HIGHEST FIRST-HALF SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-first-half-sales-in-company-history-302495458.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A4` · 문단 `28c25de0357f84be-h2-c004`
+  - 원문: “| JUNE YTD | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 913 | 1905 | 4,938 | 9671 | | EV6 | 680 | 2,171 | 5,875 | 10,941 | | K4/Forte | 11,564 | 11,358 | 75,535 | 70,473 | | K5 | 5,613 | 3,”
+- Kia America는 2025년 10월 1일 발표에서, 미국에서 EV9의 2025년 1~9월 누적 판매가 12,448대로 2024년 같은 기간의 15,970대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-09 · 출처: Kia America, 2025-10-01 발표, KIA AMERICA POSTS BEST QUARTER AND HIGHEST YEAR-TO-DATE SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-quarter-and-highest-year-to-date-sales-in-company-history-302572129.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A5` · 문단 `342f1abf9e0f7dd8-h2-c004`
+  - 원문: “MBER YTD | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 3,094 | 2096 | 12,448 | 15970 | | EV6 | 2,116 | 1,612 | 11,077 | 15,985 | | K4/Forte | 8,829 | 10,266 | 107,643 | 104,004 | | K5 | 5,29”
+- Kia America는 2026년 1월 3일 발표에서, 미국 EV9의 2025년 연간 판매가 15,051대로 2024년 연간 22,017대보다 적었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: Kia America, 2026-01-03 발표, KIA AMERICA POSTS HIGHEST EVER ANNUAL SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-ever-annual-sales-in-company-history-302652032.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A6` · 문단 `9240c7467723aa0a-h2-c004`
+  - 원문: “LL-YEAR | | |---| | Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 1,019 | 1,951 | 15,051 | 22,017 | | EV6 | 745 | 2,111 | 12,933 | 21,715 | | K4/Forte | 13,595 | 11,911 | 140,514 | 139,778 | | K5 | 6,10”
+- Kia America는 2025년 1월 미국에서 EV9을 1,232대 팔았으며, 이는 2024년 1월의 1,408대보다 적은 수치라고 2025년 2월 1일 밝혔다.
+  - 대상: EV9 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-01 · 출처: Kia America, 2025-02-01 발표, KIA AMERICA EXTENDS GROWTH INTO 2025 WITH BEST-EVER JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-extends-growth-into-2025-with-best-ever-january-sales-302365780.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2025-01#A7` · 문단 `1b6f8faad370a75d-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “| Model | 2025 | 2024 | 2025 | 2024 | | EV9 | 1,232 | 1408 | 1,232 | 1408 |”
+- Hyundai Motor America는 2025년 1월 미국에서 IONIQ 5 총판매가 전년 같은 달보다 54% 늘어 1월 기준 역대 최고 기록을 세웠다고 2025년 2월 1일 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-01 · 출처: Hyundai Motor America, 2025-02-01 발표, Hyundai Motor America Reports Record-Breaking January 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-january-2025-sales-302365786.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-01#A1` · 문단 `1af4ce300cbc5523-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “All time total sales records in January were set for Santa Fe HEV (+160%), Tucson HEV (+89%), IONIQ 5 (+54%) and IONIQ 6 (+15%).”
+- Hyundai Motor America는 2025년 1월 미국에서 전기차 총판매가 전년 같은 달보다 15% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-01 · 출처: Hyundai Motor America, 2025-02-01 발표, Hyundai Motor America Reports Record-Breaking January 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-january-2025-sales-302365786.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-01#A1` · 문단 `1af4ce300cbc5523-h2-c001`
+  - 원문: “Total sales of hybrid electric vehicles jumped 74%, while total EV sales grew by 15%.”
+- Hyundai Motor America는 2026년 1월 3일 발표에서 2025년 미국 연간 판매에서 아이오닉 5가 연간 판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: Hyundai Motor America, 2026-01-03 발표, Hyundai Motor America Achieves Record December and Fifth Consecutive Year of Record Retail Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-achieves-record-december-and-fifth-consecutive-year-of-record-retail-sales-302652033.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-01#A2` · 문단 `b823a40ab4631127-h2-c002`
+  - 원문: “Total sales hit 901,686 vehicles, establishing a record for the third straight year, led by annual sales records for Elantra, Tucson, Santa Fe, Palisade, IONIQ 5 and Venue.”
+- IEA는 2025년 북미의 전기차 생산이 2024년보다 10% 늘었지만, 미국 정책 환경 변화와 캐나다 전기차 보조금 프로그램 종료를 배경으로 북미 내수 판매는 줄었다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.131 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c367`
+  - 원문: “In 2025, after a year of decline, electric car production in North America returned to growth with a 10% increase from 2024, while domestic sales decreased against the backdrop of changing US policy environment and expiring Canadian EV subs…”
+- 한국 완성차 업체들은 최근의 관세 인상을 피하려고 2025년에 미국 생산을 늘렸다고 IEA는 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.131 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c367`
+  - 원문: “This slim increase in output was mainly driven by Korean carmakers ramping up their US production to avoid recent tariff hikes.”
+- 미국의 2025년 전기차 수입은 소폭 줄었지만 미국 전기차 판매의 약 40%를 차지했으며, 멕시코는 미국 전기차 수입의 3분의 1 넘게를 차지했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.131 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c367`
+  - 원문: “Despite a slight decrease in imports to the United States in 2025, they remained crucial to meet demand, accounting for nearly 40% of US electric car sales. Mexico’s production increased nearly 5% from 2024he country accounted for more than…”
+- IEA가 인용한 설문 자료에 따르면 다음 차로 전기차 구매를 계획하는 미국 소비자 비중은 늘고 있으며 2025년에 29%에 이르렀다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.203 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c555`
+  - 원문: “According to survey data, the share of US consumers planning to purchase an EV as their next car is growing, and reached 29% in 2025”
+- 같은 IEA 설문 자료에서 미국 응답자의 약 3분의 1은 전기차로 바꿀 계획이 전혀 없다고 답했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.203 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c555`
+  - 원문: “however, about one-third of US respondents plan to never switch to an electric car.”
+- IEA의 STEPS 시나리오에서 미국 전기차 판매는 2025년 수준에서 2035년까지 연평균 약 7% 늘어 2035년 신차 판매의 약 5분의 1에 이른다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T3·확정·출처 2개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.203 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c555`
+  - 원문: “In the STEPS, electric car sales in the United States grow on average around 7% per year from 2025 levels to 2035 (about one-fifth of the average growth rate observed from 2020 to 2025), reaching around one-fifth of car sales in 2035.”
+- Hyundai Motor North America의 Randy Parker CEO는 2025년 1월 3일 발표에서, IONIQ 9 같은 새 모델과 미국 생산 확대에 힘입어 판매 모멘텀이 이어질 것이라고 확신한다고 밝혔다.
+  - 대상: IONIQ 9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2025-01 · 영향 기간: 미상 · 출처: Hyundai Motor America, 2025-01-03 발표, Hyundai Motor America Reports All-Time December, Q4 and 2024 Sales Records, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-december-q4-and-2024-sales-records-302341746.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-IONIQ9@2025-01#A1` · 문단 `d57b6d975ab28c9e-h2-c002`
+  - 원문: “With exciting new models like the IONIQ 9 and increased US production ramping up at our new Hyundai Motor Group Metaplant America in Georgia, I'm confident this momentum will continue.”
+- 한화투자증권은 2025년 1월 24일 보고서에서 현대차가 2025년 판매 계획으로 BEV 33.6만 대(전년 대비 53.7% 증가)를 제시한 것을 xEV 중심 고부가가치 차종 확대에 따른 믹스 개선 측면에서 긍정적이라고 평가했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 5개) · 기준 시점: 2025-01 · 영향 기간: 2025-01 ~ 2025-12 · 출처: 한화투자증권, 2025-01-24 발표, [현대차] [4Q24 Review] 대외 불확실성과 고비용 구조 해소가 관건, p.1 <https://m.stock.naver.com/research/company/80196>
+  - 근거: `F-US-TRD-TARIFF-MARKET@2025-01#A1` · 문단 `1dd4cabdbbc69e28-p3-c011`
+  - 원문: “강화하는 판매 계획(BEV 33.6만대, +53.7%/HEV 64.7만대, +30.2%) 제시는 ROE 13.7 13.0 11.2 11.7 긍정적.”
+- Hyundai Motor America는 2025년 1월 3일 발표에서, 2024년 12월 미국 EV 전체 판매가 2023년 12월보다 12% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 2024-12 · 출처: Hyundai Motor America, 2025-01-03 발표, Hyundai Motor America Reports All-Time December, Q4 and 2024 Sales Records, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-december-q4-and-2024-sales-records-302341746.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-10#A2` · 문단 `d57b6d975ab28c9e-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “Hybrid vehicle total sales jumped 85%, while total EV sales grew 12%.”
+- Hyundai Motor America는 2025년 1월 3일 발표에서, 2024년 12월 미국 EV 소매 판매가 전년 같은 달보다 13% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 2024-12 · 출처: Hyundai Motor America, 2025-01-03 발표, Hyundai Motor America Reports All-Time December, Q4 and 2024 Sales Records, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-december-q4-and-2024-sales-records-302341746.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-10#A2` · 문단 `d57b6d975ab28c9e-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “EV retail sales increased 13% year-over-year, hybrid retail sales grew by +79% and electrified (EV, hybrid, plug-in hybrid) retail sales jumped 50%.”
+- Hyundai Motor America는 2025년 1월 3일 발표에서, 2024년 12월 미국 IONIQ 5 판매가 전년 같은 달보다 41% 늘어 12월 기준 역대 최고 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 2024-12 · 출처: Hyundai Motor America, 2025-01-03 발표, Hyundai Motor America Reports All-Time December, Q4 and 2024 Sales Records, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-december-q4-and-2024-sales-records-302341746.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-12#A1` · 문단 `d57b6d975ab28c9e-h2-c001`
+  - 원문: “All time total sales records in December were set for Santa Fe HEV (+87%), Tucson HEV (+133%), and IONIQ 5 (+41%).”
+- Hyundai Motor America는 2025년 1월 3일 발표에서, IONIQ 5가 2024년 4분기 미국 판매에서 분기 판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 2024-12 · 출처: Hyundai Motor America, 2025-01-03 발표, Hyundai Motor America Reports All-Time December, Q4 and 2024 Sales Records, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-december-q4-and-2024-sales-records-302341746.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-12#A1` · 문단 `d57b6d975ab28c9e-h2-c001`
+  - 원문: “Elantra N, Santa Fe HEV, Tucson HEV and IONIQ 5 set Q4 total sales records.”
+- Hyundai Motor America는 2025년 1월 3일 발표에서, IONIQ 5가 2024년 연간 미국 판매에서 신기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 2024-12 · 출처: Hyundai Motor America, 2025-01-03 발표, Hyundai Motor America Reports All-Time December, Q4 and 2024 Sales Records, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-december-q4-and-2024-sales-records-302341746.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-12#A1` · 문단 `d57b6d975ab28c9e-h2-c001`
+  - 원문: “Amongst several model records, Tucson HEV, IONIQ 5, Santa Fe HEV and Palisade established new yearly sales records.”
+- Hyundai Motor America는 2024년 12월 3일 현대차그룹 메타플랜트 아메리카(HMGMA)에서 생산하는 2025년형 IONIQ 5가 2024년 말까지 딜러점에 도착한다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-12 · 영향 기간: 2024-12 ~ 종료 미정 · 출처: Hyundai Motor America, 2024-12-03 발표, Hyundai Motor America Reports Record-Breaking November 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-november-2024-sales-302320690.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-IONIQ5@2024-12#A1` · 문단 `c354d54852be60a2-h2-c005`
+  - 원문: “Built at the Hyundai Motor Group Metaplant America (HMGMA), the 2025 IONIQ 5 will arrive at dealerships by the end of the year.”
+- Kia America의 2024년 11월 미국 판매 실적표에 따르면 2024년 11월 EV6 판매는 1,887대로 2023년 11월 1,290대보다 많았다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-11 · 영향 기간: 2024-11 ~ 2024-11 · 출처: Kia America, 2024-12-03 발표, ELECTRIFIED LINEUP AND UTILITY VEHICLE DEMAND POWERS KIA AMERICA TO BEST NOVEMBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/electrified-lineup-and-utility-vehicle-demand-powers-kia-america-to-best-november-sales-in-company-history-302320628.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2024-12#A1` · 문단 `c03ebe74c7d8ffc7-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV6 | 1,887 | 1,290 | 19,604 | 17,630 |”
+- Kia America의 2024년 11월 미국 판매 실적표에 따르면 2024년 1~11월 누계 EV6 판매는 19,604대로 2023년 같은 기간 17,630대보다 많았다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-11 · 영향 기간: 2024-01 ~ 2024-11 · 출처: Kia America, 2024-12-03 발표, ELECTRIFIED LINEUP AND UTILITY VEHICLE DEMAND POWERS KIA AMERICA TO BEST NOVEMBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/electrified-lineup-and-utility-vehicle-demand-powers-kia-america-to-best-november-sales-in-company-history-302320628.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2024-12#A1` · 문단 `c03ebe74c7d8ffc7-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV6 | 1,887 | 1,290 | 19,604 | 17,630 |”
+- Hyundai Motor America의 2024년 11월 미국 판매 실적표에 따르면 2024년 11월 IONIQ 5 판매는 4,989대로 2023년 11월 2,372대보다 110% 늘었다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-11 · 영향 기간: 2024-11 ~ 2024-11 · 출처: Hyundai Motor America, 2024-12-03 발표, Hyundai Motor America Reports Record-Breaking November 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-november-2024-sales-302320690.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-IONIQ5@2024-12#A1` · 문단 `c354d54852be60a2-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 4,989 | 2,372 | +110 % | 39,805 | 30,657 | +30 % |”
+- Hyundai Motor America의 2024년 11월 미국 판매 실적표에 따르면 2024년 1~11월 누계 IONIQ 5 판매는 39,805대로 2023년 같은 기간 30,657대보다 30% 늘었다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-11 · 영향 기간: 2024-01 ~ 2024-11 · 출처: Hyundai Motor America, 2024-12-03 발표, Hyundai Motor America Reports Record-Breaking November 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-november-2024-sales-302320690.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-IONIQ5@2024-12#A1` · 문단 `c354d54852be60a2-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 4,989 | 2,372 | +110 % | 39,805 | 30,657 | +30 % |”
+- Kia America는 2024년 11월 1일 발표에서, 2024년 10월 미국 Kia 전기차(EV) 판매가 전년 같은 달보다 70% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-10 · 영향 기간: 2024-10 ~ 2024-10 · 출처: Kia America, 2024-11-01 발표, STRONG DEMAND FOR ITS ELECTRIFIED AND SUV MODELS POWERS KIA AMERICA TO BEST-EVER OCTOBER SALES, p.1 <https://www.prnewswire.com/news-releases/strong-demand-for-its-electrified-and-suv-models-powers-kia-america-to-best-ever-october-sales-302293941.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-10#A1` · 문단 `816b46ae9afca6d1-h2-c001`
+  - 원문: “Sales of Kia's all-electric (EV), plug-in hybrid (PHEV) and hybrid (HEV) vehicles increased by 70-percent, 65-percent, and 49-percent respectively compared to last year”
+- Kia America는 2024년 11월 1일 발표에서, EV6가 2024년 10월 미국 월 판매 기록을 세웠다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-10 · 영향 기간: 2024-10 ~ 2024-10 · 출처: Kia America, 2024-11-01 발표, STRONG DEMAND FOR ITS ELECTRIFIED AND SUV MODELS POWERS KIA AMERICA TO BEST-EVER OCTOBER SALES, p.1 <https://www.prnewswire.com/news-releases/strong-demand-for-its-electrified-and-suv-models-powers-kia-america-to-best-ever-october-sales-302293941.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-10#A1` · 문단 `816b46ae9afca6d1-h2-c001`
+  - 원문: “Three Kia nameplates – Sportage, Carnival, EV6 – set new October sales records”
+- Hyundai Motor America는 2024년 10월 미국에서 IONIQ 5를 4,498대 팔아 전년 같은 달의 2,979대보다 51% 늘었다고 2024년 11월 1일 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-10 · 영향 기간: 2024-10 ~ 2024-10 · 출처: Hyundai Motor America, 2024-11-01 발표, Hyundai Motor America Reports Record October 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-october-2024-sales-302293888.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-10#A1` · 문단 `6ac206ad998ab7b7-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 4,498 | 2,979 | +51 % | 34,816 | 28,285 | +23 % |”
+- Hyundai Motor America는 2024년 1~10월 누계 미국 IONIQ 5 판매가 34,816대로 2023년 같은 기간의 28,285대보다 23% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-10 · 영향 기간: 2024-10 ~ 2024-10 · 출처: Hyundai Motor America, 2024-11-01 발표, Hyundai Motor America Reports Record October 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-october-2024-sales-302293888.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-10#A1` · 문단 `6ac206ad998ab7b7-h2-c006`
+  - 원문: “9,456 | +29 % | 113,769 | 116,759 | -3 % | | Ioniq 5 | 4,498 | 2,979 | +51 % | 34,816 | 28,285 | +23 % | | Ioniq 6 | 837 | 1,239 | -32 % | 9,934 | 9,557 | +4 % | | Kona | 5,685 | 7,927 | -28 % | 70,1”
+- Kia America는 2024년 10월 1일 발표에서 2024년 9월 미국 기아 전기차(EV) 판매가 전년 같은 기간보다 43% 늘어 9월 기준 최고 기록을 세웠다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-09 · 영향 기간: 2024-09 ~ 2024-09 · 출처: Kia America, 2024-10-01 발표, RECORD-BREAKING SEPTEMBER FOR KIA AMERICA'S ALL-ELECTRIC AND PLUG-IN HYBRID MODELS, p.1 <https://www.prnewswire.com/news-releases/record-breaking-september-for-kia-americas-all-electric-and-plug-in-hybrid-models-302263666.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-09#A1` · 문단 `b6d692ad5f6fd596-h2-c001`
+  - 원문: “Kia's EV and PHEV models each set new September sales records, increasing 43- and 11-percent, respectively, over the same period last year”
+- Kia America의 영업 담당 부사장 Eric Watson은 2024년 10월 1일 발표에서 2024년 9월 기준 미국 순수전기차 업계 전체의 성장세가 둔화되고 있다고 말했다.
+  - 대상: EV시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-09 · 영향 기간: 2024-09 ~ 2024-09 · 출처: Kia America, 2024-10-01 발표, RECORD-BREAKING SEPTEMBER FOR KIA AMERICA'S ALL-ELECTRIC AND PLUG-IN HYBRID MODELS, p.1 <https://www.prnewswire.com/news-releases/record-breaking-september-for-kia-americas-all-electric-and-plug-in-hybrid-models-302263666.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2024-10#A2` · 문단 `b6d692ad5f6fd596-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “Sales of Kia's electrified offerings continued to grow despite the industry-wide softening in growth for all-electric models," said Eric Watson, vice president, sales operations, Kia America.”
+- Kia America의 2024년 8월 미국 판매 실적표에 따르면 2024년 8월 EV6 판매는 1,885대로 2023년 8월 2,449대보다 적었다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-08 · 영향 기간: 2024-08 ~ 2024-08 · 출처: Kia America, 2024-09-04 발표, KIA AMERICA POSTS BEST DEALER SALES MONTH IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-dealer-sales-month-in-company-history-302237733.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-08#A2` · 문단 `22af5e4155d1ef4e-h2-c004`
+  - 원문: “| Model | 2024 | 2023 | Model | 2023 | | EV9 | 2,388 | 0 | 13,874 | 0 | | EV6 | 1,885 | 2,449 | 14,373 | 12,714 | | Rio | 0 | 2,546 | 1,917 | 19,100 | | Forte | 12,772 | 11,333 | 93,693 | 84,398 | | K”
+- Kia America의 2024년 8월 미국 판매 실적표에 따르면 2024년 1~8월 누계 EV6 판매는 14,373대로 2023년 같은 기간 12,714대보다 많았다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-08 · 영향 기간: 2024-08 ~ 2024-08 · 출처: Kia America, 2024-09-04 발표, KIA AMERICA POSTS BEST DEALER SALES MONTH IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-dealer-sales-month-in-company-history-302237733.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-08#A2` · 문단 `22af5e4155d1ef4e-h2-c004`
+  - 원문: “2023 | Model | 2023 | | EV9 | 2,388 | 0 | 13,874 | 0 | | EV6 | 1,885 | 2,449 | 14,373 | 12,714 | | Rio | 0 | 2,546 | 1,917 | 19,100 | | Forte | 12,772 | 11,333 | 93,693 | 84,398 | | K4 | 45 | 0 | 45”
+- Hyundai Motor America는 2024년 9월 4일 2024년 8월 미국 소매 EV 판매가 27% 늘었고 그중 IONIQ 5 소매 판매가 74% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-08 · 영향 기간: 2024-08 ~ 2024-08 · 출처: Hyundai Motor America, 2024-09-04 발표, Hyundai Motor America Reports Record August 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-august-2024-sales-302237744.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-08#A1` · 문단 `4faf1330e946f566-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Hybrid-only retail sales jumped 81% and retail EV sales climbed 27% with the IONIQ 5 increasing 74%.”
+- Rivian은 2024년 8월 6일 제출한 분기보고서(10-Q)에서 미국 연방준비제도가 금리를 빠르고 크게 올렸고 금리가 높은 수준을 유지하고 있어 고객의 차량 할부 금융 부담에 영향을 줬으며, 고객이 더 저렴한 차량을 고르거나 대출 심사가 강화될 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-08 · 영향 기간: 미상 · 출처: Rivian (SEC filing), 2024-08-06 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2024-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000057/rivn-20240630.htm>
+  - 근거: `F-US-MAC-INTEREST_RATE-MARKET@2024-08#A1` · 문단 `841c73b946b7e853-h2-c014`
+  - 원문: “the Federal Reserve Bank in the United States raised interest rates rapidly and substantially and interest rates have remained elevated. This has impacted vehicle financing affordability to customers and may influence customers’ buying deci…”
+- 키움증권은 2024년 8월 13일 보고서에서 2024년 북미 소재 완성차 공장의 BEV 생산라인 평균 가동률이 40%대 초반 수준에 머물 것으로 예상했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-08 · 영향 기간: 2024-01 ~ 2024-12 · 출처: 키움증권, 2024-08-13 발표, [현대차] 2024 CEO Investor Day Preview, p.5 <https://m.stock.naver.com/research/company/76517>
+  - 근거: `F-US-SUP-PLANT_START-IONIQ5@2024-08#A1` · 문단 `ce02e0d12ac71de5-p3-c024`
+  - 원문: “BEV 생산라인 평균 가동률이 40%대 초반 수준에 머무를 것으로 예”
+- Kia America는 2024년 8월 1일 미국에서 2024년 1~7월 누적 Kia EV 모델 판매량이 전년 같은 기간보다 99% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-07 · 영향 기간: 2024-01 ~ 2024-07 · 출처: Kia America, 2024-08-01 발표, KIA AMERICA CONTINUES GROWTH MOMENTUM WITH RECORD-HIGH JULY SALES OF ELECTRIFIED LINEUP, p.1 <https://www.prnewswire.com/news-releases/kia-america-continues-growth-momentum-with-record-high-july-sales-of-electrified-lineup-302212075.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-01#A3` · 문단 `582196f4add28ffe-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “year-to-date volume of EV models experienced a remarkable increase of 99-percent year-over-year through July”
+- 삼성증권은 2024년 7월 30일 보고서에서 미국에서 기아 전기차는 수요 둔화로 인센티브를 늘려도 수요 확대로 이어지지 않는 상황이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-07 · 영향 기간: 2024-07 ~ 2024-07 · 출처: 삼성증권, 2024-07-30 발표, [기아] 2Q24 Review: 미국 M/S로 성장성을 입증해야 하는 시기, p.1 <https://m.stock.naver.com/research/company/75907>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_KIA@2024-04#A2` · 문단 `059116894851316a-p3-c004`
+  - 원문: “하이브리드는 공급 여력이 제한되어 있고, 전기차는 수요둔 화로 인센티브 증가가 수요 확대로 이어지지 않는 상황.”
+- Hyundai Motor America는 2024년 7월 미국에서 IONIQ 5 소매 판매가 1.4% 늘었다고 2024년 8월 1일 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-07 · 영향 기간: 2024-07 ~ 2024-07 · 출처: Hyundai Motor America, 2024-08-01 발표, Hyundai Motor America Reports July 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-july-2024-sales-302212130.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-07#A2` · 문단 `6f85b25cdc8eedd7-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Retail sales of electric, hybrid and plug-in hybrid vehicles represented 25% of the retail sales mix, with IONIQ 5 retail sales increasing 1.4%.”
+- 하나증권은 2023년 10월 27일 현대차 3분기 컨퍼런스콜 질의응답 요약에서 현대차가 미국 전기차 공장이 IRA 혜택을 받기 위해 진행되고 있어 2024년 하반기 양산 일정을 지킬 것이라고 밝혔다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 4개) · 기준 시점: 2024-07 · 영향 기간: 2024-07 ~ 2024-12 · 출처: 하나증권, 2023-10-27 발표, [현대차] 실적은 계속 좋군요. 전기차 계획도 변함이 없다네요, p.7 <https://m.stock.naver.com/research/company/68662>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2024-07#A1` · 문단 `7d98b3da84fc763f-p3-c050`
+  - 원문: “저희의 미국 전기차 공장은 IRA 혜 택을 받기 위해서 진행되고 있는 만큼 24년 하반기 양산일정은 지킬 것.”
+- 하나증권은 2023년 10월 27일 현대차 3분기 컨퍼런스콜 질의응답 요약에서 현대차가 2024년 EV 판매가 원래 기대만큼 못할 수 있으나 전체 총판매에는 영향이 없을 것으로 본다고 밝혔다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 4개) · 기준 시점: 2024-07 · 영향 기간: 2024-07 ~ 2024-12 · 출처: 하나증권, 2023-10-27 발표, [현대차] 실적은 계속 좋군요. 전기차 계획도 변함이 없다네요, p.7 <https://m.stock.naver.com/research/company/68662>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2024-07#A1` · 문단 `7d98b3da84fc763f-p3-c050`
+  - 원문: “EV가 내년 원래 기대만큼은 못할 수 있으나 전체 총 판매에는 영향 없 을 것으로 생각.”
+- Kia America 발표에 따르면 미국에서 EV6의 2024년 6월 판매량은 2,171대로, 2023년 6월의 1,458대보다 많았다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-06 · 영향 기간: 2024-06 ~ 2024-06 · 출처: Kia America, 2024-07-02 발표, KIA AMERICA RECORDS HIGHEST FIRST-HALF EV SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-records-highest-first-half-ev-sales-in-company-history-302187822.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-01#A2` · 문단 `a748a51e27c30a0a-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV6 | 2,171 | 1,458 | 10,941 | 8,328 |”
+- Kia America 발표에 따르면 미국에서 EV9의 2024년 6월 판매량은 1,905대이며, 2023년 6월은 0대였다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-06 · 영향 기간: 2024-06 ~ 2024-06 · 출처: Kia America, 2024-07-02 발표, KIA AMERICA RECORDS HIGHEST FIRST-HALF EV SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-records-highest-first-half-ev-sales-in-company-history-302187822.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2024-01#A1` · 문단 `a748a51e27c30a0a-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “| EV9 | 1,905 | 0 | 9,671 | 0 |”
+- Rivian은 2024년 5월 7일 제출한 분기보고서(10-Q)에서 미국 연방준비제도가 최근 몇 년간 금리를 빠르고 크게 올렸고 금리가 예상보다 오래 높게 유지될 것으로 예상되며, 이로 인해 고객의 차량 할부 금융 부담이 커지고 더 저렴한 차량을 고르게 될 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-05 · 영향 기간: 미상 · 출처: Rivian (SEC filing), 2024-05-07 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2024-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417824000042/rivn-20240331.htm>
+  - 근거: `F-US-MAC-INTEREST_RATE-MARKET@2024-05#A1` · 문단 `20998180405e0f09-h2-c012`
+  - 원문: “the Federal Reserve Bank in the United States has raised interest rates rapidly and substantially in recent years, and it is expected that interest rates will remain elevated for longer than previously anticipated. This may result in vehicl…”
+- Hyundai Motor America의 CEO Randy Parker는 2024년 4월 2일 발표에서 현대차 차량, 특히 전기차에 대한 수요가 계속 높다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-04 · 영향 기간: 미상 · 출처: Hyundai Motor America, 2024-04-02 발표, Hyundai Motor America Reports All-Time Record March and Q1 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-record-march-and-q1-2024-sales-302105571.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-04#A1` · 문단 `ea35f9b99d3fabd9-h2-c001`
+  - 원문: “Hyundai keeps producing products that win awards, and demand for our vehicles, especially EVs, remains high," said Randy Parker, CEO, Hyundai Motor America.”
+- Hyundai Motor America는 2024년 4월 미국에서 배터리 전기차 판매가 전년 같은 달보다 31% 늘었다고 2024년 5월 1일 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-04 · 출처: Hyundai Motor America, 2024-05-01 발표, Hyundai Motor America Reports April 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2024-sales-302132916.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-04#A3` · 문단 `8e95130b2ce632b4-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai's electrified (hybrid, plug-in hybrid and electric vehicle) sales grew 26% while battery electric sales grew 31%.”
+- Hyundai Motor America는 2024년 4월 미국에서 IONIQ 6 판매가 전년 같은 달보다 41% 늘어 4월 기준 총판매 기록을 세웠다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-04 · 출처: Hyundai Motor America, 2024-05-01 발표, Hyundai Motor America Reports April 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2024-sales-302132916.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-04#A3` · 문단 `8e95130b2ce632b4-h2-c001`
+  - 원문: “Hyundai set total sales records in April for Elantra HEV (+3%), IONIQ 5 (+59%), IONIQ 6 (+41%), Tucson HEV (+44%), Santa Fe HEV (+12%) and Palisade (+31%).”
+- Kia America는 2024년 4월 미국에서 EV9이 출시 이후 가장 높은 월 판매를 기록하면서 기아 순수 전기차 판매가 전년 같은 달보다 144% 늘었다고 2024년 5월 1일 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-04 · 출처: Kia America, 2024-05-01 발표, ALL-TIME BEST EV SALES FOR KIA AMERICA IN APRIL, p.1 <https://www.prnewswire.com/news-releases/all-time-best-ev-sales-for-kia-america-in-april-302132790.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-04#A1` · 문단 `725273ca16294b66-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Highest EV9 sales to date leads to a 144-percent year-over-year increase in sales of Kia's fully electric vehicles”
+- Kia America는 2024년 4월 미국에서 전기차 월간 판매 기록을 새로 세웠으며, 이는 2022년 4월에 세운 이전 기록보다 61% 많은 수준이라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-04 · 출처: Kia America, 2024-05-01 발표, ALL-TIME BEST EV SALES FOR KIA AMERICA IN APRIL, p.1 <https://www.prnewswire.com/news-releases/all-time-best-ev-sales-for-kia-america-in-april-302132790.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-04#A1` · 문단 `725273ca16294b66-h2-c001`
+  - 원문: “Kia America shattered its all-time monthly EV sales record, increasing 61-percent over the previous record set in April 2022 total.”
+- Kia America는 2024년 4월 미국에서 순수 전기차 EV6 판매가 전년 같은 달보다 65% 늘었다고 2024년 5월 1일 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-04 · 출처: Kia America, 2024-05-01 발표, ALL-TIME BEST EV SALES FOR KIA AMERICA IN APRIL, p.1 <https://www.prnewswire.com/news-releases/all-time-best-ev-sales-for-kia-america-in-april-302132790.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-04#A1` · 문단 `725273ca16294b66-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “In addition, sales of the all-electric EV6 grew 65-percent year-over-year while the new Sorento (+24-percent)”
+- Hyundai Motor America는 2024년 4월 미국에서 IONIQ 5가 소매 기준 역대 최고의 월 실적을 냈고 총판매가 전년 같은 달보다 59% 늘었다고 2024년 5월 1일 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-04 · 출처: Hyundai Motor America, 2024-05-01 발표, Hyundai Motor America Reports April 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2024-sales-302132916.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-04#A1` · 문단 `8e95130b2ce632b4-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Best retail month ever for IONIQ 5; up 59%”
+- Hyundai Motor America는 2024년 2분기 미국에서 순수 전기차 총판매가 전년 같은 분기보다 15% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-06 · 출처: Hyundai Motor America, 2024-07-02 발표, Hyundai Motor America Reports June and Q2 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2024-sales-302187828.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-04#A2` · 문단 `2e910657ca9e2263-h2-c002`
+  - 원문: “HEV sales for the quarter rose 42% compared to Q2 last year while pure EV total sales climbed 15%.”
+- Hyundai Motor America는 2024년 2분기 미국에서 IONIQ 5와 IONIQ 6가 분기 기준 총판매와 소매 판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-04 · 영향 기간: 2024-04 ~ 2024-06 · 출처: Hyundai Motor America, 2024-07-02 발표, Hyundai Motor America Reports June and Q2 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2024-sales-302187828.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-04#A2` · 문단 `2e910657ca9e2263-h2-c002`
+  - 원문: “Hyundai set total and retail sales marks in Q2 for IONIQ 5, IONIQ 6, Santa Fe HEV, Tucson HEV and Palisade.”
+- Kia America는 2024년 4월 2일 발표에서 2024년 3월 미국 기아 전기차 판매가 전년 같은 달보다 151% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: Kia America, 2024-04-02 발표, KIA AMERICA DELIVERS SECOND-HIGHEST FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-delivers-second-highest-first-quarter-sales-in-company-history-302105341.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-03#A1` · 문단 `28c2e846647f9c45-h2-c001`
+  - 원문: “compared to the previous year. Specifically, EVs saw a significant increase of 151% over the previous year. Sales of the entire utility lineup increased by 9% compared to the previous year and accoun”
+- Kia America는 2024년 4월 2일 발표에서 2024년 1분기 미국 기아 전기차 판매가 전년 같은 기간보다 88% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: Kia America, 2024-04-02 발표, KIA AMERICA DELIVERS SECOND-HIGHEST FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-delivers-second-highest-first-quarter-sales-in-company-history-302105341.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-03#A1` · 문단 `28c2e846647f9c45-h2-c001`
+  - 원문: “First quarter EV sales up 88% compared to the previous year”
+- Hyundai Motor America는 2024년 4월 2일 발표에서 2024년 3월 미국 IONIQ 5 판매가 전년 같은 달보다 58% 늘어 월간 판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: Hyundai Motor America, 2024-04-02 발표, Hyundai Motor America Reports All-Time Record March and Q1 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-record-march-and-q1-2024-sales-302105571.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-03#A1` · 문단 `ea35f9b99d3fabd9-h2-c001`
+  - 원문: “Hyundai set total sales records in March for IONIQ 5 (+58%), Tucson PHEV (+62%), Tucson HEV (+48%) and Palisade (+58%).”
+- Hyundai Motor America는 2024년 4월 2일 발표에서 2024년 1분기 미국 IONIQ 5가 총판매와 소매 판매 기록을 새로 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: Hyundai Motor America, 2024-04-02 발표, Hyundai Motor America Reports All-Time Record March and Q1 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-record-march-and-q1-2024-sales-302105571.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-03#A1` · 문단 `ea35f9b99d3fabd9-h2-c001`
+  - 원문: “Hyundai set total and retail sales marks in Q1 for IONIQ 5, Tucson PHEV, Tucson HEV, Kona EV and Palisade.”
+- Hyundai Motor America는 2024년 4월 2일 발표에서 2024년 3월 미국 현대 전기차 판매가 100% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-03 · 영향 기간: 2024-03 ~ 2024-03 · 출처: Hyundai Motor America, 2024-04-02 발표, Hyundai Motor America Reports All-Time Record March and Q1 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-record-march-and-q1-2024-sales-302105571.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-04#A1` · 문단 `ea35f9b99d3fabd9-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai EV sales increased 100% and all eco-friendly vehicle sales combined hit 11,485 units, a 35% increase.”
+- Kia America는 2024년 3월 1일 미국에서 2024년 2월까지 누적 Kia EV 모델 판매가 전년 같은 기간보다 65% 늘었고, EV9 3열 전기 SUV 출시가 이어지고 있다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-02 · 영향 기간: 2024-01 ~ 2024-02 · 출처: Kia America, 2024-03-01 발표, KIA AMERICA REPORTS FEBRUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-reports-february-sales-302076914.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV9@2024-01#A2` · 문단 `26abb0b123bcb8a6-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Kia America closed February with sales of 59,059 units. Sales of Kia's EV models continued to climb, up 65-percent year-over-year through February with the ongoing launch of the award winning EV9 3-row EV SUV.”
+- General Motors는 2024년 1월 30일 제출한 2023년 10-K에서, 고객 수요를 이유로 EV 출시 속도(cadence)를 조정하고 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-01 · 출처: General Motors (SEC filing), 2024-01-30 발표, General Motors Co 10-K for period ended 2023-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785824000031/gm-20231231.htm>
+  - 근거: `F-NA-DEM-DEMAND_TREND-MARKET@2024-01#A2` · 문단 `a56017c8c51e4cec-h2-c002`
+  - 원문: “adjusting the cadence of our EV launches due to customer demand”
+- Hyundai Motor America는 2024년 2월 1일 발표에서, 2024년 1월 현대차 미국 전기차 판매가 42% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-01 · 출처: Hyundai Motor America, 2024-02-01 발표, Hyundai Motor America Reports January 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-january-2024-sales-302050518.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-01#A2` · 문단 `2cf8186d4fc0d1fb-h2-c001`
+  - 원문: “Hyundai's electric vehicle sales grew 42%, while battery-electric and plug-in hybrid models saw a combined year-over-year increase of 77%.”
+- Hyundai Motor America는 2024년 2월 1일 발표에서, 코나 EV가 2024년 1월 미국 월 판매 기록을 세웠으며 증가율은 +37%라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-01 · 출처: Hyundai Motor America, 2024-02-01 발표, Hyundai Motor America Reports January 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-january-2024-sales-302050518.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-01#A2` · 문단 `2cf8186d4fc0d1fb-h2-c001`
+  - 원문: “Hyundai set total sales records in January for Santa Fe PHEV (+273%) and Tucson PHEV (+927%), Palisade (+14%), Kona (+14%) and Kona EV (+37%).”
+- Kia America는 2024년 2월 1일 발표에서 2024년 1월 미국 기아 전기차 판매가 전년 같은 달보다 57% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-01 · 출처: Kia America, 2024-02-01 발표, KIA AMERICA BEGINS 2024 WITH STRONG JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-begins-2024-with-strong-january-sales-302050295.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-01#A1` · 문단 `33191fc2ce737a1d-h2-c001`
+  - 원문: “Kia EV sales increased 57-percent year-over-year”
+- Kia America는 2024년 2월 1일 발표에서 2023년 12월 출시된 EV9의 2024년 1월 미국 판매가 1,408대로 27% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-01 · 출처: Kia America, 2024-02-01 발표, KIA AMERICA BEGINS 2024 WITH STRONG JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-begins-2024-with-strong-january-sales-302050295.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-01#A1` · 문단 `33191fc2ce737a1d-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “After launching in December, sales of the all-new Kia EV9 three-row EV SUV rose 27-percent to 1,408 units in January”
+- Kia America는 2024년 7월 2일 발표에서, 2024년 상반기 미국 전기차 판매가 총 29,392대로 전년 같은 기간보다 112% 늘어 상반기 기준 역대 최고라고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-06 · 출처: Kia America, 2024-07-02 발표, KIA AMERICA RECORDS HIGHEST FIRST-HALF EV SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-records-highest-first-half-ev-sales-in-company-history-302187822.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-01#A2` · 문단 `a748a51e27c30a0a-h2-c001`
+  - 원문: “sold more than 5,000 all-electric vehicles for the third consecutive month and 29,392 total EVs through the first-half, resulting 112-percent growth year-over-year and indicating strong EV sales grow”
+- Kia America는 2024년 7월 2일 발표에서, Kia가 2024년에 3개월 연속 월 5,000대 넘게 전기차를 미국에서 판매했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-06 · 출처: Kia America, 2024-07-02 발표, KIA AMERICA RECORDS HIGHEST FIRST-HALF EV SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-records-highest-first-half-ev-sales-in-company-history-302187822.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-01#A2` · 문단 `a748a51e27c30a0a-h2-c001`
+  - 원문: “half of 2024 were the Sportage SUV and Forte sedan. Kia America sold more than 5,000 all-electric vehicles for the third consecutive month and 29,392 total EVs through the first-half, resulting 112-p”
+- Kia America는 2025년 1월 3일 발표에서, 2024년 미국 Kia 전기차 판매가 전년보다 74% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-12 · 출처: Kia America, 2025-01-03 발표, KIA AMERICA POSTS ALL-TIME BEST ANNUAL SALES FOR THE SECOND CONSECUTIVE YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-best-annual-sales-for-the-second-consecutive-year-302341763.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-01#A4` · 문단 `80bacdee6737ef25-h2-c002`
+  - 원문: “Sales of Kia's EVs increased 74-percent, accounting 7-percent of the 2024 total sales.”
+- Kia America는 2025년 1월 3일 발표에서, 2024년 Kia 전기차 판매가 Kia 미국 연간 전체 판매의 7%를 차지했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-12 · 출처: Kia America, 2025-01-03 발표, KIA AMERICA POSTS ALL-TIME BEST ANNUAL SALES FOR THE SECOND CONSECUTIVE YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-best-annual-sales-for-the-second-consecutive-year-302341763.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2024-01#A4` · 문단 `80bacdee6737ef25-h2-c002`
+  - 원문: “Sales of Kia's EVs increased 74-percent, accounting 7-percent of the 2024 total sales.”
+- Kia America는 2024년 2월 1일 발표에서 2024년 1월 미국 EV6 판매가 전년 같은 달보다 9% 늘어 역대 1월 최고 판매를 기록했다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-01 · 출처: Kia America, 2024-02-01 발표, KIA AMERICA BEGINS 2024 WITH STRONG JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-begins-2024-with-strong-january-sales-302050295.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-01#A1` · 문단 `33191fc2ce737a1d-h2-c001`
+  - 원문: “Four Kia models posted best-ever January sales, including: Carnival (+81-percent YoY); Sportage (+16-percent YoY); Forte (+10-percent YoY) and EV6 (+9-percent YoY).”
+- Kia America 발표에 따르면 미국에서 EV6의 2024년 1~6월 누계 판매량은 10,941대로, 2023년 같은 기간의 8,328대보다 많았다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-06 · 출처: Kia America, 2024-07-02 발표, KIA AMERICA RECORDS HIGHEST FIRST-HALF EV SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-records-highest-first-half-ev-sales-in-company-history-302187822.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-01#A2` · 문단 `a748a51e27c30a0a-h2-c003`
+  - 원문: “| 2023 | 2024 | 2023 | | EV9 | 1,905 | 0 | 9,671 | 0 | | EV6 | 2,171 | 1,458 | 10,941 | 8,328 | | Rio | 2 | 2,180 | 1,916 | 14,196 | | Forte | 11,358 | 10,330 | 70,473 | 62,061 | | K5 | 3,771 | 6,072”
+- Kia America는 2025년 1월 3일 발표에서, EV6의 2024년 미국 연간 판매가 6% 늘어 연간 판매 기록을 세웠다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-12 · 출처: Kia America, 2025-01-03 발표, KIA AMERICA POSTS ALL-TIME BEST ANNUAL SALES FOR THE SECOND CONSECUTIVE YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-best-annual-sales-for-the-second-consecutive-year-302341763.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2024-01#A3` · 문단 `80bacdee6737ef25-h2-c001`
+  - 원문: “In 2024, six Kia models set all-time annual sales records: EV9 (+1,869-percent); Sportage (+15%); Carnival (+14-percent); Forte/K4 (+13-percent); EV6 (+6-percent); and Telluride (+4-percent).”
+- Kia America 발표에 따르면 미국에서 EV9의 2024년 1~6월 누계 판매량은 9,671대이며, 2023년 같은 기간은 0대였다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-06 · 출처: Kia America, 2024-07-02 발표, KIA AMERICA RECORDS HIGHEST FIRST-HALF EV SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-records-highest-first-half-ev-sales-in-company-history-302187822.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2024-01#A1` · 문단 `a748a51e27c30a0a-h2-c003`
+  - 원문: “EAR TO DATE | | |---| | Model | 2024 | 2023 | 2024 | 2023 | | EV9 | 1,905 | 0 | 9,671 | 0 | | EV6 | 2,171 | 1,458 | 10,941 | 8,328 | | Rio | 2 | 2,180 | 1,916 | 14,196 | | Forte | 11,358 | 10,330 | 70”
+- Kia America는 2025년 1월 3일 발표에서, EV9의 2024년 미국 연간 판매가 1,869% 늘어 연간 판매 기록을 세웠다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-12 · 출처: Kia America, 2025-01-03 발표, KIA AMERICA POSTS ALL-TIME BEST ANNUAL SALES FOR THE SECOND CONSECUTIVE YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-all-time-best-annual-sales-for-the-second-consecutive-year-302341763.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2024-01#A2` · 문단 `80bacdee6737ef25-h2-c001`
+  - 원문: “NSECUTIVE YEAR In 2024, six Kia models set all-time annual sales records: EV9 (+1,869-percent); Sportage (+15%); Carnival (+14-percent); Forte/K4 (+13-percent); EV6 (+6-percent); and Telluride (+4-per”
+- Kia America의 영업 담당 부사장 Eric Watson은 2024년 4월 2일 발표에서 SUV 성장과 신형 3열 전기 SUV EV9의 초기 효과가 2024년 1분기 미국에서 기아 역대 두 번째로 높은 1분기 판매를 이끌었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-01 · 영향 기간: 2024-01 ~ 2024-03 · 출처: Kia America, 2024-04-02 발표, KIA AMERICA DELIVERS SECOND-HIGHEST FIRST QUARTER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-delivers-second-highest-first-quarter-sales-in-company-history-302105341.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2024-01#A3` · 문단 `28c2e846647f9c45-h2-c002`
+  - 원문: “"Our growth in SUVs and early impact of the all-new, all-electric three-row EV9 helped deliver Kia's second-best first quarter sales result," said Eric Watson, vice president, sales operations, Kia America.”
+- Kia America는 2023년 12월 1일 발표에서, EV9 예약 프로그램에 미국 50개 주 모든 곳의 고객으로부터 예약금이 접수됐다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-12 · 영향 기간: 2023-12 ~ 2023-12 · 출처: Kia America, 2023-12-01 발표, BEST-EVER NOVEMBER SALES SENDS KIA AMERICA PAST ITS ALL-TIME ANNUAL RECORD IN UNDER ELEVEN MONTHS, p.1 <https://www.prnewswire.com/news-releases/best-ever-november-sales-sends-kia-america-past-its-all-time-annual-record-in-under-eleven-months-302003130.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2023-12#A1` · 문단 `322f33707f49231b-h2-c001`
+  - 원문: “And Kia's EV9 reservation program has received deposits from customers in every one of the 50 U.S. states.”
+- Kia America는 2023년 12월 1일 발표에서, EV6의 2023년 11월 미국 판매가 전년 같은 달보다 101% 급증했다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-11 · 영향 기간: 2023-11 ~ 2023-11 · 출처: Kia America, 2023-12-01 발표, BEST-EVER NOVEMBER SALES SENDS KIA AMERICA PAST ITS ALL-TIME ANNUAL RECORD IN UNDER ELEVEN MONTHS, p.1 <https://www.prnewswire.com/news-releases/best-ever-november-sales-sends-kia-america-past-its-all-time-annual-record-in-under-eleven-months-302003130.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-11#A1` · 문단 `322f33707f49231b-h2-c001`
+  - 원문: “V models saw a year-over-year increase of 120-percent with EV6 sales surging by 101-percent compared to the same month last year. And Kia's EV9 reservation program has received deposits from customers”
+- Kia America는 2023년 12월 1일 발표에서, 2023년 11월 Kia 전기차 모델 판매가 전년 같은 달보다 120% 늘었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-11 · 영향 기간: 2023-11 ~ 2023-11 · 출처: Kia America, 2023-12-01 발표, BEST-EVER NOVEMBER SALES SENDS KIA AMERICA PAST ITS ALL-TIME ANNUAL RECORD IN UNDER ELEVEN MONTHS, p.1 <https://www.prnewswire.com/news-releases/best-ever-november-sales-sends-kia-america-past-its-all-time-annual-record-in-under-eleven-months-302003130.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-11#A1` · 문단 `322f33707f49231b-h2-c001`
+  - 원문: “asses 700,000 annual units for the second time in the U.S. Electric models post 120% year-over-year increase IRVINE, Calif., Dec. 1, 2023 /PRNewswire/ -- Kia America announced best-ever November sales”
+- Kia America의 Eric Watson 판매운영 부사장은 2023년 11월 1일 발표에서, 곧 출시될 2024년형 EV9이 사전 주문을 통해 이미 상당한 소비자 관심을 얻었다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-11 · 영향 기간: 2023-11 ~ 2023-11 · 출처: Kia America, 2023-11-01 발표, KIA AMERICA POSTS HIGHEST OCTOBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-october-sales-in-company-history-301973832.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV9@2023-11#A1` · 문단 `337b67302f2c4793-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The upcoming 2024 EV9, set for release soon, has already garnered significant consumer interest with pre-orders”
+- Hyundai Motor America는 2023년 12월 1일 발표에서, IONIQ 5가 2023년 11월 미국 월 판매 기록을 세웠으며 증가율은 99%라고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-11 · 영향 기간: 2023-11 ~ 2023-11 · 출처: Hyundai Motor America, 2023-12-01 발표, Hyundai Motor America Reports Historic November 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-historic-november-2023-sales-302003063.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-11#A2` · 문단 `41f6d43e2c230694-h2-c001`
+  - 원문: “Hyundai set total sales records in November for IONIQ 5 (+99%), Santa Fe (+6%), Santa Fe HEV (+236%), Tucson (+36%) Tucson PHEV (+532%) and Palisade (+59%).”
+- Hyundai Motor America는 2023년 12월 1일 발표에서, 2023년 11월 미국 소매 판매를 IONIQ 5 등이 이끌었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-11 · 영향 기간: 2023-11 ~ 2023-11 · 출처: Hyundai Motor America, 2023-12-01 발표, Hyundai Motor America Reports Historic November 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-historic-november-2023-sales-302003063.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-11#A2` · 문단 `41f6d43e2c230694-h2-c001`
+  - 원문: “November retail sales were led by IONIQ 5, Santa Fe HEV, Tucson, Palisade and Kona.”
+- Kia America는 2023년 11월 1일 발표에서, EV6의 2023년 10월 미국 판매가 전년 같은 달보다 30% 늘어 역대 10월 최고 기록을 세웠다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 2023-10 · 출처: Kia America, 2023-11-01 발표, KIA AMERICA POSTS HIGHEST OCTOBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-october-sales-in-company-history-301973832.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-10#A1` · 문단 `337b67302f2c4793-h2-c001`
+  - 원문: “with the EV6, in particular, setting an all-time October sales record, surging by 30-percent compared to the same month the previous year.”
+- Kia America는 2023년 11월 1일 발표에서, 2023년 10월 Kia 전기차 전체 라인업 판매가 전년 같은 달보다 83% 늘었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 2023-10 · 출처: Kia America, 2023-11-01 발표, KIA AMERICA POSTS HIGHEST OCTOBER SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-highest-october-sales-in-company-history-301973832.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-10#A1` · 문단 `337b67302f2c4793-h2-c001`
+  - 원문: “sales of Kia's entire lineup of EV models increased 83-percent year-over-year”
+- Hyundai Motor America는 2023년 11월 1일 발표에서 2023년 10월 미국 IONIQ 5 판매가 전년 같은 달보다 89% 늘어 월간 판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 2023-10 · 출처: Hyundai Motor America, 2023-11-01 발표, Hyundai Motor America Reports October 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-october-2023-sales-301974018.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-10#A2` · 문단 `ba4343c6c78ede77-h2-c001`
+  - 원문: “Hyundai set total sales records in October for Elantra HEV (+15%), IONIQ 5 (+89%), Santa Fe HEV (+81%), Tucson PHEV (+170%) and Tucson HEV (+14%).”
+- 하나증권은 2023년 10월 27일 현대차 3분기 컨퍼런스콜 질의응답 요약에서 현대차가 충전·가격 부담 같은 제약은 EV 시장이 초기 수용에서 대중 수용으로 넘어가는 과정의 현상이며, 허들이 있어도 EV 개발을 늦추지 않겠다고 밝혔다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 4개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 2023-10 · 출처: 하나증권, 2023-10-27 발표, [현대차] 실적은 계속 좋군요. 전기차 계획도 변함이 없다네요, p.7 <https://m.stock.naver.com/research/company/68662>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2024-07#A1` · 문단 `7d98b3da84fc763f-p3-c050`
+  - 원문: “충전/가격부담 등 제약요인들이 발생을 해서 얼리어 댑션->매스어댑션 과정에서의 현상이라고 생각하고 있음.”
+- Kia America는 2023년 10월 2일 발표에서 2023년 9월 미국 기아 배터리 전기차(BEV) 판매가 2022년 9월에 세운 기존 기록보다 127% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 2023-09 · 출처: Kia America, 2023-10-03 발표, KIA AMERICA SETS NEW RECORD FOR SALES THROUGH FIRST NINE MONTHS OF THE YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-new-record-for-sales-through-first-nine-months-of-the-year-301945361.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2023-09#A1` · 문단 `b461ff1883d32a04-h2-c001`
+  - 원문: “19-percent year-over-year, while the brand's battery-electric vehicles were up 127-percent over the previous record set in September 2022. Kia's retail-only performance of 62,661 units represents 14-”
+- Kia America는 2023년 10월 2일 발표에서 2023년 9월 미국 EV6 판매가 전년 같은 달보다 45% 늘었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 2023-09 · 출처: Kia America, 2023-10-03 발표, KIA AMERICA SETS NEW RECORD FOR SALES THROUGH FIRST NINE MONTHS OF THE YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-new-record-for-sales-through-first-nine-months-of-the-year-301945361.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-09#A1` · 문단 `b461ff1883d32a04-h2-c002`
+  - 원문: “Ten Kia models posted year-over-year sales increases including: Niro (+1,341-percent); Carnival (+187-percent); EV6 (+45-percent); Rio (+45-percent);”
+- Kia America는 2023년 10월 2일 발표에서 EV6가 2023년 9월에 역대 9월 최고 판매 기록을 세웠다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 2023-09 · 출처: Kia America, 2023-10-03 발표, KIA AMERICA SETS NEW RECORD FOR SALES THROUGH FIRST NINE MONTHS OF THE YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-sets-new-record-for-sales-through-first-nine-months-of-the-year-301945361.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-09#A1` · 문단 `b461ff1883d32a04-h2-c002`
+  - 원문: “In addition, three Kia models set best-ever September sales records, including: Carnival, EV6 and K5”
+- Hyundai Motor America는 2023년 10월 3일 발표에서 2023년 9월 미국 IONIQ 5 판매가 전년 같은 달보다 203% 늘어 월간 판매 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 2023-09 · 출처: Hyundai Motor America, 2023-10-03 발표, Hyundai Motor America Reports September and Q3 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-september-and-q3-2023-sales-301945499.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-09#A2` · 문단 `00164a6c465a2991-h2-c001`
+  - 원문: “. Hyundai set total sales records in September for Elantra HEV (+2%), IONIQ 5 (+203%), Santa Fe (+26%), Santa Fe PHEV (+1125%), Santa Fe HEV (+97%), Tucson (+33%), Tucson PHEV (+950%), Tucson HEV (+95”
+- Hyundai Motor America는 2023년 10월 3일 발표에서 2023년 3분기 미국 IONIQ 5가 3분기 총판매와 소매 판매 기록을 새로 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-09 · 영향 기간: 2023-09 ~ 2023-09 · 출처: Hyundai Motor America, 2023-10-03 발표, Hyundai Motor America Reports September and Q3 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-september-and-q3-2023-sales-301945499.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-09#A2` · 문단 `00164a6c465a2991-h2-c001`
+  - 원문: “In the third quarter, Hyundai total sales were 200,534 units, a 9% increase over Q3 2022 sales. Hyundai also set new Q3 total and retail sales records for IONIQ 5, Santa Fe PHEV, Santa Fe HEV, Tucson PHEV, Tucson HEV and Santa Cruz.”
+- Hyundai Motor America에 따르면 IONIQ 5의 미국 판매는 2023년 8월 3,572대로 2022년 8월 1,516대의 두 배를 넘었다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Hyundai Motor America, 2023-09-01 발표, Hyundai Motor America Reports August 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2023-sales-301915682.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-07#A2` · 문단 `5761b53f597795a4-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 3,572 | 1,516 | +136 % | 7,707 | 3,494 | +121 % | 21,348 | 17,186 | +24 % |”
+- 대신증권은 2023년 8월 7일 보고서에서 최근 북미 BEV 수요 둔화 우려로 HEV 판매가 확대되더라도 현대차의 대응 능력은 충분하다고 판단했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-08 · 영향 기간: 미상 · 출처: 대신증권, 2023-08-07 발표, [현대차] 과한 우려엔 실적이 약, p.1 <https://m.stock.naver.com/research/company/66992>
+  - 근거: `F-NA-DEM-DEMAND_TREND-MARKET@2023-08#A1` · 문단 `0bb242e25f5f2dcd-p3-c002`
+  - 원문: “최근 북미 BEV 수요 둔화 우려로 HEV 판매 확대 된다고 하더라도 현대차 대응능력 충분한 상황이라 판단”
+- Hyundai Motor America에 따르면 IONIQ 6의 미국 판매는 2023년 8월 1,663대였고 2022년 8월에는 0대였다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Hyundai Motor America, 2023-09-01 발표, Hyundai Motor America Reports August 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2023-sales-301915682.html>
+  - 근거: `F-US-CMP-COMPETITOR_OTHER-UNMAPPED_IONIQ_6@2023-08#A1` · 문단 `5761b53f597795a4-h2-c005`
+  - 원문: “1,516 | +136 % | 7,707 | 3,494 | +121 % | 21,348 | 17,186 | +24 % | | Ioniq 6 | 1,663 | 0 | 0 % | 3,408 | 0 | 0 % | 6,653 | 0 | 0 % | | Kona | 5,777 | 3,388 | +71 % | 11,900 | 7,641 | +56 % | 49,825 |”
+- Hyundai Motor America에 따르면 IONIQ 6의 미국 판매는 2023년 3분기(누계) 3,408대, 2023년 1~8월 누계 6,653대였고 2022년 같은 기간에는 모두 0대였다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Hyundai Motor America, 2023-09-01 발표, Hyundai Motor America Reports August 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2023-sales-301915682.html>
+  - 근거: `F-US-CMP-COMPETITOR_OTHER-UNMAPPED_IONIQ_6@2023-08#A1` · 문단 `5761b53f597795a4-h2-c005`
+  - 원문: “,707 | 3,494 | +121 % | 21,348 | 17,186 | +24 % | | Ioniq 6 | 1,663 | 0 | 0 % | 3,408 | 0 | 0 % | 6,653 | 0 | 0 % | | Kona | 5,777 | 3,388 | +71 % | 11,900 | 7,641 | +56 % | 49,825 | 40,428 | +23 % |”
+- Hyundai Motor America는 2023년 8월 Kona EV의 미국 판매가 전년 같은 달보다 653% 늘어 8월 기준 역대 최고를 기록했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Hyundai Motor America, 2023-09-01 발표, Hyundai Motor America Reports August 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2023-sales-301915682.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2023-08#A3` · 문단 `5761b53f597795a4-h2-c001`
+  - 원문: “ugust for IONIQ 5 (+136%), Santa Fe HEV (+72%), Santa Fe PHEV (+55%), Kona EV (+653%) Tucson HEV (+41%), Tucson PHEV (+150%) and Santa Cruz (+6%). SUVs represented 75% of the sales mix. Hyundai fleet”
+- Kia America는 2023년 9월 1일 발표에서, 2023년 8월 미국 Kia 배터리 전기차 판매가 2022년 8월보다 100% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Kia America, 2023-09-01 발표, KIA AMERICA EXTENDS IMPRESSIVE GROWTH STREAK WITH BEST-EVER AUGUST SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-extends-impressive-growth-streak-with-best-ever-august-sales-301915664.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2023-08#A1` · 문단 `ced662345fd3bfe5-h2-c001`
+  - 원문: “ak with Best-Ever August Sales Sales of Kia's battery-electric vehicles were up 100-percent over August 2022 while the brand's lineup of rugged and capable utility vehicles increased 14-percent year-o”
+- Kia America는 2023년 9월 1일 발표에서, EV6의 2023년 8월 미국 판매가 전년 같은 달보다 33% 늘었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Kia America, 2023-09-01 발표, KIA AMERICA EXTENDS IMPRESSIVE GROWTH STREAK WITH BEST-EVER AUGUST SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-extends-impressive-growth-streak-with-best-ever-august-sales-301915664.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-08#A1` · 문단 `ced662345fd3bfe5-h2-c001`
+  - 원문: “Seven Kia models posted year-over-year sales increases including: Niro (+1,746-percent); Carnival (+176-percent); EV6 (+33-percent)”
+- Kia America는 2023년 9월 1일 발표에서, EV6가 2023년 8월에 역대 8월 최고 판매 기록을 세웠다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Kia America, 2023-09-01 발표, KIA AMERICA EXTENDS IMPRESSIVE GROWTH STREAK WITH BEST-EVER AUGUST SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-extends-impressive-growth-streak-with-best-ever-august-sales-301915664.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-08#A1` · 문단 `ced662345fd3bfe5-h2-c001`
+  - 원문: “with four Kia models achieving best-ever August sales, including: Carnival, EV6, Niro, Telluride”
+- Hyundai Motor America는 2023년 8월 IONIQ 5의 미국 판매가 전년 같은 달보다 136% 늘어 8월 기준 역대 최고를 기록했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-08 · 출처: Hyundai Motor America, 2023-09-01 발표, Hyundai Motor America Reports August 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2023-sales-301915682.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-08#A1` · 문단 `5761b53f597795a4-h2-c001`
+  - 원문: “pared with August 2022. Hyundai set total sales records in August for IONIQ 5 (+136%), Santa Fe HEV (+72%), Santa Fe PHEV (+55%), Kona EV (+653%) Tucson HEV (+41%), Tucson PHEV (+150%) and Santa Cruz”
+- Kia America는 2023년 8월 1일 미국에서 2023년 하반기 플래그십 3열 전기 SUV EV9를 출시하면 Kia의 판매 모멘텀이 더 빨라질 것이라고 확신한다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-08 · 영향 기간: 2023-08 ~ 2023-12 · 출처: Kia America, 2023-08-01 발표, KIA AMERICA'S TORRID PACE CONTINUES WITH BEST JULY SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-americas-torrid-pace-continues-with-best-july-sales-in-company-history-301890107.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV9@2023-08#A1` · 문단 `9c77fab4cc4b5f0d-h2-c002`
+  - 원문: “we are confident that the launch of Kia's flagship EV9 all-electric three-row SUV later this year will only accelerate this momentum for the foreseeable future.”
+- Hyundai Motor America는 2023년 8월 1일 발표에서 2023년 7월 미국 소매 판매에서 배터리 전기차(BEV)가 10%를 차지하며 98% 증가했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-07 · 출처: Hyundai Motor America, 2023-08-01 발표, Hyundai Motor America Reports Record-Breaking Retail July 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-retail-july-2023-sales-301890245.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-07#A1` · 문단 `3fc914a70503ca69-h2-c001`
+  - 원문: “BEV Sales Climb; Represent 10% of Retail Sales Up 98%”
+- Hyundai Motor America에 따르면 IONIQ 5의 미국 판매는 2023년 3분기(누계) 7,707대로 2022년 같은 기간 3,494대보다 121% 늘었다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-09 · 출처: Hyundai Motor America, 2023-09-01 발표, Hyundai Motor America Reports August 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2023-sales-301915682.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-07#A2` · 문단 `5761b53f597795a4-h2-c005`
+  - 원문: “1 | 0 % | 0 | 7 | 0 % | 0 | 3,669 | 0 % | | Ioniq 5 | 3,572 | 1,516 | +136 % | 7,707 | 3,494 | +121 % | 21,348 | 17,186 | +24 % | | Ioniq 6 | 1,663 | 0 | 0 % | 3,408 | 0 | 0 % | 6,653 | 0 | 0 % | | K”
+- Hyundai Motor America에 따르면 IONIQ 5의 미국 판매는 2023년 1~8월 누계 21,348대로 2022년 같은 기간 17,186대보다 24% 늘었다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-09 · 출처: Hyundai Motor America, 2023-09-01 발표, Hyundai Motor America Reports August 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-august-2023-sales-301915682.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-07#A2` · 문단 `5761b53f597795a4-h2-c005`
+  - 원문: “0 | 3,669 | 0 % | | Ioniq 5 | 3,572 | 1,516 | +136 % | 7,707 | 3,494 | +121 % | 21,348 | 17,186 | +24 % | | Ioniq 6 | 1,663 | 0 | 0 % | 3,408 | 0 | 0 % | 6,653 | 0 | 0 % | | Kona | 5,777 | 3,388 | +71”
+- Kia America의 영업 담당 부사장 Eric Watson은 2023년 7월 1일 발표에서 2023년 하반기에 플래그십 3열 전기 SUV EV9을 출시하면 판매 모멘텀이 이어질 것으로 기대한다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-12 · 출처: Kia America, 2023-07-01 발표, KIA AMERICA POSTS BEST-EVER FIRST HALF SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-first-half-sales-in-company-history-301868527.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV9@2023-07#A1` · 문단 `870686af80ec907e-h2-c002`
+  - 원문: “And with launch of our flagship EV9 all-electric three-row SUV in the second half of the year, we expect to see continued momentum.”
+- 한화투자증권은 2023년 10월 30일 보고서에서 기아의 2023년 3분기 글로벌 EV 판매가 약 5.0만 대로 전년 대비 24.5%, 전분기 대비 13.6% 증가했다고 전했다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-09 · 출처: 한화투자증권, 2023-10-30 발표, [기아] [3Q23 Review] 시장 기대를 실적으로 증명하는 기업, p.1 <https://m.stock.naver.com/research/company/68806>
+  - 근거: `F-US-SUP-INVENTORY-EV6@2023-07#A1` · 문단 `7071c5e11d8d1360-p3-c001`
+  - 원문: “경우 글로벌 EV 수요 감소 우려에도 불구하고 EV6 가용 재고 확대, 미국 플릿/리스 판 매 확대로 5.0만대 수준의 글로벌 판매량 증가세(+24.5%, +13.6% QoQ) 기록 2023년 연간 가이던스(연 매출 100조원, 영업이익 11.5%) 초과 달성 가능 • 3분기까지 누적 매출액 75.5조원 및 누적 영업이익 9.1조원 달성에 따라, 2023년”
+- 한화투자증권은 2023년 10월 30일 보고서에서 기아 EV의 2023년 3분기 판매 증가가 글로벌 EV 수요 감소 우려에도 EV6 가용 재고 확대와 미국 플릿·리스 판매 확대에 힘입은 것이라고 설명했다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-07 · 영향 기간: 2023-07 ~ 2023-09 · 출처: 한화투자증권, 2023-10-30 발표, [기아] [3Q23 Review] 시장 기대를 실적으로 증명하는 기업, p.1 <https://m.stock.naver.com/research/company/68806>
+  - 근거: `F-US-SUP-INVENTORY-EV6@2023-07#A1` · 문단 `7071c5e11d8d1360-p3-c001`
+  - 원문: “EV의 경우 글로벌 EV 수요 감소 우려에도 불구하고 EV6 가용 재고 확대, 미국 플릿/리스 판 매 확대로 5.0만대 수준의 글로벌 판매량 증가세(+24.5%, +13.6% QoQ) 기록”
+- Kia America는 2023년 7월 1일 발표에서 2023년 6월 미국 EV6 판매가 1,458대로 전년 같은 달(2,567대)보다 줄었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-06 · 출처: Kia America, 2023-07-01 발표, KIA AMERICA POSTS BEST-EVER FIRST HALF SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-first-half-sales-in-company-history-301868527.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-06#A2` · 문단 `870686af80ec907e-h2-c004`
+  - 원문: “OF JUNE | YEAR-TO-DATE | | |---| | Model | 2023 | 2022 | 2023 | 2022 | | EV6 | 1,458 | 2,567 | 8,328 | 12,568 | | Rio | 2,180 | 2,986 | 14,196 | 14,918 | | Forte | 10,330 | 9,299 | 62,061 | 51,806 |”
+- Kia America는 2023년 7월 1일 발표에서 2023년 1~6월 누계 미국 EV6 판매가 8,328대로 전년 같은 기간(12,568대)보다 줄었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-06 · 출처: Kia America, 2023-07-01 발표, KIA AMERICA POSTS BEST-EVER FIRST HALF SALES IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-first-half-sales-in-company-history-301868527.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-06#A2` · 문단 `870686af80ec907e-h2-c004`
+  - 원문: “TO-DATE | | |---| | Model | 2023 | 2022 | 2023 | 2022 | | EV6 | 1,458 | 2,567 | 8,328 | 12,568 | | Rio | 2,180 | 2,986 | 14,196 | 14,918 | | Forte | 10,330 | 9,299 | 62,061 | 51,806 | | K5 | 6,072 | 5”
+- Hyundai Motor America는 2023년 7월 1일 발표에서 2023년 6월 미국 IONIQ 5 판매가 월간 기준 사상 최고였다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-06 · 출처: Hyundai Motor America, 2023-07-01 발표, Hyundai Motor America Reports June and Q2 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2023-sales-301868566.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-06#A1` · 문단 `bcbcc4a5e6a66ba3-h2-c001`
+  - 원문: “Our award-winning EV line-up continues to build momentum with the best all-time monthly sales for the IONIQ 5 and the first time with over a thousand units sold for the IONIQ 6”
+- Hyundai Motor America는 2023년 6월 미국 IONIQ 5 판매가 전년 같은 달보다 10% 늘어 6월 기준 최고 판매를 기록했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-06 · 출처: Hyundai Motor America, 2023-07-01 발표, Hyundai Motor America Reports June and Q2 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2023-sales-301868566.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-06#A1` · 문단 `bcbcc4a5e6a66ba3-h2-c001`
+  - 원문: “Hyundai set best-ever total sales in June for Elantra HEV (+227%), Elantra N (+27%), IONIQ 5 (+10%), Santa Fe PHEV (+9%)”
+- Kia America는 2023년 6월 1일 발표에서, 2023년 5월 미국 EV6 판매가 2022년 5월보다 7% 늘어 5월 기준 신기록을 세웠다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-05 · 영향 기간: 2023-05 ~ 2023-05 · 출처: Kia America, 2023-06-01 발표, KIA AMERICA'S GROWTH CONTINUES WITH TENTH STRAIGHT YEAR-OVER-YEAR MONTHLY SALES INCREASES, p.1 <https://www.prnewswire.com/news-releases/kia-americas-growth-continues-with-tenth-straight-year-over-year-monthly-sales-increases-301839678.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-05#A1` · 문단 `af4ac03cfe0fbd47-h2-c002`
+  - 원문: “Sales of the all-electric Kia EV6 also set a new May sales record, increasing 7-percent over May 2022.”
+- Kia America는 2023년 6월 1일 발표에서, 2023년 5월 미국 EV6 판매가 전월보다 80% 늘었으며 마케팅 캠페인과 경쟁력 있는 리스 프로그램이 일부 영향을 줬다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-05 · 영향 기간: 2023-05 ~ 2023-05 · 출처: Kia America, 2023-06-01 발표, KIA AMERICA'S GROWTH CONTINUES WITH TENTH STRAIGHT YEAR-OVER-YEAR MONTHLY SALES INCREASES, p.1 <https://www.prnewswire.com/news-releases/kia-americas-growth-continues-with-tenth-straight-year-over-year-monthly-sales-increases-301839678.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-05#A1` · 문단 `af4ac03cfe0fbd47-h2-c002`
+  - 원문: “In addition, overall sales of the model increased 80-percent over last month thanks in part to a marketing campaign and competitive lease program.”
+- Hyundai Motor America는 2023년 6월 1일 발표에서 IONIQ 5의 2023년 5월 미국 총판매가 5월 기준 최고 기록을 세우며 2022년 5월보다 28% 늘었고, 소매 판매도 5월 기준 최고였다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-05 · 영향 기간: 2023-05 ~ 2023-05 · 출처: Hyundai Motor America, 2023-06-01 발표, Hyundai Motor America Reports May 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-may-2023-sales-301840001.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-05#A1` · 문단 `18883402a9d41ddf-h2-c001`
+  - 원문: “Hyundai set best-ever total sales in May for Elantra HEV (+152%), Elantra N (+70%), IONIQ 5 (+28%), Santa Fe HEV (+266%), Tucson PHEV (+206%), Tucson HEV (+95%) and Santa Cruz (+12%).”
+- Kia America 발표에 따르면 미국에서 EV6의 2023년 4월 판매량은 1,241대로, 2022년 4월의 2,632대보다 적었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-04 · 영향 기간: 2023-04 ~ 2023-04 · 출처: Kia America, 2023-05-02 발표, HOT STREAK CONTINUES FOR KIA AMERICA WITH NINTH CONSECUTIVE YEAR-OVER-YEAR MONTHLY SALES INCREASE, p.1 <https://www.prnewswire.com/news-releases/hot-streak-continues-for-kia-america-with-ninth-consecutive-year-over-year-monthly-sales-increase-301812837.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-04#A2` · 문단 `41f95269cf12b683-h2-c004`
+  - 원문: “OF APRIL | YEAR-TO-DATE | | |---| | Model | 2023 | 2022 | 2023 | 2022 | | EV6 | 1,241 | 2,632 | 4,633 | 7,913 | | Rio | 2,792 | 2,215 | 9,800 | 8,722 | | Forte | 11,182 | 9,798 | 41,708 | 33,296 | | K”
+- Kia America 발표에 따르면 미국에서 EV6의 2023년 1~4월 누계 판매량은 4,633대로, 2022년 같은 기간의 7,913대보다 적었다.
+  - 대상: EV6 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-04 · 영향 기간: 2023-04 ~ 2023-04 · 출처: Kia America, 2023-05-02 발표, HOT STREAK CONTINUES FOR KIA AMERICA WITH NINTH CONSECUTIVE YEAR-OVER-YEAR MONTHLY SALES INCREASE, p.1 <https://www.prnewswire.com/news-releases/hot-streak-continues-for-kia-america-with-ninth-consecutive-year-over-year-monthly-sales-increase-301812837.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-04#A2` · 문단 `41f95269cf12b683-h2-c004`
+  - 원문: “TO-DATE | | |---| | Model | 2023 | 2022 | 2023 | 2022 | | EV6 | 1,241 | 2,632 | 4,633 | 7,913 | | Rio | 2,792 | 2,215 | 9,800 | 8,722 | | Forte | 11,182 | 9,798 | 41,708 | 33,296 | | K5 | 5,035 | 5,55”
+- Hyundai Motor America는 2023년 5월 2일 발표에서 2023년 4월 미국 IONIQ 5 판매가 2,323대로 전년 같은 달(2,677대)보다 13% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-04 · 영향 기간: 2023-04 ~ 2023-04 · 출처: Hyundai Motor America, 2023-05-02 발표, Hyundai Motor America Reports April 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2023-sales-301812935.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-04#A1` · 문단 `aef9790cce209c82-h2-c005`
+  - 원문: “,709 | 32,741 | +40 % | | Ioniq | 0 | 104 | 0 % | 0 | 3,648 | 0 % | | Ioniq 5 | 2,323 | 2,677 | -13 % | 8,059 | 8,921 | -10 % | | Ioniq 6 | 890 | 0 | 0 % | 1,112 | 0 | 0 % | | Kona | 6,831 | 5,485 | +”
+- Hyundai Motor America는 2023년 5월 2일 발표에서 2023년 1~4월 누계 미국 IONIQ 5 판매가 8,059대로 전년 같은 기간(8,921대)보다 10% 줄었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-04 · 영향 기간: 2023-04 ~ 2023-04 · 출처: Hyundai Motor America, 2023-05-02 발표, Hyundai Motor America Reports April 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-april-2023-sales-301812935.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-04#A1` · 문단 `aef9790cce209c82-h2-c005`
+  - 원문: “| Ioniq | 0 | 104 | 0 % | 0 | 3,648 | 0 % | | Ioniq 5 | 2,323 | 2,677 | -13 % | 8,059 | 8,921 | -10 % | | Ioniq 6 | 890 | 0 | 0 % | 1,112 | 0 | 0 % | | Kona | 6,831 | 5,485 | +25 % | 26,051 | 21,021 |”
+- 산업통상부는 2023년 5월 16일 발표에서 2023년 4월 미국 내 인플레이션감축법(IRA) 적용을 받는 한국산 친환경차 판매량이 IRA 발효(2022년 8월) 이후 최대인 9천 대(전년 동월 대비 +15%)를 기록했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2023-04 · 영향 기간: 2023-04 ~ 2023-04 · 출처: 산업통상부, 2023-05-16 발표, 4월까지 자동차 수출액, 232억달러로 사상 최고, p.1 <https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/167213/view>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2023-04#A2` · 문단 `d322cfbec433d11f-p3-c001`
+  - 원문: “한편, 미국 내 인플레이션감축법(IRA)에 적용을 받는 친환경차 4월 판매량은 인플레이션감축법(IRA)의 발효('22.8월) 이후 최대인 9천 대(전년 동월 대비 +15%)를”
+- 산업통상자원부는 2023년 4월 17일에 미국 IRA 세액공제 적용 대상 차종인 전기차, 수소차, 플러그인하이브리드의 미국 내 판매량이 2022년 12월부터 회복 추세를 보이고 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2023-03 · 영향 기간: 2022-12 ~ 2023-03 · 출처: 산업통상부, 2023-04-17 발표, 3월 자동차 수출, 역대 최고 65억 달러, p.1 <https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/167094/view>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2022-12#A1` · 문단 `5d6803346ae6f311-p3-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “한편, 미국 IRA 세액공제 적용 대상 차종인 전기차, 수소차, 플러그인 동월 대비 64.1% 증가한 반면, 부품 수출의 경우 5.3% 감소하였다. 하이브리드의 미국 내 판매량는 작년 12월부터 회복 추세를 보이고 있으며”
+- 산업통상자원부는 2023년 4월 17일에 미국 IRA 세액공제 적용 대상 차종인 전기차, 수소차, 플러그인하이브리드의 2023년 3월 수출이 1.4만 대로 역대 최고 수치를 경신한 것으로 잠정 집계됐다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2023-03 · 영향 기간: 2023-03 ~ 2023-03 · 출처: 산업통상부, 2023-04-17 발표, 3월 자동차 수출, 역대 최고 65억 달러, p.1 <https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/167094/view>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2022-12#A1` · 문단 `5d6803346ae6f311-p3-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “하이브리드의 미국 내 판매량는 작년 12월부터 회복 추세를 보이고 있으며 3월 수출은 1.4만대로 역대 최고 수치를 경신한 것으로 잠정 집계되었다.”
+- 신한투자증권은 2023년 3월 16일 보고서에서, 기아의 대형 SUV EV9이 글로벌 시장에서 경쟁자가 없는 세그먼트라 수요가 공급을 초과하는 환경이 지속될 전망이라고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-03 · 영향 기간: 2023-03 ~ 2023-03 · 출처: 신한투자증권, 2023-03-16 발표, [기아] Peak 위에 더 있다, p.2 <https://m.stock.naver.com/research/company/63417>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2023-01#A2` · 문단 `51739aeb7045b107-p3-c004`
+  - 원문: “글로벌 시장에서 경쟁자가 없는 세그먼트로 판단돼 수요가 공급을 초과하는 환경이 지속될 전망 이다.”
+- 신한투자증권은 2023년 3월 16일 보고서에서, 기아 EV9이 2023년에는 생산 초기여서 4~5만 대, 2024년에는 연 10만 대 이상 판매가 기대된다고 밝혔다.
+  - 대상: EV9 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-03 · 영향 기간: 2023-01 ~ 2024-12 · 출처: 신한투자증권, 2023-03-16 발표, [기아] Peak 위에 더 있다, p.2 <https://m.stock.naver.com/research/company/63417>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2023-01#A2` · 문단 `51739aeb7045b107-p3-c004`
+  - 원문: “이다. 올해는 생산 초기로 4~5만대 판매가 예상되고, 24년에는 본격적 (점수및등급) 으로 연 10만대 이상의 판매가 기대된다.”
+- Kia America는 2023년 3월 1일 발표에서, 미국 EV6의 2023년 2월 한 달 판매가 1,294대로 2022년 2월 2,125대보다 적었다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-02 · 영향 기간: 2023-02 ~ 2023-02 · 출처: Kia America, 2023-03-01 발표, KIA AMERICA POSTS BEST-EVER FEBRUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-february-sales-301759206.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-02#A1` · 문단 `d881dc90d223cf83-h2-c004`
+  - 원문: “FEBRUARY | YEAR-TO-DATE | | |---| | Model | 2023 | 2022 | 2023 | 2022 | | EV6 | 1,294 | 2,125 | 2,404 | 2,125 | | Rio | 2,385 | 2,045 | 4,569 | 3,678 | | Forte | 10,445 | 8,141 | 18,635 | 13,889 | | K”
+- Kia America는 2023년 3월 1일 발표에서, 미국 EV6의 2023년 1~2월 누계 판매가 2,404대로 2022년 1~2월 누계 2,125대보다 많았다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-02 · 영향 기간: 2023-02 ~ 2023-02 · 출처: Kia America, 2023-03-01 발표, KIA AMERICA POSTS BEST-EVER FEBRUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-february-sales-301759206.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2023-02#A1` · 문단 `d881dc90d223cf83-h2-c004`
+  - 원문: “TO-DATE | | |---| | Model | 2023 | 2022 | 2023 | 2022 | | EV6 | 1,294 | 2,125 | 2,404 | 2,125 | | Rio | 2,385 | 2,045 | 4,569 | 3,678 | | Forte | 10,445 | 8,141 | 18,635 | 13,889 | | K5 | 5,146 | 6,55”
+- 유진투자증권은 2023년 1월 27일 보고서에서 현대차가 2023년 전기차 판매를 2022년 21만 대보다 57% 늘어난 33만 대로 늘릴 계획이라고 정리했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-01 · 영향 기간: 2023-01 ~ 2023-12 · 출처: 유진투자증권, 2023-01-27 발표, [현대차] 4Q22 Review: 실적 서프라이즈, 기대 이상의 23년 가이던스 제시, p.1 <https://m.stock.naver.com/research/company/62221>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2023-01#A1` · 문단 `b2f899d3393dd239-p3-c005`
+  - 원문: “동사는 올해 전기차 판매를 지난해 21 만대 대비 57% 증가한 33 만대로 증가시킬 계획”
+- 유진투자증권은 2023년 1월 27일 보고서에서 아이오닉 5의 대기 수요가 다수 존재하고 아이오닉 6와 코나 EV 출시가 더해져 현대차의 전기차 판매 성장이 가능할 것으로 전망했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-01 · 영향 기간: 2023-01 ~ 2023-12 · 출처: 유진투자증권, 2023-01-27 발표, [현대차] 4Q22 Review: 실적 서프라이즈, 기대 이상의 23년 가이던스 제시, p.1 <https://m.stock.naver.com/research/company/62221>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2023-01#A1` · 문단 `b2f899d3393dd239-p3-c005`
+  - 원문: “아이오닉 5 의 대기 수요가 다수 존재하고 아이오닉 6, 코나 EV 출시를 통해”
+- Hyundai Motor America는 2023년 2월 1일 발표에서 IONIQ 5의 2023년 1월 미국 총판매가 1월 기준 최고 기록을 세웠으며 2022년 1월보다 57% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-01 · 영향 기간: 2023-01 ~ 2023-01 · 출처: Hyundai Motor America, 2023-02-01 발표, Hyundai Motor America Reports Record-Breaking January 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-january-2023-sales-301735814.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2023-01#A1` · 문단 `69461de0263a0607-h2-c001`
+  - 원문: “Hyundai set total sales records in January for Venue (+7%), Elantra HEV (+574%), IONIQ 5 (+57%), Santa Fe HEV (+191%), Palisade (+6%), Kona EV (+334%) and Kona N (+49%).”
+- 신한투자증권은 2023년 3월 16일 보고서에서, 기아 EV6가 2023년에 10만 대 이상 판매될 것으로 예상된다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-01 · 영향 기간: 2023-01 ~ 2023-02 · 출처: 신한투자증권, 2023-03-16 발표, [기아] Peak 위에 더 있다, p.2 <https://m.stock.naver.com/research/company/63417>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_KIA@2023-01#A1` · 문단 `51739aeb7045b107-p3-c004`
+  - 원문: “드디어 대기 수요를 소화하는 상황 68,000 110 이다. 올해 EV6는 무난히 10만대 이상의 판매가 에상된다.”
+- Hyundai Motor America는 2023년 1월 4일 발표에서 IONIQ 5가 2022년 12월 미국에서 월간 소매 판매와 전체 판매 모두 역대 최고를 기록했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-12 · 영향 기간: 2022-12 ~ 2022-12 · 출처: Hyundai Motor America, 2023-01-04 발표, Hyundai Motor America Reports Record-Setting December, Q4 and 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-setting-december-q4-and-2022-sales-301713169.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2022-12#A1` · 문단 `7ea386fcca37726a-h2-c001`
+  - 원문: “December saw the best-ever retail and total sales for Venue, Elantra HEV, Elantra N, IONIQ 5, Santa Fe HEV, Tucson HEV, Santa Cruz, Kona EV and Kona N.”
+- 하이투자증권은 2022년 11월 24일 미국 현지 딜러샵 관계자가 보조금 배제에도 산업 내 전기차 수요가 높아 가격 격차가 크게 체감되지 않으며 현대차 아이오닉5 기술력에 대한 평가가 견조하다고 밝혔다고 전했다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-11 · 영향 기간: 2022-11 ~ 2022-11 · 출처: 하이투자증권, 2022-11-24 발표, [현대차] 미국 산업시찰 후기: 왔노라, 보았노라, 이기겠노라 , p.13 <https://m.stock.naver.com/research/company/61526>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ5@2022-11#A1` · 문단 `645a6857d2c7a2c0-p3-c026`
+  - 원문: “또한 보조금 배제에도 불구하고 전반적으로 산업 내의 전기차 수요가 높은 편이기에 가격 격차가 크게 체감되지 않으며, 현대차 아이오닉5 의 기술력에 대한 평가가 견조하다고 밝혔다.”
+- 하이투자증권은 2022년 11월 24일 미국 현지 딜러샵 관계자가 IRA 시행 초기에 일부 물량이 취소된 일이 있었지만 대기수요가 높은 편이라고 언급했다고 전했다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-11 · 영향 기간: 2022-11 ~ 2022-11 · 출처: 하이투자증권, 2022-11-24 발표, [현대차] 미국 산업시찰 후기: 왔노라, 보았노라, 이기겠노라 , p.13 <https://m.stock.naver.com/research/company/61526>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ5@2022-11#A1` · 문단 `645a6857d2c7a2c0-p3-c026`
+  - 원문: “물론 IRA 시행 초기에 일부 물량이 취소되는 일도 있었지만, 대기수요가 높은 편이라 언급하였다.”
+- 하이투자증권은 2022년 11월 24일 미국 판매법인이 IRA 보조금 배제 이슈에 대해 딜러샵 관계자와 동일하게 전기차의 높은 수요와 기술력에 대한 자신감을 보였다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-11 · 영향 기간: 2022-11 ~ 2022-11 · 출처: 하이투자증권, 2022-11-24 발표, [현대차] 미국 산업시찰 후기: 왔노라, 보았노라, 이기겠노라 , p.13 <https://m.stock.naver.com/research/company/61526>
+  - 근거: `F-US-CMP-COMPETITOR_OTHER-MARKET@2022-11#A1` · 문단 `645a6857d2c7a2c0-p3-c026`
+  - 원문: “또한 IRA 보조금 배제 이슈와 관련하여서는 딜러샵 관계자와 동일하게 전기차의 높은 수요와 기술력에 대한 자신감을 보였다.”
+- Hyundai Motor America는 2022년 12월 1일 발표에서 IONIQ 5의 2022년 11월 미국 판매가 1,191대라고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-11 · 영향 기간: 2022-11 ~ 2022-11 · 출처: Hyundai Motor America, 2022-12-01 발표, Hyundai Motor America Reports Record November 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-november-2022-sales-301691442.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2022-11#A1` · 문단 `6d0f1e13ac563460-h2-c005`
+  - 원문: “9 | -12 % | | Ioniq | 2 | 1,347 | -100 % | 3,672 | 18,524 | -80 % | | Ioniq 5 | 1,191 | 0 | 0 % | 21,262 | 0 | 0 % | | Kona | 5,562 | 5,402 | +3 % | 57,022 | 84,770 | -33 % | | Nexo | 8 | 48 | -83 % |”
+- Hyundai Motor America는 2022년 12월 1일 발표에서 IONIQ 5의 2022년 1~11월 누적 미국 판매가 21,262대라고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-11 · 영향 기간: 2022-11 ~ 2022-11 · 출처: Hyundai Motor America, 2022-12-01 발표, Hyundai Motor America Reports Record November 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-november-2022-sales-301691442.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2022-11#A1` · 문단 `6d0f1e13ac563460-h2-c005`
+  - 원문: “q | 2 | 1,347 | -100 % | 3,672 | 18,524 | -80 % | | Ioniq 5 | 1,191 | 0 | 0 % | 21,262 | 0 | 0 % | | Kona | 5,562 | 5,402 | +3 % | 57,022 | 84,770 | -33 % | | Nexo | 8 | 48 | -83 % | 383 | 393 | -3 %”
+- Kia America는 2022년 12월 1일 발표에서 EV6의 2022년 11월 미국 판매가 641대, 2022년 1~11월 누적 판매가 19,391대라고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-11 · 영향 기간: 2022-01 ~ 2022-11 · 출처: Kia America, 2022-12-01 발표, KIA AMERICA POSTS BEST-EVER NOVEMBER SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-posts-best-ever-november-sales-301691153.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-BRAND_KIA@2022-12#A1` · 문단 `0bdea67762cfa746-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “| | MONTH OF NOVEMBER | YEAR-TO-DATE | | |---| | Model | 2022 | 2021 | 2022 | 2021 | | EV6 | 641 | N/A | 19,391 | N/A |”
+- Hyundai Motor America는 2023년 1월 4일 발표에서 IONIQ 5의 2022년 4분기 미국 판매가 2021년 4분기보다 2,835% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-10 · 영향 기간: 2022-10 ~ 2022-12 · 출처: Hyundai Motor America, 2023-01-04 발표, Hyundai Motor America Reports Record-Setting December, Q4 and 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-setting-december-q4-and-2022-sales-301713169.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2022-10#A1` · 문단 `7ea386fcca37726a-h2-c002`
+  - 원문: “Growth in eco-friendly total sales were headlined by Elantra HEV (+431%), Santa Fe HEV (+85%), Tucson HEV (+38%), IONIQ 5 (+2835%) and KONA EV (+35%).”
+- Hyundai Motor America의 Randy Parker CEO는 2022년 11월 1일 발표에서, 2022년 10월 미국에서 수요가 여전히 있으며 EV 라인업이 그달 판매 기록에 기여했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-10 · 영향 기간: 2022-10 ~ 2022-10 · 출처: Hyundai Motor America, 2022-11-01 발표, Hyundai Motor America Reports October 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-october-2022-sales-301664531.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2022-11#A1` · 문단 `387f55ce53982303-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “"Demand is still there and our lineup of EV vehicles contributed to record sales this month," said Randy Parker, CEO, Hyundai Motor America.”
+- Kia America는 2022년 10월 1일 발표에서 2022년 9월 기아 EV 모델 판매가 2021년 9월보다 41% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-09 · 영향 기간: 2022-09 ~ 2022-09 · 출처: Kia America, 2022-10-01 발표, KIA AMERICA ANNOUNCES BEST-EVER THIRD QUARTER SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-best-ever-third-quarter-sales-301638332.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-09#A1` · 문단 `32cd455e9a7267d0-h2-c001`
+  - 원문: “- Sales of Kia's EV models up 41-percent over September 2021”
+- Kia America의 판매 담당 부사장 Eric Watson은 2022년 10월 1일 기아가 소형 SUV와 EV 모델을 포함한 핵심 부문에서 시장점유율과 판매량을 늘리고 있다고 말했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-09 · 영향 기간: 2022-09 ~ 2022-09 · 출처: Kia America, 2022-10-01 발표, KIA AMERICA ANNOUNCES BEST-EVER THIRD QUARTER SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-best-ever-third-quarter-sales-301638332.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-09#A1` · 문단 `32cd455e9a7267d0-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Kia is gaining market share and volume in key segments, including compact SUVs and EV models.”
+- Hyundai Motor America는 2022년 10월 3일 발표에서, IONIQ 5의 2022년 9월 미국 총판매와 소매판매가 9월 기준 역대 최고였다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-09 · 영향 기간: 2022-09 ~ 2022-09 · 출처: Hyundai Motor America, 2022-10-03 발표, Hyundai Motor America Reports Record September and Q3 2022 Retail Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-september-and-q3-2022-retail-sales-301638600.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2022-10#A1` · 문단 `86157825e90465ce-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Total and retail sales for Elantra HEV, IONIQ 5, Santa Cruz, Santa Fe HEV, Tucson, Tucson PHEV and Veloster N were the best-ever for September.”
+- 하나증권은 2022년 7월 22일 현대차 2Q22 컨퍼런스콜 정리에서, 현대차가 E-GMP 기반 아이오닉6의 3분기 판매 개시가 예정되어 전기차 판매 증가 추이가 하반기까지 지속될 것으로 전망한다고 적었다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-07 · 영향 기간: 2022-07 ~ 2022-12 · 출처: 하나증권, 2022-07-22 발표, [현대차] 와우, 분기 영업이익이 3조원, p.4 <https://m.stock.naver.com/research/company/59754>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2022-07#A1` · 문단 `637727bf45108801-p3-c011`
+  - 원문: “이와 함께, E-GMP 기반의 아이오닉 6가 3분기 판매 개시가 예정되어 있어 전기차 판매 증가 추이는 하반기까지 지속될 것으로 전망.”
+- 하나증권은 2022년 7월 22일 현대차 2Q22 컨퍼런스콜 정리에서, 현대차가 2022년 글로벌 산업수요 전망을 낮추면서도 전기차 시장은 고성장세를 이어갈 것으로 전망했다고 적었다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-07 · 영향 기간: 2022-01 ~ 2022-12 · 출처: 하나증권, 2022-07-22 발표, [현대차] 와우, 분기 영업이익이 3조원, p.7 <https://m.stock.naver.com/research/company/59754>
+  - 근거: `F-US-MAC-FUEL_PRICE-MARKET@2022-07#A1` · 문단 `637727bf45108801-p3-c015`
+  - 원문: “글로벌 산업수요는 연초 8천만대 이상에서 7천만대 중후반으로 조정이 불가피해보임. 그럼에도, 전기차 시장은 고성장세를 이어갈 것으로 전망함”
+- Kia America의 판매 담당 부사장 Eric Watson은 2022년 8월 2일 전기차 EV6의 인기가 이어지고 있다고 밝히고 전동화 부문에서 점유율을 계속 높일 것으로 기대한다고 말했다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-07 · 영향 기간: 2022-08 ~ 2022-08 · 출처: Kia America, 2022-08-02 발표, KIA AMERICA ANNOUNCES JULY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-july-sales-301598429.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2022-08#A1` · 문단 `14bd64f1eae84ccb-h2-c001`
+  - 원문: “With the introduction of the Sportage PHEV and the ongoing popularity of the all-electric Kia EV6, the brand's push toward electrification is ongoing and we expect to continue gaining share in this important category.”
+- Kia America는 2022년 7월 1일 발표에서, EV6의 지속적인 인기가 브랜드의 상승세를 이끌고 있다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-06 · 영향 기간: 2022-06 ~ 2022-06 · 출처: Kia America, 2022-07-01 발표, BEST-EVER MONTHLY SALES FOR ALL-NEW KIA SPORTAGE IN JUNE, p.1 <https://www.prnewswire.com/news-releases/best-ever-monthly-sales-for-all-new-kia-sportage-in-june-301579468.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2022-07#A1` · 문단 `89490b409c6c8fcf-h2-c001`
+  - 원문: “The ongoing popularity of the EV6 and strong initial sales performance of the all-new Sportage SUV continue to push the brand on its upward trajectory.”
+- Kia America는 2022년 5월 2일 발표에서, 2022년 4월 미국 Kia EV 판매가 14개월 연속 동월 판매 기록을 세우며 2021년 4월보다 480% 넘게 증가했다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-04 · 영향 기간: 2022-04 ~ 2022-04 · 출처: Kia America, 2022-05-03 발표, KIA AMERICA CONTINUES "SHIFT" TO STRONG ELECTRIFIED VEHICLE SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-continues-shift-to-strong-electrified-vehicle-sales-301538098.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-04#A1` · 문단 `4719bed1e67d121c-h2-c001`
+  - 원문: “consecutive same-month sales record and surpassing the April 2021 mark by over 480-percent. Kia America also registered its 10 millionth sale in the US since deliveries to buyers began in 1993. Addit”
+- Kia America는 2022년 5월 3일 발표에서 2022년 4월 기아 EV 판매가 같은 달 기준 14개월 연속 기록을 세웠고 2021년 4월보다 480% 넘게 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-04 · 영향 기간: 2022-04 ~ 2022-04 · 출처: Kia America, 2022-05-03 발표, KIA AMERICA CONTINUES "SHIFT" TO STRONG ELECTRIFIED VEHICLE SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-continues-shift-to-strong-electrified-vehicle-sales-884042575.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-04#A2` · 문단 `e98076c42315ab1f-h2-c001`
+  - 원문: “consecutive same-month sales record and surpassing the April 2021 mark by over 480-percent. Kia America also registered its 10 millionth sale in the US since deliveries to buyers began in 1993. Addit”
+- 하나증권은 2022년 7월 22일 현대차 2Q22 컨퍼런스콜 정리에서, 2022년 2분기 북미에서 재고 부족에도 전년 말 출시된 아이오닉5의 판매 호조가 이어졌다고 적었다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-04 · 영향 기간: 2022-04 ~ 2022-06 · 출처: 하나증권, 2022-07-22 발표, [현대차] 와우, 분기 영업이익이 3조원, p.4 <https://m.stock.naver.com/research/company/59754>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2022-04#A1` · 문단 `637727bf45108801-p3-c011`
+  - 원문: “북미는 전년대비 도매판매가 7% 증가했으나, 소매판매는 가용재고 부족으로 전년대비 19% 감소함. 재고 부족 현상에도 전년말 출시된 아이오닉5/싼타크루즈 판매 호조와 더불어 GV60 판매 개시로 SUV 중심의 판매 호조가 지속되며”
+- Kia America는 2022년 4월 1일 발표에서 2022년 3월 EV6가 미국에서 3,156대 팔렸다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-03 · 영향 기간: 2022-03 ~ 2022-03 · 출처: Kia America, 2022-04-01 발표, KIA AMERICA GAINS MARKET SHARE IN FIRST QUARTER AS ELECTRIFIED VEHICLE SALES GROW AT RAPID PACE, p.1 <https://www.prnewswire.com/news-releases/kia-america-gains-market-share-in-first-quarter-as-electrified-vehicle-sales-grow-at-rapid-pace-843766907.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2022-03#A2` · 문단 `6bf2fa8ad3847bff-h2-c001`
+  - 원문: “e brand's second highest total through the first three months of the year. With 3,156 all-electric EV6 models sold in March, Kia's electrified models notched their best-ever monthly and quarterly perf”
+- Kia America는 2022년 4월 1일 발표에서 EV6 인도량이 쇼룸 판매 두 번째 달에 49% 늘었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-03 · 영향 기간: 2022-03 ~ 2022-03 · 출처: Kia America, 2022-04-01 발표, KIA AMERICA GAINS MARKET SHARE IN FIRST QUARTER AS ELECTRIFIED VEHICLE SALES GROW AT RAPID PACE, p.1 <https://www.prnewswire.com/news-releases/kia-america-gains-market-share-in-first-quarter-as-electrified-vehicle-sales-grow-at-rapid-pace-843766907.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2022-03#A2` · 문단 `6bf2fa8ad3847bff-h2-c001`
+  - 원문: “EV6 Deliveries Rise 49-percent in Second Month in Showrooms; Automaker Captures Largest Market Share Percentage in Company History”
+- Hyundai Motor America는 2022년 3월 1일 발표에서, Tucson과 IONIQ 5를 앞세운 최근 마케팅이 경쟁 세그먼트에서 인지도를 높이는 데 효과를 냈다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-03 · 영향 기간: 미상 · 출처: Hyundai Motor America, 2022-03-01 발표, Hyundai Motor America Reports Record-Breaking Retail February 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-retail-february-2022-sales-301492666.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2022-03#A1` · 문단 `da21ccb13c191565-h2-c001`
+  - 원문: “Our recent marketing efforts with Tucson and IONIQ 5 have worked well to generate awareness in competitive segments,”
+- Kia America의 Eric Watson 판매운영 부사장은 2022년 2월 1일 발표에서, 완전 신형 올전기 Kia EV6가 몇 주 안에 미국 전시장에 도착할 예정이라고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 종료 미정 · 출처: Kia America, 2022-02-01 발표, KIA AMERICA ANNOUNCES JANUARY SALES, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-january-sales-811140934.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-01#A2` · 문단 `1108663c01e1e8a3-h2-c001`
+  - 원문: “With the all-new, all-electric Kia EV6 set to arrive in showrooms in the coming weeks, Kia is proving - once again - that we are ahead of the industry in providing customers with the vehicles they want to drive today.”
+- Kia America는 2022년 3월 1일 발표에서, 2022년 2월 미국 Kia EV 모델 판매가 월간 기준 역대 최고였으며 2021년 9월의 종전 기록을 181% 넘어섰다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 2022-02 · 출처: Kia America, 2022-03-01 발표, KIA AMERICA'S FEBRUARY SALES UP YEAR-OVER-YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-americas-february-sales-up-year-over-year-301492570.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-02#A1` · 문단 `04d66dbce7f05979-h2-c001`
+  - 원문: “monthly performance and shattering the previous record set in September 2021 by 181-percent. In addition, sales of the Niro line of electrified crossovers saw a 40-percent increase over the model line”
+- Kia America는 2022년 3월 1일 발표에서 2022년 2월 기아 EV 모델 판매가 월간 사상 최고를 기록해 2021년 9월 기록을 181% 넘어섰다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 2022-02 · 출처: Kia America, 2022-03-01 발표, KIA AMERICA'S FEBRUARY SALES UP YEAR-OVER-YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-s-february-sales-up-year-over-year-808860358.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-02#A2` · 문단 `f3d2d460abe479c2-h2-c001`
+  - 원문: “monthly performance and shattering the previous record set in September 2021 by 181-percent. In addition, sales of the Niro line of electrified crossovers saw a 40-percent increase over the model line”
+- Kia America는 2022년 3월 1일 발표에서 전기차 EV6의 미국 첫 달(2022년 2월) 판매가 2,100대를 넘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 2022-02 · 출처: Kia America, 2022-03-01 발표, KIA AMERICA'S FEBRUARY SALES UP YEAR-OVER-YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-america-s-february-sales-up-year-over-year-808860358.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2022-02#A2` · 문단 `f3d2d460abe479c2-h2-c001`
+  - 원문: “ons, Kia America. "With first-month sales of the all-electric Kia EV6 exceeding 2,100 units we are confident that even more consumers considering their own shift to electrified vehicles will now consi”
+- Kia America는 2022년 3월 1일 발표에서, 순수 전기차 Kia EV6의 미국 첫 달 판매가 2,100대를 넘었다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 2022-02 · 출처: Kia America, 2022-03-01 발표, KIA AMERICA'S FEBRUARY SALES UP YEAR-OVER-YEAR, p.1 <https://www.prnewswire.com/news-releases/kia-americas-february-sales-up-year-over-year-301492570.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV6@2022-02#A2` · 문단 `04d66dbce7f05979-h2-c001`
+  - 원문: “ons, Kia America. "With first-month sales of the all-electric Kia EV6 exceeding 2,100 units we are confident that even more consumers considering their own shift to electrified vehicles will now consi”
+- 하나증권은 2022년 1월 26일 현대차 4Q21 실적 컨퍼런스콜 정리에서, 현대차가 미국 시장에 2022년 상반기 제네시스 GV60, G80 EV, GV70 EV를 순차 출시할 계획이라고 적었다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-06 · 출처: 하나증권, 2022-01-26 발표, [현대차] 아직은 빡빡한 반도체 수급, p.8 <https://m.stock.naver.com/research/company/58292>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-UNMAPPED_GV60@2022-01#A1` · 문단 `1540fb3fb31dd2cc-p3-c015`
+  - 원문: “미국 시장은 판매 물량 증가와 동시에 경쟁 심화가 예상됨. 상반기 신형 팰리세이드, 제네시스 GV60, G80 EV, GV70 EV를 순차 출시 계획이며”
+- 하나증권은 2022년 1월 26일 현대차 4Q21 실적 컨퍼런스콜 정리에서, 현대차의 2022년 전기차 판매 목표가 22만 대로 전년 대비 56.3% 증가한 수치라고 적었다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-12 · 출처: 하나증권, 2022-01-26 발표, [현대차] 아직은 빡빡한 반도체 수급, p.8 <https://m.stock.naver.com/research/company/58292>
+  - 근거: `F-US-CMP-COMPETITOR_OTHER-MARKET@2022-01#A2` · 문단 `1540fb3fb31dd2cc-p3-c015`
+  - 원문: “타페 하이브리드를 생산도 예정되 어있음. 2022년 친환경차 판매 목표는 전년대비 33.8% 증가한 56.4만대이며, 전기차 목표는 22만대로 56.3% 증가한 수치임. 구체적인 전동화 목표는 추후 CEO Investor Day를 통해 향후 공유할 예정 문) 미국 중고차 시장 전망과 현대차의 대응 방안은? 답) 2022년에는 미국 중고차 가격이 소폭 하락할”
+- 하나증권은 2022년 5월 23일 보고서에서, 2022년 1분기 미국 BEV 판매는 17.3만 대였고 이 중 Tesla가 12.6만 대로 BEV 점유율 76%를 기록했다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-03 · 출처: 하나증권, 2022-05-23 발표, [현대차] 북미 전기차 공장 확정 등 총 13조원 투자, p.1 <https://m.stock.naver.com/research/company/59499>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2022-01#A2` · 문단 `522e3d13fe3e7aa6-p3-c005`
+  - 원문: “BEV가 17.3만대였는데, 테슬라가 12.6만대로 BEV 내 점유율 76%를 기록했다. 현대차/기아는 각각 4%/5%의 점유율이었는데, 연초 전기 차 전용 모델인 아이오닉5/EV6를 수출하여 6,244대/5,281대를 판매”
+- 하나증권은 2022년 1분기 미국 BEV 시장에서 현대차의 점유율이 4%, 기아의 점유율이 5%였다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-03 · 출처: 하나증권, 2022-05-23 발표, [현대차] 북미 전기차 공장 확정 등 총 13조원 투자, p.1 <https://m.stock.naver.com/research/company/59499>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2022-01#A2` · 문단 `522e3d13fe3e7aa6-p3-c005`
+  - 원문: “BEV가 17.3만대였는데, 테슬라가 12.6만대로 BEV 내 점유율 76%를 기록했다. 현대차/기아는 각각 4%/5%의 점유율이었는데,”
+- 현대차와 기아는 2022년 연초 전기차 전용 모델인 아이오닉 5와 EV6를 수출해 미국에서 각각 6,244대와 5,281대를 판매했다고 하나증권은 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-03 · 출처: 하나증권, 2022-05-23 발표, [현대차] 북미 전기차 공장 확정 등 총 13조원 투자, p.1 <https://m.stock.naver.com/research/company/59499>
+  - 근거: `F-US-DEM-DEMAND_TREND-EV6@2022-01#A2` · 문단 `522e3d13fe3e7aa6-p3-c005`
+  - 원문: “BEV 내 점유율 76%를 기록했다. 현대차/기아는 각각 4%/5%의 점유율이었는데, 연초 전기 차 전용 모델인 아이오닉5/EV6를 수출하여 6,244대/5,281대를 판매 하면서 점유율 상승을 이어가고 있다. 이번 북미 전기차 공장은 1) 현 재의 한국내 생산/수출보다 물량 확보와 원가 측면에서 유리하고, 2) 북미 전기차 확대 및 시장 세분화, 그리고”
+- 하나증권은 2022년 5월 23일 보고서에서, 2022년 1분기 미국 전기차 시장이 총 21.5만 대로 전년 동기보다 63% 증가했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-03 · 출처: 하나증권, 2022-05-23 발표, [현대차] 북미 전기차 공장 확정 등 총 13조원 투자, p.1 <https://m.stock.naver.com/research/company/59499>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2022-01#A4` · 문단 `522e3d13fe3e7aa6-p3-c003`
+  - 원문: “상승률 1M 6M 12M 급성장 중인 북미 전기차 시장에 대한 대응력을 높여주는 계기 50 75 절대 1.9 (11.0) (16.9) 0 70 21.5 21.8 21.11 22.2 22.5 2022년 1분기 미국 전기차 시장은 총 21.5만대로 전년 동기대비 63% 상대 5.0 0.2 (0.5) 증가했고, 판매비중은 3.2%p (YoY) 상승한 6.6%를”
+- 하나증권은 2022년 1분기 미국 전기차 판매비중이 전년 동기보다 3.2%p 상승한 6.6%를 기록했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-03 · 출처: 하나증권, 2022-05-23 발표, [현대차] 북미 전기차 공장 확정 등 총 13조원 투자, p.1 <https://m.stock.naver.com/research/company/59499>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2022-01#A4` · 문단 `522e3d13fe3e7aa6-p3-c003`
+  - 원문: “2022년 1분기 미국 전기차 시장은 총 21.5만대로 전년 동기대비 63% 상대 5.0 0.2 (0.5) 증가했고, 판매비중은 3.2%p (YoY) 상승한 6.6%를 기록했다.”
+- Kia America는 2022년 1월 4일 발표에서 신형 전기차 EV6와 신형 스포티지가 2022년 상반기에 도입된다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2022-01 · 영향 기간: 2022-01 ~ 2022-06 · 출처: Kia America, 2022-01-04 발표, KIA AMERICA SURPASSES 700,000 UNITS FOR THE FIRST TIME AND COMPLETES BEST SALES YEAR IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-surpasses-700-000-units-for-the-first-time-and-completes-best-sales-year-in-company-history-865814327.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV6@2022-01#A1` · 문단 `c351325d24608cd3-h2-c001`
+  - 원문: “With arrival of the all-new, all-electric EV6 and all-new Sportage in the first half of 2022”
+- Hyundai Motor America는 2022년 1월 4일 발표에서, 2021년 12월에 완전 신형 전기차 IONIQ 5를 미국 서부와 동부 해안의 첫 고객들에게 인도했다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2021-12 · 영향 기간: 2021-12 ~ 종료 미정 · 출처: Hyundai Motor America, 2022-01-04 발표, Hyundai Motor America Reports December, Q4 and 2021 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-december-q4-and-2021-sales-301453354.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-IONIQ5@2021-12#A1` · 문단 `578d862a3f8d15a7-h2-c003`
+  - 원문: “IONIQ 5 Sales: Hyundai delivered the all-new, all-electric IONIQ 5 to the first customers on both the west and east coasts”
+- Hyundai Motor America의 판매표에 따르면 IONIQ 5의 미국 판매량은 2021년 12월 153대였고, 2021년 연간 누계도 153대였다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2021-12 · 영향 기간: 2021-12 ~ 2021-12 · 출처: Hyundai Motor America, 2022-01-04 발표, Hyundai Motor America Reports December, Q4 and 2021 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-december-q4-and-2021-sales-301453354.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-IONIQ5@2022-01#A1` · 문단 `578d862a3f8d15a7-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 153 | 0 | --- | 153 | 0 | --- | 153 | 0 | --- |”
+- IEA는 2026년 8월 보고서에서 미국의 2026년 2분기 전기차 판매가 27만 5천 대(275,000대)를 넘어 2026년 1분기보다 20% 늘었다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 C(T3·확정·출처 1개) · 기준 시점: 2026-Q2 · 영향 기간: 2026-04 ~ 2026-06 · 출처: IEA, 2026-08-03 발표, 13_IEA_Electric_Car_Markets_in_a_Time_of_Uncertainty_2026.pdf, p.11 <https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2026-01#A3` · 문단 `4e7388e4d5e846fe-p3-c031` (같은 원문 문단의 다른 사실)
+  - 원문: “In the United States, second quarter electric car sales exceeded 275 000, representing a 20% increase compared to the first quarter of 2026.”
+- Ford는 2026년 7월 29일 제출한 2026년 2분기 10-Q에서 2026년 2분기 Ford Model e의 도매 판매가 전년 동기 대비 53% 감소했으며, 이는 주로 Mustang Mach-E 생산을 시장 수요에 맞게 조정한 것과 F-150 Lightning 단종을 반영한다고 밝혔다.
+  - 대상: 경쟁: Ford Mustang Mach-E · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-Q2 · 영향 기간: 2026-04 ~ 2026-06 · 출처: Ford (SEC filing), 2026-07-29 발표, FORD MOTOR CO 10-Q for period ended 2026-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799626000156/f-20260630.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-MACH_E@2026-04#A1` · 문단 `2445f5dfc2276f81-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “In the second quarter of 2026, Ford Model e’s wholesales decreased 53% from a year ago, primarily reflecting the right-sizing of Mustang Mach-E production to market demand and discontinuation of the F-150 Lightning.”
+- Ford는 2026년 7월 29일 제출한 2026년 2분기 10-Q에서 2026년 2분기 Ford Model e의 매출이 도매 판매 감소로 전년 동기 대비 56% 줄었다고 밝혔다.
+  - 대상: 경쟁: Ford Mustang Mach-E · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-Q2 · 영향 기간: 2026-04 ~ 2026-06 · 출처: Ford (SEC filing), 2026-07-29 발표, FORD MOTOR CO 10-Q for period ended 2026-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799626000156/f-20260630.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-MACH_E@2026-04#A1` · 문단 `2445f5dfc2276f81-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “In the second quarter of 2026, Ford Model e’s wholesales decreased 53% from a year ago, primarily reflecting the right-sizing of Mustang Mach-E production to market demand and discontinuation of the F-150 Lightning. Second quarter 2026 reve…”
+- 현대자동차는 2026년 8월 26일 CEO Investor Day에서 미국 상반기 실적을 설명하며 IONIQ 5 판매가 2026년 상반기에 9% 늘었다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2026-H1 · 영향 기간: 2026-01 ~ 2026-06 · 출처: 현대자동차, 2026-08-26 발표, 01_현대자동차_2026_CEO_Investor_Day_공식발표문.pdf, p.3 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-01#A1` · 문단 `6602f459637248a5-p3-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “In the United States, Hyundai Motor delivered 489,656 units in the first half, up 3 percent, led by the Tucson, Palisade, and a deepening hybrid lineup. IONIQ 5 sales rose 9 percent in the first half of 2026.”
+- General Motors는 2025년 3분기(7~9월) 북미 부문에서 EV 생산능력과 제조 거점을 예상 소비자 수요에 맞추는 전략적 재조정과 관련해 16억 달러의 비용을 인식했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2025-Q3 · 영향 기간: 2025-07 ~ 2025-09 · 출처: General Motors (SEC filing), 2025-10-21 발표, General Motors Co 10-Q for period ended 2025-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785825000143/gm-20250930.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-10#A1` · 문단 `7724b5967a0c5449-h2-c005` (같은 원문 문단의 다른 사실)
+  - 원문: “Based on a planned strategic realignment of our EV capacity and manufacturing footprint to expected consumer demand, we recorded charges of $1.6 billion in GMNA in the three months ended September 30, 2025.”
+- IEA는 미국에서 2025년 4분기 이전 판매 일부가 세액공제 종료를 앞둔 수요였다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 B(T3·확정·출처 1개) · 기준 시점: 2025-Q3 · 영향 기간: 2025-01 ~ 2025-09 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.23 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-10#A2` · 문단 `7f0e1575fa3679fe-p3-c062`
+  - 원문: “Some of the sales prior to the fourth quarter were made in anticipation of the end of the tax credits.”
+- Ford는 2025년 10월 24일 제출한 2025년 3분기 10-Q에서 소비자 심리, 경쟁 구도, 법·정책 변화 등으로 업계 전체의 EV 보급률이 예상보다 낮은 것을 관찰했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q3 · 영향 기간: 2025-07 ~ 2025-09 · 출처: Ford (SEC filing), 2025-10-24 발표, FORD MOTOR CO 10-Q for period ended 2025-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000186/f-20250930.htm>
+  - 근거: `F-US-REG-ZEV_MANDATE-MARKET@2025-10#A1` · 문단 `bc92863f5f662583-h2-c003`
+  - 원문: “To date, we have observed lower-than-anticipated industrywide EV adoption rates due to changes in consumer sentiment, competitive dynamics, and legal and policy changes, among other factors, which we continue to monitor.”
+- Ford는 2025년 10월 24일 제출한 2025년 3분기 10-Q에서 EV 구매를 장려하던 미국 세액공제가 최근 종료돼 EV 보급률과 가격에 부정적 영향을 줄 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q3 · 영향 기간: 2025-10 ~ 종료 미정 · 출처: Ford (SEC filing), 2025-10-24 발표, FORD MOTOR CO 10-Q for period ended 2025-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000186/f-20250930.htm>
+  - 근거: `F-US-REG-ZEV_MANDATE-MARKET@2025-10#A1` · 문단 `bc92863f5f662583-h2-c003`
+  - 원문: “The recent termination of U.S. tax credits intended to incentivize the purchase of EVs may negatively affect EV adoption rates and/or pricing.”
+- Ford는 2025년 10월 24일 제출한 2025년 3분기 10-Q에서 캘리포니아 등 주정부의 엄격한 배출 기준과 무공해차 판매 의무 시행 권한을 없앤 연방 법률이 미국 EV 시장의 혼란을 키우고 업계 전체 EV 생산설비 가동 부족 기간을 늘릴 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q3 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Ford (SEC filing), 2025-10-24 발표, FORD MOTOR CO 10-Q for period ended 2025-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000186/f-20250930.htm>
+  - 근거: `F-US-REG-ZEV_MANDATE-MARKET@2025-10#A1` · 문단 `bc92863f5f662583-h2-c003`
+  - 원문: “federal legislation that eliminated the authority of California and other states to implement and enforce their most stringent emissions standards and zero-emission vehicle sales requirements, and other actions that may be forthcoming, may …”
+- Ford는 2025년 10월 24일 제출한 2025년 3분기 10-Q에서 3열 전기 SUV 프로그램 취소 등과 관련해 2025년 3분기까지 16억 달러의 비용을 반영했고 약 18억 달러의 추가 비용이 발생할 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q3 · 영향 기간: 2025-10 ~ 2025-10 · 출처: Ford (SEC filing), 2025-10-24 발표, FORD MOTOR CO 10-Q for period ended 2025-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000186/f-20250930.htm>
+  - 근거: `F-US-REG-ZEV_MANDATE-MARKET@2025-10#A1` · 문단 `bc92863f5f662583-h2-c003`
+  - 원문: “In addition to incurring expenses of $1.6 billion through the third quarter of 2025 related to these actions, we may incur additional expenses and cash expenditures of about $1.8 billion and will reflect those in the quarter they are incurr…”
+- Ford는 2025년 7월 31일 제출한 10-Q에서 2025년 2분기 Ford Model e 도매판매가 전년 동기 대비 크게 늘었으며, 북미에서 F-150 Lightning과 Mustang Mach-E 도매판매가 늘어난 것이 요인 중 하나라고 밝혔다.
+  - 대상: 경쟁:Ford Mustang Mach-E · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q2 · 영향 기간: 2025-04 ~ 2025-06 · 출처: Ford (SEC filing), 2025-07-31 발표, FORD MOTOR CO 10-Q for period ended 2025-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799625000147/f-20250630.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-MACH_E@2025-04#A1` · 문단 `2aeb5d28c7820d59-h2-c008` (같은 원문 문단의 다른 사실)
+  - 원문: “In the second quarter of 2025, Ford Model e’s wholesales increased significantly from a year ago, primarily due to the launch of EV products in Europe, including the Explorer, Puma, and Capri, and higher F-150 Lightning and Mustang Mach-E w…”
+- Hyundai Motor America는 2025년 7월 1일 IONIQ 5의 2025년 2분기 미국 판매가 10,481대로 전년 같은 분기(11,906대)보다 12% 줄었다고 발표했다.
+  - 대상: IONIQ 5 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2025-Q2 · 영향 기간: 2025-04 ~ 2025-06 · 출처: Hyundai Motor America, 2025-07-01 발표, Hyundai Motor America Reports June and Q2 2025 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2025-sales-302495454.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2025-06#A2` · 문단 `86a62c296dd482d8-h2-c006` (같은 원문 문단의 다른 사실)
+  - 원문: “| Ioniq 5 | 3,172 | 3,755 | -16 % | 10,481 | 11,906 | -12 % | 19,092 | 18,728 | +2 % |”
+- Ford는 2024년 10월 29일 제출한 10-Q에서, 2024년 3분기에 전기차 도입 속도에 맞춘 조정과 관련해 약 11억 달러의 비용을 기록했다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-07 ~ 2024-09 · 출처: Ford (SEC filing), 2024-10-29 발표, FORD MOTOR CO 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000185/f-20240930.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-UNMAPPED_ALL_ELECTRIC_THREE_ROW_SUV_PRO@2024-07#A2` · 문단 `116bc276146b73e6-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “As a result, we recorded about $1.1 billion of expenses in the third quarter of 2024 and may continue to incur expenses related to payments to our electric vehicle-related suppliers (battery, raw material, or otherwise), inventory adjustmen…”
+- Ford는 2024년 10월 29일 제출한 10-Q에서, 2024년 3분기 비용 중 9억 7,900만 달러가 앞서 발표한 전기 3열 SUV 프로그램 취소와 관련된 것이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-07 ~ 2024-09 · 출처: Ford (SEC filing), 2024-10-29 발표, FORD MOTOR CO 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000185/f-20240930.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-UNMAPPED_ALL_ELECTRIC_THREE_ROW_SUV_PRO@2024-07#A2` · 문단 `116bc276146b73e6-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The third quarter amount includes $979 million related to the cancellation of a previously announced all-electric three-row SUV program.”
+- Ford는 2024년 10월 29일 제출한 10-Q에서, 전기 3열 SUV 프로그램 취소와 관련해 최대 약 9억 달러의 추가 비용과 현금 지출이 발생할 수 있으며 대부분을 2025년 상반기까지 기록할 것으로 예상한다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-10 ~ 2025-06 · 출처: Ford (SEC filing), 2024-10-29 발표, FORD MOTOR CO 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000185/f-20240930.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-UNMAPPED_ALL_ELECTRIC_THREE_ROW_SUV_PRO@2024-07#A2` · 문단 `116bc276146b73e6-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “We may incur additional expenses and cash expenditures of up to about $900 million related to the cancellation, the majority of which we expect to record by the first half of 2025.”
+- Tesla는 2024년 10월 24일 제출한 2024년 3분기 10-Q에서, 2024년 3분기 자동차 규제 크레딧 매출이 전년 같은 분기보다 33%, 1~9월에는 53% 늘었으며 이는 북미에서 다른 완성차 업체들이 배터리 전기차(BEV) 계획을 축소하면서 크레딧 수요가 늘었기 때문이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-07 ~ 2024-09 · 출처: Tesla (SEC filing), 2024-10-24 발표, Tesla, Inc. 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000162828024043486/tsla-20240930.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-MARKET@2024-10#A1` · 문단 `4ae42f00c2ae2a85-h2-c012`
+  - 원문: “or 53%, in the nine months ended September 30, 2024 as compared to the nine months ended September 30, 2023. These increases were driven by demand for credits in North America as other automobile manufacturers scale back on their battery el…”
+- Ford는 2024년 10월 29일 제출한 10-Q에서, 업계 전체의 전기차 도입 속도가 예상보다 낮고 단기적으로 가격 압박이 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-07 ~ 종료 미정 · 출처: Ford (SEC filing), 2024-10-29 발표, FORD MOTOR CO 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000185/f-20240930.htm>
+  - 근거: `F-NA-DEM-DEMAND_TREND-MARKET@2024-10#A1` · 문단 `116bc276146b73e6-h2-c001`
+  - 원문: “Although we continue to invest in our electric vehicle strategy, we have observed lower-than-anticipated industrywide electric vehicle adoption rates and near-term pricing pressures,”
+- Ford는 2024년 10월 29일 제출한 10-Q에서, 이런 상황을 반영해 전기차 도입 속도에 맞춰 지출·생산·제품 출시를 조정해 왔으며 앞으로도 조정할 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-07 ~ 종료 미정 · 출처: Ford (SEC filing), 2024-10-29 발표, FORD MOTOR CO 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000185/f-20240930.htm>
+  - 근거: `F-NA-DEM-DEMAND_TREND-MARKET@2024-10#A1` · 문단 `116bc276146b73e6-h2-c001`
+  - 원문: “which has led us, and may in the future lead us, to adjust our spending, production, and/or product launches to better match the pace of electric vehicle adoption.”
+- Ford는 2024년 10월 29일 제출한 10-Q에서, 전기차 수요 환경의 예상치 못한 큰 변화가 추가적인 경쟁적 가격 조정으로 이어졌고 앞으로도 이어질 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-07 ~ 종료 미정 · 출처: Ford (SEC filing), 2024-10-29 발표, FORD MOTOR CO 10-Q for period ended 2024-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000185/f-20240930.htm>
+  - 근거: `F-NA-DEM-DEMAND_TREND-MARKET@2024-10#A1` · 문단 `116bc276146b73e6-h2-c001`
+  - 원문: “Further, significant unexpected changes in the EV demand environment have led, and may in the future lead, to incremental competitive pricing actions.”
+- SK증권은 2024년 10월 16일 현대차의 2024년 3분기 전기차 판매량이 전분기 대비 9.2% 늘어난 6.4만 대로 회복 중이라고 추정했다.
+  - 대상: 자사 브랜드 EV · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2024-Q3 · 영향 기간: 2024-07 ~ 2024-09 · 출처: SK증권, 2024-10-16 발표, [현대차] 3Q24 Preview 자사주 매입 전 수급 공백기 = 저가매수 시기, p.1 <https://m.stock.naver.com/research/company/77581>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2024-10#A1` · 문단 `ff621ede9e156703-p3-c001`
+  - 원문: “+9.2%QoQ 증가한 6.4 만대로 회복 중이며, 특히 하이브리드 판매량이 +42.7%”
+- Hyundai Motor America 최고경영자 Randy Parker는 2024년 7월 2일 2024년 2분기 미국에서 Hyundai의 호실적이 IONIQ 5 수요와 투싼·싼타페 하이브리드 수요에 힘입은 것이라고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2024-Q2 · 영향 기간: 2024-04 ~ 2024-06 · 출처: Hyundai Motor America, 2024-07-02 발표, Hyundai Motor America Reports June and Q2 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-june-and-q2-2024-sales-302187828.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2024-04#A2` · 문단 `2e910657ca9e2263-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai's strong performance this quarter was driven by demand for IONIQ 5 along with Tucson and Santa Fe HEVs.”
+- Tesla는 2024년 7월 24일 제출한 2024년 2분기 10-Q에서, 2024년 2분기 자동차 규제 크레딧 매출이 전년 같은 분기보다 216%, 상반기에는 66% 늘었으며 이는 북미에서 다른 완성차 업체들이 배터리 전기차(BEV) 계획을 축소하면서 크레딧 수요가 늘었기 때문이라고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-Q2 · 영향 기간: 2024-01 ~ 2024-06 · 출처: Tesla (SEC filing), 2024-07-24 발표, Tesla, Inc. 10-Q for period ended 2024-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000162828024032662/tsla-20240630.htm>
+  - 근거: `F-NA-CMP-COMPETITOR_OTHER-MARKET@2024-07#A1` · 문단 `bd36b5f5b7b1c032-h2-c012`
+  - 원문: “Automotive regulatory credits revenue increased $529 million, or 66%, in the six months ended June 30, 2024 as compared to the six months ended June 30, 2023. These increases were driven by demand for credits in North America as other autom…”
+- Ford는 2024년 7월 25일 제출한 2024년 2분기 10-Q에서, 업계 전체의 전기차 보급률이 예상보다 낮고 단기 가격 압박이 있어 지출·생산·신제품 출시를 조정해 왔다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-Q2 · 영향 기간: 2024-04 ~ 종료 미정 · 출처: Ford (SEC filing), 2024-07-25 발표, FORD MOTOR CO 10-Q for period ended 2024-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000144/f-20240630.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2024-07#A1` · 문단 `6d86f63b94f7b7cd-h2-c001`
+  - 원문: “we have observed lower-than-anticipated industrywide electric vehicle adoption rates and near-term pricing pressures, which has led us, and may in the future lead us, to adjust our spending, production, and/or product launches”
+- Ford는 2024년 7월 25일 제출한 2024년 2분기 10-Q에서, 전기차 수요 환경의 예상치 못한 큰 변화가 추가적인 경쟁적 가격 인하 조치로 이어졌고 앞으로도 그럴 수 있다고 밝혔다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-Q2 · 영향 기간: 2024-04 ~ 종료 미정 · 출처: Ford (SEC filing), 2024-07-25 발표, FORD MOTOR CO 10-Q for period ended 2024-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799624000144/f-20240630.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2024-07#A1` · 문단 `6d86f63b94f7b7cd-h2-c001`
+  - 원문: “Further, significant unexpected changes in the EV demand environment have led, and may in the future lead, to incremental competitive pricing actions.”
+- Hyundai Motor America는 2024년 4월 2일 발표에서 2024년 1분기 미국 현대 전기차 판매가 전년 같은 기간보다 62% 늘었다고 밝혔다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2024-Q1 · 영향 기간: 2024-01 ~ 2024-03 · 출처: Hyundai Motor America, 2024-04-02 발표, Hyundai Motor America Reports All-Time Record March and Q1 2024 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-all-time-record-march-and-q1-2024-sales-302105571.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2024-04#A1` · 문단 `ea35f9b99d3fabd9-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “EV sales for the quarter jumped 62% compared to Q1 last year.”
+- SK증권은 2023년 10월 18일 현대차 3분기 프리뷰에서, 현대차의 2023년 3분기 전기차 판매 부진을 하이브리드(HEV) 판매 호조가 대체한 것으로 추정했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 감소 요인 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-Q3 · 영향 기간: 2023-07 ~ 2023-09 · 출처: SK증권, 2023-10-18 발표, [현대차] 현대차 3Q23 Preview: 호실적 + 배당수익률 = 락바텀, p.1 <https://m.stock.naver.com/research/company/68326>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2023-10#A1` · 문단 `fe705ed99eb9607b-p3-c001`
+  - 원문: “북미를 중심으로 양호한 판매와 제네시스, SUV 판매 증가, 전기차 판매 부 진을 HEV 판매 호조로 대체하며 ASP 상승(+12.9%)도 지속된 것으로 추정된다.”
+- 하나증권은 2023년 10월 27일 현대차 3분기 실적 컨퍼런스콜 요약에서 현대차가 IRA 시장 대응을 위해 인센티브를 적절히 활용해 미국 내 EV 판매가 늘었다고 밝혔다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 3개) · 기준 시점: 2023-Q3 · 영향 기간: 2023-07 ~ 2023-09 · 출처: 하나증권, 2023-10-27 발표, [현대차] 실적은 계속 좋군요. 전기차 계획도 변함이 없다네요, p.4 <https://m.stock.naver.com/research/company/68662>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2023-10#A2` · 문단 `7d98b3da84fc763f-p3-c045`
+  - 원문: “IRA 대응 위한 인센티브 적절 활용되며 미국 내 EV 판매 증가하여 전기차 비중 전년 동기 대비 1.2%p 상승한 6.3%기록.”
+- 하나증권은 2023년 10월 27일 현대차 3분기 실적 컨퍼런스콜 요약에서 현대차가 적절한 마케팅으로 EV 소매판매가 전년 대비 183% 증가했다고 밝혔다고 전했다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 3개) · 기준 시점: 2023-Q3 · 영향 기간: 2023-07 ~ 2023-09 · 출처: 하나증권, 2023-10-27 발표, [현대차] 실적은 계속 좋군요. 전기차 계획도 변함이 없다네요, p.4 <https://m.stock.naver.com/research/company/68662>
+  - 근거: `F-US-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2023-10#A2` · 문단 `7d98b3da84fc763f-p3-c045`
+  - 원문: “SUV 세그먼트 판매 호조로 전년 대비 27% 증가. 적절한 마케팅으로 EV 소매판매 전년 대비 183% 증가.”
+- Ford는 2023년 7월 28일 10-Q 공시에서 2023년 2분기 Ford Model e 도매 판매가 전년 동기보다 44% 늘었으며 Mustang Mach-E 생산능력 확대와 F-150 Lightning의 한 분기 전체 생산을 반영한다고 밝혔다.
+  - 대상: 경쟁:Ford Mustang Mach-E · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q2 · 영향 기간: 2023-04 ~ 2023-06 · 출처: Ford (SEC filing), 2023-07-28 발표, FORD MOTOR CO 10-Q for period ended 2023-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799623000050/f-20230630.htm>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-UNMAPPED_F_150_LIGHTNING@2022-04#A1` · 문단 `c410b784ea9e5367-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “In the second quarter of 2023, Ford Model e’s wholesales increased 44% from a year ago, reflecting increased production capacity for Mustang Mach-E and a full quarter of F-150 Lightning production”
+- Ford는 2023년 7월 28일 10-Q 공시에서 2023년 2분기 Ford Model e 매출이 39% 늘었으며 도매 판매 증가가 주된 요인이고 순가격 하락이 일부 상쇄했다고 밝혔다.
+  - 대상: 경쟁:Ford Mustang Mach-E · 방향: 판매 감소 요인 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q2 · 영향 기간: 2023-04 ~ 2023-06 · 출처: Ford (SEC filing), 2023-07-28 발표, FORD MOTOR CO 10-Q for period ended 2023-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799623000050/f-20230630.htm>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-UNMAPPED_F_150_LIGHTNING@2022-04#A1` · 문단 `c410b784ea9e5367-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “Second quarter 2023 revenue increased 39%, primarily driven by higher wholesales, offset partially by lower net pricing.”
+- Hyundai Motor America는 2022년 10월 3일 발표에서, IONIQ 5가 2022년 3분기 미국 총판매와 소매판매에서 3분기 기준 역대 최고 기록을 세웠다고 밝혔다.
+  - 대상: IONIQ 5 · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-Q3 · 영향 기간: 2022-07 ~ 2022-09 · 출처: Hyundai Motor America, 2022-10-03 발표, Hyundai Motor America Reports Record September and Q3 2022 Retail Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-september-and-q3-2022-retail-sales-301638600.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_HYUNDAI@2022-10#A1` · 문단 `86157825e90465ce-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai also set new Q3 total and retail sales records for Elantra HEV, IONIQ 5, Santa Cruz, Santa Fe PHEV and Tucson PHEV.”
+- 하나증권은 2022년 7월 22일 현대차 2Q22 컨퍼런스콜 정리에서, 2022년 2분기 현대차 글로벌 전기차 판매가 전년 대비 49% 증가했다고 적었다.
+  - 대상: 자사 브랜드 EV · 방향: 판매 증가 요인 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-Q2 · 영향 기간: 2022-04 ~ 2022-06 · 출처: 하나증권, 2022-07-22 발표, [현대차] 와우, 분기 영업이익이 3조원, p.4 <https://m.stock.naver.com/research/company/59754>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2022-07#A1` · 문단 `637727bf45108801-p3-c011` (같은 원문 문단의 다른 사실)
+  - 원문: “아이오닉5가 국내/유럽/미 국 등에서 판매 호조를 보이고 있으며, GV60/GV70 EV 등의 글로벌 판매 확대로 2분 기 글로벌 전기차 판매는 전년대비 49% 증가함.”
+- 하나증권은 2022년 4월 26일 보고서에서, 연비규제 강화가 예정된 미국에서 기아가 2022년 초 EV6를 출시하며 시장 기반을 다졌다고 밝혔다.
+  - 대상: EV6 · 방향: 판매 증가 요인 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2022-Q1 · 영향 기간: 2022-01 ~ 종료 미정 · 출처: 하나증권, 2022-04-26 발표, [기아] 8.8%라는 놀라운 이익률, p.5 <https://m.stock.naver.com/research/company/59106>
+  - 근거: `F-US-REG-EMISSION_REGULATION-MARKET@2022-04#A1` · 문단 `0f232f1a80bb1d06-p3-c011`
+  - 원문: “EV 판매비중이 7.6%/16.1%로 의미 있게 확대되었으며, 연비규제 강화가 예정된 미국에서도 올해초 EV6를 출시하며 시장 기반을 다짐.”
+- 캐나다는 2026년 초에 중국산 전기차에 부과하던 100% 관세를 낮추기로 합의했으며, 초기 물량 상한은 약 5만 대이고 IEA는 이로 인해 중국산 수입이 캐나다 수요 충족에서 더 큰 역할을 할 것으로 예상했다.
+  - 대상: EV 시장 공통 · 방향: 판매 감소 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026 · 영향 기간: 2026-01 ~ 종료 미정 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.131 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c367` (같은 원문 문단의 다른 사실)
+  - 원문: “In early 2026, Canada agreed to cut its 100% tariff on Chinese electric cars in return for lower tariffs on Canadian farm products. Although initially capped at around 50 000 units, this agreement is expected to mean Chinese imports will pl…”
+- IEA는 미국 전기차 생산과 판매가 2026년에 줄어들 것으로 예상하며, 이후 생산은 2020년대 말까지 연평균 약 25% 늘어날 것으로 전망했다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2026 · 영향 기간: 2026-01 ~ 2029-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.203 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2025-01#A2` · 문단 `7f0e1575fa3679fe-p3-c555` (같은 원문 문단의 다른 사실)
+  - 원문: “Although US electric car production and sales are expected to fall in 2026, production forecasts show a rebound thereafter, with production increasing on average around 25% per year to the end of the decade.”
+- 멕시코의 전체 신차 판매에서 전기차가 차지하는 비중은 2024년 약 2%에서 2025년 7%를 넘어섰다.
+  - 대상: EV 시장 공통 · 방향: 판매 증가 요인 · 신뢰 C(T3·확정·출처 2개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: IEA, 2026-05 발표, 12_IEA_Global_EV_Outlook_2026.pdf, p.29 <https://www.iea.org/reports/global-ev-outlook-2026>
+  - 근거: `F-MX-DEM-DEMAND_TREND-MARKET@2025-01#A1` · 문단 `7f0e1575fa3679fe-p3-c080` (같은 원문 문단의 다른 사실)
+  - 원문: “As a result, the share of electric car sales in total car sales topped 7% in 2025, up from around 2% in 2024.”
+
+## 6. EV 배터리(가격·화학계·공급사·용량·원자재·수명)
+
+- Kia America (kia.com/us) 공식 사양 기준 2026년형 EV6(미국) Light의 배터리는 63kWh이다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Kia America (kia.com/us), 2026-11-19 발표, Light <https://www.kia.com/us/en/ev6/specs-compare>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-EV6-63_0KWH@2026-11-19#P1`
+  - 원문: “Drive Battery Energy 63.0 kWh 84.0 kWh 84.0 kWh 84.0 kWh”
+- Kia America (kia.com/us) 공식 사양 기준 2026년형 EV6(미국) Wind의 배터리는 84kWh이다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Kia America (kia.com/us), 2026-11-19 발표, Wind <https://www.kia.com/us/en/ev6/specs-compare>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-EV6-84_0KWH@2026-11-19#P3`
+  - 원문: “Drive Battery Energy 63.0 kWh 84.0 kWh 84.0 kWh 84.0 kWh”
+- Kia America (kia.com/us) 공식 사양 기준 2027년형 EV9(미국) Light의 배터리는 76.1kWh이다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Kia America (kia.com/us), 2026-11-19 발표, Light <https://www.kia.com/us/en/ev9/specs-compare>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-EV9-76_1KWH@2026-11-19#P1`
+  - 원문: “76.1 kWh”
+- Kia America (kia.com/us) 공식 사양 기준 2027년형 EV9(미국) Wind AWD의 배터리는 99.8kWh이다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Kia America (kia.com/us), 2026-11-19 발표, Wind AWD <https://www.kia.com/us/en/ev9/specs-compare>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-EV9-99_8KWH@2026-11-19#P4`
+  - 원문: “99.8 kWh”
+- Hyundai Motor America newsroom (Hyundai USA Media Center) 공식 사양 기준 2027년형 IONIQ 5(미국) RWD SE Standard Range의 배터리는 63kWh이다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Hyundai Motor America newsroom (Hyundai USA Media Center), 2026-11-19 발표, RWD SE Standard Range <https://www.hyundainews.com/models/hyundai-ioniq_5-2027-ioniq_5>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-IONIQ5-63_0KWH@2026-11-19#P1`
+  - 원문: “Performance highlights RWD SE Standard Range ... Drivetrain: Rear-wheel drive | Battery: 63.0 kWh | Range: 245 miles”
+- Hyundai Motor America newsroom (Hyundai USA Media Center) 공식 사양 기준 2027년형 IONIQ 5(미국) RWD Long Range (SE/SEL/Limited)의 배터리는 84kWh이다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Hyundai Motor America newsroom (Hyundai USA Media Center), 2026-11-19 발표, RWD Long Range (SE/SEL/Limited) <https://www.hyundainews.com/models/hyundai-ioniq_5-2027-ioniq_5>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-IONIQ5-84_0KWH@2026-11-19#P2`
+  - 원문: “Performance highlights RWD Long Range (SE/SEL/Limited) ... Drivetrain: Rear-wheel drive | Battery: 84.0 kWh | Range: 318 miles”
+- Hyundai Motor America newsroom (Hyundai USA Media Center) 공식 사양 기준 2027년형 IONIQ 9(미국) All trims (S, SE, SEL, Limited, Calligraphy, Calligraphy Black Ink; RWD/AWD/AWD Performance)의 배터리는 110.3kWh이다.
+  - 대상: IONIQ 9 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Hyundai Motor America newsroom (Hyundai USA Media Center), 2026-11-19 발표, All trims (S, SE, SEL, Limited, Calligraphy, Calligraphy Black Ink; RWD/AWD/AWD Performance) <https://www.hyundainews.com/models/hyundai-ioniq_9-2027-ioniq_9>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-IONIQ9-110_3KWH@2026-11-19#P1`
+  - 원문: “Built on Hyundai's E-GMP electric vehicle platform, IONIQ 9 features a 110.3-kWh battery, offers up to 335 miles of all-electric range (RWD)”
+- Ford Motor Company (ford.com) 공식 사양 기준 2026년형 Ford Mustang Mach-E(미국) Select – Standard-Range Battery의 배터리는 73kWh(가용용량)이다.
+  - 대상: 경쟁:Ford Mustang Mach-E · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Ford Motor Company (ford.com), 2026-11-19 발표, Select – Standard-Range Battery <https://www.ford.com/suvs/mach-e/models/select/>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-MACH_E-73_0KWH@2026-11-19#P2`
+  - 원문: “Standard Range (Usable Battery Capacity 73kWh)”
+- Ford Motor Company (ford.com) 공식 사양 기준 2026년형 Ford Mustang Mach-E(미국) Select – Extended-Range Battery (optional)의 배터리는 88kWh(가용용량)이다.
+  - 대상: 경쟁:Ford Mustang Mach-E · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Ford Motor Company (ford.com), 2026-11-19 발표, Select – Extended-Range Battery (optional) <https://www.ford.com/suvs/mach-e/models/select/>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-MACH_E-88_0KWH@2026-11-19#P2`
+  - 원문: “Available Extended Range (Usable Battery Capacity 88kWh)”
+- Ford Motor Company (ford.com) 공식 사양 기준 2026년형 Ford Mustang Mach-E(미국) Rally – Extended-Range Battery의 배터리는 91kWh(가용용량)이다.
+  - 대상: 경쟁:Ford Mustang Mach-E · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Ford Motor Company (ford.com), 2026-11-19 발표, Rally – Extended-Range Battery <https://www.ford.com/suvs/mach-e/models/rally/>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-MACH_E-91_0KWH@2026-11-19#P2`
+  - 원문: “Extended-Range Battery (91kWh Usable Capacity)”
+- Rivian Support 공식 사양 기준 Rivian R1S(미국) Dual Standard의 배터리는 92.5kWh(가용용량)이다.
+  - 대상: 경쟁:Rivian R1S · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Rivian Support, 2026-11-19 발표, Dual Standard <https://rivian.com/support/article/what-is-the-usable-kwh-capacity-of-your-batteries>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-R1S-92_5KWH@2026-11-19#P1`
+  - 원문: “R1 Gen 2 (2025+) Dual Standard 92.5 kWh”
+- Rivian Support 공식 사양 기준 Rivian R1S(미국) R1 Dual Standard의 배터리는 95.6kWh, 셀 화학계 리튬인산철(LFP)이다.
+  - 대상: 경쟁:Rivian R1S · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Rivian Support, 2026-11-19 발표, R1 Dual Standard <https://rivian.com/support/article/what-are-the-battery-specifications-on-rivian-vehicles>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-R1S-95_6KWH@2026-11-19#P1`
+  - 원문: “R1 Dual Standard | Test Group: TRIVD00.01L2 Pack Chemistry: Li Fe (LFP) ... Rated Capacity/Energy: 237.0 Ah / 95.6 kWh”
+- Rivian Support 공식 사양 기준 Rivian R1S(미국) Dual Large의 배터리는 108kWh(가용용량)이다.
+  - 대상: 경쟁:Rivian R1S · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Rivian Support, 2026-11-19 발표, Dual Large <https://rivian.com/support/article/what-is-the-usable-kwh-capacity-of-your-batteries>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-R1S-108_0KWH@2026-11-19#P1`
+  - 원문: “Dual Large 108 kWh”
+- Rivian Support 공식 사양 기준 Rivian R1S(미국) R1 Dual Large의 배터리는 109.8kWh, 셀 화학계 NCA이다.
+  - 대상: 경쟁:Rivian R1S · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Rivian Support, 2026-11-19 발표, R1 Dual Large <https://rivian.com/support/article/what-are-the-battery-specifications-on-rivian-vehicles>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-R1S-109_8KWH@2026-11-19#P1`
+  - 원문: “R1 Dual Large | Test Group: TRIVT00.0172 Pack Chemistry: Li MM (NCA) ... Rated Capacity/Energy: 271.4 Ah / 109.8 kWh”
+- Rivian Support 공식 사양 기준 Rivian R1S(미국) R1 Dual Max / Tri Max / Quad Max의 배터리는 140kWh, 셀 화학계 NCA이다.
+  - 대상: 경쟁:Rivian R1S · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-11-19 · 영향 기간: 미상 · 출처: Rivian Support, 2026-11-19 발표, R1 Dual Max / Tri Max / Quad Max <https://rivian.com/support/article/what-are-the-battery-specifications-on-rivian-vehicles>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-R1S-140_0KWH@2026-11-19#P2`
+  - 원문: “R1 Dual Max | Test Group: TRIVT00.0SEP Pack Chemistry: Li MM (NCA) ... Rated Capacity/Energy: 358.8 Ah / 140 kWh”
+- Toyota Pressroom 공식 사양 기준 2027년형 Toyota bZ4X(미국) XLE FWD (57.7-kWh battery)의 배터리는 57.7kWh이다.
+  - 대상: 경쟁:Toyota bZ4X · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-08-04 · 영향 기간: 미상 · 출처: Toyota Pressroom, 2026-08-04 발표, XLE FWD (57.7-kWh battery) <https://pressroom.toyota.com/everyday-electric-confidence-returns-for-2027-with-toyota-bz/>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-BZ-57_7KWH@2026-08-04#P1`
+  - 원문: “236 miles — XLE FWD, 57.7-kWh battery”
+- Toyota Pressroom 공식 사양 기준 2027년형 Toyota bZ4X(미국) XLE FWD Plus / XLE AWD / Limited FWD / Limited AWD (74.7-kWh battery)의 배터리는 74.7kWh이다.
+  - 대상: 경쟁:Toyota bZ4X · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2026-08-04 · 영향 기간: 미상 · 출처: Toyota Pressroom, 2026-08-04 발표, XLE FWD Plus / XLE AWD / Limited FWD / Limited AWD (74.7-kWh battery) <https://pressroom.toyota.com/everyday-electric-confidence-returns-for-2027-with-toyota-bz/>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-BZ-74_7KWH@2026-08-04#P1`
+  - 원문: “Available battery sizes include a 74.7-kWh unit on the XLE AWD and FWD Plus, Limited AWD and FWD models”
+- BMW Group Newsroom (USA) 공식 사양 기준 2026년형 BMW iX(미국) iX xDrive45의 배터리는 100.1kWh(가용용량)이다.
+  - 대상: 경쟁:BMW iX · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-01-28 · 영향 기간: 미상 · 출처: BMW Group Newsroom (USA), 2025-01-28 발표, iX xDrive45 <https://newsroom.bmwgroup.com/americas/the-new-bmw-ix>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-BMW_IX-100_1KWH@2025-01-28#P1`
+  - 원문: “A new battery cell technology gives the high-voltage battery in the BMW iX xDrive45 a net usable energy content of 100.1 kWh”
+- BMW Group Newsroom (USA) 공식 사양 기준 2026년형 BMW iX(미국) iX M70 xDrive의 배터리는 112.8kWh(가용용량)이다.
+  - 대상: 경쟁:BMW iX · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-01-28 · 영향 기간: 미상 · 출처: BMW Group Newsroom (USA), 2025-01-28 발표, iX M70 xDrive <https://newsroom.bmwgroup.com/americas/the-new-bmw-ix>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-BMW_IX-112_8KWH@2025-01-28#P1`
+  - 원문: “xDrive60 and M70 xDrive models have HV batteries with 113.4 kWh and 112.8 kWh of net usable energy respectively.”
+- BMW Group Newsroom (USA) 공식 사양 기준 2026년형 BMW iX(미국) iX xDrive60의 배터리는 113.4kWh(가용용량)이다.
+  - 대상: 경쟁:BMW iX · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2025-01-28 · 영향 기간: 미상 · 출처: BMW Group Newsroom (USA), 2025-01-28 발표, iX xDrive60 <https://newsroom.bmwgroup.com/americas/the-new-bmw-ix>
+  - 근거: `F-NA-BAT-BATTERY_SPEC-BMW_IX-113_4KWH@2025-01-28#P1`
+  - 원문: “xDrive60 and M70 xDrive models have HV batteries with 113.4 kWh and 112.8 kWh of net usable energy respectively.”
+- EV9(미국 HSBMA (Bartow County GA) -> Group US plants incl. Kia Georgia)의 배터리 셀 공급사는 SK On이다.
+  - 대상: EV9 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2023-04-25 · 영향 기간: 2023-04 ~ 종료 미정 · 출처: Hyundai Motor Company (newsroom), 2023-04-25 발표 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000000237>
+  - 근거: `F-NA-BAT-BATTERY_SUPPLIER-EV9-HSBMA_BARTOW_COUNTY_GA_GROUP_U_SK_ON@2023-04-25#C1`
+  - 원문: “supply them to the Group's U.S. manufacturing facilities for production of Hyundai, Kia and Genesis EV models.”
+- IONIQ 5(미국 HSBMA (Bartow County GA) -> Group US plants incl. HMGMA)의 배터리 셀 공급사는 SK On이다.
+  - 대상: IONIQ 5 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2023-04-25 · 영향 기간: 2023-04 ~ 종료 미정 · 출처: Hyundai Motor Company (newsroom), 2023-04-25 발표 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000000237>
+  - 근거: `F-NA-BAT-BATTERY_SUPPLIER-IONIQ5-HSBMA_BARTOW_COUNTY_GA_GROUP_U_SK_ON@2023-04-25#C1`
+  - 원문: “supply them to the Group's U.S. manufacturing facilities for production of Hyundai, Kia and Genesis EV models.”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 Mid-Ni NCM 배터리로 같은 부피 기준 에너지 탑재량을 30% 확대하고 원가를 30% 절감한다고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.3 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-01#A2` · 문단 `fe13dbf371a79e19-p3-c008`
+  - 원문: “독자 개발 고성능 셀(충전 시간 40% 단축, 셀 출력 기존 대비 2배)로 상품성을 높이고, Mid- Ni NCM 배터리로 동일 부피 기준 에너지 탑재량 30% 확대 및 원가 30% 절감을 동시 달성.”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 독자 개발한 고성능 셀로 충전 시간을 40% 단축하고 셀 출력을 기존 대비 2배로 높인다고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.3 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-01#A2` · 문단 `fe13dbf371a79e19-p3-c008`
+  - 원문: “독자 개발 고성능 셀(충전 시간 40% 단축, 셀 출력 기존 대비 2배)로 상품성을 높이고,”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 클라우드 기반 BMS 고도화로 배터리 수명을 20% 향상시킨다고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.3 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-01#A2` · 문단 `fe13dbf371a79e19-p3-c008`
+  - 원문: “클라우드 기반 BMS 고도화로 배터리 수명을 20% 향상시키고, 폼팩터·케미스트리 무관하게”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 EV 탑재 배터리의 독자 설계를 확보하고 생산은 외부 업체를 활용하는 모델을 추진 중이라고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.12 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2026-01#A1` · 문단 `fe13dbf371a79e19-p3-c039`
+  - 원문: “EV 탑재 배터리도 당사 독자 설계를 확보하고 생산은 외부 업체를 활용하는 모델 추진 중”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 성능·원가·물량 안정성 조건이 충족되면 외부 공급 활용도 가능하지만 직접 설계·생산을 포함한 모든 방안을 실행할 수 있도록 준비 중이라고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.12 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2026-01#A1` · 문단 `fe13dbf371a79e19-p3-c039`
+  - 원문: “성능·원가·물량 안정성 등 조건이 충족되고 충분히 공급할 수 있다면 외부 공급 활용도 충분히 가능한 해법 - 다만 요구하는 성능·원가 등에서 차별적 경쟁력을 확보하는 것이 필요하다면 - 당사가 직접 설계·생산하는 것도 당연히 가능한 선택지 - 직접 생산을 포함해 모든 방안을 실행할 수 있도록 준비 중”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 유럽에서 판매를 시작하는 IONIQ 3가 61kWh 배터리로 497km를 주행하고 10-80% 충전에 29분이 걸린다고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.6 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-NA-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2026-08#A1` · 문단 `fe13dbf371a79e19-p3-c023`
+  - 원문: “|∙ IONIQ 3 판매 개시||497km 주행·61kWh·249Nm·29분 충전(10-80%), 유럽 PLEOS Connect 최초 탑재 모델|”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 유럽 EV 경쟁력 항목으로 차세대 배터리 원가 30% 절감을 제시했다고 정리했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2026-08 · 영향 기간: 미상 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.6 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-NA-OEM-CASH_ALLOWANCE-BRAND_HYUNDAI@2026-08#A1` · 문단 `fe13dbf371a79e19-p3-c023`
+  - 원문: “|∙ EV 경쟁력||유럽 EV 판매량 42만+(2030), 58만 대 현지 생산능력, BEV 생산 비중 50%+, 차세대 배터리 원가 30% 절감|”
+- 현대자동차는 2026년 8월 26일 CEO Investor Day에서 자체 개발한 배터리 셀의 출력이 이전 고니켈 셀의 두 배를 넘고 충전 속도가 40% 빠르다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대자동차, 2026-08-26 발표, 01_현대자동차_2026_CEO_Investor_Day_공식발표문.pdf, p.2 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260>
+  - 근거: `F-NA-PRD-MODEL_LAUNCH-BRAND_HYUNDAI@2026-08#A2` · 문단 `6602f459637248a5-p3-c004`
+  - 원문: “In-house battery cells deliver more than double the output of previous high-nickel cells with 40% faster charging; new Thermal Runaway Protection technology debuts on the Genesis GV90”
+- 현대자동차는 2026년 8월 26일 CEO Investor Day에서 열폭주 방지(Thermal Runaway Protection) 기술을 제네시스 GV90에 처음 적용한다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: 현대자동차, 2026-08-26 발표, 01_현대자동차_2026_CEO_Investor_Day_공식발표문.pdf, p.2 <https://www.hyundai.com/worldwide/en/newsroom/detail/0000001260>
+  - 근거: `F-NA-PRD-MODEL_LAUNCH-BRAND_HYUNDAI@2026-08#A2` · 문단 `6602f459637248a5-p3-c004`
+  - 원문: “In-house battery cells deliver more than double the output of previous high-nickel cells with 40% faster charging; new Thermal Runaway Protection technology debuts on the Genesis GV90”
+- 미래에셋증권은 2026년 7월 31일 LG에너지솔루션 리포트에서 LG에너지솔루션의 2026년 3분기 EV 배터리 매출액이 전분기 대비 17% 증가할 것으로 전망했다.
+  - 대상: EV 배터리 · 방향: 판매 증가 요인 · 신뢰 B(T4·미검수·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-09 · 출처: 미래에셋증권, 2026-07-31 발표, [LG에너지솔루션] EV도 회복 국면 진입, p.1 <https://m.stock.naver.com/research/company/94870>
+  - 근거: `F-US-BAT-EV_BATTERY-MARKET@2026-07#A1` · 문단 `afbf6fbf7018d86e-p3-c011`
+  - 원문: “당사는 LG에너지 외국인 보유비중(%) 5.6 베타(12M) 일간수익률 0.64 솔루션의 3Q26 EV 배터리 매출액이 전분기 대비 +17% 증가할 것으로 전망한다.”
+- 미래에셋증권은 2026년 7월 31일 LG에너지솔루션 리포트에서 LG에너지솔루션의 3Q26 EV 배터리 매출 증가 요인으로 유럽 EV 수요 회복 및 폭스바겐 내 점유율 확대(미드니켈)와 상반기 비가동 중이었던 북미 얼티엄 셀 라인 재가동을 꼽았다.
+  - 대상: EV 배터리 · 방향: 판매 증가 요인 · 신뢰 B(T4·미검수·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-09 · 출처: 미래에셋증권, 2026-07-31 발표, [LG에너지솔루션] EV도 회복 국면 진입, p.1 <https://m.stock.naver.com/research/company/94870>
+  - 근거: `F-US-BAT-EV_BATTERY-MARKET@2026-07#A1` · 문단 `afbf6fbf7018d86e-p3-c011`
+  - 원문: “1) 유럽 EV 수요 회복 및 폭스바겐 내 점유율 확대(미드니켈), 2) 상반기 비 가동 중 52주 최고가(원) 514,000 이었던 북미 얼티엄 셀 라인 재가동에 기인한다.”
+- 미래에셋증권은 2026년 7월 31일 LG에너지솔루션 리포트에서 단기적으로 북미 EV의 급격한 개선세는 제한적일 수 있으나 EV 배터리도 최악의 구간은 지나가고 있다고 판단했다.
+  - 대상: EV 배터리 · 방향: 판매 증가 요인 · 신뢰 B(T4·미검수·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 미상 · 출처: 미래에셋증권, 2026-07-31 발표, [LG에너지솔루션] EV도 회복 국면 진입, p.1 <https://m.stock.naver.com/research/company/94870>
+  - 근거: `F-US-BAT-EV_BATTERY-MARKET@2026-07#A1` · 문단 `afbf6fbf7018d86e-p3-c011`
+  - 원문: “단기적 관점에서 북미 EV의 급격 (%) 1M 6M 12M 한 개선세는 제한적일 수 있으나, EV 배터리 역시 최악의 구간은 지나가고 있는 것 절대주가 -11.6 -19.6 -18.6 으로 판단한다.”
+- 미국 IRS·재무부의 Notice 2026-15에 따르면 45X 첨단제조 생산세액공제의 적격 부품에는 태양광 부품, 풍력 부품, 인버터, 적격 배터리 부품(qualifying battery component), 핵심광물이 포함된다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T1·미검수·출처 1개) · 기준 시점: 2026-03 · 영향 기간: 2026-03 ~ 2026-03 · 출처: IRS·US Treasury, 2026-03-09 발표, Notice 2026-15: Guidance to Apply Interim Safe Harbors for Purposes of Determining a Taxpayer's Material Assistance from a Prohibited Foreign Entity; Other Prohibited Foreign Entity Guidance, p.2 <https://www.irs.gov/pub/irs-drop/n-26-15.pdf>
+  - 근거: `F-US-BAT-EV_BATTERY-MARKET@2025-07#A1` · 문단 `42068b6f345d6723-h2-c008`
+  - 원문: “Section 45X(c)(1)(A) defines the term “eligible component” to mean any solar energy component, any wind energy component, any inverter described in § 45X(c)(2)(B) through (G), any qualifying battery component, and any applicable critical mi…”
+- 현대차증권은 2026년 8월 27일 보고서에서 현대차가 열폭주 방지(TRP) 기술을 200회 이상 반복 검증한 뒤 2026년 제네시스 GV90에 처음 적용하고 전 차종으로 확대할 계획이라고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2026-01 · 영향 기간: 2026-01 ~ 종료 미정 · 출처: 현대차증권, 2026-08-27 발표, 09_현대차증권_현대차_CID2026_분석_20260828.pdf, p.3 <https://m.stock.naver.com/research/company/95922>
+  - 근거: `F-US-DEM-DEMAND_TREND-IONIQ5@2026-01#A2` · 문단 `fe13dbf371a79e19-p3-c008`
+  - 원문: “수명을 20% 향상시키고, 폼팩터·케미스트리 무관하게 열전이를 원천 차단하는 TRP(Thermal Runaway Protection) 기술을 200회 이상 반복 검증 후 ‘26년 제네시스 GV90에 최초 적용하며 전 차종으로 확대할 계획 4. 재무 전략: 수익성 제고 및 주주환원”
+- 미국 IRS·재무부는 2026년 3월 9일 발표한 Notice 2026-15에서 OBBBA로 추가된 45X(c)(1)(C)에 따라 2025년 7월 4일 이후 시작되는 과세연도부터 금지외국법인(PFE)의 실질적 지원(material assistance)이 포함된 부품은 45X 첨단제조 생산세액공제의 ‘적격 부품(eligible component)’에서 제외된다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T1·미검수·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: IRS·US Treasury, 2026-03-09 발표, Notice 2026-15: Guidance to Apply Interim Safe Harbors for Purposes of Determining a Taxpayer's Material Assistance from a Prohibited Foreign Entity; Other Prohibited Foreign Entity Guidance, p.2 <https://www.irs.gov/pub/irs-drop/n-26-15.pdf>
+  - 근거: `F-US-BAT-EV_BATTERY-MARKET@2025-07#A1` · 문단 `42068b6f345d6723-h2-c008`
+  - 원문: “Section 45X(c)(1)(C), as added by the OBBBA, provides that for taxable years 7 beginning after July 4, 2025, the date of the OBBBA’s enactment, the term “eligible component” does not include any property which includes any material assistan…”
+- Kia America는 2023년 10월 19일 2024년형 미국 EV6 Light 트림에 77.4kWh 배터리를 도입하고 후륜구동(RWD)과 e-AWD의 새 트림 두 개를 추가한다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 종료 미정 · 출처: Kia America, 2023-10-19 발표, KIA ANNOUNCES 2024 EV6 PRICING, p.1 <https://www.prnewswire.com/news-releases/kia-announces-2024-ev6-pricing-301961715.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2023-09#A1` · 문단 `06f433b1549f56c7-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The 2024 model year introduces the 77.4-kWh battery to the EV6 Light, and with it, two new trim designations in rear-wheel drive (RWD) and all-wheel drive (e-AWD).”
+- Kia America는 2023년 10월 19일 2024년형 EV6 GT의 EPA 추정 전기 주행거리가 218마일로 2023년형 EV6 GT보다 12마일 늘었다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 종료 미정 · 출처: Kia America, 2023-10-19 발표, KIA ANNOUNCES 2024 EV6 PRICING, p.1 <https://www.prnewswire.com/news-releases/kia-announces-2024-ev6-pricing-301961715.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2023-09#A1` · 문단 `06f433b1549f56c7-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “For 2024, the EV6 GT is now rated at an EPA-estimated 218 miles of all-electric range (AER)1, an improvement of 12 miles over the 2023 EV6 GT.”
+- Kia America는 2024년형 EV6가 2023년 가을 미국에서 판매를 시작할 예정이라고 2023년 10월 19일 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-09 ~ 종료 미정 · 출처: Kia America, 2023-10-19 발표, KIA ANNOUNCES 2024 EV6 PRICING, p.1 <https://www.prnewswire.com/news-releases/kia-announces-2024-ev6-pricing-301961715.html>
+  - 근거: `F-US-PRD-MODEL_YEAR_CHANGE-EV6@2023-09#A1` · 문단 `06f433b1549f56c7-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The 2024 EV6 is expected to go on sale in Fall 2023.”
+- Ford는 2023년 10월 27일 제출한 10-Q에서 반도체 같은 핵심 부품이나 리튬·코발트·니켈·흑연·망간 같은 원자재를 확보하지 못하면 Ford의 차량 생산에 차질이 생길 수 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 2023-10 · 출처: Ford (SEC filing), 2023-10-27 발표, FORD MOTOR CO 10-Q for period ended 2023-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799623000068/f-20230930.htm>
+  - 근거: `F-US-SUP-INVENTORY-MARKET@2023-10#A1` · 문단 `e84a5397cfee6de6-h2-c020`
+  - 원문: “a shortage of or inability to acquire key components, such as semiconductors, or raw materials, such as lithium, cobalt, nickel, graphite, and manganese, can disrupt Ford’s production of vehicles”
+- Ford는 2023년 10월 27일 제출한 10-Q에서 전기차 생산에 필요한 원자재 확보를 위해 원자재 공급사와 다년 계약을 맺었고 앞으로도 맺을 예정이며, 이 계약으로 향후 원자재 수요 감소와 예측하기 어려운 비용 변동 위험을 지게 된다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·미검수·출처 1개) · 기준 시점: 2023-10 · 영향 기간: 2023-10 ~ 2023-10 · 출처: Ford (SEC filing), 2023-10-27 발표, FORD MOTOR CO 10-Q for period ended 2023-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799623000068/f-20230930.htm>
+  - 근거: `F-US-SUP-INVENTORY-MARKET@2023-10#A1` · 문단 `e84a5397cfee6de6-h2-c020`
+  - 원문: “To facilitate access to the raw materials necessary for the production of electric vehicles, Ford has entered into, and expects to continue to enter into, multi-year commitments to raw material suppliers that subject Ford to risks associate…”
+- 대신증권은 2023년 8월 7일 보고서에서 현대차 북미 배터리 합작법인의 AMPC 세액공제(배터리셀 1kWh당 $35)는 세칙이 확정되지 않아 금액 산정이 어렵다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-08 · 영향 기간: 미상 · 출처: 대신증권, 2023-08-07 발표, [현대차] 과한 우려엔 실적이 약, p.1 <https://m.stock.naver.com/research/company/66992>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-BRAND_HYUNDAI@2023-08#A1` · 문단 `0bb242e25f5f2dcd-p3-c002`
+  - 원문: “Q. 북미 배터리 JV 보조금(AMPC)/실적 인식? AMPC 세액공제(배터리셀 1kWh당 $35) 세칙이 확정되지 않아 금액 산정 어려움,”
+- 대신증권은 2023년 8월 7일 보고서에서 현대차 배터리 합작법인 수익이 HMG Global(현대차 49.5%, 기아 30.5%, 현대모비스 20.0%)을 통해 지분법으로 인식되는 구조라고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 2개) · 기준 시점: 2023-08 · 영향 기간: 미상 · 출처: 대신증권, 2023-08-07 발표, [현대차] 과한 우려엔 실적이 약, p.1 <https://m.stock.naver.com/research/company/66992>
+  - 근거: `F-US-SUB-NATIONAL_SUBSIDY-BRAND_HYUNDAI@2023-08#A1` · 문단 `0bb242e25f5f2dcd-p3-c002`
+  - 원문: “다만, 배터리JV 수익은 기본적으로 HMG Global(현대차 49.5%/기아 30.5%/현대모비스 20.0%) 통해 지분법으로 인식되는 구조”
+- 삼성증권은 2023년 6월 22일 현대차 보고서에서, 현대차가 글로벌 공급망 재편의 일환으로 배터리 셀 조달의 70%를 합작사(JV)를 통해 조달한다고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-06 · 출처: 삼성증권, 2023-06-22 발표, [현대차] CEO Investor Day : 수소 기가 팩토리에서 EV를 생산한다, p.3 <https://m.stock.naver.com/research/company/65620>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2024-04#A2` · 문단 `47ae9d702881b565-p3-c009`
+  - 원문: “배터리 셀 조달은 70%를 JV를 통한 조달. 3개의 배터리 JV 있으며, 추가 확대 계획.”
+- 삼성증권은 2023년 6월 22일 현대차 보고서에서, 현대차에 배터리 합작사(JV)가 3개 있으며 추가 확대 계획이 있다고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-06 · 영향 기간: 2023-06 ~ 2023-06 · 출처: 삼성증권, 2023-06-22 발표, [현대차] CEO Investor Day : 수소 기가 팩토리에서 EV를 생산한다, p.3 <https://m.stock.naver.com/research/company/65620>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2024-04#A2` · 문단 `47ae9d702881b565-p3-c009`
+  - 원문: “배터리 셀 조달은 70%를 JV를 통한 조달. 3개의 배터리 JV 있으며, 추가 확대 계획.”
+- 교보증권은 2023년 4월 26일 보고서에서 현대차그룹이 SK온과 5:5 비율로 자본금을 투자해 미국 내 전기차 배터리 합작공장(JV)을 설립할 예정이라고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-04 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: 교보증권, 2023-04-26 발표, [현대차] 1Q23 Review: 역대급 실적 지속, p.2 <https://m.stock.naver.com/research/company/64158>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2025-07#A1` · 문단 `07e2d42b3e62bf63-p3-c003`
+  - 원문: “현대차그룹은 SK온과 5:5 비율로 자본금을 투자하여 미국 내 전기차 배터리 합작공장(JV) 설 립 예정.”
+- 교보증권은 2023년 4월 26일 보고서에서 현대차그룹과 SK온의 미국 배터리 합작공장이 연간 35GWh, 전기차 30만 대 물량의 배터리셀을 확보할 수 있다고 전했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 B(T4·확정·출처 1개) · 기준 시점: 2023-04 · 영향 기간: 2025-07 ~ 종료 미정 · 출처: 교보증권, 2023-04-26 발표, [현대차] 1Q23 Review: 역대급 실적 지속, p.2 <https://m.stock.naver.com/research/company/64158>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2025-07#A1` · 문단 `07e2d42b3e62bf63-p3-c003`
+  - 원문: “현대차그룹은 SK온과 5:5 비율로 자본금을 투자하여 미국 내 전기차 배터리 합작공장(JV) 설 립 예정. 연간 35GWh, 전기차 30만대 물량의 배터리셀 확보 가능.”
+- Hyundai Motor America는 2023년 3월 1일 발표에서 2023년 2월에 2023년형 IONIQ 6 전기차의 가격과 패키지, 53 kWh 배터리 팩 옵션을 공개했다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2023-02 · 영향 기간: 2023-02 ~ 종료 미정 · 출처: Hyundai Motor America, 2023-03-01 발표, Hyundai Motor America Reports Record-Breaking February 2023 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-breaking-february-2023-sales-301759277.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ5@2023-03#A1` · 문단 `58a948131eb288ea-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai Motor America Announces Pricing for 2023 IONIQ 6 EV: Hyundai Motor America revealed pricing, packaging and a 53-kWh battery pack option for its highly anticipated IONIQ 6 electric vehicle.”
+- GM은 2023년 1월 31일 10-K에서 2023년에 원자재·물류 비용은 개선될 것으로 보지만, 북미에서 배터리 원자재 공급망을 전략적으로 현지화하면서 발생할 비용이 이를 일부 상쇄할 것으로 예상한다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-01 · 영향 기간: 2023-01 ~ 2023-12 · 출처: General Motors (SEC filing), 2023-01-31 발표, General Motors Co 10-K for period ended 2022-12-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1467858/000146785823000029/gm-20221231.htm>
+  - 근거: `F-US-MAC-INTEREST_RATE-MARKET@2023-01#A1` · 문단 `45f065bce552e66a-h2-c006`
+  - 원문: “We also expect commodity and logistics cost to improve, but be partially offset by costs we expect to incur as we strategically localize our battery raw materials supply chain in North America.”
+- Hyundai Motor America는 2023년 1월 4일 발표에서 2022년 12월 현대차그룹(HMG)과 SK On이 현대차그룹 미국 공장에 공급할 새 전기차 배터리 제조 시설의 부지로 조지아주 바토 카운티(Bartow County)를 선정했다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 3개) · 기준 시점: 2022-12 · 영향 기간: 2022-12 ~ 2022-12 · 출처: Hyundai Motor America, 2023-01-04 발표, Hyundai Motor America Reports Record-Setting December, Q4 and 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-record-setting-december-q4-and-2022-sales-301713169.html>
+  - 근거: `F-US-BRD-BRAND_QUALITY-IONIQ5@2023-01#A1` · 문단 `7ea386fcca37726a-h2-c004` (같은 원문 문단의 다른 사실)
+  - 원문: “Hyundai Motor Group and SK On To Build EV Battery Facility in Bartow County: Hyundai Motor Group (HMG) and SK On selected a site in Bartow County, Georgia for a new electric vehicle (EV) battery manufacturing facility that will supply Hyund…”
+- Ford는 2022년 10월 27일 제출한 10-Q에서, 전기차 배터리용 원자재인 리튬, 코발트, 니켈 가격이 역사적으로 높은 수준을 유지하고 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-09 · 영향 기간: 2022-10 ~ 2022-10 · 출처: Ford (SEC filing), 2022-10-27 발표, FORD MOTOR CO 10-Q for period ended 2022-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000073/f-20220930.htm>
+  - 근거: `F-US-MAC-FUEL_PRICE-MARKET@2022-09#A1` · 문단 `520da8abde07d615-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “raw materials that are used in batteries for electric vehicles (e.g., lithium, cobalt, and nickel for batteries) remain at historically elevated price levels”
+- Ford는 2022년 10월 27일 제출한 10-Q에서, 배터리 등 핵심 부품용 원자재 공급을 확보하려고 다년 조달 계약을 체결했고 추가 계약도 가능하다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-09 · 영향 기간: 2022-10 ~ 2022-10 · 출처: Ford (SEC filing), 2022-10-27 발표, FORD MOTOR CO 10-Q for period ended 2022-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000073/f-20220930.htm>
+  - 근거: `F-US-MAC-FUEL_PRICE-MARKET@2022-09#A1` · 문단 `520da8abde07d615-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “To help ensure supply of raw materials for critical components (e.g., batteries), we, like others in the industry, have entered into multi-year sourcing agreements and may enter into additional agreements.”
+- Ford는 2022년 7월 28일 제출한 10-Q에서, 배터리 등 핵심 부품용 원자재 공급을 확보하려고 다년 조달 계약을 체결했고 추가로 체결할 수 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-06 · 영향 기간: 2022-07 ~ 2022-07 · 출처: Ford (SEC filing), 2022-07-28 발표, FORD MOTOR CO 10-Q for period ended 2022-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000048/f-20220630.htm>
+  - 근거: `F-US-MAC-INTEREST_RATE-MARKET@2022-06#A1` · 문단 `c27c90ce2b0e54f9-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “To help ensure supply of raw materials for critical components (e.g., batteries), we, like others in the industry, have entered into multi-year sourcing agreements and may enter into additional agreements.”
+- Hyundai Motor America는 2022년 6월 1일 발표에서, 현대차그룹이 미국에 첫 EV 전용 공장과 배터리 제조 시설을 약 55.4억 달러를 투자해 세운다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-05 · 영향 기간: 2022-05 ~ 2022-05 · 출처: Hyundai Motor America, 2022-06-01 발표, Hyundai Motor America Reports May 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-may-2022-sales-301558983.html>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2025-01#A2` · 문단 `868f2230fafb528c-h2-c003`
+  - 원문: “Hyundai Motor Group announced it would establish its first dedicated EV Plant and Battery Manufacturing facility in the U.S. with an investment of approximately $5.54 billion.”
+- 현대차그룹의 미국 EV 전용 공장은 2025년 상반기에 상업 생산을 시작하며 연간 생산능력은 30만 대로 계획돼 있다고 Hyundai Motor America는 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2022-05 · 영향 기간: 2025-01 ~ 종료 미정 · 출처: Hyundai Motor America, 2022-06-01 발표, Hyundai Motor America Reports May 2022 Sales, p.1 <https://www.prnewswire.com/news-releases/hyundai-motor-america-reports-may-2022-sales-301558983.html>
+  - 근거: `F-US-SUP-PLANT_START-BRAND_HYUNDAI@2025-01#A2` · 문단 `868f2230fafb528c-h2-c003`
+  - 원문: “Commercial production to begin 1H 2025 with an annual capacity of 300,000 units.”
+- Tesla는 2022년 4월 25일 10-Q 공시에서 2022년 4월 텍사스 기가팩토리의 Model Y 인도를 시작했으며 자체 생산 4680 셀을 적용했다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-04 · 영향 기간: 2022-04 ~ 종료 미정 · 출처: Tesla (SEC filing), 2022-04-25 발표, Tesla, Inc. 10-Q for period ended 2022-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000095017022006034/tsla-20220331.htm>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-MODEL_Y@2022-04#A1` · 문단 `eff810034a4d1648-h2-c004`
+  - 원문: “Model Y deliveries from Gigafactory Texas in April 2022, which incorporated our 4680 in-house made cells. The next phase of production growth will depend on the ramp at Gigafactory Berlin and Gigafact”
+- Kia America는 2022년 1월 25일 발표에서 2022년형 EV6의 배터리 팩이 58.0 kWh와 77.4 kWh 두 가지 용량으로 제공된다고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 4개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 종료 미정 · 출처: Kia America, 2022-01-25 발표, Kia America announces 2022 EV6 pricing, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-2022-ev6-pricing-301467412.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV6@2022-02#A1` · 문단 `87fe7bb79b4c98da-h2-c001`
+  - 원문: “At the heart of the EV6 is an energy-dense battery pack available in two sizes: 58.0 kWh and 77.4 kWh. The EV6 with the 58.0 kWh battery pack has a starting price of $40,900, and a net price of $33,40”
+- Kia America는 2022년 1월 25일 발표에서 58.0 kWh 배터리 팩 EV6의 시작가가 $40,900이며 연방 전기차 세액공제 $7,500 적용 후 $33,400이라고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 4개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 종료 미정 · 출처: Kia America, 2022-01-25 발표, Kia America announces 2022 EV6 pricing, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-2022-ev6-pricing-301467412.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV6@2022-02#A1` · 문단 `87fe7bb79b4c98da-h2-c001`
+  - 원문: “At the heart of the EV6 is an energy-dense battery pack available in two sizes: 58.0 kWh and 77.4 kWh. The EV6 with the 58.0 kWh battery pack has a starting price of $40,900, and a net price of $33,40”
+- Kia America는 2022년 1월 25일 발표에서 77.4 kWh 배터리 팩 EV6의 시작가가 $47,000이며 연방 세액공제 적용 후 $39,500이라고 밝혔다.
+  - 대상: EV6 · 방향: 중립 · 신뢰 A(T2·확정·출처 4개) · 기준 시점: 2022-02 · 영향 기간: 2022-02 ~ 종료 미정 · 출처: Kia America, 2022-01-25 발표, Kia America announces 2022 EV6 pricing, p.1 <https://www.prnewswire.com/news-releases/kia-america-announces-2022-ev6-pricing-301467412.html>
+  - 근거: `F-US-PRD-MODEL_LAUNCH-EV6@2022-02#A1` · 문단 `87fe7bb79b4c98da-h2-c001`
+  - 원문: “of the EV6 is an energy-dense battery pack available in two sizes: 58.0 kWh and 77.4 kWh. The EV6 with the 58.0 kWh battery pack has a starting price of $40,900, and a net price of $33,400, after the”
+- Kia America는 2022년 1월 4일 발표에서 미국 환경보호청(EPA)이 77.4 kWh 배터리를 장착한 후륜구동 2022년형 Kia EV6의 최대 전기 주행거리(AER)를 310마일로 인증했다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2021-12 · 영향 기간: 2022-01 ~ 종료 미정 · 출처: Kia America, 2022-01-04 발표, KIA AMERICA SURPASSES 700,000 UNITS FOR THE FIRST TIME AND COMPLETES BEST SALES YEAR IN COMPANY HISTORY, p.1 <https://www.prnewswire.com/news-releases/kia-america-surpasses-700-000-units-for-the-first-time-and-completes-best-sales-year-in-company-history-301453336.html>
+  - 근거: `F-US-DEM-DEMAND_TREND-BRAND_KIA@2021-01#A1` · 문단 `19969629632d3aa1-h2-c001` (같은 원문 문단의 다른 사실)
+  - 원문: “The U.S. Environmental Protection Agency (EPA) certifying a maximum all-electric range (AER) of 310 miles for the 2022 Kia EV6 when equipped with a 77.4 kWh battery and rear-wheel drive”
+- Tesla는 2023년 4월 24일 10-Q에서 다음 단계의 생산 성장이 Gigafactory 베를린-브란덴부르크와 텍사스의 증산, 그리고 대량 생산·낮은 자본 및 생산 비용·더 긴 주행거리를 목표로 개발 중인 자체 배터리셀 생산을 통한 배터리셀 공급원 확대 능력에 달려 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 1개) · 기준 시점: 2023-Q1 · 영향 기간: 2023-04 ~ 2023-04 · 출처: Tesla (SEC filing), 2023-04-24 발표, Tesla, Inc. 10-Q for period ended 2023-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000095017023013890/tsla-20230331.htm>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-UNMAPPED_CYBERTRUCK@2023-04#A1` · 문단 `48142866f5710aae-h2-c002`
+  - 원문: “depend on the ramp at Gigafactory Berlin-Brandenburg and Gigafactory Texas, as well as our ability to add to our available sources of battery cell supply by manufacturing our own cells that we are developing to have high-volume output, lowe…”
+- Rivian은 2022년 11월 9일 10-Q 공시에서 코로나19 영향으로 리튬과 니켈 같은 투입 소재와 반도체 같은 부품의 공급 부족, 지연, 가격 상승이 있었다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-Q3 · 영향 기간: 2022-07 ~ 2022-09 · 출처: Rivian (SEC filing), 2022-11-09 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2022-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417822000059/rivn-20220930.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2022-11#A1` · 문단 `54e39c84f757c80c-h2-c008`
+  - 원문: “the effects of the COVID-19 pandemic have caused disruptions to and delays in our operations, including shortages, delays, and price increases in the supply of input materials (e.g., lithium and nickel) and components (e.g., semiconductors)…”
+- Rivian은 2022년 11월 9일 10-Q 공시에서 차량 생산에 필요한 리튬·니켈 등 투입 소재 비용이 전년 대비 크게 올랐으며 당분간 인플레이션이 최근 몇 년보다 높을 것으로 예상한다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-Q3 · 영향 기간: 2022-07 ~ 2022-09 · 출처: Rivian (SEC filing), 2022-11-09 발표, Rivian Automotive, Inc. / DE 10-Q for period ended 2022-09-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1874178/000187417822000059/rivn-20220930.htm>
+  - 근거: `F-US-DEM-DEMAND_TREND-MARKET@2022-11#A1` · 문단 `54e39c84f757c80c-h2-c008`
+  - 원문: “The cost of input materials (e.g., lithium and nickel) and components (e.g., semiconductors) required to produce our vehicles has risen considerably over the prior year. We expect inflation to be higher than recent years for the foreseeable…”
+- Ford는 2022년 7월 28일 제출한 10-Q에서, 전기차 배터리에 쓰이는 리튬, 코발트, 니켈 등 원자재 가격이 최근 상승했다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-Q2 · 영향 기간: 2022-04 ~ 2022-06 · 출처: Ford (SEC filing), 2022-07-28 발표, FORD MOTOR CO 10-Q for period ended 2022-06-30 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/37996/000003799622000048/f-20220630.htm>
+  - 근거: `F-US-MAC-INTEREST_RATE-MARKET@2022-06#A1` · 문단 `c27c90ce2b0e54f9-h2-c002` (같은 원문 문단의 다른 사실)
+  - 원문: “Prices for commodities remain volatile, and recently we have experienced price increases for base metals (e.g., steel and aluminum), precious metals (e.g., palladium), and raw materials that are used in batteries for electric vehicles (e.g.…”
+- Tesla는 2022년 4월 25일 10-Q 공시에서 다음 단계 생산 증가는 베를린·텍사스 기가팩토리 증산과, 자체 개발 배터리 셀을 직접 생산해 배터리 셀 공급원을 늘리는 능력에 달려 있다고 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 A(T2·확정·출처 2개) · 기준 시점: 2022-Q1 · 영향 기간: 2022-01 ~ 2022-03 · 출처: Tesla (SEC filing), 2022-04-25 발표, Tesla, Inc. 10-Q for period ended 2022-03-31 (MD&A excerpt), p.2 <https://www.sec.gov/Archives/edgar/data/1318605/000095017022006034/tsla-20220331.htm>
+  - 근거: `F-US-CMP-COMPETITOR_LAUNCH-MODEL_Y@2022-04#A1` · 문단 `eff810034a4d1648-h2-c004`
+  - 원문: “The next phase of production growth will depend on the ramp at Gigafactory Berlin and Gigafactory Texas, as well as our ability to add to our available sources of battery cell supply by manufacturing our own cells”
+- BloombergNEF는 원자재 가격 상승 압력에도 저가 LFP 채택 확산으로 2026년에도 배터리 팩 가격이 다시 하락할 것으로 전망했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 C(T3·미검수·출처 1개) · 기준 시점: 2026 · 영향 기간: 2026-01 ~ 2026-12 · 출처: BloombergNEF, 2025-12-09 발표, Lithium-Ion Battery Pack Prices Fall to $108 Per Kilowatt-Hour, Despite Rising Metal Prices: BloombergNEF, p.2 <https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/>
+  - 근거: `F-NA-BAT-EV_BATTERY-MARKET@2025-01#A2` · 문단 `8799aeccdd6c7c7c-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “BNEF expects pack prices to decrease again in 2026, based on its near-term outlook, as raw material prices face upward pressure but adoption of low-cost LFP continues to spread.”
+- BloombergNEF는 2024년 12월 배터리 팩 가격이 2025년에 $3/kWh 하락할 것으로 전망했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 C(T3·미검수·출처 1개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: BloombergNEF, 2024-12-10 발표, Lithium-Ion Battery Pack Prices See Largest Drop Since 2017, Falling to $115 per Kilowatt-Hour: BloombergNEF, p.2 <https://about.bnef.com/insights/commodities/lithium-ion-battery-pack-prices-see-largest-drop-since-2017-falling-to-115-per-kilowatt-hour-bloombergnef/>
+  - 근거: `F-US-BAT-EV_BATTERY-MARKET@2024-01#A1` · 문단 `66e0b1ae40108f10-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “BNEF expects pack prices to decrease by $3/kWh in 2025, based on its near-term outlook.”
+- BloombergNEF는 2025년 북미의 배터리 팩 가격이 2024년 대비 4% 하락했으며, 같은 해 중국은 실질 기준 13% 하락해 하락폭이 가장 컸다고 2025년 12월 9일 밝혔다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 C(T3·미검수·출처 1개) · 기준 시점: 2025 · 영향 기간: 2025-01 ~ 2025-12 · 출처: BloombergNEF, 2025-12-09 발표, Lithium-Ion Battery Pack Prices Fall to $108 Per Kilowatt-Hour, Despite Rising Metal Prices: BloombergNEF, p.2 <https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour-despite-rising-metal-prices-bloombergnef/>
+  - 근거: `F-NA-BAT-EV_BATTERY-MARKET@2025-01#A2` · 문단 `8799aeccdd6c7c7c-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “The largest drop in pack prices was in China, down 13% in real terms from 2024, while North America and Europe saw declines of 4% and 8%, respectively.”
+- BloombergNEF는 2023년 11월 배터리 팩 평균 가격이 2024년 $133/kWh(2023년 실질 달러 기준), 2025년 $113/kWh, 2030년 $80/kWh로 하락할 것으로 전망했다.
+  - 대상: EV 배터리 · 방향: 중립 · 신뢰 C(T3·미검수·출처 1개) · 기준 시점: 2023 · 영향 기간: 2024-01 ~ 2030-12 · 출처: BloombergNEF, 2023-11-27 발표, Lithium-Ion Battery Pack Prices Hit Record Low of $139/kWh, p.2 <https://about.bnef.com/insights/clean-energy/lithium-ion-battery-pack-prices-hit-record-low-of-139-kwh/>
+  - 근거: `F-US-BAT-EV_BATTERY-MARKET@2023-01#A1` · 문단 `912975e4d6cc1f68-h2-c003` (같은 원문 문단의 다른 사실)
+  - 원문: “Given this, BNEF expects average battery pack prices to drop again next year, reaching $133/kWh (in real 2023 dollars). Technological innovation and manufacturing improvement should drive further declines in battery pack prices in the comin…”
+
+## 7. 기타 판매 요인(관세·리콜·규제)
+
+- EV6의 경쟁 차종인 Ford Mustang Mach-E의 미국 리콜·판매중지 기록은 총 22건이다(2021년 3월 1건, 2021년 9월 2건, 2021년 12월 1건, 2022년 5월 1건, 2022년 6월 1건, 2022년 8월 1건, 2023년 10월 1건, 2024년 8월 1건, 2024년 10월 1건, 2025년 3월 1건, 2025년 5월 1건, 2025년 6월 3건, 2025년 8월 2건, 2025년 12월 2건, 2026년 6월 1건, 2026년 7월 1건, 2026년 9월 1건).
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-09 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=FORD&model=MUSTANG%20MACH%20E&modelYear=2021>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-MACH_E@2026-09#1`
+  - 원문: “26V582000 2026-09-09 MY2023,2024,2025 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC”
+- EV6의 경쟁 차종인 Tesla Model Y의 미국 리콜·판매중지 기록은 총 41건이다(2021년 5월 3건, 2021년 10월 2건, 2021년 11월 1건, 2022년 1월 1건, 2022년 2월 3건, 2022년 4월 1건, 2022년 5월 2건, 2022년 9월 1건, 2022년 11월 1건, 2022년 12월 1건, 2023년 2월 2건, 2023년 5월 1건, 2023년 6월 1건, 2023년 7월 1건, 2023년 12월 1건, 2024년 1월 2건, 2024년 2월 1건, 2024년 5월 1건, 2024년 7월 1건, 2024년 11월 1건, 2024년 12월 1건, 2025년 1월 1건, 2025년 2월 1건, 2025년 5월 1건, 2025년 6월 1건, 2025년 7월 1건, 2025년 10월 2건, 2026년 5월 2건, 2026년 7월 1건, 2026년 8월 1건, 2026년 9월 1건).
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-01 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=TESLA&model=MODEL%20Y&modelYear=2021>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-MODEL_Y@2026-09#1`
+  - 원문: “26V558000 2026-09-01 MY2026 SUSPENSION:CRITICAL FASTENERS”
+- EV9의 경쟁 차종인 IONIQ 9의 미국 리콜·판매중지 기록은 총 3건이다(2026년 2월 1건, 2026년 5월 1건, 2026년 9월 1건).
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-11 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=HYUNDAI&model=IONIQ%209&modelYear=2026>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-IONIQ9@2026-09#1`
+  - 원문: “26V588000 2026-09-11 MY2026 SEATS:MID/REAR ASSEMBLY:POWER ADJUST”
+- EV9의 경쟁 차종인 Rivian R1S의 미국 리콜·판매중지 기록은 총 22건이다(2022년 8월 1건, 2022년 10월 1건, 2023년 2월 1건, 2023년 3월 2건, 2023년 11월 1건, 2023년 12월 1건, 2024년 5월 2건, 2024년 6월 2건, 2024년 9월 1건, 2024년 11월 1건, 2025년 2월 1건, 2025년 6월 2건, 2025년 8월 1건, 2025년 9월 1건, 2026년 1월 2건, 2026년 8월 1건, 2026년 9월 1건).
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-16 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=RIVIAN&model=R1S&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-R1S@2026-09#1`
+  - 원문: “26V597000 2026-09-16 MY2022,2023,2024,2025,2026,2027 BACK OVER PREVENTION:SOFTWARE”
+- IONIQ 5의 경쟁 차종인 Ford Mustang Mach-E의 미국 리콜·판매중지 기록은 총 22건이다(2021년 3월 1건, 2021년 9월 2건, 2021년 12월 1건, 2022년 5월 1건, 2022년 6월 1건, 2022년 8월 1건, 2023년 10월 1건, 2024년 8월 1건, 2024년 10월 1건, 2025년 3월 1건, 2025년 5월 1건, 2025년 6월 3건, 2025년 8월 2건, 2025년 12월 2건, 2026년 6월 1건, 2026년 7월 1건, 2026년 9월 1건).
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-09 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=FORD&model=MUSTANG%20MACH%20E&modelYear=2021>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-MACH_E@2026-09#1`
+  - 원문: “26V582000 2026-09-09 MY2023,2024,2025 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC”
+- IONIQ 5의 경쟁 차종인 Tesla Model Y의 미국 리콜·판매중지 기록은 총 41건이다(2021년 5월 3건, 2021년 10월 2건, 2021년 11월 1건, 2022년 1월 1건, 2022년 2월 3건, 2022년 4월 1건, 2022년 5월 2건, 2022년 9월 1건, 2022년 11월 1건, 2022년 12월 1건, 2023년 2월 2건, 2023년 5월 1건, 2023년 6월 1건, 2023년 7월 1건, 2023년 12월 1건, 2024년 1월 2건, 2024년 2월 1건, 2024년 5월 1건, 2024년 7월 1건, 2024년 11월 1건, 2024년 12월 1건, 2025년 1월 1건, 2025년 2월 1건, 2025년 5월 1건, 2025년 6월 1건, 2025년 7월 1건, 2025년 10월 2건, 2026년 5월 2건, 2026년 7월 1건, 2026년 8월 1건, 2026년 9월 1건).
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-01 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=TESLA&model=MODEL%20Y&modelYear=2021>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-MODEL_Y@2026-09#1`
+  - 원문: “26V558000 2026-09-01 MY2026 SUSPENSION:CRITICAL FASTENERS”
+- IONIQ 9의 미국 리콜·판매중지 기록은 총 3건이다(2026년 2월 1건, 2026년 5월 1건, 2026년 9월 1건).
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-11 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=HYUNDAI&model=IONIQ%209&modelYear=2026>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-IONIQ9@2026-09#1`
+  - 원문: “26V588000 2026-09-11 MY2026 SEATS:MID/REAR ASSEMBLY:POWER ADJUST”
+- IONIQ 9의 경쟁 차종인 Rivian R1S의 미국 리콜·판매중지 기록은 총 22건이다(2022년 8월 1건, 2022년 10월 1건, 2023년 2월 1건, 2023년 3월 2건, 2023년 11월 1건, 2023년 12월 1건, 2024년 5월 2건, 2024년 6월 2건, 2024년 9월 1건, 2024년 11월 1건, 2025년 2월 1건, 2025년 6월 2건, 2025년 8월 1건, 2025년 9월 1건, 2026년 1월 2건, 2026년 8월 1건, 2026년 9월 1건).
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-09 · 영향 기간: 2026-09 ~ 2026-09 · 출처: api.nhtsa.gov, 2026-09-16 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=RIVIAN&model=R1S&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-R1S@2026-09#1`
+  - 원문: “26V597000 2026-09-16 MY2022,2023,2024,2025,2026,2027 BACK OVER PREVENTION:SOFTWARE”
+- EV9의 미국 리콜·판매중지 기록은 총 10건이다(2024년 4월 1건, 2024년 5월 1건, 2024년 6월 1건, 2024년 9월 1건, 2024년 10월 1건, 2024년 12월 1건, 2025년 2월 1건, 2026년 1월 1건, 2026년 7월 1건, 2026년 8월 1건).
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: api.nhtsa.gov, 2026-08-22 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=KIA&model=EV9&modelYear=2024>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-EV9@2026-08#1`
+  - 원문: “26V545000 2026-08-22 MY2025,2026 AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:”
+- IONIQ 9의 경쟁 차종인 EV9의 미국 리콜·판매중지 기록은 총 10건이다(2024년 4월 1건, 2024년 5월 1건, 2024년 6월 1건, 2024년 9월 1건, 2024년 10월 1건, 2024년 12월 1건, 2025년 2월 1건, 2026년 1월 1건, 2026년 7월 1건, 2026년 8월 1건).
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-08 · 영향 기간: 2026-08 ~ 2026-08 · 출처: api.nhtsa.gov, 2026-08-22 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=KIA&model=EV9&modelYear=2024>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-EV9@2026-08#1`
+  - 원문: “26V545000 2026-08-22 MY2025,2026 AIR BAGS:SENSOR:OCCUPANT CLASSIFICATION:”
+- EV6의 미국 리콜·판매중지 기록은 총 5건이다(2022년 5월 1건, 2024년 1월 1건, 2024년 3월 1건, 2024년 11월 1건, 2026년 7월 1건).
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: api.nhtsa.gov, 2026-07-03 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=KIA&model=EV6&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-EV6@2026-07#1`
+  - 원문: “26V431000 2026-07-03 MY2022,2023,2024 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC PARK”
+- EV6의 경쟁 차종인 IONIQ 5의 미국 리콜·판매중지 기록은 총 15건이다(2022년 5월 1건, 2024년 2월 1건, 2024년 3월 1건, 2024년 11월 1건, 2025년 2월 2건, 2025년 4월 1건, 2025년 6월 1건, 2025년 7월 1건, 2025년 9월 1건, 2025년 11월 1건, 2026년 1월 1건, 2026년 2월 1건, 2026년 5월 1건, 2026년 7월 1건).
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: api.nhtsa.gov, 2026-07-03 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=HYUNDAI&model=IONIQ%205&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-IONIQ5@2026-07#1`
+  - 원문: “26V432000 2026-07-03 MY2023,2024 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC PARK”
+- IONIQ 5의 경쟁 차종인 EV6의 미국 리콜·판매중지 기록은 총 5건이다(2022년 5월 1건, 2024년 1월 1건, 2024년 3월 1건, 2024년 11월 1건, 2026년 7월 1건).
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: api.nhtsa.gov, 2026-07-03 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=KIA&model=EV6&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-EV6@2026-07#1`
+  - 원문: “26V431000 2026-07-03 MY2022,2023,2024 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC PARK”
+- IONIQ 5의 미국 리콜·판매중지 기록은 총 15건이다(2022년 5월 1건, 2024년 2월 1건, 2024년 3월 1건, 2024년 11월 1건, 2025년 2월 2건, 2025년 4월 1건, 2025년 6월 1건, 2025년 7월 1건, 2025년 9월 1건, 2025년 11월 1건, 2026년 1월 1건, 2026년 2월 1건, 2026년 5월 1건, 2026년 7월 1건).
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 2개) · 기준 시점: 2026-07 · 영향 기간: 2026-07 ~ 2026-07 · 출처: api.nhtsa.gov, 2026-07-03 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=HYUNDAI&model=IONIQ%205&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-IONIQ5@2026-07#1`
+  - 원문: “26V432000 2026-07-03 MY2023,2024 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC PARK”
+- EV6의 경쟁 차종인 Toyota bZ4X의 미국 리콜·판매중지 기록은 총 5건이다(2022년 6월 1건, 2024년 7월 1건, 2025년 9월 1건, 2025년 10월 1건, 2026년 6월 1건).
+  - 대상: EV6 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 2026-06 ~ 2026-06 · 출처: api.nhtsa.gov, 2026-06-18 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=TOYOTA&model=BZ4X&modelYear=2023>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-BZ@2026-06#1`
+  - 원문: “26V393000 2026-06-18 MY2026 ELECTRICAL SYSTEM:PROPULSION SYSTEM”
+- IONIQ 5의 경쟁 차종인 Toyota bZ4X의 미국 리콜·판매중지 기록은 총 5건이다(2022년 6월 1건, 2024년 7월 1건, 2025년 9월 1건, 2025년 10월 1건, 2026년 6월 1건).
+  - 대상: IONIQ 5 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2026-06 · 영향 기간: 2026-06 ~ 2026-06 · 출처: api.nhtsa.gov, 2026-06-18 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=TOYOTA&model=BZ4X&modelYear=2023>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-BZ@2026-06#1`
+  - 원문: “26V393000 2026-06-18 MY2026 ELECTRICAL SYSTEM:PROPULSION SYSTEM”
+- EV9의 경쟁 차종인 BMW iX의 미국 리콜·판매중지 기록은 총 12건이다(2022년 4월 1건, 2022년 7월 2건, 2022년 10월 1건, 2022년 12월 1건, 2023년 1월 1건, 2023년 2월 1건, 2023년 4월 1건, 2023년 6월 2건, 2025년 7월 2건).
+  - 대상: EV9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: api.nhtsa.gov, 2025-07-16 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=IX&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-BMW_IX@2025-07#1`
+  - 원문: “25V470000 2025-07-16 MY2022,2023,2024,2025 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC; 25V395000 2025-07-23 MY2022,2023,2024 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC”
+- IONIQ 9의 경쟁 차종인 BMW iX의 미국 리콜·판매중지 기록은 총 12건이다(2022년 4월 1건, 2022년 7월 2건, 2022년 10월 1건, 2022년 12월 1건, 2023년 1월 1건, 2023년 2월 1건, 2023년 4월 1건, 2023년 6월 2건, 2025년 7월 2건).
+  - 대상: IONIQ 9 · 신뢰 A(T1·확정·출처 1개) · 기준 시점: 2025-07 · 영향 기간: 2025-07 ~ 2025-07 · 출처: api.nhtsa.gov, 2025-07-16 발표 <https://api.nhtsa.gov/recalls/recallsByVehicle?make=BMW&model=IX&modelYear=2022>
+  - 근거: `F-US-SUP-RECALL_STOP_SALE-BMW_IX@2025-07#1`
+  - 원문: “25V470000 2025-07-16 MY2022,2023,2024,2025 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC; 25V395000 2025-07-23 MY2022,2023,2024 ELECTRICAL SYSTEM:PROPULSION SYSTEM:TRAC”

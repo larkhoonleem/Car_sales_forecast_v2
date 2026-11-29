@@ -1,0 +1,51 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 1.0,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 상승(+26.8%) 경로다. (a)는 과거 상관 -0.01로 추가 효과가 0.0%였지만, (b)의 고유가 관련 HEV 판매 +27%(chain 648721-2)와 EU의 연료비 절감 확대 +35%(MI-8496a60b, C)를 감안하되 EV 비중 fit이 24%이고 최근 상승이 DLinear에 일부 반영됐다고 보아 +1.0%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": 0.7,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 추가 효과가 2026-11 +0.2%, 이후 +0.1%이고, (b)는 2026년 유럽 EV 판매 약 +20%(MI-2a2c4fb4, B)를 전망한다. 다만 전망치에는 보조금 외 요인도 포함되고 영국 정책은 유럽 BEV의 17.0%에만 직접 작용하므로 +0.7%로 제한한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.3,
+  "basis_used": "b",
+  "rationale": "V_CHARGE>C_EVSHARE는 측정된 (a)가 없지만 영국의 충전기 지원이 소켓당 £350(MI-3725fd2e, A), 가정용은 비용의 75%·최대 £500(MI-b02cbdbf, A)라는 시장 정보가 있다. 영국 비중 17.0%와 충전 인프라의 긴 시차, 낮은 지도 설명력을 반영해 +0.3%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_UNEMP>C_MARKET": {
+  "rule": "V_UNEMP>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 과거 관계가 가설과 반대이고 최근 추가 변화도 없어 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 간접 수치이며 C_MARKET fit도 0%이므로 별도 하향 효과를 적용하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격 상승에 따른 기존 기여 -0.7%가 대부분 실적에 반영됐고 미반영 효과는 +0.0%다. (b)의 미국 판매 +12.7%(chain 644021-1)는 유럽 가격 효과와 직접 관련이 없어, C_MARKET fit 0%를 고려해 0.0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_INCENT>C_SHARE의 (a)는 Volvo 인센티브가 전년 대비 +0%라는 합성 데이터이므로 방향만 참고하며 크기는 적용하지 않는다; 재고일수 → 인센티브라는 상류 귀속도 따로 더하지 않는다. (b)의 인센티브 주도 글로벌 판매 +5%(chain t1-96547f185529-10)는 간접 사례이고, 기아의 유럽 인센티브 확대(MI-ebd1ccdd, B)는 Volvo 자체 인센티브가 아니어서 0.0%로 판단한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 정량 (a)는 없지만 IONIQ 3의 2026년 8월 유럽 출시·497km 주행거리(MI-4c7e411e, A)와 9월부터의 터키 생산 확대(MI-3495cefe, B)가 EX30의 점유율에 하방 요인이다. 실제 가격·할인 폭은 확인되지 않았고 EX30의 최근 독일 판매가 급증했으므로 -0.8%로 보수적으로 반영한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

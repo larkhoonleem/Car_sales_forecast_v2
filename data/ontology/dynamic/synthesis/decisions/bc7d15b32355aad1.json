@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.3,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄로 미국 휘발유 가격이 $3.06에서 $4.45로 오른 뒤 아직 반영되지 않은 (a) 효과가 2026-11 +4.7%에서 2027-04 +2.1%로 약화되는 점을 적용했다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 고유가 방향을 지지하지만 BEV·bZ4X에 간접적이므로, 설명력 68%를 감안해 (a)의 6개월 평균인 +3.3%를 더 신뢰했다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 전기요금의 최근 추가 변화가 +0.15%에 불과하고 과거 상관도 가설과 반대여서 효과를 0.0%로 계산했다. 별도의 (b) 수치가 없어 DLinear에 추가 보정하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 세액공제 종료 충격이 최근 실적과 DLinear에 대부분 반영돼 추가 효과가 0.0%지만, (b)는 미국 EV 비중이 6.9%로 전년 대비 1.9%p 하락했다고 제시한다(chain t1-412e7226d950-6). 보조금 폐지의 수요 둔화를 확인한 MI B(chain MI-cd7b763b)도 고려하되 EV 비중 설명력 68%와 중복 반영 위험 때문에 -0.5%만 적용했다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 정량 (a)가 없고, (b)의 미국 EV 소매 비중 전망 하향 12%→9%(chain t1-075085fce4b7-10)와 2026년 연방 충전지원 종료 관련 MI B 두 건을 근거로 삼았다. 다만 NEVI 지원 충전소는 이후에도 개장하고 해당 전망은 충전 인프라만의 효과가 아니므로 -0.5%로 보수적으로 반영했다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 관세 이후 신차 가격 상승 중 미반영분에 대해 2026-11~-12 -0.3%, 이후 -0.2~-0.1%를 제시한다. (b)의 관세 우려 선수요 17.3만대(chain t1-f702216f6706-1)는 과거의 시점 이동 효과이고 C_MARKET 설명력이 0%이므로, 현재 가격 효과는 (a) 평균 수준인 -0.2%만 적용했다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 일본산 bZ4X의 관세 노출이 2025-04 이후 판매와 DLinear에 이미 반영됐고 예측 기간에 새 정책 일정이 없어 추가 효과를 0.0%로 본다. (b)의 미국 전체 판매 -11.4%와 소매 -13.3%(chain t1-412e7226d950-1)는 전년의 관세 선수요 기저 영향으로 bZ4X 점유율 효과가 아니므로 별도 차감하지 않는다."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "key": [
+  "E_TARIFF>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-412e7226d950-9",
+   "value_text": "approximately 173,000 additional purchases",
+   "value_pct": null,
+   "period": "2025년 3~4월",
+   "scope": "미국 전체 신차 판매(관세발 선구매)",
+   "relevance": "indirect",
+   "note": "증권사 외 리서치(J.D. Power/GlobalData). 관세 선구매로 앞당겨진 판매 대수이며 이후 반작용이 있었음. 전체 시장 기준이고 EV나 해당 차종 점유율 수치는 아님.",
+   "date": "2026-03-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "2025년 관세발 선구매는 3~4월 판매를 늘린 뒤 후속 월 판매를 억누르는 반작용을 일으켰다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-3-26-jd-power-globaldata-us-automotive-forecast-for-march-2026",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-f702216f6706-1",
+   "value_text": "173,000 vehicles",
+   "value_pct": null,
+   "period": "2025년 3~4월",
+   "scope": "미국 전체 신차 판매(관세 가격 인상 우려)",
+   "relevance": "indirect",
+   "note": "리서치(J.D. Power/GlobalData). 관세 우려로 판매가 급증한 규모이며 이후 둔화됨. 전체 시장 기준임.",
+   "date": "2025-12-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "관세발 가격 인상 우려로 2025년 3~4월 미국 신차 판매가 17만3천 대 증가했다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-12-26-jd-power-globaldata-forecast-december-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-412e7226d950-1",
+   "value_text": "total sales down 11.4%",
+   "value_pct": -11.4,
+   "period": "2026년 3월 YoY",
+   "scope": "미국 전체 신차 판매",
+   "relevance": "indirect",
+   "note": "리서치(J.D. Power/GlobalData). 2025년 관세 선구매로 높아진 비교 기준 때문에 나타난 감소임. 전체 시장 기준임.",
+   "date": "2026-03-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "미국 3월 전체 신차 판매의 전년 대비 감소는 2025년 3월 관세 우려에 따른 선구매로 비교 기준이 비정상적으로 높았기 때문이다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-3-26-jd-power-globaldata-us-automotive-forecast-for-march-2026",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-412e7226d950-2",
+   "value_text": "a 13.3% decrease from March 2025",
+   "value_pct": -13.3,
+   "period": "2026년 3월 YoY",
+   "scope": "미국 신차 소매 판매",
+   "relevance": "indirect",
+   "note": "리서치(J.D. Power/GlobalData). 관세 선구매 기저효과로 인한 감소임. 전체 소매 시장 기준임.",
+   "date": "2026-03-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "미국 3월 소매 신차 판매는 전년의 관세 선구매로 높아진 비교 기준 때문에 전년 대비 감소할 전망이다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-3-26-jd-power-globaldata-us-automotive-forecast-for-march-2026",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "644021-1",
+   "value_text": "+12.7%",
+   "value_pct": 12.7,
+   "period": "2025년 9월 YoY",
+   "scope": "현대차 미국 판매(26.1만대)",
+   "relevance": "indirect",
+   "note": "SK증권 리포트. 관세 인상 전 구매 수요 등이 호조 요인으로 언급됨. 전체 판매 기준이며 EV 점유율 수치는 아님.",
+   "date": "2025-10-13",
+   "source": "SK증권",
+   "claim": "미국 판매량이 26.1만대로 전년 대비 12.7% 증가해 역대 최대를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=644021",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "642757-6",
+   "value_text": "2.5만대",
+   "value_pct": null,
+   "period": "2025년 7월 이후 계획",
+   "scope": "기아 미국 생산 수출 물량의 미국 판매 전환",
+   "relevance": "indirect",
+   "note": "SK증권 리포트. 관세 대응을 위한 비가격 조치로 미국 판매에 추가되는 물량임.",
+   "date": "2025-07-28",
+   "source": "SK증권",
+   "claim": "미국 생산 수출 물량 2.5만대를 미국 판매로 전환할 계획이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=642757",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

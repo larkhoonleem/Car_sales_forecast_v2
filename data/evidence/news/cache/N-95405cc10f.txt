@@ -1,0 +1,35 @@
+Sign up with your email below to instantly access member features, newsletters and exclusive Insider perks
+By submitting your information you agree to the Terms & Conditions and Privacy Policy and are aged 16 or over.
+Welcome to TechRadar Insider ! Hi , Your membership journey starts here.
+Keep exploring and earning more as a member.
+News, deals, reviews, guides and more on the newest computing gadgets
+Start exploring exclusive deals, expert advice and more
+Unlock and manage exclusive Techradar member rewards.
+Our readers' most-wanted products, with the price and the saving at a glance.
+Prices were correct when checked but can change. We may earn a commission when you buy through these links.
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+Unlock instant access to exclusive member features.
+Get full access to premium articles, exclusive features and a growing list of member rewards.
+(Image credit: Hyundai) {alert('Link copied')}).catch(err => {console.error('Failed to copy: ', err)})" data-platform="copy_link" data-action="" class="font-ui-heading py-2 text-sm text-neutral-700 hover:bg-neutral-100 transition-colors no-underline block cursor-pointer border-0 bg-transparent w-full text-left normal-case" aria-label="Copy link" role="menuitem" data-analytics-id="article-social" analytics-label="utility-bar-social-share-copy-link" analytics-name="utility-bar-secondary" data-mrf-recirculation="article-social"> Copy link Facebook X Whatsapp Reddit Pinterest Flipboard Threads Email Instagram Share this article 0 Join the conversation Follow us Add us as a preferred source on Google Newsletter Subscribe to our newsletter Analysis of more than 500,000 used EV battery tests reveals long-term health The Hyundai Ioniq 5 emerges as one of the strongest performers The study also reveals huge variation between individual cars A new study, which has looked at 500,000 independent EV battery health tests , has revealed which electric cars boast the most battery capacity as they age — and which models suffer the biggest losses over time.
+The data comes from Austrian battery diagnostics company Aviloo ( via InsideEVs ), which has analyzed used EVs across 20 popular models between 2022 and 2026.
+The company says the new Aviloo Certified EV Battery Report is the world's largest independent study of used EV battery health, drawing on a wider database of more than one million tests from across the globe.
+And while the results are broadly good news for EV owners, there are some surprisingly big differences between models.
+Cutting to the chase for a second, the standout performer is the Hyundai Ioniq 5 , which recorded a median State of Health (SoH) of 97.2% at 50,000 m (31,000 miles) and 95% at 100,000km — or around 62,000 miles. Even at at 150,000km (93,000 miles), it still retained 92.8% of its original Sate of Health.
+That puts it comfortably ahead of the Tesla Model Y, which recorded a median SoH of 90.3% at 150,000 km. The Tesla Model 3 was lower still, at 88.94%.
+At the other end of the table, smaller EVs with relatively small batteries performed less well.
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+The Nissan Leaf ZE1 generation with its smaller 40kWh battery, for example, recorded 86.67% at 150,000 km, while the Renault Zoe of the same era managed 87.33% and the first generation Mini Cooper SE 87.11%.
+The really interesting part of Aviloo’s data isn't simply which model wins. It's how much individual cars can vary from the median.
+For example, at 150,000km, 99% of Tesla Model Ys in the dataset fell between 82.9% and 94.9% battery SoH. For the BMW i4, the range was 87.5% to 96.9%.
+That means two seemingly identical used EVs with the same mileage can have "dramatically different" battery health — and therefore potentially very different real-world ranges and performance.
+Marcus Berger, CEO of Aviloo said: "The truth in this data is that averages hide a lot. Yes, EV batteries are aging better than the ‘they wear out fast’ myth suggests — but that's not the most useful thing this report tells you.
+"What matters is that battery health varies significantly between models, and even more between individual cars of the same model".
+This is where Aviloo says its independent Flash tests are important, rather than used car buyers relying on the State of Health figure displayed by the vehicle’s computer systems.
+The company says that climate, charging behavior, battery chemistry and keeping a vehicle at high charge for extended periods are all factors that can easily influence degradation.
+But as we have seen with plenty of other EV battery reports like this , the overall message is reassuring.
+Most of the EVs in the study retained around 90% or more of their original battery capacity after 150,000km (around 93,000 miles), suggesting that fears of EV batteries clogging up landfill sites are increasingly difficult to square with the real-world data.
+Follow TechRadar on Google News and add us as a preferred source to get our expert news, reviews, and opinion in your feeds.
+Leon Poultney EVs correspondent Leon has been navigating a world where automotive and tech collide for almost 20 years, reporting on everything from in-car entertainment to robotised manufacturing plants. Currently, EVs are the focus of his attentions, but give it a few years and it will be electric vertical take-off and landing craft. Outside of work hours, he can be found tinkering with distinctly analogue motorcycles, because electric motors are no replacement for an old Honda inline four.
+You must confirm your public display name before commenting
+Please logout and then login again, you will then be prompted to enter your display name.

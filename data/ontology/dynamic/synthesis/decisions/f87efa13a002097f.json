@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 7.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 원인은 이란 전쟁·호르무즈 봉쇄로 오른 연료 가격(휘발유 $3.06→$4.48, +46%)입니다. (a)가 계산한 미반영 추가 효과는 10월 +8.1%에서 3월 +3.6%로 줄어듭니다. (b)에는 직접 수치가 없고 HEV 쏠림 근거(t1-cf30c7afedce-10, 648721-4, 간접)만 있어 (a)를 주로 믿되, 7~9월 급증(월 3.5~3.8만대)이 일부 반영됐다고 보고 첫 달을 +7%로 소폭 낮춰 이후 (a) 경로대로 줄입니다(C_EVSHARE fit 68%)."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 과거 데이터의 방향이 가설과 반대(상관 +0.13)라 (a)가 0입니다. 전기요금 상승도 +4.4% YoY로 평상 범위 안이고 (b) 수치가 없어 0으로 둡니다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 원인은 2025-09-30 세액공제 종료입니다(MI A Rivian 10-Q, J.D. Power t1-412e7226d950-6: EV 비중 6.9%, -1.9%p). 종료 후 12개월이 지나 전년 기저도 이미 공제 없는 구간이고 (a)도 추가 효과 0%(대부분 반영)라서 DLinear에 이미 들어갔다고 보고 0으로 둡니다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE: 세액공제 종료(2025-09) 이후 Model Y와 경쟁차의 지원액 차이가 0 USD로 같아졌습니다. (a)는 방향이 반대라 0이고, (b)(645007-2 EV 점유율 12%→6%)는 시장 전체 효과이지 차종 간 차이가 아니므로 0으로 둡니다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE: (a)가 없고, MI B(IEA·NEVI 2026년 종료, MI-13891c37·MI-981321c7)는 하향 방향을 가리킵니다. 다만 NEVI 지원 충전소가 몇 년간 계속 열리고 Tesla는 자체 Supercharger망이 있어 노출이 작으므로 -0.5%로 보수적으로 잡습니다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET의 원인은 미국 수입차 관세 25%로 오른 신차 가격(+0.6%)입니다. (a)는 -0.3%이고, (b) 수치(t1-f702216f6706-1 17.3만대 선구매)는 2025년 일회성이라 적용하지 않습니다. C_MARKET fit이 0%로 지도 설명력이 낮아 -0.2%로 줄입니다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "a",
+   "rationale": "E_TARIFF>C_SHARE: Model Y는 프리몬트·오스틴에서 현지 생산해 관세 노출이 없습니다((a) tariff_exposure 없음). MI C 5건(EV 연방세 검토 MI-222d1d79, CAFE 집행 약화 MI-bb01025c)은 간접 사실이고 점유율이 아닌 시장 전체 이야기라서 0으로 둡니다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE: Tesla 인센티브 +11% YoY는 합성 데이터라 방향만 봅니다. MI C 2건(블랙프라이데이 할인 MI-b3a38278, 대당 $1만 보전 MI-fe734560)은 업계 공통 할인이라 Model Y 점유율에 미치는 상대 효과를 근거로 삼기 어렵습니다. 따라서 0으로 둡니다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE: (a)가 없고, MI C 2건 중 Model Y L(3열) 출시(MI-3c914fc7, 2026-07)가 점유율에 상방 요인입니다. 다만 이 효과는 7~9월 실적에 이미 일부 나타났습니다. (b)의 테슬라 가격 인하 수치(t1-43d20b741b94-3, 2023년)는 오래됐고 등급도 C라 +0.5%로 보수적으로 잡습니다.)"
+  }
+ ]
+}

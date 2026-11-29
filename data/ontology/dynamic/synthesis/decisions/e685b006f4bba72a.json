@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄로 연료가격이 2026-02 대비 +26.8% 올랐음에도 과거 상관이 -0.01이라 +0.0%로 계산됐다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 유럽 BEV에 간접적이므로 낮게 믿되, 고유가의 EV 경제성 개선과 유럽에서 정책 영향이 더 크다는 점을 반영해 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영분 +0.1~+0.2%이고, (b)는 2026년 유럽 EV 판매 약 +20% 전망(chain MI-2a2c4fb4, MI B)이다. 다만 연간 시장 전망 대부분이 최근 실적과 DLinear에 반영됐고 C_EVSHARE fit도 24%에 불과하며, 영국 지원은 유럽 BEV의 17.0%에만 작용하므로 +0.5%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.3,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 (a) 실측 효과가 없고, (b)의 서유럽 xEV 비중 40%→49%(chain 638523-6)는 충전 인프라만의 효과가 아닌 간접 수치다. 영국 충전기 지원 사실은 MI A지만 영국 비중이 17.0%이고 판매 전환 시차도 있어 +0.3%만 반영한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률 미반영 변화가 0이고 과거 관계도 가설과 반대여서 +0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률 효과를 분리하지 못하며 C_MARKET fit이 0%이므로 추가 효과를 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승에 따른 -0.7%가 대부분 실적에 반영됐고 최근 미반영분은 +0.0%다. (b)의 미국 현대차 판매 +12.7%(chain 644021-1)는 유럽 가격 효과와 범위가 맞지 않아 신뢰하지 않고 0%로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: E_TARIFF>C_SHARE는 예측 기간에 적용되는 유럽 관세 일정이나 (a) 실측치가 없고, (b)의 중국산 수입 EV 비중 20% 미만(chain MI-84881c20, MI C)은 아이오닉 9의 관세 효과가 아니다. 리콜 정보도 관세 경로와 무관하므로 0%로 둔다.)"
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 12.5,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 파업 전후 아이오닉 9 등록 126대와 103대를 비교해 정상화 효과를 +22.3%로 계산했고, (b)는 파업 생산 차질 약 5.5만대(chain 653013-1)와 현대차 유럽 판매 -9.8%(chain 651034-3)를 제시한다. 정상화 방향은 신뢰하지만 DLinear가 이미 일부 반등을 담았고 차종별 배분이 불확실해 +12.5%로 축소한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 (a)가 합성 데이터상 인센티브 +3%에 그쳐 크기를 적용할 수 없고, (b)의 인센티브 주도 글로벌 판매 +5%(chain t1-96547f185529-10)도 중국 사례여서 간접적이다. 아이오닉 9의 영국 £1,000 지원은 MI C이고 영국 비중이 17.0%이므로 +0.5%만 반영하며, 재고→인센티브 귀속은 별도로 더하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 경쟁차 가격·할인이 아이오닉 9 점유율을 얼마나 낮추는지 보여주는 (a)나 (b) 효과 수치가 없다. IONIQ 3 출시와 주행거리 정보는 가격 할인 효과가 아니므로 이 edge에는 0%를 적용한다.)"
+  }
+ ]
+}

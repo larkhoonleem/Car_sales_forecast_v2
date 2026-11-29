@@ -1,0 +1,22 @@
+{
+ "decisions": [
+  {
+   "rule": "MI1",
+   "effect_pct": -12,
+   "basis_used": "b",
+   "rationale": "실측 (a)는 없으며, 공식 A등급 자료는 세액공제 종료를 확인한다. 미국 EV 비중이 12%에서 6%로 급락했다는 B등급 분석(chain_id 645007-2)을 주로 보되, 현대차 미국 BEV 전망은 -0.8%에 그친다는 B등급 수치(chain_id MI-c8682086)와 최근 급락이 DLinear에 일부 반영된 점을 감안해 -12%로 축소했다."
+  },
+  {
+   "rule": "MI4",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "실측 (a)는 없고, 연방 지원 종료 신호는 B등급이지만 A등급 수치상 2025년 미국 공공 충전기 신규 설치가 20% 증가하고 급속·초급속 충전기도 30% 늘었다(chain_id MI-e92ffa18). 이미 구축된 인프라와 향후 NEVI 충전소 개소가 정책 종료 충격을 완충하므로 -1%만 반영했다."
+  },
+  {
+   "rule": "MI5",
+   "effect_pct": -4,
+   "basis_used": "b",
+   "rationale": "GM·Ford의 수요 둔화 전망은 A등급이지만, GM은 현행 Chevrolet EV 판매 지속도 확인했고 미국 Hyundai EV 판매가 2026년 2월 +6%(chain_id MI-400dddd3), 5월 +10%(chain_id MI-16c271ea)였다는 A등급 수치가 하방을 제한한다. Equinox EV의 최근 급락이 DLinear에 상당 부분 반영됐다고 보고 추가 효과는 -4%로 보수적으로 정했다."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 4.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄 → 미국 휘발유 $3.06→$4.45(+45%)의 미반영분으로 (a) +4.7%(11월, 4월 +2.1%로 체감)이며, DLinear(2,357대)가 최근 3개월 평균(약 3,100대)보다 낮아 유가 효과를 담지 못했다고 본다. (b)는 고유가발 친환경차 수요 증가 방향(648721-3, HEV 비중 24.8% 648721-4, 간접)만 있어 (a)를 주로 믿되, EV 비중 설명력 68%를 감안해 첫 달 +4.0%로 다소 낮게 잡고 월별 체감 패턴은 (a)를 따른다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE: 전기요금 +4.4% YoY는 평상 범위(-0.6σ)이고 과거 관계가 가설과 반대(상관 +0.13)라 (a) 0이며 (b) 수치도 없어 0으로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE: (a)는 지원 규모 변화가 없어 0이고, (b)의 EV 비중 -1.9%p(t1-412e7226d950-6)·-2.9%p(t1-2d394a740907-4)는 2025-09 세액공제 종료 충격으로 이미 실적과 DLinear에 반영됐다. MI는 캘리포니아 리베이트(C 등급) 상승과 보조금 축소(B) 하강이 엇갈려 순합 0이므로 추가하지 않는다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE: (a) 측정값은 없고, MI는 NEVI 연방 충전 지원 2026년 종료(B 등급, MI-13891c37·MI-981321c7) 등 하강 우위(순합 -4)다. 다만 IEA도 기존 배정 충전소가 몇 년간 계속 개소한다고 해 효과가 느리므로 -0.5%로 보수적으로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET: 관세(2025-04) → 신차 가격 +0.7%의 미반영분으로 (a) -0.3%이나, 시장 수요 설명력(fit)이 0%로 지도 밖 요인이 커 -0.2%로 축소한다. (b) 17.3만대 선구매(t1-f702216f6706-1) 등은 2025년 과거 구간이라 이번 예측에 쓰지 않는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE: bZ4X는 일본산 수입으로 관세 노출이지만 (a)는 2025-04 이후 판매 수준에 이미 반영됐다고 보고 0이다. MI는 EV 연방 연간세 검토·로드아일랜드 등록 할증료 등 하강 4건이 모두 C 등급(간접)이고 대부분 검토 단계라 -0.5%만 반영한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE: Toyota 인센티브 +9% YoY는 합성 데이터라 크기를 적용하지 않고, 블랙프라이데이 EV 할인 최대 $2.5만(C 등급, MI-b3a38278)은 계절적 할인으로 DLinear의 연말 패턴에 담겨 있다고 보아 0으로 둔다."
+  }
+ ]
+}

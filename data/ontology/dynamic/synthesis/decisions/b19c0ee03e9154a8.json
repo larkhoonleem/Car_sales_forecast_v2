@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄로 휘발유 가격이 $3.06에서 $4.45로 상승한 데 따른 (a) 추가 효과 +4.7%→+2.1%를 기본으로 본다. 다만 (b)의 +27%는 글로벌 HEV 판매 수치로 간접적이다(chain 648721-2). EV 비중 fit이 0%이고 DLinear의 반등에도 일부 반영됐다고 판단해 +2.0%로 축소한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 전기요금과 BEV 비중의 과거 관계가 가설과 반대이고 미반영 변화도 +0.15%에 그쳐 효과를 0%로 계산했으며, 비교할 (b) 수치도 없다. 따라서 공식통계 기반이지만 인과 방향이 확인되지 않아 0%를 적용한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.4,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 (a)가 없고, (b)에서 미국 보조금 폐지에 따른 현대차 미국 BEV 물량 전망이 -0.8%로 제시됐다(MI-c8682086, MI B). 세액공제 종료 영향은 최근 실적과 DLinear에 상당 부분 반영됐고 EV 비중 fit도 0%이므로 절반인 -0.4%만 추가 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없으며, (b)의 미국 EV 비중 전망 12%→9%(chain t1-075085fce4b7-10)는 2024년 자료로 충전 지원 종료의 독립 효과를 나타내지 않는다. NEVI 지원 종료 관련 MI도 B등급이고 신규 충전소 개장은 계속될 예정이어서 정량 효과는 0%로 둔다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 수입차 관세 이후 가격 상승에 따른 (a) 미반영 효과가 -0.3%→-0.1%다. (b)의 +11.3%(chain t1-7c66e4460504-8)와 17.3만대 추가 판매(chain t1-f702216f6706-1)는 관세 전 선구매 수치여서 현재 효과로 옮기지 않고, 시장 수요 fit 0%를 감안해 -0.2%만 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 합성 인센티브 신호를 크기에 쓰지 않고, Hyundai EV 고객 대상 IONNA 충전요금 10% 할인이라는 공식 A등급 사실(MI-102e6f66)만 반영한다. 재고일수→인센티브는 상류 귀속일 뿐 별도 가산하지 않으며, 혜택 범위가 제한적이어서 점유율 효과는 +0.5%로 보수적으로 잡는다."
+  },
+  {
+   "rule": "V_AGE>C_SHARE",
+   "effect_pct": 3.5,
+   "basis_used": "both",
+   "rationale": "V_AGE>C_SHARE의 (a)는 출시 18개월차 비교차종 성숙 곡선에 따라 +13.5%지만, 아이오닉 9 실적이 2026년 5월 1,145대에서 10월 169대로 급감해 해당 곡선의 직접 적용을 지지하지 않는다. (b)의 +9.7% YoY도 다른 지역·차종의 간접 신차 효과다(chain 650805-2). DLinear 자체가 큰 반등을 예측하고 있어 허용 범위 하단인 +3.5%만 적용한다."
+  }
+ ]
+}

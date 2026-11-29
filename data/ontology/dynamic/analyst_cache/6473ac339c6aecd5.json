@@ -1,0 +1,38 @@
+{
+ "key": [
+  "V_RIVAL_PRICE>C_SHARE",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "651050-2",
+   "value_text": "99.2만대",
+   "value_pct": null,
+   "period": "기간 미기재",
+   "scope": "현대자동차 자동차부문 판매량",
+   "relevance": "indirect",
+   "note": "북미·유럽 판매 부진 및 인센티브 증가와 함께 제시된 전체 자동차부문 판매량으로, EU EV 차종 점유율에 대해서는 간접 수치.",
+   "date": "2026-07-24",
+   "source": "한화투자증권",
+   "claim": "북미·유럽 판매 부진을 만회하기 위한 인센티브 지급이 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651050",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "651050-2",
+   "value_text": "-6.9%",
+   "value_pct": -6.9,
+   "period": "기간 미기재",
+   "scope": "현대자동차 자동차부문 판매량",
+   "relevance": "indirect",
+   "note": "북미·유럽 판매 부진 및 인센티브 증가와 함께 제시된 전체 자동차부문 판매 감소율로, EU EV 차종 점유율에 대해서는 간접 수치.",
+   "date": "2026-07-24",
+   "source": "한화투자증권",
+   "claim": "북미·유럽 판매 부진을 만회하기 위한 인센티브 지급이 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651050",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

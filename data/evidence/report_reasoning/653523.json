@@ -1,0 +1,426 @@
+{
+  "report_idx": "653523",
+  "company": "Hyundai",
+  "date": "2026-10-30",
+  "brokerage": "iM증권",
+  "title": "현대차(005380) 26.3Q Review: 이제 올라가야 할 때",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653523",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-28T02:42:30+00:00",
+  "input_chars": {
+    "raw": 17795,
+    "cleaned": 6160,
+    "sent": 6160
+  },
+  "usage": {
+    "completion_tokens": 5939,
+    "prompt_tokens": 6031,
+    "total_tokens": 11970,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2199,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 3987,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 35,
+    "verified": 35
+  },
+  "volume_stance": "mixed",
+  "summary": "26.3Q에는 화재·파업에 따른 생산 차질과 유럽의 EV 라인업 열위·중국 업체와의 경쟁으로 판매가 감소해 연간 가이던스가 하향됐으나, 26.4Q부터 생산 정상화와 아반떼·투싼·아이오닉 3 등 신차 효과로 반등을 전망한다.",
+  "chains": [
+    {
+      "claim": "26.3Q 생산대수가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "production",
+      "horizon": "26.3Q",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "26.2Q 안전 공업 화재에 이어 26.3Q 파업이 발생했다.",
+          "quote": "26.2Q 안전 공업 화재에 이어 26.3Q에 발생한 파업의 영향으로 생산대수는 감소.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "안전 공업 화재와 파업 발생 → 국내 공장 생산 차질 → 생산대수 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "감소",
+      "quote": "26.2Q 안전 공업 화재에 이어 26.3Q에 발생한 파업의 영향으로 생산대수는 감소.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 공장의 생산 차질로 내수 판매가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.3Q",
+      "region": "국내",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "화재와 파업으로 국내 공장 생산에 차질이 발생했다.",
+          "quote": "국내 공장에서의 생산 차질은 내수 판매에 더해 수출 감소, 즉전체적인 판매 축소로 연결됨.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 공장 생산 차질 → 내수 공급 감소 → 내수 판매 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "연결됨",
+      "quote": "국내 공장에서의 생산 차질은 내수 판매에 더해 수출 감소, 즉전체적인 판매 축소로 연결됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "국내 공장 생산 차질로 수출과 전체 도매 판매가 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.3Q",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "화재와 파업으로 국내 공장 생산에 차질이 발생했다.",
+          "quote": "국내 공장에서의 생산 차질은 내수 판매에 더해 수출 감소, 즉전체적인 판매 축소로 연결됨.",
+          "quote_verified": true
+        },
+        {
+          "type": "fact",
+          "text": "26.3Q 도매 판매는 91.8만대로 전년 동기 대비 11.5% 감소했다.",
+          "quote": "② Q: 26.3Q 도매 판매 대수는 91.8만대로 전년 동기 대비 11.5% 감소",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 공장 생산 차질 → 수출 물량 감소 → 글로벌 도매 판매 축소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "연결됨",
+      "quote": "국내 공장에서의 생산 차질은 내수 판매에 더해 수출 감소, 즉전체적인 판매 축소로 연결됨.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 도매 판매 가이던스가 416만대에서 400만대로 하향됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "26.3Q 누적 도매 판매가 288만대에 그쳐 기존 가이던스 달성이 어려워졌다.",
+          "quote": "현대차는 2026년 도매 판매 가이던스를 416만대에서 400만대로 하향 조정했다. 26.3Q 누적 도매 판매 대수는 288만대이기에 하향 조정은 불가피했다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "26.3Q 누적 도매 판매 288만대 → 기존 연간 목표 달성 난도 상승 → 2026년 가이던스 400만대로 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "불가피했다",
+      "quote": "현대차는 2026년 도매 판매 가이던스를 416만대에서 400만대로 하향 조정했다. 26.3Q 누적 도매 판매 대수는 288만대이기에 하향 조정은 불가피했다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.4Q 도매 판매는 약 110만대를 목표로 하며 생산 정상화와 신차 효과에 따른 반등 가능성이 있다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.4Q",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "guidance",
+          "text": "신규 가이던스상 26.4Q 판매 목표는 약 110만대다.",
+          "quote": "단 신규가이던스에 따르면 26.4Q 판매 목표는 약 110만대 수준이라는 것인데, 아반떼, 투싼, 주요 모델 페이스리프트, GV80 HEV 등의 신차 효과가 얼마나 나타날지가 관건일것이다",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "26.4Q부터 생산 관련 노이즈가 발생하지 않을 전망이다.",
+          "quote": "26.4Q부터 생산 관련 노이즈는 발생하지않을 전망. 이에 더해 아반떼, 투싼 등의 신차 판매 효과를 통한 반등 가능.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "아반떼·투싼 등 신차 판매 효과가 기대된다.",
+          "quote": "이에 더해 아반떼, 투싼 등의 신차 판매 효과를 통한 반등 가능.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "생산 관련 노이즈 해소와 아반떼·투싼 등 신차 출시 → 생산·수요 회복 → 26.4Q 도매 판매 반등",
+      "conditions_risks": [
+        {
+          "text": "아반떼·투싼·페이스리프트·GV80 HEV의 신차 효과가 실제로 얼마나 나타날지가 관건이다.",
+          "quote": "아반떼, 투싼, 주요 모델 페이스리프트, GV80 HEV 등의 신차 효과가 얼마나 나타날지가 관건일것이다",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "반등 가능",
+      "quote": "26.4Q부터 생산 관련 노이즈는 발생하지않을 전망. 이에 더해 아반떼, 투싼 등의 신차 판매 효과를 통한 반등 가능.",
+      "quote_verified": true
+    },
+    {
+      "claim": "내수 판매 업황은 아반떼와 투싼의 신차 효과를 바탕으로 점진적으로 개선될 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "미명시",
+      "region": "국내",
+      "segment": "아반떼·투싼",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "국내 판매 볼륨이 큰 아반떼와 투싼의 신차 효과가 기대된다.",
+          "quote": "생산 차질외에도 Tesla 및 중국 OEM들의 시장 침투가 우려됨은 분명하지만, 주력 차종 중에서도국내 판매 볼륨이 큰 아반떼와 투싼의 신차 효과는 분명 기대되는 지점이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "guidance",
+          "text": "취약 지역 판매 업황은 내수부터 점진적으로 개선될 전망이다.",
+          "quote": "취약 지역 판매 업황의 경우에도 내수를 시작으로 점진적으로 개선될 것이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 판매 비중이 큰 아반떼·투싼 신차 출시 → 신차 수요 유입 → 내수 판매 업황 개선",
+      "conditions_risks": [
+        {
+          "text": "Tesla와 중국 OEM의 시장 침투가 판매 회복을 제약할 수 있다.",
+          "quote": "생산 차질외에도 Tesla 및 중국 OEM들의 시장 침투가 우려됨은 분명하지만, 주력 차종 중에서도국내 판매 볼륨이 큰 아반떼와 투싼의 신차 효과는 분명 기대되는 지점이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "demand_market"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "개선될 것이다",
+      "quote": "취약 지역 판매 업황의 경우에도 내수를 시작으로 점진적으로 개선될 것이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.3Q 미국 HEV 도매 판매가 소폭 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.3Q",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "국내 공장 생산 감소로 미국향 수출이 부진했다.",
+          "quote": "미국의 경우 국내 공장 생산감소에 따른 수출 부진으로 도매 판매는 소폭 감소했으나, 판매 비중은 25.2%로 전반적인 믹스는 직전 분기와 유사.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 공장 생산 감소 → 미국향 수출 부진 → 미국 HEV 도매 판매 소폭 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "소폭 감소",
+      "quote": "미국의 경우 국내 공장 생산감소에 따른 수출 부진으로 도매 판매는 소폭 감소했으나, 판매 비중은 25.2%로 전반적인 믹스는 직전 분기와 유사.",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.3Q 미국 HEV 판매 비중은 25.2%로 직전 분기와 유사했다.",
+      "causal_type": "result_explanation",
+      "direction": "flat",
+      "metric": "mix",
+      "horizon": "26.3Q",
+      "region": "미국",
+      "segment": "HEV",
+      "evidence": [
+        {
+          "type": "comparison",
+          "text": "생산 감소와 수출 부진에도 HEV 판매 비중은 25.2%를 유지했다.",
+          "quote": "미국의 경우 국내 공장 생산감소에 따른 수출 부진으로 도매 판매는 소폭 감소했으나, 판매 비중은 25.2%로 전반적인 믹스는 직전 분기와 유사.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 생산 감소와 수출 부진 → 미국 도매 판매 감소에도 HEV 비중 유지 → 전반적인 믹스는 전분기와 유사",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "유사",
+      "quote": "미국의 경우 국내 공장 생산감소에 따른 수출 부진으로 도매 판매는 소폭 감소했으나, 판매 비중은 25.2%로 전반적인 믹스는 직전 분기와 유사.",
+      "quote_verified": true
+    },
+    {
+      "claim": "26.3Q 유럽 도매 판매는 전년 동기 대비 18.1% 감소했다.",
+      "causal_type": "miss_attribution",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "26.3Q",
+      "region": "유럽",
+      "segment": "전체·EV",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "현대차 유럽 도매 판매가 전년 동기 대비 18.1% 감소했다.",
+          "quote": "26.3Q 현대차 내수, 유럽 도매 판매는 전년 동기 대비 각 27.2%, 18.1% 감소했다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV 라인업이 상대적으로 빈약하고 중국 업체와의 경쟁이 심화됐다.",
+          "quote": "특히 유럽에서의 부진은 EV 라인업이 상대적으로 빈약하고, 중국 업체와의 경쟁이 심화되고 있다는 구조적문제에서 출발하기에, 투자자들은 26년을 넘어 27, 28년의 성장까지 우려하고 있다",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "상대적으로 빈약한 EV 라인업과 중국 업체 경쟁 심화 → 유럽 상품 경쟁력·수요 대응력 약화 → 유럽 도매 판매 부진",
+      "conditions_risks": [
+        {
+          "text": "EV 라인업 열위와 중국 업체 경쟁 심화가 구조적 문제로 지적됐다.",
+          "quote": "특히 유럽에서의 부진은 EV 라인업이 상대적으로 빈약하고, 중국 업체와의 경쟁이 심화되고 있다는 구조적문제에서 출발하기에, 투자자들은 26년을 넘어 27, 28년의 성장까지 우려하고 있다",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "demand_market",
+        "product_mix"
+      ],
+      "confidence": "high",
+      "hedge_wording": "부진",
+      "quote": "특히 유럽에서의 부진은 EV 라인업이 상대적으로 빈약하고, 중국 업체와의 경쟁이 심화되고 있다는 구조적문제에서 출발하기에, 투자자들은 26년을 넘어 27, 28년의 성장까지 우려하고 있다",
+      "quote_verified": true
+    },
+    {
+      "claim": "유럽에서는 아이오닉 3의 본격 판매로 EV 판매 반등을 모색하지만 회복에는 시간이 필요하다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "sales_volume",
+      "horizon": "26.4Q부터",
+      "region": "유럽",
+      "segment": "EV·아이오닉 3",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "아이오닉 3가 26.4Q부터 본격적으로 판매될 예정이다.",
+          "quote": "유럽에서의반등은 시간이 필요할 것이나, 일단 아이오닉 3가 26.4Q부터 본격적으로 판매될예정이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "유럽 EV 수요 회복 국면에 대응하기 위해 EV 라인업을 보강한다.",
+          "quote": "유럽: 기아대비EV 라인업의폭에열위에있으나, 캐스퍼EV, EV 3를통해EV 수요회복국면을앞두고있는유럽시장대응에나설예정",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "아이오닉 3 등 EV 라인업 보강 → 유럽 EV 수요 회복에 대응 → 유럽 EV 판매 반등 기반 마련",
+      "conditions_risks": [
+        {
+          "text": "IAA가 큰 변동 없이 2028년부터 시행돼야 한다는 전제가 있다.",
+          "quote": "단 이는 큰 변동 없이 IAA가 2028년부터 시행된다는 전제에 근거하고 있다.",
+          "quote_verified": true
+        },
+        {
+          "text": "유럽 판매 반등에는 시간이 필요하다.",
+          "quote": "유럽에서의반등은 시간이 필요할 것이나, 일단 아이오닉 3가 26.4Q부터 본격적으로 판매될예정이다.",
+          "quote_verified": true
+        }
+      ],
+      "drivers": [
+        "product_mix",
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "시간이 필요할 것이나",
+      "quote": "유럽에서의반등은 시간이 필요할 것이나, 일단 아이오닉 3가 26.4Q부터 본격적으로 판매될예정이다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "GM 탈레가온 공장 인수를 통해 인도 생산량을 확대할 예정이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "production",
+      "horizon": "미명시",
+      "region": "인도",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "fact",
+          "text": "GM 탈레가온 공장을 인수해 생산능력을 확대할 계획이다.",
+          "quote": "인도: GM 탈레가온공장인수를통한생산량확대에나설예정이고, 이를통한인도내수수요대응및글로벌신흥시장진출또한목표",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "GM 탈레가온 공장 인수 → 인도 생산량 확대 → 인도 내수 수요 대응 및 글로벌 신흥시장 진출",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply",
+        "demand_market"
+      ],
+      "confidence": "high",
+      "hedge_wording": "나설예정",
+      "quote": "인도: GM 탈레가온공장인수를통한생산량확대에나설예정이고, 이를통한인도내수수요대응및글로벌신흥시장진출또한목표",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매",
+      "period": "2026년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "현대차는 2026년 도매 판매 가이던스를 416만대에서 400만대로 하향 조정했다.",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매",
+      "period": "26.4Q",
+      "units": 110,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "단 신규가이던스에 따르면 26.4Q 판매 목표는 약 110만대 수준이라는 것인데, 아반떼, 투싼, 주요 모델 페이스리프트, GV80 HEV 등의 신차 효과가 얼마나 나타날지가 관건일것이다",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

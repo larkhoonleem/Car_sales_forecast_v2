@@ -1,0 +1,113 @@
+{
+ "key": [
+  "V_ELIG>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "645007-2",
+   "value_text": "전기차 점유율 9월 12%에서 10 월 6%로 급락",
+   "value_pct": null,
+   "period": "2025-09 → 2025-10",
+   "scope": "미국 전기차 시장 점유율(IRA 보조금 9/30 종료 전후)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(SK증권). 보조금 종료 전후 시장 전체 EV 점유율이 절반으로 하락했다. 차종별 점유율이 아니고, 선구매 효과가 섞여 있다.",
+   "date": "2025-12-02",
+   "source": "SK증권",
+   "claim": "미국 전기차 판매가 IRA 보조금 중단 이후 급랭했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=645007",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-412e7226d950-6",
+   "value_text": "6.9% of sales, down 1.9 percentage points",
+   "value_pct": null,
+   "period": "2026-03 vs 2025-03",
+   "scope": "미국 신차 판매 중 EV 비중",
+   "relevance": "indirect",
+   "note": "J.D. Power/GlobalData. 연방 세액공제 폐지의 역풍을 말한다. 시장 전체 비중의 %p 변화이며 차종 점유율이 아니다.",
+   "date": "2026-03-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "연방 EV 세액공제 폐지는 가격을 높여 미국 EV 수요와 판매 비중을 낮추는 역풍으로 작용한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-3-26-jd-power-globaldata-us-automotive-forecast-for-march-2026",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-2d394a740907-4",
+   "value_text": "6.6% of new retail sales, down 2.9 percentage points",
+   "value_pct": null,
+   "period": "2026-01 vs 2025-01",
+   "scope": "미국 신차 소매판매 중 EV 비중",
+   "relevance": "indirect",
+   "note": "J.D. Power/GlobalData. EV 부진을 말하지만, 원인을 보조금으로 명시하지는 않았다.",
+   "date": "2026-01-23",
+   "source": "J.D. Power / GlobalData",
+   "claim": "EV 소매판매가 부진하고 소매판매 비중은 전년보다 2.9%포인트 하락한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-1-23-jd-power-globaldata-automotive-forecast-january-2026",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-43aa7a99b7ac-9",
+   "value_text": "adjusted our 2024 forecast of EV retail share by a half a percentage point",
+   "value_pct": null,
+   "period": "2024 연간 전망",
+   "scope": "미국 EV 소매 비중 전망",
+   "relevance": "indirect",
+   "note": "J.D. Power. 2024년 1월 IRA 자격 변경과 제조사 계획 지연이 함께 반영된 하향 조정이다.",
+   "date": "2024-01-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "IRA 규정 변경과 주요 제조사의 EV 계획 지연으로 2024년 EV 소매 비중 전망이 0.5%포인트 하향 조정됐다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-1-26-jd-power-globaldata-us-automotive-forecast-for-january-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "624587-2",
+   "value_text": "비중 8.4%, +5.2%p",
+   "value_pct": null,
+   "period": "2023",
+   "scope": "현대차 미국 판매 중 전기차 비중",
+   "relevance": "indirect",
+   "note": "증권사 리포트(한화투자증권). 인센티브를 활용해 IRA에 대응한 결과로 비중이 확대됐다. 회사 판매믹스 기준이다.",
+   "date": "2023-10-27",
+   "source": "한화투자증권",
+   "claim": "미국 전기차 판매 비중이 8.4%로 확대됐다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=624587",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-85dfa3b2",
+   "value_text": "more than 30% lower than in 2024",
+   "value_pct": -30,
+   "period": "2025 vs 2024",
+   "scope": "캐나다 전기차 판매(iZEV 보조금 종료가 일부 원인)",
+   "relevance": "indirect",
+   "note": "MI 등급 B(IEA). 미국이 아닌 캐나다 시장이며, 보조금 종료가 부분적 원인으로 제시됐다.",
+   "date": "2026-05",
+   "source": "IEA (MI B)",
+   "claim": "캐나다의 iZEV 전기차 보조금 프로그램은 2025년 초에 종료됐으며, 이 프로그램은 대상 BEV에 최대 5,000캐나다달러(3,500달러)를 지원했다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "650565-1",
+   "value_text": "전년 동기 대비 123% 증가",
+   "value_pct": 123,
+   "period": "2026 (전년 동기 대비)",
+   "scope": "기아 국내 EV 판매량",
+   "relevance": "indirect",
+   "note": "증권사 리포트(LS증권). 한국 시장이며, 신차 효과와 보조금 확대가 섞여 있다.",
+   "date": "2026-07-08",
+   "source": "LS증권",
+   "claim": "국내 EV 판매량이 전년 동기 대비 123% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

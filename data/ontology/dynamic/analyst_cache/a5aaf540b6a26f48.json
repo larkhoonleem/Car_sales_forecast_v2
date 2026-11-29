@@ -1,0 +1,23 @@
+{
+ "key": [
+  "V_RIVAL_PRICE>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-43d20b741b94-3",
+   "value_text": "7.4%",
+   "value_pct": null,
+   "period": "January 2023",
+   "scope": "미국 BEV 판매 비중",
+   "relevance": "indirect",
+   "note": "테슬라 가격 인하가 BEV 전체 판매 비중을 높이는 효과로, 특정 차종의 EV 내 점유율과는 간접적으로 관련됨. MI 등급 미표기.",
+   "date": "2023-01-26",
+   "source": "S&P Global Mobility",
+   "claim": "테슬라의 큰 폭 가격 인하로 2023년 1월 BEV 판매 비중이 사상 최고인 7.4%에 이를 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-january-2023-us-auto-sales-highlight-mixed-messaging-301731501.html",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

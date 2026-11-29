@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄 → 연료 가격 경로로 유로권 연료 가격이 전년 대비 +30.1%(+1.6σ), 미반영 변화 +3.9%다. 그러나 (a)는 0이다. 유럽은 보조금·CO₂ 규제가 BEV 비중을 좌우해 과거 상관이 -0.01로 사실상 없었기 때문이다. (b)의 648721-2(+27%)·605931-2(+26.1%)는 현대·기아 HEV/아중동 수치라 간접 근거에 그치고, MI-8496a60b(C등급, EV 연료비 절감 +35%)도 간접이다. 유가가 EV에 가장 큰 변수라는 점을 감안하되 지도 설명력이 24%로 낮아 +1.0%만 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a) 추가 효과는 +0.2%(11월)→+0.1%이고, 전년 대비 기여 +12.4%는 대부분 최근 실적에 이미 반영돼 DLinear에 들어 있다. (b)의 IEA 유럽 EV +30%(MI-2d8bf001·MI-3ec21c7d, B)는 2025년 과거 실적이라 추가 근거가 되지 않는다. 영국 ECG(MI-663d481f, A)는 £37,000 상한이라 Model Y에 대한 직접 효과가 제한적이고, 영국은 유럽 BEV 비중 17%만큼만 작용하므로 (a) 수준인 +0.2%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 (a)가 측정되지 않았다. (b)는 영국 가정·사업장 충전기 보조금(MI-b02cbdbf·MI-3725fd2e, A)과 EU 전동화 행동계획(MI-5ddd8b87, B)이고, 수치 chain 650565-1·638523-6은 기아 간접 근거다. 영국 비중 17%와 낮은 지도 설명력을 감안해 방향만 살린 +0.2%로 보수적으로 잡는다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_UNEMP>C_MARKET은 EU 실업률이 6.2%(+0.2%p, +1.0σ)지만 과거 관계가 가설과 반대 방향이고 미반영 변화도 0.00이라 (a)가 0이다. (b)의 t1-7c66e4460504-11(-2.2%)·t1-5022e7afd62c-10(-3%)은 2024~25년 서유럽 시장 수치로 현재와 무관하고 C_MARKET 설명력도 0%라 0으로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET은 신차 가격이 전년 대비 +1.2%(-0.9σ)로 안정적이다. 기여 -0.7%는 이미 반영됐고 미반영 변화(-0.01%)에 따른 추가 효과는 0%다. (b) 644021-1·647190-3은 현대·기아 판매 수치로 가격 효과와 무관해 0으로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터(Tesla 인센티브 -11%)뿐이라 방향만 참고하고 크기에는 쓰지 않는다. (b)는 SK증권 MI-ebd1ccdd·MI-fc58f205(B)로, 기아가 유럽 인센티브를 산업 평균(70~80%)까지 올린다는 내용이며 경쟁 할인 확대로 Model Y 점유율에 하방 압력이 된다. 다만 B등급이고 수치 chain(602209-6 등)은 중국 사례라 -0.5%로 제한한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -1.0,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE는 (a)가 없다. (b)는 IONIQ 3 유럽 판매 개시(2026-08, MI-4c7e411e, A)와 터키 생산 본격화(MI-3495cefe, B), 중국산 EV 가격 경쟁(650993-3)이다. IONIQ 3는 소형급이라 Model Y와 고객이 일부만 겹치므로 -1.0%만 반영한다."
+  }
+ ]
+}

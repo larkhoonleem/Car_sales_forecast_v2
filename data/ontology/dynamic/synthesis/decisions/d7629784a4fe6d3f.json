@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 5.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 (a)는 이란 전쟁·호르무즈 봉쇄 → 미국 연료가격 상승에 따른 미반영 효과가 2026-10 +8.1%에서 2027-03 +3.6%로 약화됨을 보여준다. (b)의 글로벌 HEV 판매 +27%(chain 648721-2)는 BEV에 간접적이므로 (a)를 더 신뢰하되, C_EVSHARE fit 68%와 DLinear의 일부 추세 반영 가능성을 감안해 +5.0%만 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 실측 (a)에서 최근 미반영 전기요금 변화가 +0.15%에 불과하고, 과거 상관도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없어 0%로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 (a)는 미국 세액공제 종료 충격 -48.5%가 대부분 최근 실적에 반영됐고 추가 효과는 0.0%로 계산한다; 이는 미국 EV 비중이 전년 대비 1.9%p 하락했다는 chain t1-412e7226d950-6 및 Rivian의 종료 확인(MI-4d3d13ce, A등급)과 방향이 같다. 2025-09-30 지원 종료 충격은 이미 post-policy 실적과 DLinear에 들어갔다고 판단해 추가 차감하지 않는다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE의 실측 (a)는 경쟁차 대비 지원액의 최근 추가 변화가 $0이고, 과거 추정 방향도 가설과 반대여서 효과가 0.0%다. (b)의 미국 EV 비중 -1.9%p(chain t1-412e7226d950-6)는 시장 전체 수치일 뿐 R1S의 상대 자격 효과가 아니며, 동일한 미국 세액공제 종료 원인은 V_EVSUP>C_EVSHARE에서 이미 반영했으므로 중복 차감하지 않는다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 실측 (a)가 없지만, NEVI 연방 예산이 대부분 2026년에 종료된다는 MI-981321c7(B등급)과 EV 소매 비중 전망이 12%에서 9%로 낮아진 chain t1-075085fce4b7-10이 하방을 시사한다. 다만 이미 배정된 충전소가 향후 수년간 개장하고 해당 3%p 전망 하향은 충전 외 요인도 포함하므로 -0.5%로 보수적으로 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 실측 (a)는 관세 → 신차가격 상승의 미반영 효과를 2026-10 -0.3%에서 2027-03 -0.1%로 계산한다. (b)의 2025년 관세발 선구매 17.3만대(chain t1-f702216f6706-1)는 가격 민감도를 확인하지만 현재 지속 효과의 직접 수치는 아니며, C_MARKET fit이 0%인 점을 감안해 중간값인 -0.2%만 적용한다."
+  }
+ ]
+}

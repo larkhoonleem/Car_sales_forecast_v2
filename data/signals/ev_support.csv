@@ -1,0 +1,921 @@
+series,target,month,value,unit,published_on,source
+ev_support,US,2021-11,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2021-12,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-01,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-02,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-03,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-04,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-05,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-06,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-07,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-08,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-09,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-10,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-11,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2022-12,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-01,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-02,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-03,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-04,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-05,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-06,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-07,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-08,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-09,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-10,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-11,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2023-12,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-01,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-02,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-03,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-04,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-05,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-06,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-07,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-08,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-09,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-10,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-11,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2024-12,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-01,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-02,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-03,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-04,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-05,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-06,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-07,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-08,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-09,7500.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-10,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-11,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2025-12,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-01,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-02,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-03,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-04,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-05,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-06,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-07,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-08,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-09,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support,US,2026-10,0.0,USD,,MI A: irs.gov 30D·45W (F-US-SUB-TAX_CREDIT_*-MARKET)
+ev_support_model,Hyundai_Ioniq5,2021-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2021-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2022-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2023-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2024-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2025-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Hyundai_Ioniq5,2026-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ5)
+ev_support_model,Kia_EV6,2021-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2021-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2022-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2023-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2024-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2025-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV6,2026-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV6)
+ev_support_model,Kia_EV9,2025-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2025-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Kia_EV9,2026-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-EV9)
+ev_support_model,Hyundai_Ioniq9,2025-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2025-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2025-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2025-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2025-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2025-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2025-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2025-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Hyundai_Ioniq9,2026-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-IONIQ9)
+ev_support_model,Tesla_ModelY,2021-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2021-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2022-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-10,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2023-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-10,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2024-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2025-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Tesla_ModelY,2026-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MODEL_Y)
+ev_support_model,Ford_MustangMachE,2021-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2021-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-10,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2022-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-05,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-06,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-07,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-08,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-09,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-10,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-11,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2023-12,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-01,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-02,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-03,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-04,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-05,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-06,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-07,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-08,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-09,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-10,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-11,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2024-12,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-01,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-02,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-03,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-04,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-05,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-06,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-07,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-08,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-09,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2025-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Ford_MustangMachE,2026-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-MACH_E)
+ev_support_model,Rivian_R1S,2021-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2021-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-05,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-06,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-07,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-08,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-09,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-10,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-11,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2022-12,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-01,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-02,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-03,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-04,7500.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-05,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-06,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-07,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-08,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-09,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-10,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-11,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2023-12,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-01,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-02,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-03,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-04,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-05,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-06,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-07,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-08,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-09,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-10,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-11,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2024-12,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-01,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-02,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-03,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-04,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-05,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-06,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-07,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-08,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-09,3750.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-11,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2025-12,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-01,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-02,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-03,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-04,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-05,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-06,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-07,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-08,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-09,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support_model,Rivian_R1S,2026-10,0.0,USD,,MI A: 30D 차종 이력 (F-US-SUB-TAX_CREDIT_PURCHASE-R1S)
+ev_support,EU,2022-07,2516.6,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2022-08,2523.8,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2022-09,2552.5,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2022-10,2551.3,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2022-11,2568.3,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2022-12,2634.1,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-01,2030.7,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-02,2021.2,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-03,1994.3,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-04,1975.7,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-05,1953.2,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-06,1952.8,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-07,1948.9,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-08,1990.9,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-09,1957.2,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-10,1944.2,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-11,1930.7,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2023-12,1914.0,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-01,753.2,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-02,611.1,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-03,625.7,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-04,635.3,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-05,643.4,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-06,636.7,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-07,640.0,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-08,649.5,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-09,636.8,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-10,623.9,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-11,607.6,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2024-12,295.5,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-01,288.7,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-02,283.6,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-03,272.5,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-04,268.0,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-05,258.6,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-06,254.3,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-07,389.4,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-08,1230.4,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-09,1240.4,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-10,1241.3,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-11,1222.9,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2025-12,1195.1,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-01,2464.6,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-02,2472.9,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-03,2492.8,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-04,2504.7,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-05,2511.3,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-06,2535.2,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-07,2559.2,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-08,2574.6,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-09,2597.4,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support,EU,2026-10,2615.0,EUR,,MI A/B: 독일 Umweltbonus·프랑스 bonus écologique·영국 ECG × Ember 나라별 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2025-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq5_EU,2026-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ5) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2025-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV6_EU,2026-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV6) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2025-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Kia_EV9_EU,2026-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2025-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Hyundai_Ioniq9_EU,2026-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (IONIQ9) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-09,855.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-10,847.9,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-11,826.8,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2025-12,799.8,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-01,792.9,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-02,786.1,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-03,783.9,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-04,786.9,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-05,783.5,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-06,776.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-07,771.1,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-08,759.2,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-09,758.3,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Ford_Puma_EU,2026-10,1218.9,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (PUMA_GEN_E) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-09,342.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-10,339.1,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-11,330.7,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2025-12,319.9,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-01,317.1,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-02,314.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-03,313.6,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-04,314.8,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-05,313.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-06,310.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-07,308.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-08,303.7,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-09,303.3,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Skoda_Enyaq_EU,2026-10,771.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (ENYAQ) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2025-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-04,314.8,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-05,313.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-06,310.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-07,308.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-08,303.7,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-09,303.3,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Kia_EV3_EU,2026-10,298.4,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EV3) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2025-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Tesla_ModelY_EU,2026-10,473.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (MODEL_Y) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2022-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2022-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2022-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2022-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2022-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2022-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2023-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2024-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-10,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-11,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2025-12,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-01,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-02,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-03,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-04,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-05,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-06,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-07,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-08,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-09,0.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중
+ev_support_model,Volvo_EX30_EU,2026-10,473.0,EUR,,MI A: 영국 ECG Band·프랑스 ADEME 목록 (EX30) × 나라 BEV 비중

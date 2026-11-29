@@ -1,0 +1,86 @@
+{
+ "key": [
+  "H13b",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "650806-3",
+   "value_text": "+26.5% YoY",
+   "value_pct": 26.5,
+   "period": "26.2Q",
+   "scope": "미국 펠리세이드 판매",
+   "relevance": "direct",
+   "note": "미국에서 신차 판매 호조와 연계해 제시된 전년 동기 대비 증가율.",
+   "date": "2026-07-16",
+   "source": "iM증권",
+   "claim": "펠리세이드 판매 호조와 26.2H 볼륨 모델 신차 효과가 2026년 미국 판매 성장 동력이 될 전망이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650806"
+  },
+  {
+   "chain_id": "648790-6",
+   "value_text": "약 3만대 이상",
+   "value_pct": null,
+   "period": "26년 연간 판매 기준",
+   "scope": "미국 텔룰라이드 신차 출시에 따른 HEV 판매 증분",
+   "relevance": "direct",
+   "note": "미국 신차 출시로 예상되는 연간 판매 증가 대수.",
+   "date": "2026-04-27",
+   "source": "iM증권",
+   "claim": "텔룰라이드 2세대 출시로 2026년 미국 HEV 판매가 약 3만대 이상 증가할 전망이다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648790"
+  },
+  {
+   "chain_id": "651076-1",
+   "value_text": "88.4%",
+   "value_pct": 88.4,
+   "period": "2Q",
+   "scope": "유럽 전기차 판매",
+   "relevance": "indirect",
+   "note": "EV2 등 신차 출시에 힘입은 판매 증가율로, 시장은 다르지만 유사한 신차 효과 사례.",
+   "date": "2026-07-27",
+   "source": "한화투자증권",
+   "claim": "유럽 전기차 판매가 EV2 등 신차 출시에 힘입어 2Q 11만대로 88.4% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=651076"
+  },
+  {
+   "chain_id": "650805-2",
+   "value_text": "+9.7% YoY",
+   "value_pct": 9.7,
+   "period": "26.2Q",
+   "scope": "유럽 도매판매",
+   "relevance": "indirect",
+   "note": "EV2 등 신차 출시 효과가 더해진 유럽 판매 증가율.",
+   "date": "2026-07-16",
+   "source": "iM증권",
+   "claim": "26.2Q 유럽 도매판매가 전년 동기 대비 9.7% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650805"
+  },
+  {
+   "chain_id": "650565-1",
+   "value_text": "123%",
+   "value_pct": 123,
+   "period": "전년 동기 대비",
+   "scope": "국내 EV 판매량",
+   "relevance": "indirect",
+   "note": "EV3·EV5 등 신차 효과와 보조금 확대가 함께 작용한 판매 증가율.",
+   "date": "2026-07-08",
+   "source": "LS증권",
+   "claim": "국내 EV 판매량이 전년 동기 대비 123% 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565"
+  },
+  {
+   "chain_id": "650565-2",
+   "value_text": "1.5만대",
+   "value_pct": null,
+   "period": "",
+   "scope": "유럽 EV 판매량",
+   "relevance": "indirect",
+   "note": "신차 효과가 언급된 문장에서 제시된 유럽 EV 판매 증가 대수.",
+   "date": "2026-07-08",
+   "source": "LS증권",
+   "claim": "유럽 EV 판매량이 1.5만대 증가했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=650565"
+  }
+ ]
+}

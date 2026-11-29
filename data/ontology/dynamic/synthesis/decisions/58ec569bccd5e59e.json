@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "a",
+   "rationale": "V_FUEL>C_EVSHARE의 (a) 미반영 추가 효과는 +4.7%(11월)→+2.1%(4월)이고, 원인은 이란 전쟁·호르무즈 봉쇄 → 휘발유 $3.06→$4.45입니다. (b)는 t1-bfe2a2ae5a93-6(BEV 비중 하한 약 6%) 등 % 효과가 아닌 간접 수치뿐이라 (a)를 기준으로 합니다. 다만 C_EVSHARE 설명력이 68%이고 DLinear가 이미 509→951대 반등을 그리고 있어 평균 수준인 +3.0%만 반영합니다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 전기요금이 +4.37% YoY로 평상 범위(-0.6σ) 안에 있습니다. 과거 관계도 가설과 반대 방향(상관 +0.13)이라 (a)가 0이고, (b) 수치도 없어 0으로 둡니다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 0입니다. 2025-09 세액공제 종료 충격은 이미 실적 기저에 들어가 있기 때문입니다. (b)로는 MI-c8682086(B등급, 현대차 미국 BEV 물량 -0.8%)과 t1-412e7226d950-6(EV 비중 6.9%, -1.9%p)이 있으나, 신규 충격이 아닌 잔여 역풍으로 보고 -0.5%로 보수적으로 반영합니다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없습니다. MI는 9건(B 3·C 6)으로 IONNA 할인(MI-6e0ca88c, 상승)과 NEVI 종료(MI-13891c37, 하락)가 서로 상쇄되고, 가중 합도 -2로 약합니다. (b)의 t1-075085fce4b7-10 등은 % 효과가 아니어서 0으로 둡니다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 -0.3%→-0.1%이고, 원인은 미국 수입차 관세(25%, 한국산 15%) → 신차 가격 +0.7%입니다. (b)의 t1-f702216f6706-1(선구매 17.3만대)은 과거 일회성이라 크기 근거로 쓰지 않습니다. C_MARKET 설명력이 0%이므로 -0.2%만 반영합니다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -2.0,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 아이오닉 9이 HMGMA(조지아) 현지 생산이라 관세 노출이 없습니다. (b)의 t1-412e7226d950-1(-11.4%)은 기저 효과로 무관합니다. 다만 MI-1292c96c(B등급, 2026-09 IONIQ 9 시트 리콜)가 9~10월 판매 급락(374→169대)과 시기가 겹치므로 점유율 하방 -2%만 반영합니다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 2.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터라 크기를 적용하지 않습니다. (b) MI는 MI-9b475124(C, IONIQ 9 10% 할인), MI-64d67ee1(C, 보증금 지원 확대), MI-102e6f66(A, 충전 10% 할인)으로 모두 상승 방향입니다. 그러나 할인이 시작된 10월에도 판매가 169대에 그쳐 반응이 약했고 근거 대부분이 C등급이므로 +2%로 제한합니다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE의 (a)는 없습니다. MI는 47건 중 하락 40건(가중 합 -37)이지만 대부분 C등급입니다. 직접 경쟁 근거는 MI-86935e03(B, 6인승 Model Y L $61,990)뿐이고 Highlander EV(MI-96122914)는 2028년형이라 예측 기간 밖입니다. 따라서 -3%로 보수적으로 잡습니다.)"
+  },
+  {
+   "rule": "V_AGE>C_SHARE",
+   "effect_pct": 4.0,
+   "basis_used": "a",
+   "rationale": "V_AGE>C_SHARE의 (a)는 출시(2025-05, HMGMA) 18개월째 차종들의 성숙 곡선 중앙값 +13.5%입니다. 하지만 실제 판매는 5월 1,145대에서 10월 169대로 급락해 곡선과 반대로 움직이고 있습니다. DLinear도 이미 큰 반등을 담고 있어 허용 하한 부근인 +4%로 크게 줄입니다."
+  }
+ ]
+}

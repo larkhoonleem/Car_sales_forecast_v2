@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄 → 유로권 연료 가격 +26.8%(전년 대비 +30%, +1.6σ)이지만, 유럽은 보조금·CO₂ 규제가 BEV 비중을 좌우해 과거 상관이 -0.01이었고 (a)는 0이다. (b)의 HEV +27%(648721-2)는 간접 근거라 쓰지 않고, IEA의 EV 연료비 절감 +35%(MI-8496a60b, C)와 미반영 변화 +3.9%를 근거로 지도 설명력 24%를 감안해 +1.5%만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 +0.2→+0.1%이고 전년 대비 기여 +12.4%는 이미 실적과 DLinear에 반영됐다. (b)의 IEA 2025 유럽 EV +30%(MI-2d8bf001, B)·2026 약 +20% 전망(MI-2a2c4fb4, B)과 영국 ECG £1,500/£3,750 할인(MI-663d481f, A)은 영국 비중 17%만큼만 작용하므로, 설명력 24%를 감안해 +1.0%로 보수적으로 잡는다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a) 측정치가 없다. 영국 충전기 보조금(MI-3725fd2e·MI-b02cbdbf, A)과 EU 전동화 행동계획(MI-5ddd8b87, B)은 방향이 상승이지만 효과가 느리고 영국 비중 17%에 한정되며 (b) 수치도 기아 xEV 비중(638523-6) 등 간접이라 +0.5%만 둔다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_UNEMP>C_MARKET은 EU 실업률이 6.2%(12개월 +0.2%p)로 경고 기준(+0.5%p)에 못 미치고, 과거 관계가 가설과 반대이며 미반영 변화도 0이라 (a)는 0이다. (b)의 서유럽 -2.2~-3%(t1-7c66e4460504-11 등)는 2024~25년 간접 수치라 적용하지 않고 0으로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET은 유로권 신차 가격이 +1.2%(-0.9σ)로 안정적이고 미반영 변화가 -0.01%라 (a) 추가 효과는 0이다. (b)의 현대차 미국 +12.7%(644021-1)와 기아 유럽 목표 +11.1%(647190-3)는 이 edge와 무관한 간접 수치라 0으로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: E_TARIFF>C_SHARE: 유럽향 아이오닉 5는 울산 생산이고 EU가 한국산에 관세를 매기지 않으며 예측 기간의 정책 일정도 없어 (a)는 0이다. 붙은 MI 3건(C)은 정비·ICCU·리콜 기사로 관세 근거가 아니고, (b)의 중국산 비중 20% 미만(MI-ef86eb35, C)도 간접이라 0으로 둔다.)"
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 6.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY: 2026-07~08 국내 파업으로 약 5.5만대 생산 차질(653013-1, LS증권)이 있었고 4Q 생산 회복 전망(653013-4)이 있다. 이에 따라 (a)의 차질 전 수준 정상화 +7.3%(2026-11~2027-01)를 따르되, 독일 등록의 하락이 585→545대로 작고 지도 설명력이 낮아 +6.0%로 소폭 낮춘다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터(현대 EU 인센티브 +3%)라 크기를 적용하지 않는다. (b)는 상승 요인인 택시 개조비 인하(MI-58b3b93d, B)와 하락 요인인 2027년형 가격 인상(MI-c59850fd, C)·업계 인센티브 경쟁(MI-f57b7689, B)이 상쇄돼 순합 +2(약)이므로 0으로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -3.0,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE는 (a)가 없지만, MI 33건이 하락 방향으로 강하다(순합 -39). 2026-08 유럽 IONIQ 3 판매 개시(MI-4c7e411e, A)와 9월 터키 생산 본격화(MI-3495cefe, B)는 브랜드 내 잠식을, 중국산 EV 가격 경쟁(650993-3)은 외부 압박을 뜻한다. IONIQ 3는 한 단계 아래 세그먼트라 잠식이 부분적이므로, (b) 간접 수치 -6.9%(651050-2)의 절반 이하인 -3.0%로 잡는다."
+  }
+ ]
+}

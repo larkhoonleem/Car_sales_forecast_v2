@@ -1,0 +1,98 @@
+{
+ "key": [
+  "MI4",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-075085fce4b7-10",
+   "value_text": "12%에서 9%",
+   "value_pct": null,
+   "period": "2024년 전망",
+   "scope": "미국 EV 소매시장 점유율 전망 하향",
+   "relevance": "indirect",
+   "note": "J.D. Power EV Index가 충전 인프라를 포함한 여러 요인을 종합한 결과로, 충전 인프라만의 효과는 분리되지 않음.",
+   "date": "2024-07-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "미국 2024년 EV 소매 점유율 전망은 12%에서 9%로 하향 조정됐다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-7-26-jd-power-globaldata-us-automotive-forecast-for-july-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-bf8dc9a8",
+   "value_text": "33대",
+   "value_pct": null,
+   "period": "2025년 말",
+   "scope": "미국 공공 충전기 1기당 전기 경량차",
+   "relevance": "direct",
+   "note": "MI 등급 A. 2020년 대비 충전기당 전기차 수 증가를 보여주는 기간 비교.",
+   "date": "2026-05",
+   "source": "IEA (MI A)",
+   "claim": "미국의 2025년 말 공공 충전기 1기당 전기 경량차는 33대이며, 2020년의 20대 미만에서 계속 늘었다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "A"
+  },
+  {
+   "chain_id": "MI-bf8dc9a8",
+   "value_text": "20대 미만",
+   "value_pct": null,
+   "period": "2020년",
+   "scope": "미국 공공 충전기 1기당 전기 경량차",
+   "relevance": "direct",
+   "note": "MI 등급 A. 2025년 말 33대와 비교되는 기준 수치.",
+   "date": "2026-05",
+   "source": "IEA (MI A)",
+   "claim": "미국의 2025년 말 공공 충전기 1기당 전기 경량차는 33대이며, 2020년의 20대 미만에서 계속 늘었다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "A"
+  },
+  {
+   "chain_id": "MI-e92ffa18",
+   "value_text": "20%",
+   "value_pct": null,
+   "period": "2025년, 전년 대비",
+   "scope": "미국 공공 충전기 신규 설치 수",
+   "relevance": "direct",
+   "note": "MI 등급 A. 충전기 설치 증가율이며 판매 증감률은 아님.",
+   "date": "2026-05",
+   "source": "IEA (MI A)",
+   "claim": "미국의 2025년 공공 충전기 신규 설치는 사상 최대였으며 전년보다 20% 많았고, 급속·초급속 충전기는 30% 늘어 약 7만 기에 가까워졌다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "A"
+  },
+  {
+   "chain_id": "MI-e92ffa18",
+   "value_text": "30%",
+   "value_pct": null,
+   "period": "2025년",
+   "scope": "미국 급속·초급속 충전기 수",
+   "relevance": "direct",
+   "note": "MI 등급 A. 충전기 증가율이며 판매 증감률은 아님.",
+   "date": "2026-05",
+   "source": "IEA (MI A)",
+   "claim": "미국의 2025년 공공 충전기 신규 설치는 사상 최대였으며 전년보다 20% 많았고, 급속·초급속 충전기는 30% 늘어 약 7만 기에 가까워졌다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "A"
+  },
+  {
+   "chain_id": "MI-e92ffa18",
+   "value_text": "약 7만 기",
+   "value_pct": null,
+   "period": "2025년",
+   "scope": "미국 급속·초급속 충전기 규모",
+   "relevance": "direct",
+   "note": "MI 등급 A. 30% 증가 후 도달한 충전 인프라 규모.",
+   "date": "2026-05",
+   "source": "IEA (MI A)",
+   "claim": "미국의 2025년 공공 충전기 신규 설치는 사상 최대였으며 전년보다 20% 많았고, 급속·초급속 충전기는 30% 늘어 약 7만 기에 가까워졌다.",
+   "url": "https://www.iea.org/reports/global-ev-outlook-2026",
+   "origin": "mi",
+   "grade": "A"
+  }
+ ]
+}

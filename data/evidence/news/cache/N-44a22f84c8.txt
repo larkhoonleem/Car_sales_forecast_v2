@@ -1,0 +1,31 @@
+An empty trash can was supposed to help Patrick Wheeler understand whether his family's Hyundai would stop before hitting something in the garage. Instead, the SUV rolled into the can and tipped it over.
+Wheeler posted the result in The Ioniq Guy Facebook group , writing that the experience was “not making me feel safe!” He said they had repeated the exercise with the empty can in several positions. Later, he explained the concern behind it: his wife parks close to the garage, and he worries about an expensive collision.
+The video shows a blue SUV that appears to be a Hyundai Ioniq 9 moving slowly into the can . Its trim, speed display, and assistance settings are not visible, leaving the cause unresolved. But Hyundai’s own documentation reveals two details missing from the argument: front parking warnings and front braking assistance are separate features, and one of its parking systems specifically lists trash cans among its limitations.
+Replies discussed speed, warnings, previous braking events, and Remote Smart Parking Assist. The thread had not established which system was being tested.
+Hyundai's official 2026 Ioniq 9 equipment comparison makes the first distinction unusually clear. Forward and reverse Parking Distance Warning are standard across all six U.S. trims. Reverse Parking Collision-Avoidance Assist appears on SEL, Limited, Calligraphy, and Calligraphy Design. Forward and side Parking Collision-Avoidance Assist, along with Remote Smart Parking Assist 2, are listed only for Calligraphy and Calligraphy Design.
+An Ioniq 9 can therefore have front parking warnings without having the separate forward parking collision-avoidance feature .
+Wheeler's post does not establish the SUV's exact trim or market. First establish whether it has the feature; then examine its settings, operating conditions, and detection limits.
+A Warning and a Brake Intervention Are Different Promises
+Hyundai's Ioniq 9 manual describes Parking Distance Warning as a system that uses ultrasonic sensors to detect and warn about nearby people, animals, or objects. That description is about alerting the driver.
+The separate Parking Collision-Avoidance Assist instructions describe braking assistance under specified conditions. Front and side operation requires the relevant safety selections, among other conditions. The manual also says the function activates only once after a shift into Drive or Reverse.
+A beep can tell the driver something is close. It does not mean the vehicle is about to apply its brakes.
+Wheeler said his wife had experienced the vehicle applying its brakes before. That experience explains why he might expect another intervention. It does not establish that the earlier event involved the same feature, direction of travel, or conditions.
+Our coverage of an Ioniq 9 driver's icy Thanksgiving trip raised a related ownership question: what is each assistance feature designed to do in the situation the driver faces?
+Hyundai's Manual Already Mentions Trash Cans
+One commenter identified the maneuver as Remote Smart Parking Assist, although Wheeler did not confirm which function was active. If that system was operating, Hyundai's RSPA limitations section specifically lists trash cans among obstacles near a parking space that can limit performance or create a collision risk.
+The parking collision-avoidance limitations separately describe problems detecting some objects because of their shape, size, position, or ability to reflect ultrasonic waves.
+An obvious object to the person filming may be difficult for a sensor to recognize. A trash can cannot reliably test every automatic braking feature.
+This also makes suggestions to repeat the exercise at a higher speed particularly unhelpful. Hyundai explicitly warns against intentionally driving toward objects to activate driver-assistance systems. Owners should not reproduce or escalate this test.
+The Garage Concern Deserves a Specific Answer
+Wheeler wants confidence that a close parking maneuver will not become a repair bill. A dealer can address that concern by identifying whether this SUV has forward parking collision-avoidance assistance, checking its settings, and explaining whether the recorded maneuver falls within its intended operation. A general assurance that the vehicle has automatic emergency braking leaves too much unexplained.
+Our earlier Ioniq 9 towing coverage described assistance changing with operating modes. Explaining those distinctions at delivery would help buyers understand their vehicle's limits.
+Wheeler’s wife had experienced the SUV braking for her before. He expected that reassurance to carry into the garage. Explaining exactly when it applies, and when the driver must act without waiting for it, is the answer the fallen trash can could not give him.
+Noah Washington is an automotive journalist based in Atlanta, Georgia, covering sports cars, luxury vehicles, and performance culture. His reporting focuses on explaining the engineering, design philosophy, and real-world ownership experience behind modern vehicles.
+Noah has been immersed in the automotive world since his early teens, attending industry events and following the enthusiast communities that shape how cars are built and driven today. His work blends industry insight with enthusiastic storytelling, helping readers understand not just what a car is, but why it matters.
+Noah is also a member of the Southeast Automotive Media Association (SAMA), a professional organization for automotive journalists and industry media in the Southeast.
+His coverage regularly explores sports cars, luxury vehicles, and performance-driven segments of the automotive industry, including the evolving culture surrounding Formula Drift and enthusiast builds.
+Read more of Noah's work on his author profile page .
+Set Torque News as Preferred Source on Google
+Makes sense, anybody who would willingly buy a Hyundai probably isn't the best driver.
+In reply to Makes sense, anybody who… by Rem Alavard (not verified)
+Hyundai's are great vehicles - consider test driving one.

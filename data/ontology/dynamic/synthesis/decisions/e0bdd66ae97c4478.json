@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 유럽 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%와 IEA의 EU EV 연료비 절감 확대 +35%(MI-8496a60b, C)를 고려했다. 다만 HEV 판매 +27%(648721-2)는 간접 근거이고 상승분 대부분이 최근 실적에 반영됐으며 C_EVSHARE fit도 24%에 불과해 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 2026-11 +0.2%, 이후 +0.1%이고, (b)는 2026년 유럽 EV 판매가 약 +20%라는 전망(MI-2a2c4fb4, B)이다. 영국 ECG는 A급 근거지만 영국 비중이 17.0%이고 Ford Explorer EV의 £37,000 가격 상한 충족 여부가 불명확하며 DLinear가 시장 성장 일부를 반영했을 가능성이 있어 +0.5%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 측정된 (a)가 없지만 영국의 충전기 보조금이 소켓당 £350(MI-3725fd2e, A), 가정용 설치비의 75%·최대 £500(MI-b02cbdbf, A)라는 시장 정보가 있다. 영국의 유럽 BEV 비중 17.0%와 충전 인프라의 완만한 효과를 반영하고 낮은 지도 fit을 감안해 +0.2%만 적용한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 최근 3개월 대비 변하지 않았고 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 글로벌 산업수요 -7.2%(648790-4)는 유럽 실업률의 직접 효과가 아니며 C_MARKET fit이 0%이므로 별도 하향을 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고 미반영 변화는 -0.01%로 추가 효과가 0.0%다. (b)의 미국 판매 +12.7%(644021-1)는 유럽 신차 가격 효과와 범위·방향이 맞지 않고 C_MARKET fit도 0%여서 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 Ford 인센티브 +2%는 합성 데이터이므로 크기에 쓰지 않았고, 기아 유럽 인센티브의 산업 평균 70~80% 상향(MI-fc58f205, B)은 Ford 자체 인센티브가 아닌 경쟁사 정보다. 중국 인센티브발 글로벌 판매 +5%(t1-96547f185529-10)도 간접성이 높아 이 edge에는 0%를 적용하며, 재고일수 → 인센티브 귀속도 따로 더하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 측정된 (a)와 경쟁차 가격·할인의 정량 (b)가 모두 없다. IONIQ 3의 497km 주행거리와 2026년 8월 출시(MI-4c7e411e, A)는 신차 출시 정보이지 가격·할인 수치가 아니므로 이 edge의 효과는 0%로 둔다.)"
+  }
+ ]
+}

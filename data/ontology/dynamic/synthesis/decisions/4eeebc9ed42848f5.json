@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%에도 유럽 과거 상관이 -0.01이라 추가 효과를 0.0%로 계산했다. 다만 MI-8496a60b(C)는 EU의 EV 연료비 절감액이 35% 확대됐다고 제시하므로, 유가의 중요성은 인정하되 EV 비중 fit 24%와 DLinear의 추세 반영 가능성을 감안해 +0.5%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 효과가 2026-11 +0.2%, 2026-12~2027-04 +0.1%이고, (b) MI-2a2c4fb4(B)는 2026년 유럽 EV 판매를 약 +20%로 전망한다. 영국 ECG 등 지원 확대는 긍정적이지만 상당 부분이 최근 실적과 DLinear에 반영됐고 EV 비중 fit도 24%에 그쳐 (a)의 상단인 +0.2%를 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE에는 (a) 실측치가 없지만 MI-b02cbdbf(A)의 영국 가정용 충전기 비용 75%·최대 £500 지원과 MI-5ddd8b87(B)의 EU 충전 인프라 확충 계획이 방향을 뒷받침한다. 영국의 유럽 BEV 비중이 17.0%이고 구체적인 판매 탄력성은 없어 +0.2%로 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률 +0.2%p에도 과거 관계가 가설과 반대이고 최근 추가 변화도 없어 0.0%다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11) 등은 실업률 효과를 직접 측정한 수치가 아니며 C_MARKET fit이 0%이므로 별도 보정을 하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격 상승에 따른 기존 기여 -0.7%가 대부분 실적에 반영됐고 최근 미반영 효과는 +0.0%다. (b)의 미국 현대차 판매 +12.7%(644021-1)는 유럽 가격 효과와 범위가 달라 적용할 수 없으며 C_MARKET fit 0%를 감안해 0.0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 VW 인센티브 +14%라는 합성 데이터로 방향만 참고할 수 있고 크기에는 사용할 수 없다. (b)의 +5.0%(t1-96547f185529-10)와 +5.1%(t1-4510bc54fec4-9)는 중국 시장 사례이며, 유럽 MI도 기아 인센티브에 관한 B등급 정보여서 VW ID.4/ID.5 점유율 보정은 0.0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 (a) 실측과 경쟁차 가격·할인 수치가 없다. MI-4c7e411e(A)와 MI-3495cefe(B)는 IONIQ 3 출시·생산 정보일 뿐 가격 인하 근거가 아니며 이는 E_RIVAL_LAUNCH>C_SHARE 경로에 가까우므로 이 edge에서는 0.0%를 적용한다.)"
+  }
+ ]
+}

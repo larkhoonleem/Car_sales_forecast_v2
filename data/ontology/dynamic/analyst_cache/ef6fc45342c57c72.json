@@ -1,0 +1,113 @@
+{
+ "key": [
+  "V_FUEL>C_EVSHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "648721-2",
+   "value_text": "27%",
+   "value_pct": 27,
+   "period": "2026년 1분기, 전년 대비",
+   "scope": "현대차 글로벌 HEV 판매",
+   "relevance": "indirect",
+   "note": "증권사 리포트. HEV 판매 증가율로, EV 비중 효과의 유사 대상 수치.",
+   "date": "2026-04-24",
+   "source": "유진투자증권",
+   "claim": "글로벌 HEV 판매가 전년 대비 27% 증가하고 17.8%를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648721",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648721-2",
+   "value_text": "17.8%",
+   "value_pct": null,
+   "period": "2026년 1분기",
+   "scope": "현대차 글로벌 HEV 판매 비중",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 고유가에 따른 HEV 수요 증가와 관련된 비중.",
+   "date": "2026-04-24",
+   "source": "유진투자증권",
+   "claim": "글로벌 HEV 판매가 전년 대비 27% 증가하고 17.8%를 기록했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648721",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-cf30c7afedce-10",
+   "value_text": "14.1%",
+   "value_pct": null,
+   "period": "2025년 6월",
+   "scope": "미국 하이브리드 소매판매 비중",
+   "relevance": "indirect",
+   "note": "MI B(리서치). EV가 아닌 하이브리드 비중.",
+   "date": "2025-06-25",
+   "source": "J.D. Power / GlobalData",
+   "claim": "친숙성, 빠른 연료비 회수와 차종 확대가 미국 하이브리드 소매 점유율을 사상 최고인 14.1%로 높인다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-cf30c7afedce-10",
+   "value_text": "3.8 percentage points",
+   "value_pct": null,
+   "period": "2025년 6월, 전년 대비",
+   "scope": "미국 하이브리드 소매판매 비중 변화",
+   "relevance": "indirect",
+   "note": "MI B(리서치). EV가 아닌 하이브리드 비중의 전년 대비 상승 폭.",
+   "date": "2025-06-25",
+   "source": "J.D. Power / GlobalData",
+   "claim": "친숙성, 빠른 연료비 회수와 차종 확대가 미국 하이브리드 소매 점유율을 사상 최고인 14.1%로 높인다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2025-6-25-jd-power-globaldata-automotive-forecast-june-2025",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-bfe2a2ae5a93-6",
+   "value_text": "approximately 6%",
+   "value_pct": null,
+   "period": "2022년 8월 이후 전망",
+   "scope": "미국 BEV 판매 믹스의 예상 하한선",
+   "relevance": "direct",
+   "note": "MI B(리서치). 높은 휘발유 가격과 신모델 출시를 배경으로 제시된 BEV 비중.",
+   "date": "2022-08-26",
+   "source": "S&P Global Mobility",
+   "claim": "신모델 출시와 높은 휘발유 가격으로 BEV 비중은 향후 약 6%를 하한선으로 유지할 전망이다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-us-monthly-light-vehicle-sales-preview-august-2022-us-light-vehicle-sales-to-mark-first-yoy-gain-in-12-months-according-to-sp-global-mobility-projection-301613106.html",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648721-4",
+   "value_text": "24.8%",
+   "value_pct": null,
+   "period": "2026년 1분기",
+   "scope": "현대차 미국 HEV 판매 비중",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 고유가에 따른 HEV 수요 증가와 관련된 미국 판매 비중.",
+   "date": "2026-04-24",
+   "source": "유진투자증권",
+   "claim": "미국 HEV 판매 비중이 24.8%에 달했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648721",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-2cd62893",
+   "value_text": "25.2 percent",
+   "value_pct": null,
+   "period": "2026년 10월",
+   "scope": "미국 중고 EV의 시장 체류기간 감소율(휘발유차 대비)",
+   "relevance": "indirect",
+   "note": "MI C. EV 수요의 간접 지표이며 판매 비중 자체는 아님.",
+   "date": "2026-11-25",
+   "source": "autoweek.com (MI C)",
+   "claim": "오토위크는 2026-11-25, iSeeCars의 2026년 10월 미국 중고차 판매 분석에서 중고 EV의 평균 시장 체류기간이 45.6일로 휘발유차 61.0일보다 25.2% 짧았다고 보도했다.",
+   "url": "https://www.autoweek.com/news/a74522273/tesla-cybertruck-is-fastest-selling-used-truck/",
+   "origin": "mi",
+   "grade": "C"
+  }
+ ]
+}

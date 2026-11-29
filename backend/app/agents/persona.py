@@ -23,35 +23,75 @@ from app.agents.report_research import PROJECT_ROOT
 
 SALES_DIR = PROJECT_ROOT / "data/sales"
 PERSONA_DIR = PROJECT_ROOT / "agents/hyundai_analyst"
+TARGETS_CSV = PROJECT_ROOT / "data/ontology/targets.csv"
 
 EVIDENCE_DAYS = 270
 MAX_CHAINS = 70
 MAX_FORECASTS = 40
-TARGETS = {
-    "Hyundai": "현대차 브랜드 전체", "Kia": "기아 브랜드 전체",
-    "Hyundai_Tucson": "투싼", "Hyundai_Elantra": "엘란트라(아반떼)", "Hyundai_SantaFe": "싼타페", "Hyundai_Ioniq5": "아이오닉 5",
-    "Kia_Sportage": "스포티지", "Kia_Telluride": "텔루라이드", "Kia_Sorento": "쏘렌토", "Kia_EV6": "EV6",
-}
+
+
+def load_targets() -> list[dict[str, str]]:
+    """The forecast targets (data/ontology/targets.csv): SK On primary EVs and their EV competitors, per market."""
+    with TARGETS_CSV.open(encoding="utf-8") as handle:
+        return list(csv.DictReader(handle))
+
+
+TARGET_ROWS: list[dict[str, str]] = []
+TARGETS: dict[str, str] = {}
+PRIMARY: list[str] = []
+
+
+def reload_targets() -> None:
+    """Re-read targets.csv in place, so modules that imported these names see an edit without a restart."""
+    rows = load_targets()
+    TARGET_ROWS[:] = rows
+    TARGETS.clear()
+    TARGETS.update({r["target"]: r["label"] for r in rows})
+    PRIMARY[:] = [r["target"] for r in rows if r["role"] == "primary"]
+
+
+reload_targets()
 
 
 # --- sales -------------------------------------------------------------------
 
+def _wide(path, column: str) -> dict[str, int]:
+    with path.open(encoding="utf-8") as handle:
+        return {r["year_month"]: int(r[column]) for r in csv.DictReader(handle) if r.get(column)}
+
+
+def _kba(rows: list[dict[str, str]], key: str) -> dict[str, int]:
+    """Battery-EV units for 'BRAND|SERIES[;SERIES...]' from the KBA long file, summed per month."""
+    brand, names = key.split("|", 1)
+    wanted = {n.replace(" ", "").upper() for n in names.split(";")}
+    series: dict[str, int] = {}
+    for r in rows:
+        if r["brand"] == brand and r["model_series"].replace(" ", "").upper() in wanted:
+            series[r["year_month"]] = series.get(r["year_month"], 0) + int(r["bev_units"])
+    return series
+
+
 def load_sales() -> dict[str, dict[str, int]]:
+    """Monthly units per target. U.S.: GoodCarBadCar sales. EU: German KBA battery-EV registrations (proxy)."""
+    kba_rows: list[dict[str, str]] | None = None
     series: dict[str, dict[str, int]] = {}
-    for brand in ("hyundai", "kia"):
-        with (SALES_DIR / f"{brand}_us_brand_monthly.csv").open(encoding="utf-8") as handle:
-            series[brand.capitalize()] = {r["year_month"]: int(r["sales_units"]) for r in csv.DictReader(handle)}
-        with (SALES_DIR / f"{brand}_us_model_monthly.csv").open(encoding="utf-8") as handle:
-            for row in csv.DictReader(handle):
-                for column, value in row.items():
-                    if column != "year_month" and value:
-                        series.setdefault(column, {})[row["year_month"]] = int(value)
-    return {t: series[t] for t in TARGETS if t in series}
+    for t in TARGET_ROWS:
+        path = SALES_DIR / t["sales_file"]
+        if not path.exists():
+            continue
+        if t["sales_file"].startswith("de_kba"):
+            if kba_rows is None:
+                with path.open(encoding="utf-8") as handle:
+                    kba_rows = list(csv.DictReader(handle))
+            series[t["target"]] = _kba(kba_rows, t["sales_key"])
+        else:
+            series[t["target"]] = _wide(path, t["sales_key"])
+    return {k: v for k, v in series.items() if v}
 
 
 def latest_month(sales: dict[str, dict[str, int]]) -> str:
-    """Last month observed for both brands — the live persona's cutoff."""
-    return min(max(sales[brand]) for brand in ("Hyundai", "Kia"))
+    """Last month observed for every primary target — the live persona's cutoff."""
+    return min(max(sales[t]) for t in PRIMARY if t in sales)
 
 
 def shift(month: str, n: int) -> str:
@@ -72,17 +112,24 @@ def month_end(month: str) -> date:
     return date.fromisoformat(shift(month, 1) + "-01") - timedelta(days=1)
 
 
-def sales_table(sales: dict[str, dict[str, int]], cutoff: str) -> str:
+def sales_table(sales: dict[str, dict[str, int]], cutoff: str | dict[str, str]) -> str:
+    """24 months per target up to the cutoff; a dict gives each market its own cutoff (U.S. and EU data end differently)."""
+    market = {r["target"]: r["market"] for r in TARGET_ROWS}
     lines = []
     for target, label in TARGETS.items():
         series = sales.get(target, {})
-        months = [shift(cutoff, -i) for i in range(23, -1, -1)]
+        end = cutoff.get(market.get(target, ""), max(cutoff.values())) if isinstance(cutoff, dict) else cutoff
+        months = [shift(end, -i) for i in range(23, -1, -1)]
         cells = []
         for m in months:
             if m in series:
                 prev = series.get(shift(m, -12))
                 yoy = f"{(series[m] / prev - 1) * 100:+.0f}%" if prev else "n/a"
                 cells.append(f"{m}:{series[m]:,}({yoy})")
+        missing = [m for m in months if series and m > max(series)]
+        if missing:
+            span = missing[0] if len(missing) == 1 else f"{missing[0]}–{missing[-1]}"
+            cells.append(f"{span}:미공개(출처에 아직 없음)")
         lines.append(f"[{target}] {label}: " + (" ".join(cells) if cells else "판매 이력 없음"))
     return "\n".join(lines)
 

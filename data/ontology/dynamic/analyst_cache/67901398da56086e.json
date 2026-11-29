@@ -1,0 +1,83 @@
+{
+ "key": [
+  "IRAN_WAR_2026",
+  "EU"
+ ],
+ "figures": [
+  {
+   "chain_id": "648261-11",
+   "value_text": "4만대",
+   "value_pct": null,
+   "period": "분쟁이 3개월 내 종료되는 경우, 연간",
+   "scope": "기아 중동 판매 손실",
+   "relevance": "indirect",
+   "note": "증권사 리포트. EU가 아닌 중동 시장의 분쟁 영향.",
+   "date": "2026-04-10",
+   "source": "iM증권",
+   "claim": "이란 사태가 3개월 내 종료돼도 연간 약 4만대의 판매 손실이 발생하며, 다른 지역에서 절반가량 보완할 수 있다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648261",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648261-11",
+   "value_text": "50%",
+   "value_pct": null,
+   "period": "분쟁이 3개월 내 종료되는 경우, 연간",
+   "scope": "중동 판매 손실의 다른 지역 보완 가능 비중",
+   "relevance": "indirect",
+   "note": "증권사 리포트. 판매 증감률이 아니라 손실 보완 비율이며 EU 직접 수치는 아님.",
+   "date": "2026-04-10",
+   "source": "iM증권",
+   "claim": "이란 사태가 3개월 내 종료돼도 연간 약 4만대의 판매 손실이 발생하며, 다른 지역에서 절반가량 보완할 수 있다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648261",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648273-11",
+   "value_text": "4 만 대",
+   "value_pct": null,
+   "period": "분쟁이 3 개월 이내 종료 시",
+   "scope": "기아 중동 분쟁에 따른 판매 손실",
+   "relevance": "indirect",
+   "note": "증권사 리포트. EU가 아닌 중동 시장의 분쟁 영향.",
+   "date": "2026-04-10",
+   "source": "SK증권",
+   "claim": "중동 분쟁이 3개월 이내 종료되더라도 약 4만대의 판매 손실이 예상된다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648273",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648281-1",
+   "value_text": "4만 대",
+   "value_pct": null,
+   "period": "중동 사태가 3개월 이내 종료 시",
+   "scope": "기아 중동 판매 손실",
+   "relevance": "indirect",
+   "note": "증권사 리포트. EU가 아닌 중동 시장의 분쟁 영향.",
+   "date": "2026-04-10",
+   "source": "대신증권",
+   "claim": "중동 전쟁이 3개월 이내 종료되더라도 중동 판매 약 4만대 손실이 예상된다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648281",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-fa2045864015-9",
+   "value_text": "6.0%",
+   "value_pct": 6,
+   "period": "2022년, 2021년 대비",
+   "scope": "글로벌 경량차 생산 증가율",
+   "relevance": "indirect",
+   "note": "러시아·우크라이나 전쟁뿐 아니라 공급망 제약과 중국 봉쇄가 함께 작용한 글로벌 생산 지표로, 전쟁의 단독 효과는 아님.",
+   "date": "2022-12-20",
+   "source": "S&P Global Mobility",
+   "claim": "글로벌 2022년 생산 회복은 공급망 제약, 중국 봉쇄와 러시아·우크라이나 전쟁의 파급효과로 억제됐다.",
+   "url": "https://www.prnewswire.com/news-releases/sp-global-mobility-forecasts-83-6m-units-in-2023-as-light-vehicle-market-cautiously-recovers-301707219.html",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

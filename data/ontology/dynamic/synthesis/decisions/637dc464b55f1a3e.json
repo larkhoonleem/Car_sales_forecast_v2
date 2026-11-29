@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 5.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄로 휘발유 가격이 $3.06에서 $4.48로 상승한 경로이며, (a)의 미반영 효과 +8.1%→+3.6%를 공식 통계와 중간 수준의 지도 설명력(68%) 때문에 주로 신뢰한다. (b)의 +27%(글로벌 HEV 판매, chain 648721-2)는 미국 BEV·Lyriq에 간접적인 수치이므로 낮게 가중하고, DLinear의 이미 강한 반등을 고려해 +5.0%만 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 최근 미반영 전기요금 변화가 +0.15%에 불과하고, 과거 관계도 가설과 반대여서 계산 효과가 0.0%다. 별도의 (b) 수치가 없으므로 전기요금 상승의 독립적인 하방 효과는 적용하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 $7,500 세액공제 종료 충격이 대부분 최근 실적에 반영돼 추가 효과가 0.0%이며, DLinear도 종료 이후 실적을 이미 학습했다. (b)는 미국 EV 비중 -1.9%p(chain t1-412e7226d950-6)와 종료 직후 모델별 판매 -40~60%(chain 644467-5)를 제시하지만 과거 일회성 충격이므로 이번 예측에는 추가로 더하지 않는다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정 가능한 (a)가 없고, (b)의 미국 EV 소매 비중 전망 하향 12%→9%(chain t1-075085fce4b7-10)만 방향 근거로 사용한다. 다만 해당 수치는 2024년 전망이고 NEVI 종료 정보도 B등급, 기타 근거는 C등급이어서 구조적 충전망 축소를 단정하지 않고 -0.5%로 제한한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 관세 이후 신차 가격 상승이 귀속 원인이며, (a)의 미반영 효과 -0.3%→-0.1%를 적용해 -0.2%로 잡는다. (b)의 미국 판매 +11.3%(chain t1-7c66e4460504-8)와 +173,000대(chain t1-f702216f6706-1)는 가격 인상 전 선구매 수치로 현재 수준 효과와 직접 비교하기 어렵고, C_MARKET fit도 0%라 확대 적용하지 않는다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 Lyriq가 미국 스프링힐 생산이어서 직접 관세 노출과 예측 기간의 신규 정책 일정이 모두 없음을 보여준다. (b)의 미국 전체 판매 -11.4%(chain t1-412e7226d950-1)는 전년 관세 선구매의 높은 기저 효과이고, 추가 MI도 C등급의 연방세 검토 등 관세와 다른 사안이므로 Lyriq 점유율 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 (a)의 Cadillac 인센티브 +13%가 합성 데이터이므로 크기 산정에 쓰지 않는다. (b)의 BEV 비중 9% 초과(chain t1-62f8a3ac2200-3)는 Cadillac 인센티브의 인과 효과가 아니고, $10,000~$25,000 할인 정보도 C등급·비차종 특정이어서 방향만 참고하고 0%로 둔다."
+  }
+ ]
+}

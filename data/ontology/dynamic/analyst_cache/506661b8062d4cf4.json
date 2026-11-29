@@ -1,0 +1,98 @@
+{
+ "key": [
+  "C_EVSHARE>C_SHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "MI-20930242",
+   "value_text": "sales shares averaged 7%, lower than the average of 10% across 2025",
+   "value_pct": null,
+   "period": "2025년 평균 → 2026년 (3월까지)",
+   "scope": "미국 전기차 판매 점유율",
+   "relevance": "indirect",
+   "note": "MI 등급 B(IEA). EV 비중 축소를 보여 주는 수치이며, 이 차종의 점유율은 아니다.",
+   "date": "2026-08-03",
+   "source": "IEA (MI B)",
+   "claim": "IEA는 2026년 8월 보고서에서 미국의 2026년 전기차 판매 점유율이 평균 7%로 2025년 평균 10%보다 낮았다고 밝혔다.",
+   "url": "https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-b3a39f3b",
+   "value_text": "55%",
+   "value_pct": null,
+   "period": "2026년 (2026-09 보도 시점)",
+   "scope": "미국 EV 시장 내 Tesla 점유율",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 경쟁사 Tesla의 점유율 확대를 보여 주며, 이 차종 점유율 하락(3.7→3.4%)의 맥락이 된다.",
+   "date": "2026-09-07",
+   "source": "Torque News (MI C)",
+   "claim": "Torque News는 2026년 9월 7일 Cox 데이터를 인용해 테슬라의 미국 전기차 시장 점유율이 55%로 상승했다고 보도했다.",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWkVtRW5XM3VMOWo3c0w3VHYzbHQtNzRweExNa283aHVrRDlUX1V5X1E5WjJ6Y2ZwLXVYWlJxbTctZ1FtRW5fN0JkenNvSVZheUlEazB1bkpyS2VKaHpPZDlIZzBDQWxGbzRWS0lZN2ppSW83X0l1d2lfaThRc185LWxiM0VRTHg0WE5rLThRZF8wdVp6N2wtRGctUTRIU29zeld4NjFpUUFVbXFHTzR2WGRpWkxseGgzOGZtYU44M0Y?oc=5",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "MI-f613fc3a",
+   "value_text": "about 37%",
+   "value_pct": null,
+   "period": "2026년 7월",
+   "scope": "미국 신차 EV 판매 중 Tesla Model Y 점유율",
+   "relevance": "indirect",
+   "note": "MI 등급 C. 증가분을 가져간 경쟁차 Model Y의 EV 내 점유율이다(효과 정의상 40.4→44.0%와 비교된다).",
+   "date": "2026-09-07",
+   "source": "torquenews.com (MI C)",
+   "claim": "Torque News가 2026-09-07 인용한 Cox Automotive의 2026년 7월 미국 시장 자료에서 Tesla Model Y는 전체 신차 EV 판매의 약 37%를 차지해 단일 제조사의 전체 EV 라인업보다 많은 판매량을 기록했다.",
+   "url": "https://www.torquenews.com/1083/ford-mustang-mach-e-and-hyundai-ioniq-5-owners-told-us-elon-musk-pushed-them-away-tesla-cox",
+   "origin": "mi",
+   "grade": "C"
+  },
+  {
+   "chain_id": "648298-5",
+   "value_text": "전년비 5.8% 감소",
+   "value_pct": -5.8,
+   "period": "2026년 1분기 (전년 대비)",
+   "scope": "미국 자동차 시장 전체 (EV 판매 감소 영향)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(유진투자증권). EV 판매 감소로 미국 시장 수요가 줄었다는 내용이며, 이 차종의 EV 내 점유율은 아니다.",
+   "date": "2026-04-13",
+   "source": "유진투자증권",
+   "claim": "스포티지와 텔루라이드 하이브리드가 미국 시장 점유율 상승을 견인했다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648298",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "MI-976fee81",
+   "value_text": "현대차/기아는 각각 4%/5%의 점유율",
+   "value_pct": null,
+   "period": "2022년 1분기",
+   "scope": "미국 BEV 시장 내 현대차·기아 점유율",
+   "relevance": "indirect",
+   "note": "MI 등급 B. 과거(2022) BEV 내 점유율로, 이번 효과 기간과는 다른 시점의 참고치다.",
+   "date": "2022-05-23",
+   "source": "하나증권 (MI B)",
+   "claim": "하나증권은 2022년 1분기 미국 BEV 시장에서 현대차의 점유율이 4%, 기아의 점유율이 5%였다고 밝혔다.",
+   "url": "https://m.stock.naver.com/research/company/59499",
+   "origin": "mi",
+   "grade": "B"
+  },
+  {
+   "chain_id": "MI-0321fd39",
+   "value_text": "테슬라가 12.6만대로 BEV 내 점유율 76%",
+   "value_pct": null,
+   "period": "2022년 1분기",
+   "scope": "미국 BEV 시장 내 Tesla 점유율",
+   "relevance": "indirect",
+   "note": "MI 등급 B. 과거(2022) 경쟁사 점유율로, 이번 효과 기간의 수치는 아니다.",
+   "date": "2022-05-23",
+   "source": "하나증권 (MI B)",
+   "claim": "하나증권은 2022년 5월 23일 보고서에서, 2022년 1분기 미국 BEV 판매는 17.3만 대였고 이 중 Tesla가 12.6만 대로 BEV 점유율 76%를 기록했다고 밝혔다.",
+   "url": "https://m.stock.naver.com/research/company/59499",
+   "origin": "mi",
+   "grade": "B"
+  }
+ ]
+}

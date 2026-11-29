@@ -45,6 +45,8 @@ const SEARCH_TERMS: Record<string, string[]> = {
   Kia_Sorento:            ['sorento'],
   Kia_Forte:              ['forte'],
   Kia_EV6:                ['ev6', 'ev 6'],
+  Kia_EV9:                ['ev9', 'ev 9'],
+  Hyundai_Ioniq9:         ['ioniq9', 'ioniq 9', 'ioniq-9', '아이오닉9', '아이오닉 9', '아이오닉-9'],
   Kia_Telluride:          ['telluride'],
   // ── Battery products ──────────────────────────────────────────────────────
   NV_ME_US:               ['nv me us', 'nv_me_us', 'nv-me-us', 'nv me'],

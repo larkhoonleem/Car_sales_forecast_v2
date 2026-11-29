@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 5.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승에서 비롯됐으며, 실측 추가 효과가 2026-10 +8.1%에서 2027-03 +3.6%로 약해지는 점을 반영해 +5.5%를 적용한다. chain 648721-2의 +27%는 글로벌 HEV 판매로 간접성이 높아 공식 데이터 기반 (a)를 더 신뢰하되, C_EVSHARE fit 68%와 DLinear의 일부 추세 반영 가능성 때문에 축소했다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE는 실측 관계의 방향이 가설과 반대이고 최근 미반영 전기요금 변화도 +0.15%에 불과해 (a)가 0.0%로 계산됐다. 별도 (b) 수치가 없어 추가 효과를 0%로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 세액공제 종료 효과는 (a)상 전년 대비 -48.5% 기여가 대부분 최근 실적에 이미 반영됐고 신규 변화는 0.0%다. chain t1-412e7226d950-6의 미국 EV 비중 -1.9%p와 t1-2d394a740907-4의 -2.9%p도 약세를 확인하지만, 2025-09 종료 이후 1년이 지나 DLinear와 최근 실적에 흡수됐다고 판단해 중복 보정하지 않는다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_ELIG>C_SHARE는 미국 EV 세액공제 종료로 Rivian과 경쟁차의 지원이 함께 사라져 2026-09 상대 지원액 차이가 $0이고, (a)도 방향 혼선 때문에 0.0%다. chain t1-412e7226d950-6의 EV 비중 6.9% 및 -1.9%p는 시장 전체 수치로 Rivian의 상대 점유율 효과를 입증하지 못하므로 0%를 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정된 (a)가 없지만, NEVI 예산이 2026년에 대부분 끝난다는 MI B 근거를 반영해 -0.5%만 적용한다. chain t1-075085fce4b7-10의 미국 EV 소매 비중 전망 하향(12%→9%)은 충전만의 효과가 아니고 신규 충전소 개장도 이어지므로 보수적으로 잡았다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 관세 → 신차 가격 상승에서 비롯됐으며, (a)의 미반영 효과 -0.3%~-0.1%에 맞춰 -0.2%를 적용한다. chain t1-7c66e4460504-8의 +11.3%와 t1-772a96d5f69d-3의 +13.0%는 관세발 가격 인상 전 선구매 수치여서 현재 가격 효과로 직접 쓰기 어렵고, C_MARKET fit이 0%인 점도 감안했다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE는 R1S가 미국 Normal 공장 생산으로 직접 관세 노출이 없어 (a)상 효과가 0%다. chain t1-412e7226d950-1의 -11.4%와 -13.3%는 전년 선구매 기저에 따른 미국 시장 전체 감소이고, 관련 MI도 C등급의 제안·간접 사실이므로 Rivian 점유율에는 적용하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 재고일수 → 인센티브 신호는 합성 데이터여서 크기로 쓰지 않았고, Rivian 인센티브의 관측 변화도 +5%로 크지 않다. chain t1-62f8a3ac2200-3의 BEV 비중 9% 이상은 인센티브 효과를 분리하지 못하며, 최대 $25,000 할인 사례도 MI C등급의 타사 사례이므로 추가 점유율 효과를 0%로 둔다."
+  }
+ ]
+}

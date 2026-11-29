@@ -1,0 +1,68 @@
+{
+ "key": [
+  "IRAN_WAR_2026",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "648261-11",
+   "value_text": "4만대 수준",
+   "value_pct": null,
+   "period": "분쟁이 3개월 내 종료되는 경우, 연간",
+   "scope": "기아 판매 손실",
+   "relevance": "indirect",
+   "note": "중동·기타 지역 대상 증권사 리포트로 미국 시장에는 간접 관련",
+   "date": "2026-04-10",
+   "source": "iM증권",
+   "claim": "이란 사태가 3개월 내 종료돼도 연간 약 4만대의 판매 손실이 발생하며, 다른 지역에서 절반가량 보완할 수 있다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648261",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648261-11",
+   "value_text": "50% 정도",
+   "value_pct": null,
+   "period": "분쟁이 3개월 내 종료되는 경우",
+   "scope": "다른 지역을 통한 판매 손실 보완 비율",
+   "relevance": "indirect",
+   "note": "중동 판매 손실의 지역 간 보완 규모로 미국 시장에는 간접 관련",
+   "date": "2026-04-10",
+   "source": "iM증권",
+   "claim": "이란 사태가 3개월 내 종료돼도 연간 약 4만대의 판매 손실이 발생하며, 다른 지역에서 절반가량 보완할 수 있다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648261",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648273-11",
+   "value_text": "약 4 만 대",
+   "value_pct": null,
+   "period": "분쟁이 3 개월 이내 종료되는 경우",
+   "scope": "기아 판매 손실",
+   "relevance": "indirect",
+   "note": "중동 분쟁 대상 증권사 리포트로 미국 시장에는 간접 관련",
+   "date": "2026-04-10",
+   "source": "SK증권",
+   "claim": "중동 분쟁이 3개월 이내 종료되더라도 약 4만대의 판매 손실이 예상된다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648273",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "648281-1",
+   "value_text": "약 4만 대",
+   "value_pct": null,
+   "period": "중동 사태가 3개월 이내 종료되는 경우",
+   "scope": "기아 중동 판매 손실",
+   "relevance": "indirect",
+   "note": "중동 시장 대상 증권사 리포트로 미국 시장에는 간접 관련",
+   "date": "2026-04-10",
+   "source": "대신증권",
+   "claim": "중동 전쟁이 3개월 이내 종료되더라도 중동 판매 약 4만대 손실이 예상된다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=648281",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

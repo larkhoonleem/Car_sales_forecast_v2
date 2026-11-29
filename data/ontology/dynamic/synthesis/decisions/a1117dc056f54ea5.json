@@ -1,0 +1,34 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승에 따른 미반영 실측 효과가 2026-11 +4.7%에서 2027-04 +2.1%로 줄어드는 반면, chain 648721-2의 +27%는 글로벌 HEV 판매 수치라 EV9에 간접적이다. 유가를 핵심 변수로 보되 C_EVSHARE fit이 0%인 점과 DLinear의 부분 반영 가능성을 고려해 실측 효과의 약 절반인 +2.5%만 적용한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 최근 미반영 전기요금 변화가 +0.15%에 불과하고 과거 상관도 가설과 반대여서 계산 효과가 0.0%이며, 이를 보완할 (b) 수치도 없다. 따라서 전기요금 상승의 이론적 하방 방향은 인정하지만 이번 예측에는 0%를 적용한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 미국 세액공제 종료 후 EV 비중이 2026-01 전년 대비 -2.9%p(chain t1-2d394a740907-4), 2026-03 -1.9%p(chain t1-412e7226d950-6) 하락했다는 직접 근거가 있고, MI B인 chain MI-cd7b763b도 보조금 폐지에 따른 BEV 둔화를 지적한다. 다만 종료가 2025-09-30로 이미 2026-10까지의 실적과 DLinear에 반영됐고 예측 기간의 신규 정책 일정이 없어 추가 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 NEVI 예산이 2026년에 대부분 종료된다는 MI-981321c7·MI-13891c37이 모두 B등급이지만, 이미 지원된 충전소는 향후 수년간 계속 개장할 예정이어서 충전 인프라 재고가 감소한다는 뜻은 아니다. 과거 미국 EV 비중 전망의 12%→9%(chain t1-075085fce4b7-10)도 오래되고 충전 효과만 분리한 수치가 아니므로 0%를 적용한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 미국 수입차 관세 → 신차 가격 상승을 원인으로 2026-11~-12 -0.3%, 2027-01~-04 -0.2%~-0.1%의 추가 시장 효과를 제시한다. (b)의 +13.0%(chain t1-772a96d5f69d-3)와 +11.3%(chain t1-7c66e4460504-8)는 관세발 가격 인상 전 선구매 수치로 현재 가격 탄력성과 다르며, C_MARKET fit 0%를 감안해 (a)의 중간 수준인 -0.2%만 적용한다."
+  }
+ ]
+}

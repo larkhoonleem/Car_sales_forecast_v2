@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 실측 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01로 반대여서 0.0%지만, chain 648721-2의 고유가 국면 글로벌 HEV 판매 +27%는 전동화 수요 이동을 간접 지지한다. 다만 유럽에서는 정책 영향이 더 크고 유가 상승 대부분이 최근 실적과 DLinear에 반영됐다고 보아 C_EVSHARE에 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 (a)는 미반영 추가 효과가 2026-11 +0.2%, 이후 +0.1%이며, MI-2a2c4fb4(B)의 2026년 유럽 EV 판매 약 +20% 전망도 상승 방향을 지지한다. 그러나 연간 전망의 상당 부분은 이미 2026년 실적과 DLinear에 포함됐고 C_EVSHARE fit도 24%에 불과해 +0.2%로 제한한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 지원 확대(MI-3725fd2e 등 A등급)가 방향상 긍정적이지만 판매·EV 비중 효과를 수치화한 (a)나 (b)가 없다. 영국 비중도 유럽 BEV의 17.0%에 그치므로 별도 정량 효과는 0.0%로 둔다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 실측 (a)는 실업률의 최근 추가 변화가 0.00이고 과거 관계도 가설과 반대여서 0.0%이며, chain t1-7c66e4460504-11의 서유럽 판매 -2.2% 등 (b)는 시점·원인이 다른 간접 수치다. C_MARKET fit이 0%인 점까지 감안해 별도 효과를 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 실측 (a)는 신차가격의 미반영 변화가 -0.01%로 추가 효과가 0.0%이고, chain 644021-1의 미국 판매 +12.7%는 유럽 가격 효과와 직접 연결되지 않는다. C_MARKET fit 0%와 DLinear의 추세 반영 가능성을 고려해 0.0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 재고일수 → 인센티브 귀속에 합성 데이터를 사용하며 VW 인센티브 +14%는 방향만 참고해야 하고, chain t1-96547f185529-10의 +5%는 중국 폐차 인센티브의 글로벌 판매 효과라 VW ID. Buzz 유럽 점유율에 간접적이다. 유럽 경쟁 심화 관련 MI는 B등급이지만 VW 자체 판촉 효과를 수치화하지 못해 0.0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 IONIQ 3 출시·유럽 생산 확대(MI-27f40720·MI-4c7e411e A, MI-3495cefe B)가 경쟁 압력을 시사하지만 가격 인하·할인이나 ID. Buzz 잠식률을 수치화한 (a)·(b)가 없다. 차급도 완전히 같지 않아 별도 점유율 효과는 0.0%로 둔다.)"
+  }
+ ]
+}

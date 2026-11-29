@@ -8,7 +8,7 @@
       "name": "시장수요·소비심리 둔화",
       "driver": "demand_market",
       "direction": "down",
-      "description": "소비 부진, 경기 둔화, 고용 약화 및 불확실성 확대는 소비심리와 차량 구매 의향을 낮춘다. 그 결과 시장 판매와 현대차·기아의 판매 회복 속도가 둔화한다.",
+      "description": "소비 부진, 경기 둔화, 고용 약화 및 불확실성 확대는 소비심리와 차량 구매 의향을 낮춘다. 그 결과 시장 판매와 판매 회복 속도가 둔화한다.",
       "pattern_ids": [
         "P3",
         "P36"
@@ -349,7 +349,7 @@
       "name": "고부가·수출지역 믹스 개선",
       "driver": "product_mix",
       "direction": "up",
-      "description": "SUV·제네시스 등 고부가 차종과 북미 같은 고가 지역에 물량을 확대하면 제품·지역 믹스가 개선된다. 환율과 저원가 생산거점의 수출 채산성은 수익성 높은 수출 배분을 촉진한다.",
+      "description": "SUV·고급 브랜드 등 고부가 차종과 북미 같은 고가 지역에 물량을 확대하면 제품·지역 믹스가 개선된다. 환율과 저원가 생산거점의 수출 채산성은 수익성 높은 수출 배분을 촉진한다.",
       "pattern_ids": [
         "P12",
         "P57",
@@ -382,6 +382,46 @@
         "P79"
       ],
       "chains": 6
+    },
+    {
+      "id": "M31",
+      "name": "연료비(유가)와 EV 경제성",
+      "driver": "fuel_price",
+      "direction": "up",
+      "description": "휘발유·경유 가격이 오르면 내연기관차의 주행비가 늘어 EV·HEV의 총소유비용 우위가 커지고 전동화 차량 구매가 늘어난다. 유가가 내리면 반대로 EV 수요가 약해진다.",
+      "pattern_ids": [],
+      "chains": 0,
+      "origin": "manual"
+    },
+    {
+      "id": "M32",
+      "name": "지정학 분쟁과 에너지·공급망 충격",
+      "driver": "conflict",
+      "direction": "mixed",
+      "description": "산유국·해상 운송로가 걸린 전쟁·분쟁은 유가를 끌어올리고 해운·부품 공급을 흔들며, 소비자 불안과 원가 상승을 함께 부른다.",
+      "pattern_ids": [],
+      "chains": 0,
+      "origin": "manual"
+    },
+    {
+      "id": "M33",
+      "name": "물가 상승과 실질 구매력 하락",
+      "driver": "inflation",
+      "direction": "down",
+      "description": "물가가 오르면 가계의 실질 소득이 줄고 금리 인상 압력이 커져 고가 내구재인 신차 구매가 늦어진다.",
+      "pattern_ids": [],
+      "chains": 0,
+      "origin": "manual"
+    },
+    {
+      "id": "M34",
+      "name": "고용·가계소득 약화",
+      "driver": "employment",
+      "direction": "down",
+      "description": "실업이 늘면 가계 소득과 대출 심사가 약해져 신차 구매 여력이 줄어든다. 고용이 좋아지면 반대로 구매가 늘어난다.",
+      "pattern_ids": [],
+      "chains": 0,
+      "origin": "manual"
     }
   ],
   "links": [
@@ -911,7 +951,7 @@
       "source": "M24",
       "target": "M28",
       "relation": "causes",
-      "rationale": "희소한 공급을 SUV·제네시스·소매·북미 등 수익성 높은 곳에 우선 배정하면 제품·지역 믹스가 개선된다.",
+      "rationale": "희소한 공급을 SUV·고급 브랜드·소매·북미 등 수익성 높은 곳에 우선 배정하면 제품·지역 믹스가 개선된다.",
       "pattern_ids": [
         "P19",
         "P57"
@@ -1031,6 +1071,54 @@
         "P79",
         "P27"
       ]
+    },
+    {
+      "source": "M32",
+      "target": "M31",
+      "relation": "causes",
+      "rationale": "분쟁으로 원유 공급 우려가 커지면 유가와 소비자 연료 가격이 오른다.",
+      "pattern_ids": [],
+      "origin": "manual"
+    },
+    {
+      "source": "M32",
+      "target": "M19",
+      "relation": "causes",
+      "rationale": "분쟁 지역의 해상 운송로가 막히면 부품·완성차 물류가 늦어진다.",
+      "pattern_ids": [],
+      "origin": "manual"
+    },
+    {
+      "source": "M32",
+      "target": "M1",
+      "relation": "causes",
+      "rationale": "전쟁 불확실성과 에너지 가격 상승은 소비심리를 낮춘다.",
+      "pattern_ids": [],
+      "origin": "manual"
+    },
+    {
+      "source": "M31",
+      "target": "M27",
+      "relation": "amplifies",
+      "rationale": "연료비가 오르면 친환경차 선호가 강해진다.",
+      "pattern_ids": [],
+      "origin": "manual"
+    },
+    {
+      "source": "M33",
+      "target": "M10",
+      "relation": "causes",
+      "rationale": "물가 상승은 금리 인상과 차량 가격 상승으로 이어져 구매여력을 압박한다.",
+      "pattern_ids": [],
+      "origin": "manual"
+    },
+    {
+      "source": "M34",
+      "target": "M1",
+      "relation": "causes",
+      "rationale": "고용이 약해지면 소비심리와 차량 구매 의향이 낮아진다.",
+      "pattern_ids": [],
+      "origin": "manual"
     }
   ],
   "heuristics": [
@@ -1111,13 +1199,6 @@
       ]
     },
     {
-      "id": "H11",
-      "mechanism_ids": [
-        "M7",
-        "M9"
-      ]
-    },
-    {
       "id": "H12",
       "mechanism_ids": [
         "M2",
@@ -1138,6 +1219,42 @@
       "mechanism_ids": [
         "M6",
         "M8"
+      ]
+    },
+    {
+      "id": "H15",
+      "mechanism_ids": [
+        "M31",
+        "M27"
+      ]
+    },
+    {
+      "id": "H16",
+      "mechanism_ids": [
+        "M32",
+        "M31",
+        "M19"
+      ]
+    },
+    {
+      "id": "H17",
+      "mechanism_ids": [
+        "M1",
+        "M12"
+      ]
+    },
+    {
+      "id": "H18",
+      "mechanism_ids": [
+        "M33",
+        "M10"
+      ]
+    },
+    {
+      "id": "H19",
+      "mechanism_ids": [
+        "M34",
+        "M1"
       ]
     }
   ]

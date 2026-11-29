@@ -1,0 +1,40 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 5.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승을 원인으로, (a)의 미반영 효과 +8.1%에서 +3.6%로 약해지는 흐름을 평균한 뒤 EV 비중 fit 68%와 DLinear의 일부 선반영 가능성을 감안해 +5.5%를 적용한다. (b)의 현대차 글로벌 HEV 판매 +27%(chain 648721-2)는 고유가 방향을 지지하지만 미국 BEV가 아닌 간접 수치여서 크기에는 낮게 반영했다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 최근 미반영 변화가 +0.15%에 불과하고 과거 상관 방향도 가설과 반대여서 계산 효과가 0.0%다. 별도 (b) 수치도 없으므로 전기요금 상승 효과를 추가하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 $7,500 지원 종료 충격 대부분이 최근 실적에 반영돼 추가 효과가 0.0%이며, (b)도 미국 EV 비중 6.9%, 전년 대비 -1.9%p(chain t1-412e7226d950-6)로 구조적 약세를 확인한다. 다만 2026년 7~9월 Equinox EV 급락과 DLinear 기준선에 이미 반영된 정책 수준 효과로 판단해 중복 차감하지 않는다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 측정 가능한 (a)가 없고, (b)의 미국 EV 소매 비중 전망 12%→9%(chain t1-075085fce4b7-10)는 충전 외 요인이 섞인 수치라 그대로 적용하기 어렵다. NEVI 지원 종료 근거가 B 2건, 지역 정보가 C 2건으로 낮고 기존 충전소 개장은 이어지므로 -1.0%만 보수적으로 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 수입차 관세 → 신차 가격 상승을 상류 원인으로 하며, (a)의 미반영 시장수요 효과 -0.3%~-0.1%를 따라 -0.2%를 적용한다. (b)의 미국 판매 +11.3%(chain t1-7c66e4460504-8)는 관세 전 선구매 수치로 현재 가격 효과와 직접 비교하기 어렵고, C_MARKET fit이 0%여서 확대 적용하지 않았다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 멕시코 생산 Equinox EV의 관세 노출이 2025년 4월 이후 판매 수준에 이미 반영됐고 예측 기간의 새 일정도 없어 추가 효과를 0으로 본다. (b)의 미국 판매 -11.4%(chain t1-412e7226d950-1)는 전년 관세 선구매의 높은 기저에 따른 간접 수치이고, 추가 MI도 C등급 4건에 그쳐 점유율을 다시 차감하지 않는다."
+  }
+ ]
+}

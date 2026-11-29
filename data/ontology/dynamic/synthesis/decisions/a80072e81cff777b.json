@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 상관 -0.01과 가설 반대 방향 때문에 추가 효과가 0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료 가격 +26.8%와 연료비 절감액 +35%(MI-8496a60b, C)를 감안해 소폭 반영한다. 유럽에서는 정책 영향이 더 크고 C_EVSHARE fit도 0%여서 +1.5%로 보수적으로 잡았다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 2.5,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 측정된 (a)가 없지만 유럽 EV 판매 +20% 전망(MI-2a2c4fb4, B)과 영국의 £1,500~£3,750 지원(MI-663d481f, A)을 근거로 한다. 다만 영국 비중이 유럽 BEV의 17.0%이고 2026년 성장 상당 부분이 최근 실적과 DLinear에 반영됐다고 보아 +2.5%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 설치비의 75%, 최대 £500 지원(MI-b02cbdbf, A)과 EU 충전 인프라 확충 계획(MI-5ddd8b87, B)이 채택 장벽을 낮춘다. 영국 비중 17.0%와 인프라 효과의 점진성을 고려해 +0.5%로 제한한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 최근 미반영 변화가 0.00이고 과거 상관도 가설과 반대여서 추가 효과가 0.0%다. 서유럽 판매 -2.2%(t1-7c66e4460504-11) 등 (b)는 간접·과거 수치이고 현재 실업률 변화와 직접 연결되지 않아 0%로 둔다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격의 최근 3개월 대비 변화가 -0.01%에 불과해 추가 효과가 +0.0%이며, (b)의 기아 유럽 판매 목표 +11.1%(647190-3)는 EX30이나 가격 탄력성의 직접 수치가 아니다. 최근 가격 흐름은 DLinear에 이미 반영됐다고 보고 0%를 적용한다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 Volvo 인센티브가 전년 대비 +0%이고 상류 재고 신호도 합성 데이터라 크기를 적용할 수 없다. (b)의 인센티브발 판매 +5.0%(t1-96547f185529-10)는 중국 시장의 간접 사례이며, 유럽 경쟁사의 할인 확대는 V_RIVAL_PRICE>C_SHARE에서 한 번만 반영해 이 edge는 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 2026년 8월 판매를 시작한 IONIQ 3의 497km 주행거리(MI-4c7e411e, A)와 9월 터키 생산 확대(MI-3495cefe, B)가 EX30의 소형 EV 점유율을 압박할 수 있다. 다만 직접적인 가격·할인 수치가 없고 EX30의 10월 독일 등록이 1,591대로 상승했으므로 -2.0%만 반영한다.)"
+  }
+ ]
+}

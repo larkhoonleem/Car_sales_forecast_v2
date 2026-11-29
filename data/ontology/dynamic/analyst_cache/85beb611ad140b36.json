@@ -1,0 +1,53 @@
+{
+ "key": [
+  "V_CHARGE>C_EVSHARE",
+  "US"
+ ],
+ "figures": [
+  {
+   "chain_id": "t1-075085fce4b7-10",
+   "value_text": "9% from 12%",
+   "value_pct": null,
+   "period": "2024년 전망",
+   "scope": "미국 EV 소매 점유율 전망 (충전 인프라를 포함한 EV Index 기반 하향)",
+   "relevance": "direct",
+   "note": "증권사·리서치 리포트(J.D. Power/GlobalData). 점유율 수준이라 증감률이 아니며, 전망치가 3%p 하향됨",
+   "date": "2024-07-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "미국 2024년 EV 소매 점유율 전망은 12%에서 9%로 하향 조정됐다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-7-26-jd-power-globaldata-us-automotive-forecast-for-july-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "t1-3d06fa1001a0-7",
+   "value_text": "9.4%",
+   "value_pct": null,
+   "period": "2024년 8월~9월 중순",
+   "scope": "미국 EV 판매 비중",
+   "relevance": "indirect",
+   "note": "리서치 리포트(J.D. Power/GlobalData). 할인과 연방 인센티브에 따른 비중이며 충전 인프라 효과는 아님",
+   "date": "2024-09-26",
+   "source": "J.D. Power / GlobalData",
+   "claim": "대폭 할인된 거래가격과 연방 인센티브가 EV 판매 비중을 높은 수준으로 유지한다.",
+   "url": "https://www.financialcontent.com/article/bizwire-2024-9-26-jd-power-globaldata-automotive-forecast-september-2024",
+   "origin": "report",
+   "grade": null
+  },
+  {
+   "chain_id": "621455-17",
+   "value_text": "67%",
+   "value_pct": null,
+   "period": "2032년",
+   "scope": "미국 순수전기차 판매 비중 (EPA 배출 규제 효과)",
+   "relevance": "indirect",
+   "note": "증권사 리포트(유진투자증권). 동인이 규제라 충전 인프라와는 간접적임",
+   "date": "2023-05-17",
+   "source": "유진투자증권",
+   "claim": "배출가스 규제와 내연기관 신차 판매 금지가 EV 판매 비중을 높인다.",
+   "url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=621455",
+   "origin": "report",
+   "grade": null
+  }
+ ]
+}

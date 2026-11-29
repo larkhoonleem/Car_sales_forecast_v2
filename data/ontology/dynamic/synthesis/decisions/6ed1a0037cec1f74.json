@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.5,
+   "basis_used": "a",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄(E_WAR>V_FUEL 귀속)로 미국 휘발유가 $3.06에서 $4.45(+37.5% YoY, +1.2σ)로 올랐다. (a)의 미반영 추가 효과는 +4.7%에서 +2.1%로 줄어드는 경로이고, (b)는 t1-bfe2a2ae5a93-6(BEV 6% 하한), 648721-3(고유가발 HEV 수요) 등 방향 근거뿐이다. 최근 EV6 실적이 584대에서 835대로 회복해 DLinear가 일부를 반영했다고 보고, 월평균 +3.5% 수준으로 적용한다(C_EVSHARE 설명력 68%)."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE: 전기요금은 +4.4% YoY(-0.6σ)로 평상 범위에 있다. (a)는 과거 관계의 방향이 가설과 반대라 0이고 (b) 수치도 없어 0으로 둔다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE: IRA 세액공제 종료(2025-09) 후 지원 규모 변화는 0이고, (a)도 추가 효과 0%다. 이 충격은 이미 2025-10 이후 실적과 DLinear에 반영됐다. (b)의 MI-7c4414b7(B, 기아 미국 EV 비중 4% 미만 목표)과 MI-c8682086(B, 현대 BEV -0.8%)은 추가 하락을 시사하지 않고, 캘리포니아 리베이트 신설(MI-bcb8c6c9, C)은 간접 근거라 0으로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE: (a)는 없다. (b)는 NEVI 2026년 종료(MI-13891c37·MI-981321c7, B)라는 하방 근거와 EV6의 NACS 이용으로 급속충전소 +83%(MI-48ec0e13, C)라는 상방 근거가 함께 있다. 충전소 개소가 몇 년간 이어지므로 등급 가중 합 -4를 소폭 -0.5%로만 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.2,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET: 관세 25%(한국산 15%) 시행(2025-04~)으로 신차 가격 지수가 +0.7% 올랐고(귀속), (a)의 추가 효과는 -0.3%다. C_MARKET 지도 설명력이 0%라 보수적으로 -0.2%만 적용한다. (b) t1-f702216f6706-1(선구매 17.3만대)은 과거 일회성이다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE: EV6는 조지아 West Point 현지 생산(MI-4c2d9826, A)이라 관세 노출이 없고, (a)도 정책 일정이 없어 0이다. 다만 화재 위험 실외 주차 안내(MI-ac8e6c1f, B)와 CAFE 집행 약화·EV 연간세 검토(MI-bb01025c·MI-222d1d79, C)가 하방이어서 -0.5%만 반영한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE: (a)는 없고, MI 44건의 등급 가중 합이 -36으로 강한 하방이다. 근거는 EV3 미국 가격 $31,385로 EV6보다 $8,000 이상 저렴(MI-cd0a250d·MI-116be0ce, B), Model Y L 출시(MI-86935e03, B), IONIQ 6 N 2027년 봄 출시(MI-820a7352, B)다. 그룹 내 잠식은 DLinear가 반영하지 못한 구조 변화로 보지만 대부분 B·C 등급이라 -2.5%로 제한한다.)"
+  }
+ ]
+}

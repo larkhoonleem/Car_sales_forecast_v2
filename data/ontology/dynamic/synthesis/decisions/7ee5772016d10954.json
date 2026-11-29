@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 휘발유 가격 상승 경로이며, 공식 실측 (a)의 2026-11 추가 효과 +4.7%를 주근거로 삼았다. 다만 chain 648721-2의 +27%는 글로벌 HEV 판매로 간접성이 있고, C_EVSHARE 설명력도 68%이며 DLinear가 큰 폭의 반등을 이미 예상해 +2.5%로 축소한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 공식 실측 (a)은 최근 미반영 변화 효과가 0.0%이고, 과거 상관 방향도 가설과 반대였다. 별도 애널리스트 수치가 없어 전기요금 상승을 추가 반영하지 않는다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": -1.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 실측 (a)은 추가 효과 0.0%로 세액공제 종료 충격이 최근 실적에 대부분 반영됐음을 시사하지만, chain MI-c8682086의 2026년 미국 BEV 물량 -0.8%(MI B)와 chain MI-801b2a67의 -19%(MI C)는 잔여 하방을 가리킨다. 직접성이 더 높은 B 근거를 우선하고 C 근거는 낮게 평가해 -1.0%만 적용한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 실측 (a)이 없으며, NEVI 예산 종료 관련 MI B 근거와 chain t1-075085fce4b7-10의 미국 EV 비중 전망 12%→9%를 참고한다. 다만 해당 수치는 충전 인프라만의 효과가 아니고 기존 NEVI 충전소 개통도 이어지므로 -0.5%로 제한한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.1,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 수입차 관세 → 신차 가격 상승 경로로, 공식 실측 (a)은 2026-11 -0.3%다. chain t1-7c66e4460504-8의 +11.3%와 chain t1-772a96d5f69d-3의 +13.0%는 2025년 관세 전 선구매 수치로 현재 가격 효과와 직접 비교하기 어렵고 C_MARKET fit이 0%이므로 -0.1%로 보수화한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 멕시코산 Mach-E의 관세 노출이 2025-04 이후 판매와 DLinear에 이미 반영됐다고 판단해 추가 효과가 0%다. chain t1-412e7226d950-1의 -11.4%는 전년도 선구매 기저가 섞인 미국 전체 시장 수치이고 추가 MI도 C등급이어서 별도 점유율 하락을 더하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE는 합성 데이터상 Ford 인센티브 변화가 0%여서 크기 근거로 사용할 수 없고, chain t1-c7011c30dea3-8의 EV 리스 비중 54%도 Mach-E 점유율 효과를 직접 측정하지 않는다. 최대 $25,000 할인 보도 역시 MI C이고 차종 특정성이 없어 방향만 참고하고 효과는 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에 붙은 chain MI-fb826d17(MI C)은 경쟁차 가격이 아니라 Mach-E 자체 가격 $37,795·$45,345를 제시해 이 edge의 크기 근거로 부적절하다. 경쟁차 할인에 따른 점유율 변화 수치가 없으므로 0%를 적용한다.)"
+  }
+ ]
+}

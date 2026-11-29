@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄 → 유로권 연료 가격 +30.1% YoY(+1.6σ)이지만, (a)는 2015년 이후 유럽 상관 -0.01로 방향이 반대라 0입니다. 유럽 BEV 비중은 보조금·CO₂ 규제가 더 크게 좌우해 왔고, (b) 648721-2(+27%)는 현대 글로벌 HEV에 관한 간접 수치라 쓰지 않았습니다. 대신 IEA MI-8496a60b(C등급, EV 연료비 절감 +35%)와 '유가가 최대 변수'라는 페르소나 신념을 근거로, C_EVSHARE 설명력 24%를 감안해 +1.5%만 보수적으로 반영합니다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE: (a) 미반영 추가 효과는 +0.1~0.2%이고, (b) IEA 30% 성장(MI-2d8bf001, B)은 2025년에 이미 실현돼 DLinear 추세에 들어가 있습니다. 영국 ECG(MI-663d481f, A)는 가격 상한이 £37,000인데 EV6는 이를 넘을 가능성이 커 직접 수혜가 작고, 영국 비중 17%와 프랑스 소셜리스(B, 15.3%)를 감안해 +1.0%로 소폭 반영합니다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE: (a) 실측이 없고, (b)는 기아 유럽 판매 목표 등 간접 수치(638449-8 등)뿐입니다. 영국 충전기 보조금(MI-b02cbdbf·MI-3725fd2e, A)은 영국 비중 17%만큼 작용하므로, EU 전동화 행동계획(MI-5ddd8b87, B)까지 더해도 +0.5%만 둡니다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_UNEMP>C_MARKET: (a)는 실업률 6.2%(+0.2%p) 변화의 과거 관계가 반대 방향이고 미반영 변화도 0이라 0입니다. (b) J.D. Power 서유럽 -2.2~-3%(t1-7c66e4460504-11)는 2024~25년 간접 수치이고 C_MARKET 설명력도 0%여서 0으로 둡니다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET: 신차 가격 +1.2% YoY(-0.9σ)의 기여 -0.7%는 이미 실적에 반영됐고, 미반영 추가 효과는 (a) 0.0%입니다. (b) 644021-1·647190-3은 미국 판매나 기아 목표에 관한 간접 수치라 쓰지 않아 0입니다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "E_TARIFF>C_SHARE: 유럽향 EV6는 화성·광명(KR) 생산으로, 한-EU FTA상 관세 노출이 없고 예측 기간에 걸친 정책 일정도 없습니다. MI-01d92e59(C, ICCU 고장)는 관세와 무관한 간접 사실이고 (b) 수치도 미국·중국산 관련이라 0입니다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY: (a)는 국내 파업(5.5만대 차질, 653013-1)에서 정상화되는 효과로 +41.1%를 계산했고, LS증권 653013-4도 4Q 생산 회복을 전망합니다. 그러나 10월 실적이 이미 178대로 회복됐고 DLinear 11월 예측 198대가 차질 전 평균 158대를 넘어 반등이 이미 반영됐다고 판단합니다. 8월 저점에는 계절 요인도 섞여 있어 추가 반영은 0으로 둡니다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE: (a)는 합성 데이터(Kia EU 인센티브 -3%, 큰 변화 없음)라 크기를 적용하지 않습니다. (b) SK증권 MI-ebd1ccdd·MI-fc58f205(B)는 기아가 인센티브를 산업 평균까지 올린다는 내용이라 경쟁 심화를 방어하는 쪽입니다. 따라서 점유율 순효과는 0으로 봅니다(경쟁 압력은 V_RIVAL_PRICE에서 한 번만 반영)."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -3.0,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE: (a) 실측은 없고, (b)는 IONIQ 3의 2026-08 유럽 출시·독일 €28,950(MI-4c7e411e A, MI-5bbb1ca5 B)과 터키 생산 본격화(MI-3495cefe B)입니다. 여기에 중국산 EV 가격 경쟁이 더해집니다. 세그먼트가 달라 EV6 잠식은 일부이고 MI 26건 중 21건이 C등급이라, 한화 651050-2(-6.9%)의 절반 수준인 -3%로 잡습니다."
+  }
+ ]
+}

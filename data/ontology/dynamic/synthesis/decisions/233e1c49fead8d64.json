@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄로 연료가격이 2026-02 대비 +26.8% 올랐음에도 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 0.0%다. 다만 (b)의 고유가 국면 HEV 판매 +27%(chain 648721-2)는 방향을 뒷받침하므로, 유럽에서는 정책 영향이 더 크고 DLinear에 최근 흐름이 상당 부분 반영됐다고 보아 +1.0%만 적용한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 1.5,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 (a)로 측정된 정책 일정 효과가 없지만, IEA가 2026년 유럽 EV 판매를 약 +20%로 전망했다(MI-2a2c4fb4, B등급). 영국 보조금은 최대 £3,750이나 영국 비중이 17.0%이고 가격 자격 제한도 있으며 독일의 신규 정책이 없어, DLinear와의 중복을 줄여 +1.5%만 반영한다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 가정용 충전기 비용의 75%, 최대 £500 지원(MI-b02cbdbf, A등급) 등 공식 근거가 있지만 판매 효과를 직접 수치화한 (a)는 없다. 영국의 유럽 BEV 비중이 17.0%이고 인프라 효과가 점진적이라는 점을 감안해 +0.5%로 제한한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년보다 +0.20%p 높지만 최근 3개월 대비 변화가 없고, 과거 관계도 가설과 반대여서 추가 효과가 0.0%다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 실업률 효과를 직접 분리하지 못하며 C_MARKET fit도 0%이므로 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격의 최근 3개월 대비 변화가 -0.01%여서 추가 효과가 +0.0%이고, 기존 -0.7% 기여는 최근 실적에 대부분 반영됐다. (b)의 기아 유럽 판매목표 +11.1%(chain 647190-3)는 가격 효과가 아닌 회사 목표이므로 신뢰하지 않고 0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 Skoda 인센티브가 전년 대비 +7%라는 합성 데이터여서 방향만 참고하고 크기는 적용하지 않는다. (b)의 글로벌 판매 +5%(chain t1-96547f185529-10)와 유럽 인센티브 상향 정보(MI-ebd1ccdd, B등급)는 중국 또는 기아 사례로 Enyaq 자체 인센티브 효과가 아니므로 0%로 둔다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE는 IONIQ 3의 2026년 8월 유럽 출시와 497km 주행거리(MI-4c7e411e, A등급), 9월 터키 생산 확대(MI-3495cefe, B등급)가 경쟁 압력을 시사한다. 다만 가격·할인 수치가 없고 Enyaq과 세그먼트가 완전히 같지 않으며 출시 이후 실적이 DLinear에 일부 반영됐으므로 -0.5%만 적용한다.)"
+  }
+ ]
+}

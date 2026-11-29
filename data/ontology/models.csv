@@ -21,3 +21,19 @@ Kia_Seltos,Kia,소형 SUV,ICE,,2020-01,,segment·powertrain: Claude 초안,no
 Kia_Niro,Kia,소형 SUV,HEV;PHEV;BEV,,2017-01,,segment·powertrain: Claude 초안,no
 Kia_EV6,Kia,준중형 전기 크로스오버,BEV,,2022-02,,segment·powertrain: Claude 초안,no
 Kia_EV9,Kia,대형 3열 전기 SUV,BEV,,2023-11,,segment·powertrain: Claude 초안,no
+Ford_Puma,Ford,소형 SUV,BEV,,미국 미판매,유럽 전용. SK On 배터리(BEV-M) 탑재 BEV 사양. segment는 Claude 초안,SK On 공급 차종표 (사용자 제공 2026-11-27); segment: Claude 초안,no
+Tesla_ModelY,Tesla,중형 전기 SUV,BEV,프리몬트(캘리포니아)·오스틴(텍사스),2020-01,EV 경쟁차 (아이오닉 5·EV6),segment·powertrain·plant: Claude 초안,no
+Toyota_bZ4X,Toyota,준중형 전기 SUV,BEV,일본(수입),2022-05,EV 경쟁차 (아이오닉 5·EV6),segment·powertrain·plant: Claude 초안,no
+Ford_MustangMachE,Ford,준중형 전기 SUV,BEV,멕시코 쿠아우티틀란(수입),2020-12,EV 경쟁차 (아이오닉 5·EV6),segment·powertrain·plant: Claude 초안,no
+Chevrolet_EquinoxEV,Chevrolet,준중형 전기 SUV,BEV,멕시코 라모스아리스페(수입),2024-04,EV 경쟁차 (아이오닉 5·EV6),segment·powertrain·plant: Claude 초안,no
+Honda_Prologue,Honda,중형 전기 SUV,BEV,멕시코 라모스아리스페(GM 위탁 생산),2024-04,EV 경쟁차 (아이오닉 5·EV6),segment·powertrain·plant: Claude 초안,no
+Cadillac_Lyriq,Cadillac,중형 럭셔리 전기 SUV,BEV,스프링힐(테네시),2022-09,EV 경쟁차 (아이오닉 5·EV6),segment·powertrain·plant: Claude 초안,no
+Rivian_R1S,Rivian,대형 3열 전기 SUV,BEV,노멀(일리노이),2022-10,EV 경쟁차 (아이오닉 9·EV9),segment·powertrain·plant: Claude 초안,no
+VW_ID4,VW,준중형 전기 SUV,BEV,,미국 미판매(이 프로젝트 기준),유럽 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+Skoda_Enyaq,Skoda,준중형 전기 SUV,BEV,,미국 미판매,유럽 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+Audi_Q4etron,Audi,준중형 럭셔리 전기 SUV,BEV,,미국 판매(대상 아님),유럽 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+Ford_ExplorerEV,Ford,준중형 전기 SUV,BEV,,미국 미판매,유럽 경쟁차 (아이오닉 5·EV6). 미국 Explorer(ICE)와 다른 차,segment·powertrain: Claude 초안,no
+VW_IDBuzz,VW,전기 MPV,BEV,,2024-10,유럽 경쟁차 (아이오닉 9·EV9),segment·powertrain: Claude 초안,no
+Mercedes_GLBEV,Mercedes,준중형 7인승 전기 SUV,BEV,,미국 판매(대상 아님),유럽 경쟁차 (아이오닉 9·EV9). KBA는 GLB 시리즈로 집계,segment·powertrain: Claude 초안,no
+Volvo_EX30,Volvo,소형 전기 SUV,BEV,,미국 판매(대상 아님),유럽 경쟁차 (Puma Gen-E),segment·powertrain: Claude 초안,no
+Kia_EV3,Kia,소형 전기 SUV,BEV,,미국 미판매,유럽 경쟁차 (Puma Gen-E),segment·powertrain: Claude 초안,no

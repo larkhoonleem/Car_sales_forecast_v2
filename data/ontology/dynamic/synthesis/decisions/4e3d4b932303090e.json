@@ -1,0 +1,34 @@
+{
+ "decisions": [
+  {
+   "rule": "H13b",
+   "effect_pct": 5,
+   "basis_used": "both",
+   "rationale": "동일 출시 연령 7개 차종의 실측 중앙값 (a) +13.5%를 주근거로 삼되, 미국 대형 SUV 신차 사례인 팰리세이드의 +26.5% YoY(chain 650806-3)는 비EV 차종이라 낮게 반영했다. DLinear가 10월 169대에서 11월 509대로 이미 큰 반등을 예상하므로 추가 효과는 +5%로 축소한다."
+  },
+  {
+   "rule": "MI1",
+   "effect_pct": -0.8,
+   "basis_used": "b",
+   "rationale": "실측 (a)는 없으며, 미국 보조금 폐지에 따른 현대차 미국 BEV 물량 전망 -0.8%(B등급, chain MI-c8682086)를 직접 근거로 적용한다. 기아 전체 판매 +2.8%(B등급, chain MI-cd7b763b)는 HEV·신차 효과를 포함해 아이오닉 9에는 관련성이 낮다."
+  },
+  {
+   "rule": "MI2",
+   "effect_pct": 2,
+   "basis_used": "b",
+   "rationale": "A등급 공식 정보의 충전요금 10% 할인(chain MI-102e6f66)은 긍정적이나 차량 구매가격 할인보다 판매 자극이 작아 +2%만 반영한다. EV6의 과거 월간 판매 +80%(A등급, chain MI-2407bb0e)는 해당 충전 혜택의 효과를 분리한 수치가 아니므로 크기 근거로는 낮게 신뢰한다."
+  },
+  {
+   "rule": "MI4",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "NEVI 배정 종료와 연방 지원 축소는 B등급 하방 신호(chain MI-13891c37, MI-981321c7)지만, A등급 자료상 미국 공공 충전기 신규 설치가 2025년에도 +20%(chain MI-e92ffa18)였고 지원 충전소도 계속 개장할 예정이어서 -1%로 제한한다."
+  },
+  {
+   "rule": "MI5",
+   "effect_pct": -1,
+   "basis_used": "b",
+   "rationale": "아이오닉 9을 포함한 북미 BEV 수요가 낮다는 B등급 직접 평가(chain MI-0d605703)와 미국 신차 판매 -0.7%(chain t1-c03a9dd375f6-1)를 반영한다. 다만 현대차 미국 EV 판매가 +10%(A등급, chain MI-16c271ea), +6%(A등급, chain MI-400dddd3)였던 상반된 수치가 있고 DLinear에도 최근 급락이 반영돼 -1%만 적용한다."
+  }
+ ]
+}

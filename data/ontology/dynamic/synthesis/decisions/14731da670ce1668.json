@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 이후 연료가격이 2026-02 대비 +26.8% 올랐지만 과거 상관이 -0.01로 가설과 반대여서 +0.0%로 계산됐다. (b)의 고유가 관련 글로벌 HEV 판매 +27%(648721-2)는 유럽 BEV에 간접적인 수치이므로 낮게 믿되, 유가가 EV의 핵심 변수라는 점을 반영해 아직 미반영된 효과만 +1.0%로 잡았다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "b",
+   "rationale": "V_EVSUP>C_EVSHARE는 (a)의 예측기간 내 직접 정책 일정 효과가 없지만, (b) IEA의 2026년 유럽 EV 판매 약 +20% 전망(MI-2a2c4fb4, B)과 영국 £1,500·£3,750 Electric Car Grant(MI-663d481f, A)를 반영했다. 다만 영국 비중은 유럽 BEV의 17.0%이고 DLinear가 시장 성장의 상당 부분을 이미 학습했으며 지도 설명력도 0%여서 +2.0%만 적용했다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 영국 충전기 설치비의 75%, 최대 £500 지원(MI-b02cbdbf, A)과 사업장 소켓당 £350 지원(MI-3725fd2e, A)을 근거로 한다. 효과율 실측이 없고 영국의 유럽 비중이 17.0%에 그치므로 장기적 채택 효과를 보수적으로 +0.5%만 반영했다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 최근 3개월 대비 변화가 없어 추가 효과가 +0.0%이고, 과거 상관도 +0.23으로 가설과 반대다. (b)의 서유럽 판매 -2.2%(t1-7c66e4460504-11)는 실업률의 직접 효과가 아닌 간접 시장 수치이므로, 지도 설명력 0%를 고려해 0.0%로 두었다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격의 전년 대비 +1.22%가 이미 실적에 대부분 반영됐고 최근 추가 변화가 -0.01%여서 효과가 +0.0%다. (b)의 기아 유럽 판매목표 +11.1%(647190-3)는 가격 효과가 아닌 타사 판매계획이므로 신뢰하지 않고 0.0%를 적용했다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 Ford 인센티브가 전년 대비 +2%로 큰 변화가 없고 합성 데이터이므로 크기에 사용하지 않았다. (b)의 인센티브 주도 글로벌 판매 +5%(t1-96547f185529-10)는 중국 정책 사례이고, 기아의 유럽 인센티브 확대(MI-ebd1ccdd, B)는 Ford 자체 효과가 아니며 V_RIVAL_PRICE>C_SHARE와도 중복될 수 있어 0.0%로 두었다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 IONIQ 3의 2026년 8월 유럽 출시(MI-4c7e411e, A)와 9월 터키 생산 확대(MI-3495cefe, B)가 있으나 경쟁차 가격·할인 수치나 Explorer EV 잠식률은 제시되지 않았다. 경쟁 신차 효과를 가격 edge에 임의로 옮기지 않고, 낮은 지도 설명력을 감안해 0.0%로 두었다.)"
+  }
+ ]
+}

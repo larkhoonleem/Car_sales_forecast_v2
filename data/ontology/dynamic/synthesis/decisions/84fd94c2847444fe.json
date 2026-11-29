@@ -1,0 +1,52 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄로 연료가격이 2026-02 대비 +26.8% 올랐음에도 과거 상관이 -0.01이라 추가 효과가 +0.0%로 계산됐다. 다만 (b)의 고유가 국면 HEV 판매 +27%(chain 648721-2)와 EV 연료비 절감액 +35%(MI-8496a60b, C등급)를 참고하되, 간접 근거와 C_EVSHARE fit 24%를 감안해 +0.5%만 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 미반영 추가 효과가 2026-11 +0.2%, 이후 +0.1%이며, (b)는 2026년 유럽 EV 판매 약 +20%(MI-2a2c4fb4, B등급)를 전망한다. 다만 +20%는 지원정책만의 효과가 아니고 DLinear도 상승 흐름을 상당 부분 반영했으며, 영국 지원은 유럽 BEV의 17.0%에만 작용하므로 +0.2%로 제한한다."
+  },
+  {
+   "rule": "V_ELIG>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "b",
+   "rationale": "V_ELIG>C_SHARE는 (a)를 독일 대리 지표로 측정할 수 없고, (b)의 기아 유럽 EV 증가 1.5만대(chain 650565-1)는 Enyaq의 영국·프랑스 지원 자격을 입증하지 못하는 간접 수치다. Enyaq의 경쟁차 대비 실제 지원 자격과 금액이 확인되지 않아 0.0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE는 (a)가 없지만 영국 충전기 설치비의 75%, 최대 £500 지원 등 A등급 MI가 방향을 뒷받침하고, 서유럽 xEV 비중 40%→49%(chain 638523-6)는 시장 확대 가능성을 보여준다. 다만 해당 수치는 충전 인프라의 독립 효과가 아니고 영국 비중도 17.0%이므로 +0.2%만 적용한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년보다 +0.20%p 높지만 최근 3개월 대비 변화가 없어 미반영 효과가 +0.0%이고, 과거 관계도 가설과 반대였다. (b)의 서유럽 판매 -2.2%(chain t1-7c66e4460504-11)는 오래된 간접 수치이며 C_MARKET fit이 0%이므로 별도 하향 효과를 적용하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고 추가 효과는 +0.0%다. (b)의 미국 판매 +12.7%(chain 644021-1)는 유럽 신차가격 효과와 시장도 방향도 맞지 않으며 C_MARKET fit이 0%여서 0.0%로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.3,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 Skoda 인센티브 +7%는 합성 데이터이므로 크기에 사용하지 않고, 경쟁 심화로 유럽 인센티브를 산업 평균의 70~80%까지 높인다는 B등급 MI(MI-fc58f205)를 상대 점유율 압박으로만 반영한다. (b)의 인센티브 주도 글로벌 판매 +5%(chain t1-96547f185529-10)는 중국 사례로 간접적이어서 -0.3%로 보수적으로 잡으며, 재고일수→인센티브 귀속은 별도 가산하지 않는다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 경쟁차의 가격 인하율이나 할인액에 대한 (a)·(b) 수치가 없다. IONIQ 3 출시·497km 주행거리(MI-4c7e411e, A등급)는 신차 출시 사실일 뿐 가격·할인 효과를 계량하지 못하므로 이 edge는 0.0%로 둔다.)"
+  }
+ ]
+}

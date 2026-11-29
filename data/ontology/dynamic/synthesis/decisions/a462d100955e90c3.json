@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄로 연료 가격이 +26.8% 올랐다(전년 대비 +30.1%, +1.6σ). (a)는 유럽의 과거 상관이 -0.01로 가설과 반대여서 0이다. 유럽 BEV 비중은 보조금·CO₂ 규제가 주도해 왔기 때문이다. (b) 648721-2의 HEV +27%는 간접 근거여서 크기로 쓰지 않았다. 아직 반영되지 않은 연료 가격 변화 +3.9%와 IEA의 EU 연료비 절감 +35%(MI-8496a60b, C 등급)를 근거로 방향만 살려 +1.0%로 보수적으로 잡았다. C_EVSHARE 설명력이 24%로 낮은 점도 감안했다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.5,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE: (a)는 2026-11 +0.2%, 이후 +0.1%다. (b) IEA의 2025년 유럽 EV +30%(MI-2d8bf001, B 등급)는 과거 실적이라 대부분 DLinear에 반영됐다고 보고 크기로 쓰지 않았다. 영국 ECG(MI-663d481f, A 등급)는 영국 비중 17%만큼만 작용하고, ID.4는 £37,000 상한에 일부 트림만 걸릴 수 있다. 그래서 (a)를 소폭 웃도는 +0.5%로 둔다(지도 설명력 24%)."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.2,
+   "basis_used": "b",
+   "rationale": "V_CHARGE>C_EVSHARE: (a) 실측은 없다. 근거는 영국 충전기 보조금(MI-3725fd2e·MI-b02cbdbf, A 등급)과 EU 전동화 행동계획(MI-5ddd8b87, B 등급)이다. 다만 (b) 수치(650565-1 등)는 기아 대상의 간접 근거이고, 영국 비중 17%와 낮은 설명력을 감안해 +0.2%로 최소 반영한다."
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "a",
+   "rationale": "V_UNEMP>C_MARKET: 실업률은 6.2%로 12개월 동안 +0.2%p 올랐지만, (a)는 과거 관계 방향이 가설과 반대이고 미반영 변화도 0이어서 0이다. (b) 서유럽 -2.2~-3%(t1-7c66e4460504-11, t1-5022e7afd62c-10)는 2024~25년의 간접 수치다. C_MARKET 설명력이 0%이므로 추가 보정하지 않는다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET: 신차 가격은 전년 대비 +1.2%(-0.9σ)로 안정적이고, (a)의 미반영 추가 효과는 0.0%다(-0.7% 기여는 이미 실적에 반영). (b) 644021-1·647190-3은 현대·기아 판매 수치라 무관하므로 0으로 둔다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE: VW 인센티브 +14%는 합성 데이터라 방향만 참고한다. (b)의 숫자(602209-6 등)는 중국 사례여서 무관하다. 기아가 유럽 인센티브를 산업 평균(70~80%)까지 올린다는 SK증권 근거(MI-fc58f205·MI-ebd1ccdd, B 등급)를 경쟁 압력으로 보고, ID.4의 점유율 하방을 -0.5%로 작게 반영한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -1.0,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE: (a)는 없다. 근거는 IONIQ 3의 2026-08 유럽 출시(MI-4c7e411e, A 등급)와 2026-09 터키 생산 본격화(MI-3495cefe, B 등급)다. 다만 IONIQ 3는 ID.4보다 한 단계 작은 세그먼트라 잠식은 부분적이다. (b) 651050-2의 -6.9%는 현대차 전체 판매량이라 간접 근거이므로 -1.0%로 보수적으로 둔다."
+  }
+ ]
+}

@@ -1,0 +1,241 @@
+{
+  "report_idx": "653518",
+  "company": "Hyundai",
+  "date": "2026-10-30",
+  "brokerage": "IBK투자증권",
+  "title": "현대차(005380) 어려운 업황 속 돋보이는 방어력",
+  "source_group": "korea_broker",
+  "source_url": "https://consensus.hankyung.com/analysis/downpdf?report_idx=653518",
+  "model": "gpt-5.6",
+  "prompt_version": "v3",
+  "generated_at": "2026-11-28T02:42:12+00:00",
+  "input_chars": {
+    "raw": 11884,
+    "cleaned": 1288,
+    "sent": 1288
+  },
+  "usage": {
+    "completion_tokens": 3206,
+    "prompt_tokens": 2886,
+    "total_tokens": 6092,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": 0,
+      "reasoning_tokens": 1452,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": 0,
+      "cache_write_tokens": 842,
+      "cached_tokens": 2041,
+      "image_tokens": null,
+      "text_tokens": null
+    }
+  },
+  "verification": {
+    "quotes": 18,
+    "verified": 18
+  },
+  "volume_stance": "mixed",
+  "summary": "국내 파업·영업일수 감소와 글로벌 수요 둔화·생산 차질로 전체 도매판매와 EV 판매 전망은 약화됐지만, 신차 투입과 전동화 라인업 확대로 믹스 개선은 지속될 전망이다.",
+  "chains": [
+    {
+      "claim": "3Q26 글로벌 도매 판매량이 92.1만대로 감소했다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "shock",
+          "text": "국내 파업과 영업일수 감소가 판매 물량을 제약했다.",
+          "quote": "국내 파업 및 영업일수 감소 영향으로 글로벌 도매 판매량은 92.1만대(YoY -11.3%)까지 감소했으나",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "국내 파업 및 영업일수 감소 → 생산·판매 가능 물량 축소 → 글로벌 도매 판매량 11.3% 감소",
+      "conditions_risks": [],
+      "drivers": [
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향으로",
+      "quote": "국내 파업 및 영업일수 감소 영향으로 글로벌 도매 판매량은 92.1만대(YoY -11.3%)까지 감소했으나",
+      "quote_verified": true
+    },
+    {
+      "claim": "EV 판매의 전년 대비 감소세가 지속됐다.",
+      "causal_type": "result_explanation",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "3Q26",
+      "region": "글로벌",
+      "segment": "EV",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "지역별 EV 수요가 둔화됐다.",
+          "quote": "반면 EV 판매는 전년 대비 감소세가 이어지며 지역별 수요 둔화와 경쟁 심화 영향이 지속됐다.",
+          "quote_verified": true
+        },
+        {
+          "type": "market",
+          "text": "EV 시장의 경쟁이 심화됐다.",
+          "quote": "반면 EV 판매는 전년 대비 감소세가 이어지며 지역별 수요 둔화와 경쟁 심화 영향이 지속됐다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "지역별 EV 수요 둔화 및 경쟁 심화 → EV 판매 약화 → 전년 대비 감소세 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "ev_policy"
+      ],
+      "confidence": "high",
+      "hedge_wording": "영향이 지속됐다",
+      "quote": "반면 EV 판매는 전년 대비 감소세가 이어지며 지역별 수요 둔화와 경쟁 심화 영향이 지속됐다.",
+      "quote_verified": true
+    },
+    {
+      "claim": "2026년 글로벌 도매 판매 목표가 415.8만대에서 400만대로 하향 조정됐다.",
+      "causal_type": "revision_reason",
+      "direction": "down",
+      "metric": "sales_volume",
+      "horizon": "2026년",
+      "region": "글로벌",
+      "segment": "전체",
+      "evidence": [
+        {
+          "type": "market",
+          "text": "글로벌 자동차 수요가 둔화됐다.",
+          "quote": "현대차는 글로벌 수요 둔화와 생산 차질을 반영해 2026년 글로벌 도매 판매 목표를기존 415.8만대에서 400만대로",
+          "quote_verified": true
+        },
+        {
+          "type": "shock",
+          "text": "생산 차질이 발생했다.",
+          "quote": "현대차는 글로벌 수요 둔화와 생산 차질을 반영해 2026년 글로벌 도매 판매 목표를기존 415.8만대에서 400만대로",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "글로벌 수요 둔화 및 생산 차질 → 연간 판매 기대치 하락 → 2026년 글로벌 도매 판매 목표 15.8만대 하향",
+      "conditions_risks": [],
+      "drivers": [
+        "demand_market",
+        "production_supply"
+      ],
+      "confidence": "high",
+      "hedge_wording": "반영해",
+      "quote": "현대차는 글로벌 수요 둔화와 생산 차질을 반영해 2026년 글로벌 도매 판매 목표를기존 415.8만대에서 400만대로",
+      "quote_verified": true
+    },
+    {
+      "claim": "하반기 신차·전동화 차종 중심의 믹스 개선 기조가 이어질 전망이다.",
+      "causal_type": "forecast",
+      "direction": "up",
+      "metric": "mix",
+      "horizon": "하반기",
+      "region": "글로벌",
+      "segment": "신차·전동화 라인업",
+      "evidence": [
+        {
+          "type": "launch",
+          "text": "주요 신차가 하반기에 투입된다.",
+          "quote": "하반기 주요 신차 투입과 전동화 라인업 확대를 통해 믹스 개선 기조는 이어질 전망이다.",
+          "quote_verified": true
+        },
+        {
+          "type": "launch",
+          "text": "전동화 라인업이 확대된다.",
+          "quote": "하반기 주요 신차 투입과 전동화 라인업 확대를 통해 믹스 개선 기조는 이어질 전망이다.",
+          "quote_verified": true
+        }
+      ],
+      "mechanism": "하반기 주요 신차 투입 및 전동화 라인업 확대 → 고부가·전동화 차종 판매 구성 확대 → 믹스 개선 지속",
+      "conditions_risks": [],
+      "drivers": [
+        "product_mix"
+      ],
+      "confidence": "medium",
+      "hedge_wording": "전망이다",
+      "quote": "하반기 주요 신차 투입과 전동화 라인업 확대를 통해 믹스 개선 기조는 이어질 전망이다.",
+      "quote_verified": true
+    }
+  ],
+  "volume_forecasts": [
+    {
+      "scope": "글로벌 도매 판매 목표",
+      "period": "2026년",
+      "units": 400,
+      "unit_label": "만대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "2026년 글로벌 도매 판매 목표를기존 415.8만대에서 400만대로",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "4Q26F",
+      "units": 1026,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  1,001  1,066  1,038  1,033  976  992  921  1,026  4,138  3,915  4,077",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2026F",
+      "units": 3915,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  1,001  1,066  1,038  1,033  976  992  921  1,026  4,138  3,915  4,077",
+      "quote_verified": true
+    },
+    {
+      "scope": "글로벌 도매판매",
+      "period": "2027F",
+      "units": 4077,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매  1,001  1,066  1,038  1,033  976  992  921  1,026  4,138  3,915  4,077",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "4Q26F",
+      "units": 980,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  971  1,035  1,006  995  949  972  911  980  4,007  3,812  3,898",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2026F",
+      "units": 3812,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  971  1,035  1,006  995  949  972  911  980  4,007  3,812  3,898",
+      "quote_verified": true
+    },
+    {
+      "scope": "중국 제외 도매판매",
+      "period": "2027F",
+      "units": 3898,
+      "unit_label": "천대",
+      "yoy_pct": null,
+      "is_forecast": true,
+      "quote": "도매판매(중국제외)  971  1,035  1,006  995  949  972  911  980  4,007  3,812  3,898",
+      "quote_verified": true
+    }
+  ],
+  "dropped_chains": []
+}

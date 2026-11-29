@@ -3,7 +3,7 @@ import { useState, useRef, useEffect } from 'react';
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Send, RotateCcw, Loader2, Clock, BarChart2, BrainCircuit, MessageSquare } from 'lucide-react';
+import { Send, RotateCcw, Loader2, Clock, BarChart2, BrainCircuit, MessageSquare, Network, Newspaper } from 'lucide-react';
 import PersonaAnswer from '@/components/PersonaAnswer';
 import { usePersona } from '@/hooks/usePersona';
 import { useForecast } from '@/hooks/useForecast';
@@ -84,6 +84,31 @@ export default function Home() {
                   {elapsed}s
                 </div>
               )}
+              <Link href="/analysis"
+                className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-md border border-slate-300 text-slate-700 hover:bg-slate-100 transition-colors font-medium">
+                <BarChart2 size={13} />
+                종합 분석
+              </Link>
+              <Link href="/dlinear"
+                className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-md border border-slate-300 text-slate-700 hover:bg-slate-100 transition-colors font-medium">
+                <BarChart2 size={13} />
+                DLinear 학습
+              </Link>
+              <Link href="/briefing"
+                className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-md border border-slate-300 text-slate-700 hover:bg-slate-100 transition-colors font-medium">
+                <Newspaper size={13} />
+                브리핑
+              </Link>
+              <Link href="/ask-ontology"
+                className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-md bg-indigo-600 text-white hover:bg-indigo-700 transition-colors font-medium">
+                <Network size={13} />
+                온톨로지 Q&A
+              </Link>
+              <Link href="/ontology"
+                className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-md border border-slate-300 text-slate-700 hover:bg-slate-100 transition-colors font-medium">
+                <Network size={13} />
+                온톨로지
+              </Link>
               <Link href="/reports"
                 className="flex items-center gap-1.5 text-xs px-2.5 py-1.5 rounded-md bg-slate-900 text-white hover:bg-slate-700 transition-colors font-medium">
                 <BrainCircuit size={13} />

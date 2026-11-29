@@ -1,0 +1,58 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 2.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE: 이란 전쟁·호르무즈 봉쇄 → 유로권 연료 가격 +30.1% YoY(+1.6σ)이지만, (a)는 0%다. 유럽에서는 연료 가격과 BEV 비중의 과거 상관이 -0.01로 보조금·CO₂ 규제에 묻혀 방향이 반대로 추정됐기 때문이다. (b)의 HEV +27%(648721-2)는 간접 근거이고 MI-8496a60b(C, EU EV 연료비 절감 +35%)도 방향만 지지하며, 미반영 변화가 +3.9%에 그치고 지도 설명력이 24%로 낮아 대형 SUV인 아이오닉 9에는 +2%만 보수적으로 반영한다."
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 1.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a) 미반영 추가 효과는 +0.1~0.2%다. (b) IEA의 2026년 유럽 EV 판매 약 +20% 전망(MI-2a2c4fb4, B)은 이미 DLinear 추세(111~116대)에 상당 부분 담겨 있다. 영국 ECG(MI-663d481f, A)는 £37,000 상한이라 아이오닉 9는 직접 대상이 아니고 영국 비중 17%만큼만 EV 비중 전반을 높이며, fit 24%를 감안해 +1%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 (a)가 없고, (b)는 수치 없는 간접 chain(638523-6, 650565-1)뿐이다. 영국 가정·사업장 충전 보조금(MI-b02cbdbf·MI-3725fd2e, A)과 EU 전동화 행동계획(MI-5ddd8b87, B)은 방향이 상승이지만, 영국 비중 17%와 단기 효과의 한계를 고려해 +0.5%만 반영한다.)"
+  },
+  {
+   "rule": "V_UNEMP>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_UNEMP>C_MARKET의 (a)는 과거 관계 방향이 가설과 반대(상관 +0.23)라 0%이고, 실업률 6.2%(+0.2%p)의 미반영 변화도 0이다. (b)의 서유럽 -2~-3%(t1-5022e7afd62c-10 등)는 2024~25년 과거 수치여서 적용하지 않는다. 시장 수요는 실제 +3.1% YoY로 견조하다."
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": 0.0,
+   "basis_used": "a",
+   "rationale": "V_VPRICE>C_MARKET의 (a)는 신차 가격 +1.2% YoY(-0.9σ)에서 미반영 변화가 -0.01%로 추가 효과 0%다. (b)의 현대차 미국 판매 +12.7%(644021-1)와 기아 유럽 목표 +11.1%(647190-3)는 이 edge의 가격 경로와 무관한 간접 수치라 0으로 둔다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": -0.5,
+   "basis_used": "b",
+   "rationale": "E_TARIFF>C_SHARE의 (a)는 아산 생산 차종이 유럽 시장에서 관세 노출이 없고 정책 일정도 없어 0이다. (b)에서 관세 수치(640156-3 등)는 미국용이라 해당하지 않는다. 다만 2026년형 IONIQ 9 시트 리콜(MI-48318774, B)이 인도에 소폭 부담을 줄 수 있어 -0.5%만 반영한다."
+  },
+  {
+   "rule": "E_DISRUPT>C_SUPPLY",
+   "effect_pct": 12.5,
+   "basis_used": "both",
+   "rationale": "E_DISRUPT>C_SUPPLY의 (a)는 국내 파업 구간 정상화(차질 전 126대 vs 최근 103대) 기준 +22.3%(2026-11~2027-01)다. (b)의 파업 5.5만대 차질(653013-1)과 4분기 생산 회복 전망(653013-4, LS증권)이 방향을 뒷받침한다. 그러나 10월 실적이 118대로 이미 회복 중이고 DLinear도 111~116대로 일부 반영했으므로, 허용 하한에 가까운 +12.5%로 줄인다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.5,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 (a)는 합성 데이터(EU 현대 인센티브 +3%)라 크기를 적용하지 않고, (b)의 중국 인센티브 수치(t1-4510bc54fec4-9 등)는 무관하다. 영국 IONIQ 9 £1,000 Black Friday 지원과 할인 판매(MI-5edebc47·MI-a815bcff, C)가 점유율을 받치지만, 영국 비중 17%와 C 등급을 감안해 +0.5%로 제한한다."
+  },
+  {
+   "rule": "V_RIVAL_PRICE>C_SHARE",
+   "effect_pct": -1.5,
+   "basis_used": "b",
+   "rationale": "V_RIVAL_PRICE>C_SHARE는 (a)가 없다. (b)의 현대차 판매 -6.9%(651050-2)는 간접 근거다. IONIQ 3 출시(MI-4c7e411e, A)는 소형 해치백이라 대형 SUV인 아이오닉 9의 잠식이 작고, 영국 7인승 Xpeng G9L £65,000 출시(MI-a732b994, C)는 직접 경쟁이지만 영국 비중 17%만큼 작용하므로 -1.5%로 보수적으로 잡는다."
+  }
+ ]
+}

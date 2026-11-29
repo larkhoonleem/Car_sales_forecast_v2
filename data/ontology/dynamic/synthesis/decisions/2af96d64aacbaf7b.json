@@ -1,0 +1,46 @@
+{
+ "decisions": [
+  {
+   "rule": "V_FUEL>C_EVSHARE",
+   "effect_pct": 3.0,
+   "basis_used": "both",
+   "rationale": "V_FUEL>C_EVSHARE는 이란 전쟁·호르무즈 봉쇄 → 미국 연료가격 상승 경로로, 실측 (a)의 미반영 추가 효과 +4.7%에서 +2.1%를 주된 근거로 삼는다. (b)의 글로벌 HEV +27%(chain 648721-2)는 간접 수치이므로 낮게 반영하고, EV 비중 fit 68%와 DLinear의 일부 추세 반영 가능성을 고려해 +3.0%로 축소한다."
+  },
+  {
+   "rule": "V_ELEC>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_ELEC>C_EVSHARE의 (a)는 전기요금 변화가 최근 3개월 대비 +0.15%에 그쳤고 과거 관계도 가설과 반대여서 추가 효과가 0.0%로 계산됐다. 별도 (b) 수치가 없으므로 0.0%를 적용한다.)"
+  },
+  {
+   "rule": "V_EVSUP>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "V_EVSUP>C_EVSHARE의 (a)는 지원 규모의 최근 변화가 없어 0.0%이며, (b)는 미국 EV 비중 6.6%, 전년 대비 -2.9%p(chain t1-2d394a740907-4)와 현대차 미국 BEV -0.8%(chain MI-c8682086, MI B등급)를 제시한다. 다만 세액공제 종료 충격은 2025년 말부터 최근 실적과 DLinear에 이미 반영됐고 신규 지원 변화도 없어 추가 효과는 0.0%로 둔다."
+  },
+  {
+   "rule": "V_CHARGE>C_EVSHARE",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_CHARGE>C_EVSHARE는 정량 (a)가 없고, (b)의 미국 EV 소매 비중 전망 12%→9%(chain t1-075085fce4b7-10)와 NEVI 예산 종료 관련 MI B등급 근거를 사용한다. 다만 해당 비중 하락은 충전 외 요인도 포함하고 기존 NEVI 충전소 개장은 이어지므로 -0.5%만 보수적으로 반영한다.)"
+  },
+  {
+   "rule": "V_VPRICE>C_MARKET",
+   "effect_pct": -0.1,
+   "basis_used": "both",
+   "rationale": "V_VPRICE>C_MARKET는 미국 수입차 관세 → 신차가격 상승이 상류 원인이며, (a)의 미반영 효과 -0.3%에서 -0.1%와 (b)의 관세 우려 선수요 약 17.3만대(chain t1-f702216f6706-1)를 함께 본다. C_MARKET fit이 0%이고 과거 선수요 수치는 현재 가격효과와 직접 대응하지 않으므로 -0.1%만 적용한다."
+  },
+  {
+   "rule": "E_TARIFF>C_SHARE",
+   "effect_pct": 0.0,
+   "basis_used": "both",
+   "rationale": "E_TARIFF>C_SHARE에서 멕시코 라모스아리스페 생산 Prologue의 관세 노출은 있으나, (a)는 2025년 4월 시행 이후 판매 수준에 이미 반영돼 추가 효과를 0.0%로 판단한다. (b)의 미국 판매 -11.4%·소매 -13.3%(chain t1-412e7226d950-1)는 전년 선수요 기저의 간접 수치이고 추가 MI도 C등급뿐이어서 이번 예측에는 더하지 않는다."
+  },
+  {
+   "rule": "V_INCENT>C_SHARE",
+   "effect_pct": 0.3,
+   "basis_used": "b",
+   "rationale": "V_INCENT>C_SHARE의 재고일수 → 인센티브 상류 귀속은 합성 데이터라 크기로 더하지 않으며, Honda 인센티브 +11%도 정량 적용 기준에 못 미친다. (b)의 미국 EV 리스 비중 54%(chain t1-c7011c30dea3-8)와 최대 2.5만달러 할인 사례(MI-b3a38278, MI C등급)는 간접·저등급이므로 점유율 효과를 +0.3%로 제한한다."
+  }
+ ]
+}

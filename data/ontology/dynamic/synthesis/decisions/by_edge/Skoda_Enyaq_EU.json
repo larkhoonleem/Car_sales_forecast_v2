@@ -1,0 +1,58 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 1.0,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE의 (a)는 최근 미반영 연료가격 상승 +3.90%에도 과거 상관이 -0.01로 가설과 반대여서 +0.0%지만, 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%와 chain 648721-2의 고유가 국면 HEV 판매 +27%를 감안해 +1.0%만 반영한다. 다만 (b)는 유럽 BEV가 아닌 글로벌 HEV 수치이고 최근 유가 상승 상당 부분이 실적과 DLinear에 반영됐다고 판단했다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": 0.5,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 (a)는 2026-11 +0.2%, 이후 +0.1% 수준이며, (b) chain MI-2a2c4fb4는 유럽 EV 판매가 2026년 약 +20% 증가할 전망이라고 제시한다(MI B). 전망치에는 지원 외 요인도 섞여 있고 지도 설명력도 24%에 그쳐, DLinear 중복을 피하며 EV 비중에 +0.5%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_ELIG>C_SHARE": {
+  "rule": "V_ELIG>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_ELIG>C_SHARE의 (a)는 경쟁차 대비 지원액 차이가 +309 EUR 추가 확대됐지만 독일 대리 지표로 영국·프랑스 효과를 측정하지 못해 +0.0%다. (b) chain 650565-1의 기아 유럽 EV 판매 증가 1.5만대 등은 Enyaq의 지원 자격을 직접 입증하지 않으므로 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.3,
+  "basis_used": "b",
+  "rationale": "V_CHARGE>C_EVSHARE는 실측 (a)가 없지만 MI-3725fd2e 등 영국 충전기 보조금 확대 사실은 공식 A등급이며 방향성이 분명하다. 다만 영국의 유럽 BEV 비중은 17.0%이고 chain 638523-6의 서유럽 xEV 비중 40%→49%는 충전 인프라만의 효과가 아니므로 유럽 EV 비중에 +0.3%만 반영한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_UNEMP>C_MARKET": {
+  "rule": "V_UNEMP>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 최근 3개월 대비 변화가 없고 과거 관계도 가설과 반대여서 +0.0%다. (b) chain t1-7c66e4460504-11의 서유럽 판매 -2.2% 등은 실업률의 직접 효과가 아니며 C_MARKET 지도 설명력도 0%이므로 추가 보정하지 않는다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 (a)는 신차가격 상승에 따른 기존 기여가 -0.7%이나 대부분 실적에 반영됐고 최근 미반영 변화는 -0.01%로 추가 효과가 +0.0%다. (b) chain 644021-1의 미국 현대차 판매 +12.7%는 지역·대상이 달라 가격 효과로 이전할 수 없어 0%를 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": -0.5,
+  "basis_used": "b",
+  "rationale": "V_INCENT>C_SHARE의 합성 재고 신호는 크기에 쓰지 않았으며, MI-fc58f205와 MI-f57b7689는 유럽 경쟁사의 인센티브가 산업 평균의 약 70~80%까지 높아질 수 있다고 제시한다(MI B). Enyaq 자체 인센티브 수치가 없고 chain t1-96547f185529-10의 +5%는 중국 시장의 간접 사례이므로 상대 점유율 압력을 -0.5%로 제한한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에 붙은 MI-4c7e411e(A)와 MI-3495cefe(B)는 IONIQ 3의 출시·생산 및 497km 주행거리 정보일 뿐 가격 인하나 할인 수치가 아니다. 유효한 (a)와 가격 관련 (b)가 모두 없으므로 경쟁 신차 효과를 이 edge에 잘못 더하지 않고 0%로 둔다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}

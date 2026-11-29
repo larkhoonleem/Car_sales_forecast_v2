@@ -1,0 +1,22 @@
+{
+ "decisions": [
+  {
+   "rule": "MI1",
+   "effect_pct": -1.5,
+   "basis_used": "b",
+   "rationale": "실측(a)은 없으며, 세액공제 종료는 공식 A등급 사실로 하방 요인이다. 다만 B등급 전망에서 미국 현대차 BEV 물량은 -0.8%(chain_id MI-c8682086), 기아 전체 미국 판매는 +2.8%(chain_id MI-cd7b763b)로 제시됐고 DLinear도 종료 이후 실적을 이미 반영하므로 -1.5%만 적용한다."
+  },
+  {
+   "rule": "MI4",
+   "effect_pct": 0.0,
+   "basis_used": "none",
+   "rationale": "NEVI 예산 종료는 B등급 하방 정보지만, A등급 수치상 2025년 미국 공공 충전기 신규 설치는 +20%, 급속·초급속 충전기는 +30%(약 7만 기, chain_id MI-e92ffa18)였고 NEVI 충전소도 향후 계속 개장한다. 판매 감소율로 환산할 근거가 부족하고 단기 충전 여건은 개선 중이어서 추가 효과는 0%로 둔다."
+  },
+  {
+   "rule": "MI5",
+   "effect_pct": -2,
+   "basis_used": "b",
+   "rationale": "Ford와 GM의 세액공제 종료 후 EV 보급 둔화 전망은 A등급이라 하방 방향의 신뢰도는 높다. 반면 A등급 실적에서 미국 Hyundai EV 판매가 2026년 2월 +6%(chain_id MI-400dddd3), 5월 +10%(chain_id MI-16c271ea)로 증가했고 Tesla 직접 수치도 아니므로, MI1과의 중복을 감안해 -2%로 보수적으로 반영한다."
+  }
+ ]
+}

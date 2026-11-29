@@ -1,0 +1,5 @@
+# Releases found by hand (source<TAB>url). Read by scripts/download_tier1_forecasts.py.
+spglobal_mobility	https://www.financialcontent.com/article/bizwire-2021-12-16-auto-demand-levels-remain-depressed-on-chip-famine-alongside-race-between-vaccine-and-variants-2022-light-vehicle-demand-set-to-post-824-million-37as-supply-chain-shortages-limit-market-recovery-according-to-ihs-markit
+spglobal_mobility	https://www.financialcontent.com/article/bizwire-2022-3-16-s-and-p-global-mobility-significantly-lowers-its-light-vehicle-production-outlook-816-million-units-expected-in-2022
+spglobal_mobility	https://www.prnewswire.com/news-releases/us-vehicle-sales-unlikely-to-regain-pre-pandemic-levels-this-decade-mobility-global-forecast-shows-302891669.html
+jdpower	https://www.financialcontent.com/article/bizwire-2022-3-23-march-sales-pace-remains-constrained-by-low-inventory-incentive-spending-hits-record-low-but-record-profitability-endures

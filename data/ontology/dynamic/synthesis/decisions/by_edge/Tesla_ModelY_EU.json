@@ -1,0 +1,51 @@
+{
+ "V_FUEL>C_EVSHARE": {
+  "rule": "V_FUEL>C_EVSHARE",
+  "effect_pct": 1.0,
+  "basis_used": "both",
+  "rationale": "V_FUEL>C_EVSHARE의 (a)는 이란 전쟁·호르무즈 봉쇄 → 연료가격 +26.8%에도 과거 상관이 -0.01로 가설과 반대여서 추가 효과가 +0.0%다. 다만 (b)의 고유가 관련 글로벌 HEV 판매 +27%(chain 648721-2)와 EU EV 연료비 절감 확대(MI-8496a60b, C)를 방향 근거로 보되, 유럽 EV 비중 fit이 24%이고 DLinear에 상당 부분 반영됐다고 판단해 +1.0%만 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_EVSUP>C_EVSHARE": {
+  "rule": "V_EVSUP>C_EVSHARE",
+  "effect_pct": 0.2,
+  "basis_used": "both",
+  "rationale": "V_EVSUP>C_EVSHARE의 (a) 미반영 효과는 2026-11 +0.2%, 이후 +0.1%이며, (b)는 2026년 유럽 EV 판매가 약 +20% 늘어난다는 전망(chain MI-2a2c4fb4, B)이다. 전망치는 정책 외 요인도 포함하고 영국 지원은 유럽 BEV의 17.0%에만 작용하므로, 측정값을 우선해 +0.2%로 제한한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_CHARGE>C_EVSHARE": {
+  "rule": "V_CHARGE>C_EVSHARE",
+  "effect_pct": 0.0,
+  "basis_used": "b",
+  "rationale": "V_CHARGE>C_EVSHARE는 영국 충전기 지원의 공식 사실(A)이 있으나, 제시된 수치 40%→49%(chain 638523-6)는 서유럽 xEV 비중으로 충전 인프라만의 효과가 아니다. 영국 비중이 17.0%이고 유럽 EV 비중 fit도 24%에 불과해 별도 정량 보정은 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_UNEMP>C_MARKET": {
+  "rule": "V_UNEMP>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_UNEMP>C_MARKET의 (a)는 실업률이 전년 대비 +0.20%p지만 최근 3개월 대비 변화가 없어 미반영 효과가 +0.0%이고, 과거 관계도 가설과 반대였다. (b)의 서유럽 수요 -3%(chain t1-5022e7afd62c-10)는 과거·간접 수치이며 C_MARKET fit이 0%이므로 추가 효과를 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_VPRICE>C_MARKET": {
+  "rule": "V_VPRICE>C_MARKET",
+  "effect_pct": 0.0,
+  "basis_used": "both",
+  "rationale": "V_VPRICE>C_MARKET의 (a)는 가격 상승에 따른 -0.7%가 대부분 최근 실적에 반영됐고 추가 변화는 +0.0%다. (b)의 미국 판매 +12.7%(chain 644021-1)는 유럽 가격 효과와 직접 연결되지 않으며 C_MARKET fit도 0%여서 0%를 적용한다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_INCENT>C_SHARE": {
+  "rule": "V_INCENT>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "b",
+  "rationale": "V_INCENT>C_SHARE는 Tesla 인센티브 -11%가 합성 데이터라 방향만 참고할 수 있고, (b)의 인센티브발 글로벌 판매 +5%(chain t1-96547f185529-10)는 중국 정책 사례로 Tesla 유럽 점유율에 직접 이전하기 어렵다. 경쟁사의 인센티브 확대 근거도 B등급이고 DLinear가 최근 가격 경쟁을 일부 반영했을 가능성이 커 0%로 둔다.",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ },
+ "V_RIVAL_PRICE>C_SHARE": {
+  "rule": "V_RIVAL_PRICE>C_SHARE",
+  "effect_pct": 0.0,
+  "basis_used": "none",
+  "rationale": "(a)·(b)에 판매 증감률(%) 수치가 없어 적용 효과 0% — 방향만 설명에 반영. (LLM 판단 참고: V_RIVAL_PRICE>C_SHARE에는 IONIQ 3 출시 사실(A)과 생산 확대 사실(B)은 있으나 경쟁차 가격·할인 효과를 수치화한 (a)나 (b)가 없다. 규칙에 따라 신차 출시를 가격 인하로 간주하지 않고 0%를 적용한다.)",
+  "decided_at": "2026-11-28T09:19:52+00:00"
+ }
+}
