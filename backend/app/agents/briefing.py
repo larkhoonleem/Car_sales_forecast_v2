@@ -21,7 +21,7 @@ from app.agents import europe
 from app.agents.persona import shift
 
 SECTIONS = [("market", "시장 공통 동인"), ("car", "차종별 전망"), ("history", "과거 변곡점의 원인"), ("competition", "경쟁 구도")]
-MARKET = {"US": "미국", "EU": "유럽"}
+MARKET = {"US": "미국", "EU": "유럽", "KR": "한국"}
 COMP = {"C_MARKET": "시장 신차 수요", "C_EVSHARE": "EV 비중", "C_SHARE": "EV 안 점유율", "C_SUPPLY": "공급", "T": "판매량(판매일 보정)"}
 ARROW = {"up": "▲", "down": "▼", "mixed": "◆", "neutral": "–", None: "·"}
 X = {"yoy_pct": "전년 대비", "diff_12": "12개월 전보다", "level_minus_norm": "기준 대비"}
@@ -139,12 +139,12 @@ ARTICLE_PROMPT = """당신은 자동차 산업 담당 기자다. 아래는 EV �
   12월은 연말 효과, 1월은 비수기다"처럼 달 순서대로 쓴다.
 - new_car_demand pack: 시장 전체 신차 수요가 줄고 있는지와 물가·소비자 심리·실업·금리 같은 거시 요인이 수요를 얼마나 누르거나 받치는지다.
   실제 등록 추세와 거시 압력이 다르면 그 차이를 쓴다.
-- market: US(미국) / EU(유럽)."""
+- market: US(미국) / EU(유럽) / KR(한국)."""
 
 
 def _schema():
     from app.agents import report_reasoning as rr
-    item = rr._object({"headline": {"type": "string"}, "body": {"type": "string"}, "market": {"type": "string", "enum": ["US", "EU"]},
+    item = rr._object({"headline": {"type": "string"}, "body": {"type": "string"}, "market": {"type": "string", "enum": ["US", "EU", "KR"]},
                        "pack_ids": {"type": "array", "items": {"type": "string"}}})
     return rr._object({"horizons": {"type": "array", "items": rr._object({
         "horizon": {"type": "string", "enum": ["N+3", "N+6", "N+12"]}, "items": {"type": "array", "items": item}})}})

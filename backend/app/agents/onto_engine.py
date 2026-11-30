@@ -289,7 +289,7 @@ def check(kb: dict, rule: dict, t: dict, cutoff: str, horizon: int, base: dict) 
             out.update(status="fired", direction="down", start=f"생산지 {made['plant']}({made['country']})",
                        detail=f"미국 판매분을 {made['plant']}({made['country']})에서 수입 — 관세 노출. 시행(2025-04) 이후 판매 수준에 이미 반영된 것으로 보고 추가 보정하지 않는다.")
         elif made:
-            out["detail"] = f"{made['plant']}({made['country']}) 생산 — " + ("현지 생산, 관세 노출 없음" if t["market"] == "US" else "미국 관세 대상 아님")
+            out["detail"] = f"{made['plant']}({made['country']}) 생산 — " + ("현지 생산, 관세 노출 없음" if t["market"] == made["country"] or t["market"] == "US" else "미국 관세 대상 아님")
         else:
             out.update(status="unobserved", detail="생산지 정보 없음 (production.csv)")
 
@@ -337,7 +337,7 @@ def check(kb: dict, rule: dict, t: dict, cutoff: str, horizon: int, base: dict) 
     return out
 
 
-DATA_START = {"de_kba_bev_model_monthly.csv": "2021-01"}
+DATA_START = {"de_kba_bev_model_monthly.csv": "2021-01", "kr_model_monthly.csv": "2021-01", "kr_competitor_monthly.csv": "2025-11"}
 
 
 def is_launch(t: dict, s: dict[str, int]) -> bool:
@@ -400,7 +400,7 @@ def rule_mechanisms(kb: dict, rule_id: str) -> list[dict[str, str]]:
 
 
 EU_COUNTRIES = r"영국|프랑스|이탈리아|스페인|네덜란드|노르웨이|스웨덴|벨기에|오스트리아|스위스|덴마크|폴란드|포르투갈|아일랜드|핀란드|UK|France|Italy|Spain|Norway|Netherlands"
-REGION = {"US": r"미국|북미|US|글로벌|전체", "EU": r"유럽|독일|EU|글로벌|전체|" + EU_COUNTRIES}
+REGION = {"US": r"미국|북미|US|글로벌|전체", "EU": r"유럽|독일|EU|글로벌|전체|" + EU_COUNTRIES, "KR": r"한국|국내|내수|KR|Korea|글로벌|전체"}
 
 
 def rule_evidence(kb: dict, rule_id: str, cutoff: str, market: str, limit: int = 2) -> list[dict[str, str]]:
@@ -564,7 +564,7 @@ def answer_target(st: dict[str, Any], kt: dict[str, Any], span: dict[str, Any]) 
 
 # --- query ------------------------------------------------------------------------------------
 
-MEASURE = {"US": "미국 판매", "EU": "독일 BEV 신규등록 (KBA) — 유럽 전체 판매의 대리 지표"}
+MEASURE = {"US": "미국 판매", "EU": "독일 BEV 신규등록 (KBA) — 유럽 전체 판매의 대리 지표", "KR": "한국 국내 판매 (현대차·기아 IR)"}
 
 
 def market_cutoffs(kb: dict) -> dict[str, str]:

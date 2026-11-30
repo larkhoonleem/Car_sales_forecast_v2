@@ -281,7 +281,7 @@ def diagnostics() -> dict[str, Any]:
         lvl3 = mean(hist[m] for m in hm[-3:]) if len(hm) >= 3 else None
         out[tid] = {**row,
                     "data": {"first": hm[0] if hm else None, "last": d["last_month"], "months": len(hm),
-                             "unit": "독일 KBA 등록(유럽 대리 지표)" if row["market"] == "EU" else "미국 판매"},
+                             "unit": {"US": "미국 판매", "EU": "독일 KBA 등록(유럽 대리 지표)", "KR": "한국 국내 판매"}.get(row["market"], row["market"])},
                     "model": {"lookback": lb, "horizon": d["window"][1], "trained_on_last_month": d["trained_on_last_month"], "notes": d["notes"]},
                     "training": d["training"],
                     "history": hist, "fitted": d["fitted"],

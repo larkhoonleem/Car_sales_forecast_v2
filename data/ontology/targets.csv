@@ -25,3 +25,19 @@ Mercedes_GLBEV_EU,EU,competitor,Mercedes_GLBEV,Mercedes GLB/EQB 전기 (유럽),
 Volvo_EX30_EU,EU,competitor,Volvo_EX30,Volvo EX30 (유럽),Ford_Puma,de_kba_bev_model_monthly.csv,VOLVO|EX30,ex ?30|볼보 ?ex ?30,독일 월 601대
 Kia_EV3_EU,EU,competitor,Kia_EV3,Kia EV3 (유럽),Ford_Puma,de_kba_bev_model_monthly.csv,KIA|EV3,ev ?3,현대차그룹 차종 · 독일 월 817대
 Hyundai_KonaEV_EU,EU,competitor,Hyundai_Kona,Hyundai Kona Electric (유럽),Ford_Puma,de_kba_bev_model_monthly.csv,HYUNDAI|KONA,kona|코나,현대차그룹 차종 · BEV 사양만 집계 · 독일 월 570대
+Hyundai_Ioniq5_KR,KR,primary,Hyundai_Ioniq5,아이오닉 5 (한국),,kr_model_monthly.csv,Hyundai_Ioniq5_KR,아이오닉 ?5|ioniq ?5,"SK On NE PE · 국내 판매(현대차 IR, 아이오닉 5 N 포함)"
+Kia_EV6_KR,KR,primary,Kia_EV6,EV6 (한국),,kr_model_monthly.csv,Kia_EV6_KR,ev ?6,SK On NE PE · 국내 판매(기아 IR)
+Hyundai_Ioniq9_KR,KR,primary,Hyundai_Ioniq9,아이오닉 9 (한국),,kr_model_monthly.csv,Hyundai_Ioniq9_KR,아이오닉 ?9|ioniq ?9,SK On MV/ME · 국내 판매(현대차 IR)
+Kia_EV9_KR,KR,primary,Kia_EV9,EV9 (한국),,kr_model_monthly.csv,Kia_EV9_KR,ev ?9,SK On MV/ME · 국내 판매(기아 IR)
+Kia_EV3_KR,KR,competitor,Kia_EV3,Kia EV3 (한국),Hyundai_Ioniq5;Kia_EV6,kr_model_monthly.csv,Kia_EV3_KR,ev ?3,기아 차종 · 국내 판매(기아 IR)
+Kia_EV4_KR,KR,competitor,Kia_EV4,Kia EV4 (한국),Hyundai_Ioniq5;Kia_EV6,kr_model_monthly.csv,Kia_EV4_KR,ev ?4,기아 차종 · 국내 판매(기아 IR)
+Kia_EV5_KR,KR,competitor,Kia_EV5,Kia EV5 (한국),Hyundai_Ioniq5;Kia_EV6,kr_model_monthly.csv,Kia_EV5_KR,ev ?5,기아 차종 · 국내 판매(기아 IR)
+Tesla_ModelY_KR,KR,competitor,Tesla_ModelY,Tesla Model Y (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,Tesla_ModelY_KR,model ?y|모델 ?y,수입 EV · 국내 등록 기준(사용자 제공 파일)
+Tesla_Model3_KR,KR,competitor,Tesla_Model3,Tesla Model 3 (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,Tesla_Model3_KR,model ?3|모델 ?3(?!개월),수입 EV · 국내 등록 기준(사용자 제공 파일)
+BYD_Atto3_KR,KR,competitor,BYD_Atto3,BYD Atto 3 (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,BYD_Atto3_KR,atto ?3|아토 ?3,수입 EV · 국내 등록 기준(사용자 제공 파일)
+BYD_Seal_KR,KR,competitor,BYD_Seal,BYD Seal (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,BYD_Seal_KR,\bseal\b|씰(?!라이언),수입 EV · 국내 등록 기준(사용자 제공 파일)
+BYD_Sealion6_KR,KR,competitor,BYD_Sealion6,BYD Sealion 6 (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,BYD_Sealion6_KR,sealion ?6|씨라이언 ?6|실라이언 ?6,수입 EV · 국내 등록 기준(사용자 제공 파일)
+BYD_Sealion7_KR,KR,competitor,BYD_Sealion7,BYD Sealion 7 (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,BYD_Sealion7_KR,sealion ?7|씨라이언 ?7|실라이언 ?7,수입 EV · 국내 등록 기준(사용자 제공 파일)
+BYD_Dolphin_KR,KR,competitor,BYD_Dolphin,BYD Dolphin (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,BYD_Dolphin_KR,dolphin|돌핀,수입 EV · 국내 등록 기준(사용자 제공 파일)
+Zeekr_7X_KR,KR,competitor,Zeekr_7X,Zeekr 7X (한국),Hyundai_Ioniq5;Kia_EV6,kr_competitor_monthly.csv,Zeekr_7X_KR,zeekr|지커|\b7x\b,수입 EV · 국내 등록 기준(사용자 제공 파일)
+Tesla_ModelX_KR,KR,competitor,Tesla_ModelX,Tesla Model X (한국),Hyundai_Ioniq9;Kia_EV9,kr_competitor_monthly.csv,Tesla_ModelX_KR,model ?x|모델 ?x,수입 EV · 국내 등록 기준(사용자 제공 파일)

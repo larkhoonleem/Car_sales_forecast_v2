@@ -180,7 +180,7 @@ export default function DlinearPage() {
   const [data, setData] = useState<Payload | null>(null);
   const [error, setError] = useState('');
   const [selected, setSelected] = useState('Hyundai_Ioniq5');
-  const [market, setMarket] = useState<'US' | 'EU'>('US');
+  const [market, setMarket] = useState<'US' | 'EU' | 'KR'>('US');
   useEffect(() => {
     fetch(`${BACKEND}/api/dlinear/diagnostics`).then(r => r.json()).then(setData).catch(e => setError(String(e)));
   }, []);
@@ -223,10 +223,10 @@ export default function DlinearPage() {
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-600">
               <span>모델 {data.model_version} · 학습 {data.trained_at?.slice(0, 16).replace('T', ' ')} UTC · {Object.keys(data.targets).length}개 차종</span>
               <div className="inline-flex rounded-md border border-slate-300 bg-white p-0.5">
-                {(['US', 'EU'] as const).map(m => (
+                {(['US', 'EU', 'KR'] as const).map(m => (
                   <button key={m} onClick={() => setMarket(m)}
                     className={`rounded px-3 py-1 text-xs font-medium ${market === m ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-100'}`}>
-                    {m === 'US' ? '미국' : '유럽'}
+                    {{ US: '미국', EU: '유럽', KR: '한국' }[m]}
                   </button>
                 ))}
               </div>

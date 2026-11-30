@@ -53,7 +53,7 @@ TOPICS = {
     "MI5": r"EV 수요|전기차 수요|EV 판매|전기차 판매|침투|점유율|성장|전망|생산 계획|출시",
     "MI7": r"관세|tariff|리콜|recall|규제|regulation",
 }
-REGION = {"US": r"미국|북미|US|U\.S\.|글로벌|전체", "EU": r"유럽|독일|EU|Europe|글로벌|전체|" + E.EU_COUNTRIES}
+REGION = {"US": r"미국|북미|US|U\.S\.|글로벌|전체", "EU": r"유럽|독일|EU|Europe|글로벌|전체|" + E.EU_COUNTRIES, "KR": r"한국|국내|내수|Korea|글로벌|전체"}
 
 PROMPT = """당신은 자동차 판매 예측 애널리스트 리포트에서 '효과의 크기'를 뽑는 분석가다.
 아래 '효과'의 크기를 말하는 수치만 골라라. 예: 판매·수요의 증감률(%), 감소·증가 대수, 기간 비교.
@@ -96,7 +96,7 @@ def _candidates(key: str, market: str, chains: list[dict], known_by: str, rule_c
         own = c["id"] in rule_chain_ids
         on_topic = re.search(topic, f"{c['claim']} {c.get('quote', '')}", re.I) or own
         if c.get("mi"):
-            in_market = (c["region"] == {"US": "미국", "EU": "유럽"}[market])
+            in_market = (c["region"] == {"US": "미국", "EU": "유럽", "KR": "한국"}[market])
         else:
             in_market = re.search(REGION[market], c.get("region") or "") or c["entity"] in ("hyundai", "kia", "hyundai_kia")
         if on_topic and in_market:

@@ -29,3 +29,19 @@ Volvo_EX30,EU,장자커우,CN,2023-11,2025-03,Claude 초안,no
 Volvo_EX30,EU,겐트,BE,2025-04,,Claude 초안 (유럽 생산 전환),no
 Kia_EV3,EU,광명,KR,2024-10,,Claude 초안,no
 Hyundai_Kona,EU,노쇼비체,CZ,2021-01,,Claude 초안,no
+Hyundai_Ioniq5,KR,울산,KR,2021-04,,유럽 판매분 생산지(울산) 준용 · 국내 판매 시작 2021-04 (현대차 IR),no
+Kia_EV6,KR,화성·광명,KR,2021-08,,유럽 판매분 생산지 준용 · 국내 판매 시작 2021-08 (기아 IR),no
+Kia_EV9,KR,광명,KR,2023-06,,유럽 판매분 생산지 준용 · 국내 판매 시작 2023-06 (기아 IR),no
+Hyundai_Ioniq9,KR,아산,KR,2025-02,,유럽 판매분 생산지 준용 · 국내 판매 시작 2025-02 (현대차 IR),no
+Kia_EV3,KR,광명,KR,2024-07,,Claude 초안 · 국내 판매 시작 2024-07 (기아 IR),no
+Kia_EV4,KR,광명,KR,2025-04,,Claude 초안 · 국내 판매 시작 2025-04 (기아 IR),no
+Kia_EV5,KR,광주,KR,2025-09,,Claude 초안 · 국내 판매 시작 2025-09 (기아 IR),no
+Tesla_ModelY,KR,상하이,CN,2025-11,,Claude 초안 (한국 판매분),no
+Tesla_Model3,KR,상하이,CN,2025-11,,Claude 초안 (한국 판매분),no
+Tesla_ModelX,KR,프리몬트,US,2025-11,,Claude 초안 (한국 판매분),no
+BYD_Atto3,KR,중국,CN,2025-11,,Claude 초안,no
+BYD_Seal,KR,중국,CN,2025-11,,Claude 초안,no
+BYD_Sealion6,KR,중국,CN,2026-07,,Claude 초안,no
+BYD_Sealion7,KR,중국,CN,2025-11,,Claude 초안,no
+BYD_Dolphin,KR,중국,CN,2026-01,,Claude 초안,no
+Zeekr_7X,KR,닝보,CN,2026-09,,Claude 초안,no

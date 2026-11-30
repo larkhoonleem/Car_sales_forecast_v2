@@ -19,7 +19,7 @@ type Summary = {
   targets: Record<string, Row>;
 };
 
-const MARKET: Record<string, string> = { US: '미국', EU: '유럽' };
+const MARKET: Record<string, string> = { US: '미국', EU: '유럽', KR: '한국' };
 const AGREE: Record<string, string> = { 일치: 'bg-emerald-50 text-emerald-800', 불일치: 'bg-rose-50 text-rose-800' };
 const n = (x: number | null | undefined) => (x == null ? '—' : Math.round(x).toLocaleString('en-US'));
 const avg = (xs: (number | null)[]) => (xs.length && xs.every(x => x != null) ? xs.reduce((a, b) => a + (b ?? 0), 0) / xs.length : null);
@@ -148,7 +148,7 @@ export default function AnalysisPage() {
               <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
                 <h2 className="text-sm font-semibold text-slate-800">{detail?.label ?? '…'} <span className="font-normal text-slate-500">{detail?.measure}</span></h2>
                 {detail && (
-                  <Link href={`/ask-ontology?q=${encodeURIComponent(`${detail.label.split(' (')[0]} ${detail.market === 'EU' ? '유럽' : '미국'} 향후 6개월 전망`)}`}
+                  <Link href={`/ask-ontology?q=${encodeURIComponent(`${detail.label.split(' (')[0]} ${MARKET[detail.market] ?? detail.market} 향후 6개월 전망`)}`}
                     className="inline-flex items-center gap-1 text-xs text-indigo-700 hover:underline"><MessageSquare size={12} /> 이 차종으로 질문</Link>
                 )}
               </div>

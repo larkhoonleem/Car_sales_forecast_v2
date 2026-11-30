@@ -165,15 +165,15 @@ def _load(signature: str, targets_json: str, models_json: str) -> dict[str, Any]
             "label": best["target"], "targets": directions,
         })
     facts.sort(key=lambda f: (f["market"], f["published"] or "", f["id"]))
-    used = [f for f in facts if f["market"] in ("US", "EU")]
+    used = [f for f in facts if f["market"] in ("US", "EU", "KR")]
     grades = {g: sum(1 for f in used if f["grade"] == g) for g in "ABC"}
     nf = news_folder()
     return {
         "folder": folder().name if folder() else None, "news_folder": nf.name if nf else None, "files": [p.name for p in files()],
         "rows": len(rows), "facts": facts,
         "summary": {"rows": len(rows), "facts": len(facts), "duplicates_removed": len(rows) - len(facts),
-                    "used_markets": ["US", "EU"], "used_facts": len(used), "grades": grades,
-                    "unused_kr": sum(1 for f in facts if f["market"] == "KR"),
+                    "used_markets": ["US", "EU", "KR"], "used_facts": len(used), "grades": grades,
+                    "unused_kr": 0,
                     "news_facts": sum(1 for f in used if f["origin"] == "news"),
                     "latest_published": max((f["published"] for f in used if f["published"]), default=None)},
     }

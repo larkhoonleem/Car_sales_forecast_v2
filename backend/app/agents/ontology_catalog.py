@@ -164,7 +164,7 @@ def _coverage(sales: dict[str, dict[str, int]]) -> list[dict[str, Any]]:
         months = sorted(series)
         last12 = [series[m] for m in months[-12:]]
         out.append({"target": r["target"], "label": r["label"], "market": r["market"], "role": r["role"],
-                    "source": "KBA FZ10 (독일 BEV 신규등록)" if r["sales_file"].startswith("de_kba") else "GoodCarBadCar",
+                    "source": "KBA FZ10 (독일 BEV 신규등록)" if r["sales_file"].startswith("de_kba") else "현대차·기아 IR (국내 판매)" if r["market"] == "KR" else "GoodCarBadCar",
                     "first": months[0] if months else None, "last": months[-1] if months else None, "months": len(months),
                     "avg12": round(sum(last12) / len(last12)) if last12 else None,
                     "recent": [{"month": m, "units": series[m]} for m in months[-24:]]})

@@ -48,12 +48,12 @@ def _months(first: str, last: str) -> list[str]:
 
 @lru_cache(maxsize=2)
 def _region(stamp: tuple) -> dict[str, dict[str, dict[str, dict[str, float]]]]:
-    """{market: {area: {"all": {month: units}, "bev": {month: units}}}} — US from Ember; EU = each European country."""
-    out: dict[str, dict[str, dict[str, dict[str, float]]]] = {"US": {}, "EU": {}}
+    """{market: {area: {"all": {month: units}, "bev": {month: units}}}} — US and KR from Ember; EU = each European country."""
+    out: dict[str, dict[str, dict[str, dict[str, float]]]] = {"US": {}, "EU": {}, "KR": {}}
     if REGION.exists():
         for r in csv.DictReader(REGION.open(encoding="utf-8")):
-            if r["area"] == "US":
-                area = out["US"].setdefault("US", {"all": {}, "bev": {}})
+            if r["area"] in ("US", "KR"):
+                area = out[r["area"]].setdefault(r["area"], {"all": {}, "bev": {}})
                 for k, col in (("all", "all_units"), ("bev", "bev_units")):
                     if r.get(col):
                         area[k][r["year_month"]] = float(r[col])
@@ -68,6 +68,11 @@ def _region(stamp: tuple) -> dict[str, dict[str, dict[str, dict[str, float]]]]:
 
 def region() -> dict[str, dict[str, dict[str, dict[str, float]]]]:
     return _region(tuple(p.stat().st_mtime_ns if p.exists() else 0 for p in (REGION, EUROPE)))
+
+
+# the area whose registrations stand for each market's car sales (EU: Germany, the KBA proxy)
+AREA = {"US": "US", "EU": "Germany", "KR": "KR"}
+AREA_NAME = {"US": "미국", "EU": "독일(유럽 대리 지표)", "KR": "한국"}
 
 
 def series(kb: dict, name: str, target: str) -> dict[str, float]:
@@ -291,7 +296,7 @@ def seasonal_index(kb: dict, market: str, cutoff: str, years: int = 8) -> dict[i
     """Calendar-month seasonal index of the market's BEV registrations (US: Ember US; EU: Germany, the KBA proxy): each month
     over its centred 2×12 moving average, months whose window touches a policy window left out, median over the last
     `years` years per calendar month, scaled to average 1."""
-    bev = region()[market].get("US" if market == "US" else "Germany", {}).get("bev", {})
+    bev = region()[market].get(AREA[market], {}).get("bev", {})
     skip = policy_months(kb, market)
     months = sorted(m for m in bev if m <= cutoff)
     ratios: dict[int, list[float]] = {}
@@ -343,7 +348,7 @@ def seasonal(kb: dict, t: dict, cutoff: str, window: list[str], p: dict) -> dict
         labels[m] = {"label": label, "index": round(si[k], 3), "effect_pct": eff, "days": int(d) if d is not None else None}
         by_month[m] = eff
         notes.append(f"{m} {label}(계절 지수 {si[k]:.2f}, {eff:+.1f}%)")
-    area = "미국" if t["market"] == "US" else "독일(유럽 대리 지표)"
+    area = AREA_NAME[t["market"]]
     detail = (f"계절 보정: {'; '.join(notes[:6])}. 기준 = 최근 3개월({base[0]}–{base[-1]}) 계절 지수 평균 {ref:.2f}. "
               f"계절 지수는 {area} BEV 등록의 같은 달 비율(전후 12개월 이동평균 대비, 정책 구간 제외, 최근 8년 중앙값)")
     total = sum(by_month.values())
@@ -399,10 +404,11 @@ def supply(kb: dict, t: dict, cutoff: str, window: list[str], p: dict) -> dict[s
 def launches(kb: dict, t: dict, cutoff: str, window: list[str], p: dict, segment: list[dict]) -> dict[str, Any]:
     """H6: new models launched in the target's segment (first sales month within the last months) take share."""
     months_back = p.get("months_back", 9)
+    from app.agents.onto_engine import is_launch  # a series that starts with its source file is not a launch
     new = []
     for peer in segment:
         s = kb["sales"].get(peer["target"], {})
-        if peer["target"] != t["target"] and s and min(s) >= _shift(cutoff, -months_back + 1):
+        if peer["target"] != t["target"] and s and is_launch(peer, s) and min(s) >= _shift(cutoff, -months_back + 1):
             new.append((peer, min(s)))
     s = kb["sales"].get(t["target"], {})
     if not new or not s:

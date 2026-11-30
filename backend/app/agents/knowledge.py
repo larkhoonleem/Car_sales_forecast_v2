@@ -163,7 +163,7 @@ def build(kb: dict | None = None) -> dict[str, Any]:
     targets = {t["target"]: target_knowledge(kb, t, common, chains, evidence, by_id) for t in kb["targets"] if kb["sales"].get(t["target"])}
     from app.agents import analyst_figures, briefing
     mi = kb["mi"]
-    mi_chains = [mi_facts.as_chain(f) for f in mi["facts"] if f["market"] in ("US", "EU") and f["kind"] == "fact"]
+    mi_chains = [mi_facts.as_chain(f) for f in mi["facts"] if f["market"] in ("US", "EU", "KR") and f["kind"] == "fact"]
     # (b) may cite what was published by the time of the newest input: the data cutoff, or the MI snapshot date if later
     known_by = max(persona_month_end(common), mi["folder"] if mi["folder"] and re.fullmatch(r"\d{4}-\d{2}-\d{2}", mi["folder"]) else "",
                    mi["news_folder"] or "")

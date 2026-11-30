@@ -231,7 +231,7 @@ def _run(kb: dict, m: dict, e: dict, method: dict, t: dict, cutoff: str, months:
 def _share_yoy(kb: dict, tid: str, market: str) -> dict[str, float]:
     """Year-on-year % of the car's share of BEV registrations in its data region (US: Ember US; EU: Germany, the KBA proxy)."""
     sales = kb["sales"].get(tid, {})
-    area = "US" if market == "US" else "Germany"
+    area = R.AREA[market]
     bev = R.region()[market].get(area, {}).get("bev", {})
     share = {mo: sales[mo] / bev[mo] for mo in sales if bev.get(mo)}
     return {mo: (v / share[shift(mo, -12)] - 1) * 100 for mo, v in share.items() if share.get(shift(mo, -12))}
@@ -263,7 +263,7 @@ def _relative_support(kb: dict, m: dict, e: dict, t: dict, cutoff: str, win12: l
     last = max((mo for mo in g if mo <= cutoff), default=None)
     if not last:
         return {"status": "unobserved", "detail": "비교할 경쟁차 지원 이력 없음"}
-    unit = "USD" if market == "US" else "EUR"
+    unit = {"US": "USD", "EU": "EUR", "KR": "KRW"}[market]
     now, before = g[last], g.get(shift(last, -12))
     text = f"경쟁차 대비 지원액 차이 {last} {now:+,.0f} {unit} (12개월 전 {before:+,.0f})" if before is not None else f"경쟁차 대비 지원액 차이 {last} {now:+,.0f} {unit}"
     b = None
@@ -295,7 +295,7 @@ def _relative_support(kb: dict, m: dict, e: dict, t: dict, cutoff: str, win12: l
 
 def _bev_area(market: str) -> dict[str, float]:
     """BEV registrations of the region the car's sales are counted in (US: Ember US; EU: Germany, the KBA proxy)."""
-    return R.region()[market].get("US" if market == "US" else "Germany", {}).get("bev", {})
+    return R.region()[market].get(R.AREA[market], {}).get("bev", {})
 
 
 def _shock_base(kb: dict, t: dict, last: str) -> tuple[list[str], str]:
@@ -324,7 +324,7 @@ def capture(kb: dict, t: dict, cutoff: str, win12: list[str], persistence: float
     recent = [shift(last, -i) for i in (2, 1, 0)]
     if not all(mo in bev for mo in base + recent):
         return {"status": "unobserved", "detail": "기준 기간의 지역 BEV 판매 데이터 없음"}
-    area = "미국" if market == "US" else "독일(유럽 대리 지표)"
+    area = R.AREA_NAME[market]
     bev0 = mean(bev[mo] for mo in base)
 
     def row(car: dict) -> dict | None:
@@ -417,7 +417,7 @@ def demand_trend(kb: dict, t: dict, cutoff: str) -> dict[str, Any]:
     drag = sorted([p for p in usable if p["yoy_part"] <= -1], key=lambda p: p["yoy_part"])
     lift = sorted([p for p in usable if p["yoy_part"] >= 1], key=lambda p: -p["yoy_part"])
     macro = round(sum(p["yoy_part"] for p in usable), 1)
-    area = "미국" if t["market"] == "US" else "유럽(EU+EFTA+UK)"
+    area = {"US": "미국", "EU": "유럽(EU+EFTA+UK)", "KR": "한국"}[t["market"]]
     trend = "감소" if avg <= -1 else "증가" if avg >= 1 else "보합"
     fmt = lambda p: f"{p['name']} {p['raw_now']:,.2f}({R.X_TEXT[p['transform']]} {p['x_now']:+.1f}) → {p['yoy_part']:+.1f}%"
     text = (f"{area} 신차 등록 전년 대비: " + ", ".join(f"{mo} {actual[mo]:+.1f}%" for mo in recent) + f" (3개월 평균 {avg:+.1f}%, {trend}). "

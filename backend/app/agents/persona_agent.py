@@ -108,7 +108,7 @@ def track_record() -> str:
 
 
 def query_parser_label(market: str) -> str:
-    return {"US": "미국 판매", "EU": "유럽(대리 지표: 독일 KBA BEV 신규등록)"}.get(market, market)
+    return {"US": "미국 판매", "EU": "유럽(대리 지표: 독일 KBA BEV 신규등록)", "KR": "한국 국내 판매(현대차·기아 IR)"}.get(market, market)
 
 
 def _system(cutoffs: dict[str, str], query_text: str) -> str:

@@ -691,7 +691,7 @@ def at_question(kb: dict, tid: str, question: dict, emit=None) -> tuple[dict, di
     say("stage", {"target": tid, "label": t["label"], "stage": 2, "text": f"{t['label']}: 2단계 — 온톨로지 지도를 실행합니다 (edge마다 계산)"})
     d = dlinear.current()["targets"].get(tid)
     if d and d.get("status") == "ok":
-        say("dlinear", {"target": tid, "label": t["label"], "unit": "독일 KBA 등록(유럽 대리 지표)" if t["market"] == "EU" else "미국 판매",
+        say("dlinear", {"target": tid, "label": t["label"], "unit": {"US": "미국 판매", "EU": "독일 KBA 등록(유럽 대리 지표)", "KR": "한국 국내 판매"}.get(t["market"], t["market"]),
                         "history": {m: v for m, v in sorted(kb["sales"].get(tid, {}).items()) if m <= d["last_month"]},
                         "fitted": d["fitted"], "months": d["months"][:12], "forecast": d["forecast"][:12],
                         "lower": d["lower"][:12], "upper": d["upper"][:12], "window": d["window"], "last_month": d["last_month"]})
@@ -708,7 +708,7 @@ def at_question(kb: dict, tid: str, question: dict, emit=None) -> tuple[dict, di
         if title and (mp.get(key) or {}).get("detail"):
             say("insight", {"target": tid, "title": title, "text": mp[key]["detail"]})
     mi = kb["mi"]
-    mi_chains = [mi_facts.as_chain(f) for f in mi["facts"] if f["market"] in ("US", "EU") and f["kind"] == "fact"]
+    mi_chains = [mi_facts.as_chain(f) for f in mi["facts"] if f["market"] in ("US", "EU", "KR") and f["kind"] == "fact"]
     known_by = max(knowledge.persona_month_end(common), mi["folder"] if mi["folder"] and len(mi["folder"]) == 10 else "", mi["news_folder"] or "")
     say("stage", {"target": tid, "label": t["label"], "stage": 2, "text": "작동한 edge에 애널리스트·MI 수치 (b)를 붙입니다"})
     analyst_figures.attach({tid: kt}, chains + mi_chains, common, known_by)

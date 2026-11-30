@@ -25,14 +25,14 @@ type Knowledge = {
 };
 type HistoryRow = { snapshot: string; built_at: string; cutoff: string; engine: string; items: number; previous: string | null };
 
-const MARKET: Record<string, string> = { US: '미국', EU: '유럽' };
+const MARKET: Record<string, string> = { US: '미국', EU: '유럽', KR: '한국' };
 const when = (iso: string) => new Date(iso).toLocaleString('ko-KR', { dateStyle: 'medium', timeStyle: 'short' });
 
 function Article({ it }: { it: Item }) {
   return (
     <article className="border-b border-slate-100 py-3 last:border-0">
       <h4 className="text-sm font-semibold leading-snug text-slate-900">
-        <span className="mr-1.5 rounded bg-slate-100 px-1 py-0.5 text-[10px] font-medium text-slate-500">{it.market === 'EU' ? '유럽' : '미국'}</span>{it.headline}
+        <span className="mr-1.5 rounded bg-slate-100 px-1 py-0.5 text-[10px] font-medium text-slate-500">{MARKET[it.market] ?? it.market}</span>{it.headline}
       </h4>
       {it.body && <p className="mt-1 text-sm leading-relaxed text-slate-700">{it.body}</p>}
     </article>
@@ -44,7 +44,7 @@ export default function BriefingPage() {
   const [history, setHistory] = useState<HistoryRow[]>([]);
   const [error, setError] = useState('');
   const [loading, setLoading] = useState(false);
-  const [market, setMarket] = useState<'all' | 'US' | 'EU'>('all');
+  const [market, setMarket] = useState<'all' | 'US' | 'EU' | 'KR'>('all');
   const [primaryOnly, setPrimaryOnly] = useState(false);
 
   const load = async (snapshot?: string, rebuild = false) => {
@@ -113,7 +113,7 @@ export default function BriefingPage() {
         {k && (
           <>
             <div className="flex flex-wrap items-center gap-2 text-xs">
-              {(['all', 'US', 'EU'] as const).map(m => (
+              {(['all', 'US', 'EU', 'KR'] as const).map(m => (
                 <button key={m} onClick={() => setMarket(m)}
                   className={`rounded-full px-3 py-1 ${market === m ? 'bg-slate-900 text-white' : 'bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-50'}`}>
                   {m === 'all' ? '전체 시장' : MARKET[m]}

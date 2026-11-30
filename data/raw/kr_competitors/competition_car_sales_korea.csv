@@ -1,0 +1,2701 @@
+﻿period,dim1,dim2,dim3,value
+Nov-25,1시리즈,BMW,수입,43
+Nov-25,2시리즈,BMW,수입,
+Nov-25,2시리즈 그란쿠페,BMW,수입,40
+Nov-25,2시리즈 액티브 투어러,BMW,수입,75
+Nov-25,3008,Peugeot,수입,18
+Nov-25,3시리즈,BMW,수입,631
+Nov-25,408,Peugeot,수입,13
+Nov-25,4시리즈,BMW,수입,216
+Nov-25,5008,Peugeot,수입,44
+Nov-25,5시리즈,BMW,수입,1854
+Nov-25,7시리즈,BMW,수입,431
+Nov-25,8시리즈,BMW,수입,58
+Nov-25,911,Porsche,수입,71
+Nov-25,A3,Audi,수입,32
+Nov-25,A5,Audi,수입,182
+Nov-25,A6,Audi,수입,10
+Nov-25,A6 e-트론,Audi,수입,37
+Nov-25,A7,Audi,수입,29
+Nov-25,A8,Audi,수입,11
+Nov-25,AMG GT,Mercedes-Benz,수입,31
+Nov-25,A클래스,Mercedes-Benz,수입,35
+Nov-25,CLA,Mercedes-Benz,수입,55
+Nov-25,CLE,Mercedes-Benz,수입,229
+Nov-25,CR-V,Honda,수입,97
+Nov-25,CX-5,Mazda,수입,
+Nov-25,C클래스,Mercedes-Benz,수입,125
+Nov-25,DB12,Aston Martin,수입,
+Nov-25,DBX,Aston Martin,수입,
+Nov-25,EQA,Mercedes-Benz,수입,88
+Nov-25,EQB,Mercedes-Benz,수입,117
+Nov-25,EQE SUV,Mercedes-Benz,수입,
+Nov-25,EQS,Mercedes-Benz,수입,
+Nov-25,EQS SUV,Mercedes-Benz,수입,
+Nov-25,ES,Lexus,수입,648
+Nov-25,EV3,기아,국산,810
+Nov-25,EV4,기아,국산,441
+Nov-25,EV5,기아,국산,814
+Nov-25,EV6,기아,국산,544
+Nov-25,EV9,기아,국산,211
+Nov-25,EX30,Volvo,수입,78
+Nov-25,E클래스,Mercedes-Benz,수입,2835
+Nov-25,G70,제네시스,국산,148
+Nov-25,G80,제네시스,국산,3578
+Nov-25,G90,제네시스,국산,543
+Nov-25,GLA,Mercedes-Benz,수입,23
+Nov-25,GLB,Mercedes-Benz,수입,52
+Nov-25,GLC,Mercedes-Benz,수입,806
+Nov-25,GLE,Mercedes-Benz,수입,774
+Nov-25,GLS,Mercedes-Benz,수입,217
+Nov-25,GR86,Toyota,수입,37
+Nov-25,GV60,제네시스,국산,82
+Nov-25,GV70,제네시스,국산,3468
+Nov-25,GV80,제네시스,국산,3066
+Nov-25,G클래스,Mercedes-Benz,수입,134
+Nov-25,i4,BMW,수입,33
+Nov-25,i5,BMW,수입,298
+Nov-25,i7,BMW,수입,51
+Nov-25,ID.5,Volkswagen,수입,62
+Nov-25,iX,BMW,수입,69
+Nov-25,iX1,BMW,수입,41
+Nov-25,iX2,BMW,수입,
+Nov-25,iX3,BMW,수입,9
+Nov-25,K5,기아,국산,3840
+Nov-25,K8,기아,국산,2503
+Nov-25,K9,기아,국산,120
+Nov-25,LM,Lexus,수입,38
+Nov-25,LS,Lexus,수입,17
+Nov-25,LX,Lexus,수입,39
+Nov-25,M2,BMW,수입,35
+Nov-25,M3,BMW,수입,15
+Nov-25,M4,BMW,수입,17
+Nov-25,M5,BMW,수입,30
+Nov-25,M8,BMW,수입,
+Nov-25,MX-5,Mazda,수입,
+Nov-25,NX,Lexus,수입,77
+Nov-25,PV5,기아,국산,262
+Nov-25,Q3,Audi,수입,40
+Nov-25,Q4,Audi,수입,12
+Nov-25,Q5,Audi,수입,141
+Nov-25,Q6 e-트론,Audi,수입,71
+Nov-25,Q7,Audi,수입,35
+Nov-25,Q8,Audi,수입,39
+Nov-25,Q8 e-트론,Audi,수입,6
+Nov-25,QM6,르노코리아,국산,458
+Nov-25,RAV4,Toyota,수입,251
+Nov-25,RS e-트론 GT,Audi,수입,
+Nov-25,RS3,Audi,수입,25
+Nov-25,RS6,Audi,수입,11
+Nov-25,RS7,Audi,수입,
+Nov-25,RSQ8,Audi,수입,
+Nov-25,RX,Lexus,수입,139
+Nov-25,S e-트론 GT,Audi,수입,
+Nov-25,S5,Audi,수입,11
+Nov-25,S6,Audi,수입,
+Nov-25,S90,Volvo,수입,218
+Nov-25,SL,Mercedes-Benz,수입,13
+Nov-25,SM6,르노코리아,국산,13
+Nov-25,SQ8 e-트론,Audi,수입,
+Nov-25,S클래스,Mercedes-Benz,수입,504
+Nov-25,UX,Lexus,수입,82
+Nov-25,V60,Volvo,수입,79
+Nov-25,V90,Volvo,수입,23
+Nov-25,V클래스,Mercedes-Benz,수입,
+Nov-25,X1,BMW,수입,195
+Nov-25,X2,BMW,수입,88
+Nov-25,X3,BMW,수입,648
+Nov-25,X4,BMW,수입,374
+Nov-25,X4 M,BMW,수입,
+Nov-25,X5,BMW,수입,535
+Nov-25,X5 M,BMW,수입,
+Nov-25,X6,BMW,수입,290
+Nov-25,X6 M,BMW,수입,5
+Nov-25,X7,BMW,수입,383
+Nov-25,XC40,Volvo,수입,257
+Nov-25,XC60,Volvo,수입,609
+Nov-25,XC90,Volvo,수입,199
+Nov-25,XM,BMW,수입,18
+Nov-25,Z,Nissan,수입,
+Nov-25,Z4,BMW,수입,44
+Nov-25,고스트,Rolls-Royce,수입,
+Nov-25,골프,Volkswagen,수입,184
+Nov-25,그랜드 체로키,Jeep,수입,16
+Nov-25,그랜저,현대,국산,6040
+Nov-25,그레나디어,INEOS,수입,7
+Nov-25,그레칼레,Maserati,수입,39
+Nov-25,글래디에이터,Jeep,수입,16
+Nov-25,넥쏘,현대,국산,450
+Nov-25,노틸러스,Lincoln,수입,57
+Nov-25,니로,기아,국산,1340
+Nov-25,디스커버리,Land Rover,수입,6
+Nov-25,디스커버리 스포츠,Land Rover,수입,9
+Nov-25,디펜더,Land Rover,수입,128
+Nov-25,램 1500,RAM,수입,
+Nov-25,랭글러,Jeep,수입,185
+Nov-25,레이,기아,국산,3599
+Nov-25,레인저,Ford,수입,29
+Nov-25,레인지로버,Land Rover,수입,125
+Nov-25,레인지로버 벨라,Land Rover,수입,38
+Nov-25,레인지로버 스포츠,Land Rover,수입,93
+Nov-25,레인지로버 이보크,Land Rover,수입,11
+Nov-25,렉스턴,KGM(쌍용),국산,112
+Nov-25,로마,Ferrari,수입,11
+Nov-25,리릭,Cadillac,수입,41
+Nov-25,리비에라,Buick,수입,
+Nov-25,마이바흐 EQS,Mercedes-Benz,수입,8
+Nov-25,마이바흐 GLS,Mercedes-Benz,수입,35
+Nov-25,마이바흐 SL,Mercedes-Benz,수입,
+Nov-25,마이바흐 S클래스,Mercedes-Benz,수입,49
+Nov-25,마칸,Porsche,수입,141
+Nov-25,모닝,기아,국산,1832
+Nov-25,Model 3,Tesla,수입,1413
+Nov-25,Model X,Tesla,수입,7
+Nov-25,Model Y,Tesla,수입,6181
+Nov-25,무쏘,KGM(쌍용),국산,510
+Nov-25,무쏘 EV,KGM(쌍용),국산,317
+Nov-25,밴티지,Aston Martin,수입,
+Nov-25,베뉴,현대,국산,1224
+Nov-25,벤테이가,Bentley,수입,20
+Nov-25,브롱코,Ford,수입,54
+Nov-25,사이버트럭,Tesla,수입,36
+Nov-25,세닉,르노코리아,국산,18
+Nov-25,셀토스,기아,국산,4270
+Nov-25,스타리아,현대,국산,606
+Nov-25,스펙터,Rolls-Royce,수입,
+Nov-25,스포티지,기아,국산,6033
+Nov-25,스프린터,Mercedes-Benz,수입,
+Nov-25,시에나,Toyota,수입,84
+Nov-25,시에라,GMC,수입,14
+Nov-25,싼타페,현대,국산,4429
+Nov-25,쏘나타,현대,국산,5657
+Nov-25,쏘렌토,기아,국산,9604
+Nov-25,Sealion 7,BYD,수입,680
+Nov-25,Seal,BYD,수입,40
+Nov-25,아르카나,르노코리아,국산,532
+Nov-25,아반떼,현대,국산,5939
+Nov-25,아웃백,Subaru,수입,
+Nov-25,아이오닉 5,현대,국산,776
+Nov-25,아이오닉 6,현대,국산,271
+Nov-25,아이오닉 9,현대,국산,543
+Nov-25,Atto 3,BYD,수입,444
+Nov-25,아투라,McLaren,수입,
+Nov-25,아틀라스,Volkswagen,수입,137
+Nov-25,알파드,Toyota,수입,127
+Nov-25,액티언,KGM(쌍용),국산,704
+Nov-25,어센트,Subaru,수입,
+Nov-25,어코드,Honda,수입,51
+Nov-25,에비에이터,Lincoln,수입,
+Nov-25,에스컬레이드,Cadillac,수입,34
+Nov-25,에스컬레이드 IQ,Cadillac,수입,7
+Nov-25,에이스맨,MINI,수입,41
+Nov-25,엘레트라,Lotus,수입,
+Nov-25,오딧세이,Honda,수입,5
+Nov-25,우루스,Lamborghini,수입,29
+Nov-25,익스페디션,Ford,수입,5
+Nov-25,익스플로러,Ford,수입,53
+Nov-25,짐니,Suzuki,수입,
+Nov-25,카니발,기아,국산,4836
+Nov-25,카이엔,Porsche,수입,363
+Nov-25,캐스퍼,현대,국산,2258
+Nov-25,캠리,Toyota,수입,176
+Nov-25,컨버터블,MINI,수입,51
+Nov-25,컨트리맨,MINI,수입,215
+Nov-25,컨티넨탈,Bentley,수입,10
+Nov-25,컬리넌,Rolls-Royce,수입,
+Nov-25,코나,현대,국산,2546
+Nov-25,코란도,KGM(쌍용),국산,29
+Nov-25,코세어,Lincoln,수입,
+Nov-25,콜레오스,르노코리아,국산,2545
+Nov-25,콜로라도,쉐보레(한국GM),국산,9
+Nov-25,쿠퍼,MINI,수입,612
+Nov-25,크라운,Toyota,수입,72
+Nov-25,타스만,기아,국산,606
+Nov-25,타이칸,Porsche,수입,118
+Nov-25,토레스,KGM(쌍용),국산,1286
+Nov-25,투싼,현대,국산,5205
+Nov-25,투아렉,Volkswagen,수입,70
+Nov-25,트랙스,쉐보레(한국GM),국산,869
+Nov-25,트레일블레이저,쉐보레(한국GM),국산,153
+Nov-25,티볼리,KGM(쌍용),국산,498
+Nov-25,파나메라,Porsche,수입,107
+Nov-25,파일럿,Honda,수입,6
+Nov-25,패스파인더,Nissan,수입,
+Nov-25,팰리세이드,현대,국산,4621
+Nov-25,폴스타 4,Polestar,수입,371
+Nov-25,푸로산게,Ferrari,수입,14
+Nov-25,프리우스,Toyota,수입,95
+Nov-25,플라잉스퍼,Bentley,수입,5
+Nov-25,하이랜더,Toyota,수입,26
+Dec-25,12칠린드리,Ferrari,수입,
+Dec-25,1시리즈,BMW,수입,75
+Dec-25,2시리즈,BMW,수입,
+Dec-25,2시리즈 그란쿠페,BMW,수입,64
+Dec-25,2시리즈 액티브 투어러,BMW,수입,85
+Dec-25,3008,Peugeot,수입,42
+Dec-25,308,Peugeot,수입,8
+Dec-25,3시리즈,BMW,수입,595
+Dec-25,408,Peugeot,수입,13
+Dec-25,4시리즈,BMW,수입,176
+Dec-25,500,Abarth,수입,
+Dec-25,5008,Peugeot,수입,49
+Dec-25,5시리즈,BMW,수입,2035
+Dec-25,750S,McLaren,수입,
+Dec-25,7시리즈,BMW,수입,394
+Dec-25,8시리즈,BMW,수입,54
+Dec-25,911,Porsche,수입,115
+Dec-25,A3,Audi,수입,93
+Dec-25,A4,Audi,수입,
+Dec-25,A5,Audi,수입,255
+Dec-25,A6,Audi,수입,8
+Dec-25,A6 e-트론,Audi,수입,37
+Dec-25,A7,Audi,수입,
+Dec-25,A8,Audi,수입,
+Dec-25,AMG GT,Mercedes-Benz,수입,46
+Dec-25,A클래스,Mercedes-Benz,수입,108
+Dec-25,CLA,Mercedes-Benz,수입,118
+Dec-25,CLE,Mercedes-Benz,수입,331
+Dec-25,CR-V,Honda,수입,71
+Dec-25,CX-5,Mazda,수입,
+Dec-25,CX-90,Mazda,수입,
+Dec-25,C클래스,Mercedes-Benz,수입,55
+Dec-25,DBX,Aston Martin,수입,
+Dec-25,EQA,Mercedes-Benz,수입,63
+Dec-25,EQB,Mercedes-Benz,수입,125
+Dec-25,EQE SUV,Mercedes-Benz,수입,22
+Dec-25,EQS SUV,Mercedes-Benz,수입,5
+Dec-25,ES,Lexus,수입,721
+Dec-25,EV3,기아,국산,182
+Dec-25,EV4,기아,국산,120
+Dec-25,EV5,기아,국산,189
+Dec-25,EV6,기아,국산,118
+Dec-25,EV9,기아,국산,72
+Dec-25,EX30,Volvo,수입,83
+Dec-25,E클래스,Mercedes-Benz,수입,3502
+Dec-25,G70,제네시스,국산,154
+Dec-25,G80,제네시스,국산,3653
+Dec-25,G90,제네시스,국산,595
+Dec-25,GLA,Mercedes-Benz,수입,59
+Dec-25,GLB,Mercedes-Benz,수입,177
+Dec-25,GLC,Mercedes-Benz,수입,1120
+Dec-25,GLE,Mercedes-Benz,수입,869
+Dec-25,GLS,Mercedes-Benz,수입,288
+Dec-25,GR86,Toyota,수입,23
+Dec-25,GV60,제네시스,국산,17
+Dec-25,GV70,제네시스,국산,3470
+Dec-25,GV80,제네시스,국산,2830
+Dec-25,G클래스,Mercedes-Benz,수입,349
+Dec-25,i4,BMW,수입,22
+Dec-25,i5,BMW,수입,303
+Dec-25,i7,BMW,수입,67
+Dec-25,iX,BMW,수입,84
+Dec-25,iX1,BMW,수입,17
+Dec-25,iX2,BMW,수입,9
+Dec-25,iX3,BMW,수입,
+Dec-25,K5,기아,국산,2981
+Dec-25,K8,기아,국산,2138
+Dec-25,K9,기아,국산,162
+Dec-25,LM,Lexus,수입,36
+Dec-25,LS,Lexus,수입,7
+Dec-25,LX,Lexus,수입,35
+Dec-25,M2,BMW,수입,47
+Dec-25,M3,BMW,수입,16
+Dec-25,M4,BMW,수입,10
+Dec-25,M5,BMW,수입,30
+Dec-25,MX-5,Mazda,수입,
+Dec-25,NX,Lexus,수입,105
+Dec-25,PV5,기아,국산,36
+Dec-25,Q3,Audi,수입,27
+Dec-25,Q4,Audi,수입,13
+Dec-25,Q5,Audi,수입,191
+Dec-25,Q6 e-트론,Audi,수입,18
+Dec-25,Q7,Audi,수입,22
+Dec-25,Q8,Audi,수입,22
+Dec-25,Q8 e-트론,Audi,수입,
+Dec-25,QM6,르노코리아,국산,137
+Dec-25,RAV4,Toyota,수입,317
+Dec-25,RS3,Audi,수입,16
+Dec-25,RS6,Audi,수입,8
+Dec-25,RS7,Audi,수입,5
+Dec-25,RSQ8,Audi,수입,
+Dec-25,RX,Lexus,수입,25
+Dec-25,S5,Audi,수입,22
+Dec-25,S90,Volvo,수입,189
+Dec-25,SF90,Ferrari,수입,
+Dec-25,SL,Mercedes-Benz,수입,16
+Dec-25,SQ8 e-트론,Audi,수입,5
+Dec-25,S클래스,Mercedes-Benz,수입,844
+Dec-25,UX,Lexus,수입,69
+Dec-25,V60,Volvo,수입,69
+Dec-25,V90,Volvo,수입,10
+Dec-25,X1,BMW,수입,209
+Dec-25,X2,BMW,수입,87
+Dec-25,X3,BMW,수입,586
+Dec-25,X4,BMW,수입,364
+Dec-25,X4 M,BMW,수입,5
+Dec-25,X5,BMW,수입,534
+Dec-25,X5 M,BMW,수입,7
+Dec-25,X6,BMW,수입,241
+Dec-25,X6 M,BMW,수입,5
+Dec-25,X7,BMW,수입,391
+Dec-25,XC40,Volvo,수입,299
+Dec-25,XC60,Volvo,수입,687
+Dec-25,XC90,Volvo,수입,187
+Dec-25,XM,BMW,수입,37
+Dec-25,Z4,BMW,수입,44
+Dec-25,고스트,Rolls-Royce,수입,
+Dec-25,골프,Volkswagen,수입,196
+Dec-25,그랜드 체로키,Jeep,수입,14
+Dec-25,그랜저,현대,국산,10419
+Dec-25,그레나디어,INEOS,수입,12
+Dec-25,그레칼레,Maserati,수입,42
+Dec-25,글래디에이터,Jeep,수입,19
+Dec-25,넥쏘,현대,국산,454
+Dec-25,노틸러스,Lincoln,수입,52
+Dec-25,니로,기아,국산,1338
+Dec-25,듀랑고,Dodge,수입,
+Dec-25,디스커버리,Land Rover,수입,22
+Dec-25,디스커버리 스포츠,Land Rover,수입,53
+Dec-25,디펜더,Land Rover,수입,107
+Dec-25,램 1500,RAM,수입,
+Dec-25,랭글러,Jeep,수입,202
+Dec-25,레부엘토,Lamborghini,수입,6
+Dec-25,레이,기아,국산,4295
+Dec-25,레인저,Ford,수입,12
+Dec-25,레인지로버,Land Rover,수입,156
+Dec-25,레인지로버 벨라,Land Rover,수입,48
+Dec-25,레인지로버 스포츠,Land Rover,수입,85
+Dec-25,레인지로버 이보크,Land Rover,수입,51
+Dec-25,렉스턴,KGM(쌍용),국산,117
+Dec-25,로마,Ferrari,수입,15
+Dec-25,리릭,Cadillac,수입,38
+Dec-25,마이바흐 GLS,Mercedes-Benz,수입,51
+Dec-25,마이바흐 S클래스,Mercedes-Benz,수입,58
+Dec-25,마칸,Porsche,수입,197
+Dec-25,모닝,기아,국산,1281
+Dec-25,Model 3,Tesla,수입,350
+Dec-25,Model S,Tesla,수입,38
+Dec-25,Model X,Tesla,수입,138
+Dec-25,Model Y,Tesla,수입,3479
+Dec-25,Model 미상,BMW,수입,
+Dec-25,무쏘,KGM(쌍용),국산,653
+Dec-25,무쏘 EV,KGM(쌍용),국산,64
+Dec-25,밴티지,Aston Martin,수입,
+Dec-25,버사,Nissan,수입,
+Dec-25,베뉴,현대,국산,1914
+Dec-25,벤테이가,Bentley,수입,31
+Dec-25,브롱코,Ford,수입,13
+Dec-25,사이버트럭,Tesla,수입,320
+Dec-25,세닉,르노코리아,국산,305
+Dec-25,셀토스,기아,국산,5009
+Dec-25,스타리아,현대,국산,403
+Dec-25,스펙터,Rolls-Royce,수입,
+Dec-25,스포티지,기아,국산,7673
+Dec-25,시에나,Toyota,수입,78
+Dec-25,시에라,GMC,수입,21
+Dec-25,싼타페,현대,국산,3768
+Dec-25,쏘나타,현대,국산,5190
+Dec-25,쏘렌토,기아,국산,9187
+Dec-25,Sealion 7,BYD,수입,641
+Dec-25,Seal,BYD,수입,52
+Dec-25,아르카나,르노코리아,국산,665
+Dec-25,아반떼,현대,국산,6286
+Dec-25,아웃랜더,Mitsubishi,수입,
+Dec-25,아이오닉 5,현대,국산,169
+Dec-25,아이오닉 6,현대,국산,47
+Dec-25,아이오닉 9,현대,국산,165
+Dec-25,Atto 3,BYD,수입,459
+Dec-25,아틀라스,Volkswagen,수입,271
+Dec-25,알파드,Toyota,수입,141
+Dec-25,액티언,KGM(쌍용),국산,716
+Dec-25,어코드,Honda,수입,70
+Dec-25,에메야,Lotus,수입,
+Dec-25,에스컬레이드,Cadillac,수입,46
+Dec-25,에스컬레이드 IQ,Cadillac,수입,9
+Dec-25,에이스맨,MINI,수입,54
+Dec-25,엘레트라,Lotus,수입,
+Dec-25,오딧세이,Honda,수입,78
+Dec-25,우루스,Lamborghini,수입,81
+Dec-25,익스플로러,Ford,수입,21
+Dec-25,짐니,Suzuki,수입,
+Dec-25,카니발,기아,국산,5597
+Dec-25,카이엔,Porsche,수입,203
+Dec-25,캐스퍼,현대,국산,1622
+Dec-25,캠리,Toyota,수입,234
+Dec-25,컨버터블,MINI,수입,46
+Dec-25,컨트리맨,MINI,수입,174
+Dec-25,컨티넨탈,Bentley,수입,20
+Dec-25,컬리넌,Rolls-Royce,수입,
+Dec-25,코나,현대,국산,2880
+Dec-25,코란도,KGM(쌍용),국산,28
+Dec-25,콜레오스,르노코리아,국산,3074
+Dec-25,콜로라도,쉐보레(한국GM),국산,13
+Dec-25,쿠퍼,MINI,수입,536
+Dec-25,크라운,Toyota,수입,95
+Dec-25,크로스트렉,Subaru,수입,
+Dec-25,킥스,Nissan,수입,
+Dec-25,타스만,기아,국산,363
+Dec-25,타이칸,Porsche,수입,313
+Dec-25,토레스,KGM(쌍용),국산,614
+Dec-25,투싼,현대,국산,4883
+Dec-25,투아렉,Volkswagen,수입,157
+Dec-25,트랙스,쉐보레(한국GM),국산,857
+Dec-25,트레일블레이저,쉐보레(한국GM),국산,156
+Dec-25,티볼리,KGM(쌍용),국산,479
+Dec-25,파나메라,Porsche,수입,179
+Dec-25,파일럿,Honda,수입,7
+Dec-25,팬텀,Rolls-Royce,수입,
+Dec-25,팰리세이드,현대,국산,5394
+Dec-25,폴스타 4,Polestar,수입,73
+Dec-25,푸로산게,Ferrari,수입,14
+Dec-25,프리우스,Toyota,수입,93
+Dec-25,플라잉스퍼,Bentley,수입,16
+Dec-25,하이랜더,Toyota,수입,34
+Jan-26,12칠린드리,Ferrari,수입,
+Jan-26,1시리즈,BMW,수입,58
+Jan-26,296,Ferrari,수입,
+Jan-26,2시리즈,BMW,수입,7
+Jan-26,2시리즈 그란쿠페,BMW,수입,43
+Jan-26,2시리즈 액티브 투어러,BMW,수입,62
+Jan-26,3008,Peugeot,수입,12
+Jan-26,3시리즈,BMW,수입,568
+Jan-26,408,Peugeot,수입,7
+Jan-26,4시리즈,BMW,수입,128
+Jan-26,5008,Peugeot,수입,13
+Jan-26,5시리즈,BMW,수입,1952
+Jan-26,750S,McLaren,수입,5
+Jan-26,7시리즈,BMW,수입,483
+Jan-26,8시리즈,BMW,수입,31
+Jan-26,911,Porsche,수입,135
+Jan-26,A3,Audi,수입,129
+Jan-26,A5,Audi,수입,203
+Jan-26,A6,Audi,수입,11
+Jan-26,A6 e-트론,Audi,수입,20
+Jan-26,A7,Audi,수입,
+Jan-26,A8,Audi,수입,6
+Jan-26,AMG GT,Mercedes-Benz,수입,32
+Jan-26,A클래스,Mercedes-Benz,수입,72
+Jan-26,CLA,Mercedes-Benz,수입,103
+Jan-26,CLE,Mercedes-Benz,수입,277
+Jan-26,CR-V,Honda,수입,65
+Jan-26,CX-30,Mazda,수입,
+Jan-26,C클래스,Mercedes-Benz,수입,22
+Jan-26,DB12,Aston Martin,수입,
+Jan-26,DBX,Aston Martin,수입,
+Jan-26,EQA,Mercedes-Benz,수입,58
+Jan-26,EQB,Mercedes-Benz,수입,66
+Jan-26,EQE,Mercedes-Benz,수입,6
+Jan-26,EQE SUV,Mercedes-Benz,수입,
+Jan-26,ES,Lexus,수입,514
+Jan-26,EV3,기아,국산,140
+Jan-26,EV4,기아,국산,64
+Jan-26,EV5,기아,국산,106
+Jan-26,EV6,기아,국산,40
+Jan-26,EV9,기아,국산,36
+Jan-26,EX30,Volvo,수입,39
+Jan-26,E클래스,Mercedes-Benz,수입,2220
+Jan-26,G70,제네시스,국산,68
+Jan-26,G80,제네시스,국산,2753
+Jan-26,G90,제네시스,국산,483
+Jan-26,GLA,Mercedes-Benz,수입,28
+Jan-26,GLB,Mercedes-Benz,수입,72
+Jan-26,GLC,Mercedes-Benz,수입,810
+Jan-26,GLE,Mercedes-Benz,수입,488
+Jan-26,GLS,Mercedes-Benz,수입,145
+Jan-26,GR86,Toyota,수입,15
+Jan-26,GV70,제네시스,국산,2664
+Jan-26,GV80,제네시스,국산,2378
+Jan-26,G클래스,Mercedes-Benz,수입,169
+Jan-26,i4,BMW,수입,
+Jan-26,i5,BMW,수입,173
+Jan-26,i7,BMW,수입,51
+Jan-26,ID.4,Volkswagen,수입,10
+Jan-26,iX,BMW,수입,93
+Jan-26,iX1,BMW,수입,10
+Jan-26,iX2,BMW,수입,12
+Jan-26,K5,기아,국산,3289
+Jan-26,K8,기아,국산,2189
+Jan-26,K9,기아,국산,143
+Jan-26,LM,Lexus,수입,47
+Jan-26,LS,Lexus,수입,10
+Jan-26,LX,Lexus,수입,17
+Jan-26,M2,BMW,수입,37
+Jan-26,M3,BMW,수입,20
+Jan-26,M4,BMW,수입,14
+Jan-26,M5,BMW,수입,29
+Jan-26,MCPURA,Maserati,수입,
+Jan-26,NX,Lexus,수입,802
+Jan-26,PV5,기아,국산,24
+Jan-26,Q3,Audi,수입,110
+Jan-26,Q4,Audi,수입,41
+Jan-26,Q5,Audi,수입,89
+Jan-26,Q6 e-트론,Audi,수입,7
+Jan-26,Q7,Audi,수입,65
+Jan-26,Q8,Audi,수입,87
+Jan-26,QM6,르노코리아,국산,202
+Jan-26,RAV4,Toyota,수입,175
+Jan-26,RS e-트론 GT,Audi,수입,
+Jan-26,RS3,Audi,수입,17
+Jan-26,RS6,Audi,수입,19
+Jan-26,RSQ8,Audi,수입,5
+Jan-26,S e-트론 GT,Audi,수입,
+Jan-26,S5,Audi,수입,15
+Jan-26,S8,Audi,수입,
+Jan-26,S90,Volvo,수입,162
+Jan-26,SL,Mercedes-Benz,수입,
+Jan-26,SQ7,Audi,수입,14
+Jan-26,SQ8 e-트론,Audi,수입,
+Jan-26,S클래스,Mercedes-Benz,수입,461
+Jan-26,UX,Lexus,수입,74
+Jan-26,V60,Volvo,수입,56
+Jan-26,V90,Volvo,수입,9
+Jan-26,V클래스,Mercedes-Benz,수입,
+Jan-26,X1,BMW,수입,144
+Jan-26,X2,BMW,수입,74
+Jan-26,X3,BMW,수입,689
+Jan-26,X4,BMW,수입,223
+Jan-26,X4 M,BMW,수입,
+Jan-26,X5,BMW,수입,603
+Jan-26,X5 M,BMW,수입,7
+Jan-26,X6,BMW,수입,297
+Jan-26,X6 M,BMW,수입,6
+Jan-26,X7,BMW,수입,399
+Jan-26,XC40,Volvo,수입,166
+Jan-26,XC60,Volvo,수입,392
+Jan-26,XC90,Volvo,수입,219
+Jan-26,XM,BMW,수입,24
+Jan-26,Z4,BMW,수입,34
+Jan-26,고스트,Rolls-Royce,수입,5
+Jan-26,골프,Volkswagen,수입,104
+Jan-26,그란투리스모,Maserati,수입,
+Jan-26,그랜드 체로키,Jeep,수입,7
+Jan-26,그랜저,현대,국산,6656
+Jan-26,그레나디어,INEOS,수입,
+Jan-26,그레칼레,Maserati,수입,15
+Jan-26,글래디에이터,Jeep,수입,13
+Jan-26,넥쏘,현대,국산,10
+Jan-26,노틸러스,Lincoln,수입,23
+Jan-26,니로,기아,국산,1776
+Jan-26,돌핀,BYD,수입,6
+Jan-26,디스커버리,Land Rover,수입,9
+Jan-26,디펜더,Land Rover,수입,93
+Jan-26,램 3500,RAM,수입,
+Jan-26,랭글러,Jeep,수입,99
+Jan-26,레이,기아,국산,4853
+Jan-26,레인저,Ford,수입,
+Jan-26,레인지로버,Land Rover,수입,71
+Jan-26,레인지로버 벨라,Land Rover,수입,24
+Jan-26,레인지로버 스포츠,Land Rover,수입,18
+Jan-26,레인지로버 이보크,Land Rover,수입,10
+Jan-26,렉스턴,KGM(쌍용),국산,76
+Jan-26,로그,Nissan,수입,
+Jan-26,로마,Ferrari,수입,10
+Jan-26,리릭,Cadillac,수입,19
+Jan-26,마이바흐 EQS,Mercedes-Benz,수입,5
+Jan-26,마이바흐 GLS,Mercedes-Benz,수입,35
+Jan-26,마이바흐 SL,Mercedes-Benz,수입,
+Jan-26,마이바흐 S클래스,Mercedes-Benz,수입,45
+Jan-26,마칸,Porsche,수입,38
+Jan-26,머스탱,Ford,수입,60
+Jan-26,모닝,기아,국산,2096
+Jan-26,Model 3,Tesla,수입,22
+Jan-26,Model S,Tesla,수입,140
+Jan-26,Model X,Tesla,수입,210
+Jan-26,Model Y,Tesla,수입,1561
+Jan-26,무쏘,KGM(쌍용),국산,594
+Jan-26,무쏘 EV,KGM(쌍용),국산,10
+Jan-26,베뉴,현대,국산,1296
+Jan-26,벤테이가,Bentley,수입,9
+Jan-26,브롱코,Ford,수입,
+Jan-26,사이버트럭,Tesla,수입,37
+Jan-26,세닉,르노코리아,국산,376
+Jan-26,센트라,Nissan,수입,
+Jan-26,셀토스,기아,국산,4398
+Jan-26,스타리아,현대,국산,550
+Jan-26,스펙터,Rolls-Royce,수입,
+Jan-26,스포티지,기아,국산,6653
+Jan-26,시에나,Toyota,수입,63
+Jan-26,시에라,GMC,수입,30
+Jan-26,싼타페,현대,국산,3079
+Jan-26,쏘나타,현대,국산,4770
+Jan-26,쏘렌토,기아,국산,8977
+Jan-26,Sealion 7,BYD,수입,656
+Jan-26,Seal,BYD,수입,51
+Jan-26,아르카나,르노코리아,국산,517
+Jan-26,아반떼,현대,국산,5640
+Jan-26,아이오닉 5,현대,국산,52
+Jan-26,아이오닉 6,현대,국산,50
+Jan-26,아이오닉 9,현대,국산,65
+Jan-26,아카디아,GMC,수입,21
+Jan-26,Atto 3,BYD,수입,634
+Jan-26,아틀라스,Volkswagen,수입,90
+Jan-26,알파드,Toyota,수입,137
+Jan-26,액티언,KGM(쌍용),국산,654
+Jan-26,어코드,Honda,수입,7
+Jan-26,에스컬레이드,Cadillac,수입,31
+Jan-26,에스컬레이드 IQ,Cadillac,수입,6
+Jan-26,에이스맨,MINI,수입,100
+Jan-26,엘레트라,Lotus,수입,
+Jan-26,오딧세이,Honda,수입,33
+Jan-26,우루스,Lamborghini,수입,20
+Jan-26,익스페디션,Ford,수입,
+Jan-26,익스플로러,Ford,수입,
+Jan-26,짐니,Suzuki,수입,6
+Jan-26,카니발,기아,국산,6041
+Jan-26,카이엔,Porsche,수입,142
+Jan-26,캐니언,GMC,수입,12
+Jan-26,캐스퍼,현대,국산,1262
+Jan-26,캠리,Toyota,수입,101
+Jan-26,컨버터블,MINI,수입,44
+Jan-26,컨트리맨,MINI,수입,56
+Jan-26,컨티넨탈,Bentley,수입,9
+Jan-26,컬리넌,Rolls-Royce,수입,
+Jan-26,코나,현대,국산,3065
+Jan-26,코란도,KGM(쌍용),국산,12
+Jan-26,콜레오스,르노코리아,국산,2166
+Jan-26,콜로라도,쉐보레(한국GM),국산,9
+Jan-26,쿠퍼,MINI,수입,367
+Jan-26,크라운,Toyota,수입,61
+Jan-26,타스만,기아,국산,399
+Jan-26,타이칸,Porsche,수입,218
+Jan-26,토레스,KGM(쌍용),국산,364
+Jan-26,투싼,현대,국산,4495
+Jan-26,투아렉,Volkswagen,수입,13
+Jan-26,트랙스,쉐보레(한국GM),국산,739
+Jan-26,트레일블레이저,쉐보레(한국GM),국산,134
+Jan-26,티볼리,KGM(쌍용),국산,487
+Jan-26,파나메라,Porsche,수입,170
+Jan-26,팬텀,Rolls-Royce,수입,
+Jan-26,팰리세이드,현대,국산,5139
+Jan-26,폴스타 4,Polestar,수입,27
+Jan-26,푸로산게,Ferrari,수입,11
+Jan-26,프리우스,Toyota,수입,45
+Jan-26,플라잉스퍼,Bentley,수입,10
+Jan-26,하이랜더,Toyota,수입,25
+Feb-26,1시리즈,BMW,수입,56
+Feb-26,2시리즈,BMW,수입,12
+Feb-26,2시리즈 그란쿠페,BMW,수입,51
+Feb-26,2시리즈 액티브 투어러,BMW,수입,57
+Feb-26,3008,Peugeot,수입,25
+Feb-26,3시리즈,BMW,수입,535
+Feb-26,408,Peugeot,수입,6
+Feb-26,4시리즈,BMW,수입,146
+Feb-26,5008,Peugeot,수입,48
+Feb-26,5시리즈,BMW,수입,1774
+Feb-26,7시리즈,BMW,수입,534
+Feb-26,8시리즈,BMW,수입,25
+Feb-26,911,Porsche,수입,87
+Feb-26,A3,Audi,수입,159
+Feb-26,A5,Audi,수입,131
+Feb-26,A6,Audi,수입,9
+Feb-26,A6 e-트론,Audi,수입,10
+Feb-26,A8,Audi,수입,
+Feb-26,AMG GT,Mercedes-Benz,수입,32
+Feb-26,A클래스,Mercedes-Benz,수입,130
+Feb-26,CLA,Mercedes-Benz,수입,175
+Feb-26,CLE,Mercedes-Benz,수입,283
+Feb-26,CR-V,Honda,수입,7
+Feb-26,C클래스,Mercedes-Benz,수입,109
+Feb-26,DBX,Aston Martin,수입,
+Feb-26,EQA,Mercedes-Benz,수입,54
+Feb-26,EQB,Mercedes-Benz,수입,100
+Feb-26,EQE,Mercedes-Benz,수입,10
+Feb-26,EQE SUV,Mercedes-Benz,수입,8
+Feb-26,EQS SUV,Mercedes-Benz,수입,5
+Feb-26,ES,Lexus,수입,357
+Feb-26,EV3,기아,국산,3150
+Feb-26,EV4,기아,국산,1947
+Feb-26,EV5,기아,국산,2927
+Feb-26,EV6,기아,국산,870
+Feb-26,EV9,기아,국산,102
+Feb-26,EX30,Volvo,수입,79
+Feb-26,E클래스,Mercedes-Benz,수입,2274
+Feb-26,G70,제네시스,국산,171
+Feb-26,G80,제네시스,국산,2818
+Feb-26,G90,제네시스,국산,592
+Feb-26,GLA,Mercedes-Benz,수입,33
+Feb-26,GLB,Mercedes-Benz,수입,39
+Feb-26,GLC,Mercedes-Benz,수입,824
+Feb-26,GLE,Mercedes-Benz,수입,687
+Feb-26,GLS,Mercedes-Benz,수입,49
+Feb-26,GR86,Toyota,수입,27
+Feb-26,GV60,제네시스,국산,112
+Feb-26,GV70,제네시스,국산,2326
+Feb-26,GV80,제네시스,국산,1861
+Feb-26,G클래스,Mercedes-Benz,수입,139
+Feb-26,i4,BMW,수입,72
+Feb-26,i5,BMW,수입,300
+Feb-26,i7,BMW,수입,64
+Feb-26,ID.4,Volkswagen,수입,353
+Feb-26,iX,BMW,수입,111
+Feb-26,iX1,BMW,수입,43
+Feb-26,iX2,BMW,수입,33
+Feb-26,K5,기아,국산,2198
+Feb-26,K8,기아,국산,1573
+Feb-26,K9,기아,국산,98
+Feb-26,LM,Lexus,수입,42
+Feb-26,LS,Lexus,수입,7
+Feb-26,LX,Lexus,수입,27
+Feb-26,M2,BMW,수입,48
+Feb-26,M3,BMW,수입,19
+Feb-26,M4,BMW,수입,15
+Feb-26,M5,BMW,수입,47
+Feb-26,MCPURA,Maserati,수입,
+Feb-26,MX-5,Mazda,수입,
+Feb-26,NX,Lexus,수입,330
+Feb-26,PV5,기아,국산,635
+Feb-26,Q3,Audi,수입,98
+Feb-26,Q4,Audi,수입,115
+Feb-26,Q5,Audi,수입,269
+Feb-26,Q6 e-트론,Audi,수입,9
+Feb-26,Q7,Audi,수입,62
+Feb-26,Q8,Audi,수입,72
+Feb-26,QM6,르노코리아,국산,19
+Feb-26,RAV4,Toyota,수입,144
+Feb-26,RS3,Audi,수입,15
+Feb-26,RS6,Audi,수입,6
+Feb-26,RS7,Audi,수입,
+Feb-26,RSQ8,Audi,수입,10
+Feb-26,RX,Lexus,수입,283
+Feb-26,S e-트론 GT,Audi,수입,
+Feb-26,S5,Audi,수입,12
+Feb-26,S8,Audi,수입,
+Feb-26,S90,Volvo,수입,181
+Feb-26,SL,Mercedes-Benz,수입,5
+Feb-26,SQ7,Audi,수입,7
+Feb-26,S클래스,Mercedes-Benz,수입,287
+Feb-26,UX,Lexus,수입,67
+Feb-26,V60,Volvo,수입,53
+Feb-26,X1,BMW,수입,169
+Feb-26,X2,BMW,수입,58
+Feb-26,X3,BMW,수입,644
+Feb-26,X4,BMW,수입,205
+Feb-26,X4 M,BMW,수입,
+Feb-26,X5,BMW,수입,590
+Feb-26,X5 M,BMW,수입,
+Feb-26,X6,BMW,수입,274
+Feb-26,X6 M,BMW,수입,
+Feb-26,X7,BMW,수입,372
+Feb-26,XC40,Volvo,수입,191
+Feb-26,XC60,Volvo,수입,399
+Feb-26,XC90,Volvo,수입,195
+Feb-26,XM,BMW,수입,22
+Feb-26,Z4,BMW,수입,33
+Feb-26,고스트,Rolls-Royce,수입,
+Feb-26,골프,Volkswagen,수입,108
+Feb-26,그란투리스모,Maserati,수입,
+Feb-26,그랜드 체로키,Jeep,수입,9
+Feb-26,그랜저,현대,국산,4236
+Feb-26,그레나디어,INEOS,수입,8
+Feb-26,그레칼레,Maserati,수입,13
+Feb-26,글래디에이터,Jeep,수입,7
+Feb-26,넥쏘,현대,국산,495
+Feb-26,노틸러스,Lincoln,수입,15
+Feb-26,니로,기아,국산,1470
+Feb-26,돌핀,BYD,수입,75
+Feb-26,디스커버리,Land Rover,수입,
+Feb-26,디스커버리 스포츠,Land Rover,수입,
+Feb-26,디펜더,Land Rover,수입,111
+Feb-26,램 1500,RAM,수입,
+Feb-26,랭글러,Jeep,수입,89
+Feb-26,레부엘토,Lamborghini,수입,
+Feb-26,레이,기아,국산,3551
+Feb-26,레인저,Ford,수입,
+Feb-26,레인지로버,Land Rover,수입,104
+Feb-26,레인지로버 벨라,Land Rover,수입,26
+Feb-26,레인지로버 스포츠,Land Rover,수입,124
+Feb-26,레인지로버 이보크,Land Rover,수입,17
+Feb-26,렉스턴,KGM(쌍용),국산,89
+Feb-26,로그,Nissan,수입,
+Feb-26,로마,Ferrari,수입,7
+Feb-26,리릭,Cadillac,수입,
+Feb-26,마이바흐 EQS,Mercedes-Benz,수입,12
+Feb-26,마이바흐 GLS,Mercedes-Benz,수입,28
+Feb-26,마이바흐 SL,Mercedes-Benz,수입,5
+Feb-26,마이바흐 S클래스,Mercedes-Benz,수입,35
+Feb-26,마칸,Porsche,수입,50
+Feb-26,매버릭,Ford,수입,
+Feb-26,머스탱,Ford,수입,64
+Feb-26,모닝,기아,국산,1392
+Feb-26,Model 3,Tesla,수입,827
+Feb-26,Model S,Tesla,수입,6
+Feb-26,Model X,Tesla,수입,16
+Feb-26,Model Y,Tesla,수입,7015
+Feb-26,무쏘,KGM(쌍용),국산,1306
+Feb-26,무쏘 EV,KGM(쌍용),국산,980
+Feb-26,베뉴,현대,국산,556
+Feb-26,벤테이가,Bentley,수입,15
+Feb-26,보이저,Chrysler,수입,
+Feb-26,사이버트럭,Tesla,수입,6
+Feb-26,세닉,르노코리아,국산,145
+Feb-26,셀토스,기아,국산,1360
+Feb-26,스타리아,현대,국산,435
+Feb-26,스펙터,Rolls-Royce,수입,
+Feb-26,스포티지,기아,국산,4270
+Feb-26,시에나,Toyota,수입,47
+Feb-26,시에라,GMC,수입,20
+Feb-26,싼타페,현대,국산,2755
+Feb-26,쏘나타,현대,국산,4318
+Feb-26,쏘렌토,기아,국산,7475
+Feb-26,Sealion 7,BYD,수입,621
+Feb-26,Seal,BYD,수입,142
+Feb-26,아르카나,르노코리아,국산,356
+Feb-26,아반떼,현대,국산,4285
+Feb-26,아이오닉 5,현대,국산,2688
+Feb-26,아이오닉 6,현대,국산,1489
+Feb-26,아이오닉 9,현대,국산,1551
+Feb-26,아카디아,GMC,수입,73
+Feb-26,Atto 3,BYD,수입,119
+Feb-26,아틀라스,Volkswagen,수입,89
+Feb-26,알파드,Toyota,수입,92
+Feb-26,액티언,KGM(쌍용),국산,555
+Feb-26,에스컬레이드,Cadillac,수입,19
+Feb-26,에스컬레이드 IQ,Cadillac,수입,
+Feb-26,에이스맨,MINI,수입,80
+Feb-26,엘레트라,Lotus,수입,
+Feb-26,오딧세이,Honda,수입,16
+Feb-26,우루스,Lamborghini,수입,
+Feb-26,익스페디션,Ford,수입,
+Feb-26,익스플로러,Ford,수입,
+Feb-26,짐니,Suzuki,수입,
+Feb-26,카니발,기아,국산,3910
+Feb-26,카이엔,Porsche,수입,73
+Feb-26,캐니언,GMC,수입,30
+Feb-26,캐스퍼,현대,국산,1335
+Feb-26,캠리,Toyota,수입,252
+Feb-26,컨버터블,MINI,수입,30
+Feb-26,컨트리맨,MINI,수입,43
+Feb-26,컨티넨탈,Bentley,수입,12
+Feb-26,컬리넌,Rolls-Royce,수입,9
+Feb-26,코나,현대,국산,3216
+Feb-26,콜레오스,르노코리아,국산,1484
+Feb-26,쿠퍼,MINI,수입,358
+Feb-26,크라운,Toyota,수입,109
+Feb-26,타스만,기아,국산,325
+Feb-26,타이칸,Porsche,수입,161
+Feb-26,토레스,KGM(쌍용),국산,401
+Feb-26,투싼,현대,국산,3149
+Feb-26,투아렉,Volkswagen,수입,52
+Feb-26,트랙스,쉐보레(한국GM),국산,576
+Feb-26,트레일블레이저,쉐보레(한국GM),국산,112
+Feb-26,티볼리,KGM(쌍용),국산,387
+Feb-26,파나메라,Porsche,수입,124
+Feb-26,패스파인더,Nissan,수입,
+Feb-26,팬텀,Rolls-Royce,수입,
+Feb-26,팰리세이드,현대,국산,3606
+Feb-26,폴스타 4,Polestar,수입,241
+Feb-26,푸로산게,Ferrari,수입,5
+Feb-26,프리우스,Toyota,수입,100
+Feb-26,플라잉스퍼,Bentley,수입,13
+Feb-26,필랑트,르노코리아,국산,40
+Feb-26,하이랜더,Toyota,수입,23
+Mar-26,1시리즈,BMW,수입,71
+Mar-26,2시리즈,BMW,수입,
+Mar-26,2시리즈 그란쿠페,BMW,수입,45
+Mar-26,2시리즈 액티브 투어러,BMW,수입,82
+Mar-26,3008,Peugeot,수입,20
+Mar-26,308,Peugeot,수입,8
+Mar-26,3시리즈,BMW,수입,582
+Mar-26,408,Peugeot,수입,9
+Mar-26,4시리즈,BMW,수입,160
+Mar-26,5008,Peugeot,수입,35
+Mar-26,5시리즈,BMW,수입,1900
+Mar-26,750S,McLaren,수입,
+Mar-26,7시리즈,BMW,수입,414
+Mar-26,8시리즈,BMW,수입,44
+Mar-26,911,Porsche,수입,138
+Mar-26,A3,Audi,수입,150
+Mar-26,A5,Audi,수입,66
+Mar-26,A6,Audi,수입,12
+Mar-26,A6 e-트론,Audi,수입,13
+Mar-26,AMG GT,Mercedes-Benz,수입,69
+Mar-26,A클래스,Mercedes-Benz,수입,140
+Mar-26,CLA,Mercedes-Benz,수입,115
+Mar-26,CLE,Mercedes-Benz,수입,280
+Mar-26,CR-V,Honda,수입,81
+Mar-26,C클래스,Mercedes-Benz,수입,70
+Mar-26,DB12,Aston Martin,수입,
+Mar-26,DBX,Aston Martin,수입,
+Mar-26,EQA,Mercedes-Benz,수입,63
+Mar-26,EQB,Mercedes-Benz,수입,150
+Mar-26,EQE,Mercedes-Benz,수입,9
+Mar-26,EQE SUV,Mercedes-Benz,수입,29
+Mar-26,EQS SUV,Mercedes-Benz,수입,7
+Mar-26,ES,Lexus,수입,351
+Mar-26,EV3,기아,국산,4542
+Mar-26,EV4,기아,국산,1770
+Mar-26,EV5,기아,국산,3273
+Mar-26,EV6,기아,국산,1452
+Mar-26,EV9,기아,국산,188
+Mar-26,EX30,Volvo,수입,293
+Mar-26,E클래스,Mercedes-Benz,수입,2342
+Mar-26,F-150,Ford,수입,
+Mar-26,G70,제네시스,국산,214
+Mar-26,G80,제네시스,국산,3490
+Mar-26,G90,제네시스,국산,614
+Mar-26,GLA,Mercedes-Benz,수입,34
+Mar-26,GLB,Mercedes-Benz,수입,42
+Mar-26,GLC,Mercedes-Benz,수입,681
+Mar-26,GLE,Mercedes-Benz,수입,799
+Mar-26,GLS,Mercedes-Benz,수입,15
+Mar-26,GR86,Toyota,수입,17
+Mar-26,GV60,제네시스,국산,103
+Mar-26,GV70,제네시스,국산,3020
+Mar-26,GV80,제네시스,국산,2248
+Mar-26,G클래스,Mercedes-Benz,수입,119
+Mar-26,HR-V,Honda,수입,
+Mar-26,i4,BMW,수입,84
+Mar-26,i5,BMW,수입,355
+Mar-26,i7,BMW,수입,69
+Mar-26,ID.4,Volkswagen,수입,234
+Mar-26,iX,BMW,수입,118
+Mar-26,iX1,BMW,수입,71
+Mar-26,iX2,BMW,수입,69
+Mar-26,iX3,BMW,수입,
+Mar-26,K5,기아,국산,3005
+Mar-26,K8,기아,국산,2277
+Mar-26,K9,기아,국산,132
+Mar-26,LM,Lexus,수입,49
+Mar-26,LS,Lexus,수입,7
+Mar-26,LX,Lexus,수입,24
+Mar-26,M2,BMW,수입,29
+Mar-26,M3,BMW,수입,22
+Mar-26,M4,BMW,수입,25
+Mar-26,M5,BMW,수입,48
+Mar-26,M8,BMW,수입,
+Mar-26,MX-5,Mazda,수입,
+Mar-26,NX,Lexus,수입,349
+Mar-26,PV5,기아,국산,551
+Mar-26,Q3,Audi,수입,53
+Mar-26,Q4,Audi,수입,462
+Mar-26,Q5,Audi,수입,385
+Mar-26,Q6 e-트론,Audi,수입,
+Mar-26,Q7,Audi,수입,54
+Mar-26,Q8,Audi,수입,71
+Mar-26,RAV4,Toyota,수입,20
+Mar-26,RS3,Audi,수입,16
+Mar-26,RS6,Audi,수입,
+Mar-26,RSQ8,Audi,수입,6
+Mar-26,RX,Lexus,수입,316
+Mar-26,S e-트론 GT,Audi,수입,
+Mar-26,S5,Audi,수입,
+Mar-26,S8,Audi,수입,
+Mar-26,S90,Volvo,수입,172
+Mar-26,SL,Mercedes-Benz,수입,10
+Mar-26,SQ7,Audi,수입,
+Mar-26,S클래스,Mercedes-Benz,수입,296
+Mar-26,UX,Lexus,수입,83
+Mar-26,V60,Volvo,수입,45
+Mar-26,X1,BMW,수입,228
+Mar-26,X2,BMW,수입,74
+Mar-26,X3,BMW,수입,642
+Mar-26,X4,BMW,수입,239
+Mar-26,X4 M,BMW,수입,
+Mar-26,X5,BMW,수입,648
+Mar-26,X5 M,BMW,수입,
+Mar-26,X6,BMW,수입,269
+Mar-26,X6 M,BMW,수입,7
+Mar-26,X7,BMW,수입,409
+Mar-26,XC40,Volvo,수입,208
+Mar-26,XC60,Volvo,수입,600
+Mar-26,XC90,Volvo,수입,179
+Mar-26,XM,BMW,수입,36
+Mar-26,Z4,BMW,수입,47
+Mar-26,고스트,Rolls-Royce,수입,
+Mar-26,골프,Volkswagen,수입,112
+Mar-26,그란카브리오,Maserati,수입,
+Mar-26,그란투리스모,Maserati,수입,
+Mar-26,그랜저,현대,국산,7068
+Mar-26,그레나디어,INEOS,수입,6
+Mar-26,그레칼레,Maserati,수입,15
+Mar-26,글래디에이터,Jeep,수입,24
+Mar-26,넥쏘,현대,국산,901
+Mar-26,노틸러스,Lincoln,수입,19
+Mar-26,니로,기아,국산,1044
+Mar-26,돌핀,BYD,수입,652
+Mar-26,디스커버리,Land Rover,수입,16
+Mar-26,디스커버리 스포츠,Land Rover,수입,13
+Mar-26,디펜더,Land Rover,수입,175
+Mar-26,램 1500,RAM,수입,
+Mar-26,랭글러,Jeep,수입,78
+Mar-26,레부엘토,Lamborghini,수입,5
+Mar-26,레이,기아,국산,4273
+Mar-26,레인저,Ford,수입,
+Mar-26,레인지로버,Land Rover,수입,172
+Mar-26,레인지로버 벨라,Land Rover,수입,78
+Mar-26,레인지로버 스포츠,Land Rover,수입,227
+Mar-26,레인지로버 이보크,Land Rover,수입,46
+Mar-26,렉스턴,KGM(쌍용),국산,88
+Mar-26,로그,Nissan,수입,
+Mar-26,로마,Ferrari,수입,5
+Mar-26,마이바흐 EQS,Mercedes-Benz,수입,7
+Mar-26,마이바흐 GLS,Mercedes-Benz,수입,41
+Mar-26,마이바흐 SL,Mercedes-Benz,수입,7
+Mar-26,마이바흐 S클래스,Mercedes-Benz,수입,95
+Mar-26,마칸,Porsche,수입,121
+Mar-26,매버릭,Ford,수입,
+Mar-26,머스탱,Ford,수입,28
+Mar-26,모닝,기아,국산,1315
+Mar-26,Model 3,Tesla,수입,3702
+Mar-26,Model S,Tesla,수입,220
+Mar-26,Model X,Tesla,수입,458
+Mar-26,Model Y,Tesla,수입,6753
+Mar-26,무쏘,KGM(쌍용),국산,1917
+Mar-26,무쏘 EV,KGM(쌍용),국산,907
+Mar-26,밴티지,Aston Martin,수입,
+Mar-26,베뉴,현대,국산,974
+Mar-26,벤테이가,Bentley,수입,9
+Mar-26,브롱코,Ford,수입,
+Mar-26,세닉,르노코리아,국산,48
+Mar-26,셀토스,기아,국산,4918
+Mar-26,스타리아,현대,국산,575
+Mar-26,스포티지,기아,국산,5378
+Mar-26,시빅,Honda,수입,
+Mar-26,시에나,Toyota,수입,81
+Mar-26,시에라,GMC,수입,12
+Mar-26,싼타페,현대,국산,3759
+Mar-26,쏘나타,현대,국산,5750
+Mar-26,쏘렌토,기아,국산,10081
+Mar-26,Sealion 7,BYD,수입,807
+Mar-26,Seal,BYD,수입,174
+Mar-26,아르카나,르노코리아,국산,267
+Mar-26,아반떼,현대,국산,4796
+Mar-26,아이오닉 5,현대,국산,2594
+Mar-26,아이오닉 6,현대,국산,1023
+Mar-26,아이오닉 9,현대,국산,1337
+Mar-26,아카디아,GMC,수입,40
+Mar-26,Atto 3,BYD,수입,31
+Mar-26,아투라,McLaren,수입,
+Mar-26,아틀라스,Volkswagen,수입,96
+Mar-26,알파드,Toyota,수입,141
+Mar-26,액티언,KGM(쌍용),국산,639
+Mar-26,어코드,Honda,수입,
+Mar-26,에스컬레이드,Cadillac,수입,73
+Mar-26,에이스맨,MINI,수입,106
+Mar-26,오딧세이,Honda,수입,
+Mar-26,우루스,Lamborghini,수입,17
+Mar-26,이스케이프,Ford,수입,
+Mar-26,익스페디션,Ford,수입,
+Mar-26,익스플로러,Ford,수입,
+Mar-26,짐니,Suzuki,수입,
+Mar-26,카니발,기아,국산,5046
+Mar-26,카이엔,Porsche,수입,164
+Mar-26,캐니언,GMC,수입,49
+Mar-26,캐스퍼,현대,국산,1394
+Mar-26,캠리,Toyota,수입,241
+Mar-26,컨버터블,MINI,수입,65
+Mar-26,컨트리맨,MINI,수입,98
+Mar-26,컨티넨탈,Bentley,수입,12
+Mar-26,컬리넌,Rolls-Royce,수입,9
+Mar-26,코나,현대,국산,4033
+Mar-26,콜레오스,르노코리아,국산,1161
+Mar-26,콜로라도,쉐보레(한국GM),국산,6
+Mar-26,쿠퍼,MINI,수입,609
+Mar-26,크라운,Toyota,수입,99
+Mar-26,크로스트렉,Subaru,수입,
+Mar-26,타스만,기아,국산,404
+Mar-26,타이칸,Porsche,수입,340
+Mar-26,토레스,KGM(쌍용),국산,470
+Mar-26,투싼,현대,국산,3872
+Mar-26,투아렉,Volkswagen,수입,37
+Mar-26,트랙스,쉐보레(한국GM),국산,887
+Mar-26,트레일블레이저,쉐보레(한국GM),국산,166
+Mar-26,티볼리,KGM(쌍용),국산,614
+Mar-26,파나메라,Porsche,수입,149
+Mar-26,팬텀,Rolls-Royce,수입,
+Mar-26,팰리세이드,현대,국산,2691
+Mar-26,폴스타 4,Polestar,수입,684
+Mar-26,푸로산게,Ferrari,수입,9
+Mar-26,프리우스,Toyota,수입,117
+Mar-26,플라잉스퍼,Bentley,수입,10
+Mar-26,필랑트,르노코리아,국산,3390
+Mar-26,하이랜더,Toyota,수입,24
+Mar-26,허슬러,Suzuki,수입,
+Apr-26,12칠린드리,Ferrari,수입,
+Apr-26,1시리즈,BMW,수입,90
+Apr-26,296,Ferrari,수입,
+Apr-26,2시리즈,BMW,수입,9
+Apr-26,2시리즈 그란쿠페,BMW,수입,55
+Apr-26,2시리즈 액티브 투어러,BMW,수입,68
+Apr-26,3008,Peugeot,수입,10
+Apr-26,308,Peugeot,수입,
+Apr-26,3시리즈,BMW,수입,553
+Apr-26,408,Peugeot,수입,
+Apr-26,4시리즈,BMW,수입,164
+Apr-26,5008,Peugeot,수입,13
+Apr-26,5시리즈,BMW,수입,1888
+Apr-26,750S,McLaren,수입,
+Apr-26,7시리즈,BMW,수입,445
+Apr-26,8시리즈,BMW,수입,42
+Apr-26,911,Porsche,수입,76
+Apr-26,A3,Audi,수입,74
+Apr-26,A5,Audi,수입,5
+Apr-26,A6,Audi,수입,77
+Apr-26,A6 e-트론,Audi,수입,9
+Apr-26,AMG GT,Mercedes-Benz,수입,91
+Apr-26,A클래스,Mercedes-Benz,수입,92
+Apr-26,CLA,Mercedes-Benz,수입,80
+Apr-26,CLE,Mercedes-Benz,수입,305
+Apr-26,CR-V,Honda,수입,65
+Apr-26,C클래스,Mercedes-Benz,수입,85
+Apr-26,DB12,Aston Martin,수입,
+Apr-26,DBX,Aston Martin,수입,
+Apr-26,EQA,Mercedes-Benz,수입,18
+Apr-26,EQB,Mercedes-Benz,수입,133
+Apr-26,EQE,Mercedes-Benz,수입,28
+Apr-26,EQE SUV,Mercedes-Benz,수입,115
+Apr-26,EQS,Mercedes-Benz,수입,
+Apr-26,EQS SUV,Mercedes-Benz,수입,12
+Apr-26,ES,Lexus,수입,334
+Apr-26,EV3,기아,국산,4333
+Apr-26,EV4,기아,국산,1433
+Apr-26,EV5,기아,국산,3577
+Apr-26,EV6,기아,국산,1066
+Apr-26,EV9,기아,국산,528
+Apr-26,EX30,Volvo,수입,246
+Apr-26,E클래스,Mercedes-Benz,수입,1695
+Apr-26,F-150,Ford,수입,
+Apr-26,F-250,Ford,수입,
+Apr-26,G70,제네시스,국산,73
+Apr-26,G80,제네시스,국산,2999
+Apr-26,G90,제네시스,국산,464
+Apr-26,GLA,Mercedes-Benz,수입,23
+Apr-26,GLB,Mercedes-Benz,수입,78
+Apr-26,GLC,Mercedes-Benz,수입,598
+Apr-26,GLE,Mercedes-Benz,수입,640
+Apr-26,GLS,Mercedes-Benz,수입,41
+Apr-26,GR86,Toyota,수입,24
+Apr-26,GT2,Maserati,수입,
+Apr-26,GV60,제네시스,국산,115
+Apr-26,GV70,제네시스,국산,2237
+Apr-26,GV80,제네시스,국산,2145
+Apr-26,G클래스,Mercedes-Benz,수입,307
+Apr-26,i4,BMW,수입,73
+Apr-26,i5,BMW,수입,319
+Apr-26,i7,BMW,수입,89
+Apr-26,ID.4,Volkswagen,수입,196
+Apr-26,iX,BMW,수입,112
+Apr-26,iX1,BMW,수입,136
+Apr-26,iX2,BMW,수입,85
+Apr-26,K5,기아,국산,2702
+Apr-26,K8,기아,국산,1643
+Apr-26,K9,기아,국산,109
+Apr-26,LM,Lexus,수입,37
+Apr-26,LS,Lexus,수입,7
+Apr-26,LX,Lexus,수입,36
+Apr-26,M2,BMW,수입,15
+Apr-26,M3,BMW,수입,8
+Apr-26,M4,BMW,수입,
+Apr-26,M5,BMW,수입,40
+Apr-26,M8,BMW,수입,
+Apr-26,MAZDA3,Mazda,수입,
+Apr-26,MCPURA,Maserati,수입,
+Apr-26,NX,Lexus,수입,363
+Apr-26,PV5,기아,국산,422
+Apr-26,Q3,Audi,수입,
+Apr-26,Q4,Audi,수입,368
+Apr-26,Q5,Audi,수입,289
+Apr-26,Q6 e-트론,Audi,수입,
+Apr-26,Q7,Audi,수입,30
+Apr-26,Q8,Audi,수입,33
+Apr-26,RAV4,Toyota,수입,8
+Apr-26,RS3,Audi,수입,13
+Apr-26,RS6,Audi,수입,8
+Apr-26,RSQ8,Audi,수입,6
+Apr-26,RX,Lexus,수입,226
+Apr-26,S e-트론 GT,Audi,수입,
+Apr-26,S8,Audi,수입,
+Apr-26,S90,Volvo,수입,144
+Apr-26,SF90,Ferrari,수입,
+Apr-26,SL,Mercedes-Benz,수입,16
+Apr-26,S클래스,Mercedes-Benz,수입,298
+Apr-26,UX,Lexus,수입,76
+Apr-26,V60,Volvo,수입,39
+Apr-26,X1,BMW,수입,189
+Apr-26,X2,BMW,수입,82
+Apr-26,X3,BMW,수입,692
+Apr-26,X4,BMW,수입,179
+Apr-26,X5,BMW,수입,567
+Apr-26,X5 M,BMW,수입,10
+Apr-26,X6,BMW,수입,261
+Apr-26,X6 M,BMW,수입,6
+Apr-26,X7,BMW,수입,404
+Apr-26,XC40,Volvo,수입,133
+Apr-26,XC60,Volvo,수입,361
+Apr-26,XC90,Volvo,수입,185
+Apr-26,XM,BMW,수입,24
+Apr-26,XT6,Cadillac,수입,
+Apr-26,Z4,BMW,수입,55
+Apr-26,고스트,Rolls-Royce,수입,6
+Apr-26,골프,Volkswagen,수입,169
+Apr-26,그란투리스모,Maserati,수입,
+Apr-26,그랜드 체로키,Jeep,수입,12
+Apr-26,그랜저,현대,국산,6906
+Apr-26,그레나디어,INEOS,수입,
+Apr-26,그레칼레,Maserati,수입,6
+Apr-26,글래디에이터,Jeep,수입,19
+Apr-26,넥쏘,현대,국산,579
+Apr-26,노틸러스,Lincoln,수입,8
+Apr-26,니로,기아,국산,1071
+Apr-26,돌핀,BYD,수입,800
+Apr-26,디스커버리,Land Rover,수입,7
+Apr-26,디펜더,Land Rover,수입,64
+Apr-26,램 1500,RAM,수입,8
+Apr-26,랭글러,Jeep,수입,80
+Apr-26,레부엘토,Lamborghini,수입,8
+Apr-26,레이,기아,국산,4634
+Apr-26,레인지로버,Land Rover,수입,94
+Apr-26,레인지로버 벨라,Land Rover,수입,15
+Apr-26,레인지로버 스포츠,Land Rover,수입,77
+Apr-26,레인지로버 이보크,Land Rover,수입,12
+Apr-26,렉스턴,KGM(쌍용),국산,84
+Apr-26,로마,Ferrari,수입,8
+Apr-26,리릭,Cadillac,수입,
+Apr-26,마이바흐 EQS,Mercedes-Benz,수입,
+Apr-26,마이바흐 GLS,Mercedes-Benz,수입,25
+Apr-26,마이바흐 SL,Mercedes-Benz,수입,20
+Apr-26,마이바흐 S클래스,Mercedes-Benz,수입,82
+Apr-26,마칸,Porsche,수입,123
+Apr-26,매버릭,Ford,수입,
+Apr-26,머스탱,Ford,수입,44
+Apr-26,모닝,기아,국산,3175
+Apr-26,Model 3,Tesla,수입,2598
+Apr-26,Model S,Tesla,수입,76
+Apr-26,Model X,Tesla,수입,427
+Apr-26,Model Y,Tesla,수입,10089
+Apr-26,무쏘,KGM(쌍용),국산,1246
+Apr-26,무쏘 EV,KGM(쌍용),국산,718
+Apr-26,밴티지,Aston Martin,수입,
+Apr-26,베뉴,현대,국산,1022
+Apr-26,벤테이가,Bentley,수입,11
+Apr-26,보이저,Chrysler,수입,
+Apr-26,브롱코,Ford,수입,
+Apr-26,브롱코 스포츠,Ford,수입,
+Apr-26,사이버트럭,Tesla,수입,5
+Apr-26,셀토스,기아,국산,3836
+Apr-26,스타리아,현대,국산,632
+Apr-26,스펙터,Rolls-Royce,수입,
+Apr-26,스포티지,기아,국산,5360
+Apr-26,시에나,Toyota,수입,67
+Apr-26,시에라,GMC,수입,26
+Apr-26,실버라도,쉐보레(한국GM),국산,
+Apr-26,싼타페,현대,국산,3568
+Apr-26,쏘나타,현대,국산,5689
+Apr-26,쏘렌토,기아,국산,13069
+Apr-26,Sealion 7,BYD,수입,621
+Apr-26,Seal,BYD,수입,207
+Apr-26,아르카나,르노코리아,국산,484
+Apr-26,아반떼,현대,국산,5183
+Apr-26,아이오닉 5,현대,국산,1657
+Apr-26,아이오닉 6,현대,국산,503
+Apr-26,아이오닉 9,현대,국산,1234
+Apr-26,아카디아,GMC,수입,29
+Apr-26,Atto 3,BYD,수입,395
+Apr-26,아투라,McLaren,수입,
+Apr-26,아틀라스,Volkswagen,수입,75
+Apr-26,알파드,Toyota,수입,174
+Apr-26,액티언,KGM(쌍용),국산,471
+Apr-26,에비에이터,Lincoln,수입,111
+Apr-26,에스컬레이드,Cadillac,수입,68
+Apr-26,에스컬레이드 IQ,Cadillac,수입,
+Apr-26,에이스맨,MINI,수입,72
+Apr-26,우루스,Lamborghini,수입,19
+Apr-26,이스케이프,Ford,수입,5
+Apr-26,익스페디션,Ford,수입,
+Apr-26,익스프레스,쉐보레(한국GM),국산,
+Apr-26,익스플로러,Ford,수입,9
+Apr-26,짐니,Suzuki,수입,
+Apr-26,차저,Dodge,수입,
+Apr-26,카니발,기아,국산,5059
+Apr-26,카이엔,Porsche,수입,246
+Apr-26,캐니언,GMC,수입,20
+Apr-26,캐스퍼,현대,국산,1535
+Apr-26,캠리,Toyota,수입,239
+Apr-26,컨버터블,MINI,수입,43
+Apr-26,컨트리맨,MINI,수입,173
+Apr-26,컨티넨탈,Bentley,수입,16
+Apr-26,컬리넌,Rolls-Royce,수입,
+Apr-26,코나,현대,국산,2488
+Apr-26,콜레오스,르노코리아,국산,1620
+Apr-26,콜로라도,쉐보레(한국GM),국산,
+Apr-26,쿠퍼,MINI,수입,408
+Apr-26,크라운,Toyota,수입,132
+Apr-26,타스만,기아,국산,344
+Apr-26,타이칸,Porsche,수입,155
+Apr-26,텔루라이드,기아,국산,
+Apr-26,토레스,KGM(쌍용),국산,451
+Apr-26,투싼,현대,국산,3965
+Apr-26,투아렉,Volkswagen,수입,18
+Apr-26,트래버스,쉐보레(한국GM),국산,
+Apr-26,트랙스,쉐보레(한국GM),국산,675
+Apr-26,트레일블레이저,쉐보레(한국GM),국산,134
+Apr-26,티볼리,KGM(쌍용),국산,288
+Apr-26,파나메라,Porsche,수입,80
+Apr-26,패스파인더,Nissan,수입,
+Apr-26,팬텀,Rolls-Royce,수입,
+Apr-26,팰리세이드,현대,국산,3072
+Apr-26,포르테,기아,국산,
+Apr-26,폴스타 4,Polestar,수입,675
+Apr-26,푸로산게,Ferrari,수입,
+Apr-26,프리우스,Toyota,수입,148
+Apr-26,플라잉스퍼,Bentley,수입,13
+Apr-26,필랑트,르노코리아,국산,3060
+Apr-26,하이랜더,Toyota,수입,43
+May-26,12칠린드리,Ferrari,수입,
+May-26,1시리즈,BMW,수입,113
+May-26,296,Ferrari,수입,
+May-26,2시리즈,BMW,수입,14
+May-26,2시리즈 그란쿠페,BMW,수입,97
+May-26,2시리즈 액티브 투어러,BMW,수입,58
+May-26,3008,Peugeot,수입,21
+May-26,3시리즈,BMW,수입,535
+May-26,408,Peugeot,수입,8
+May-26,4시리즈,BMW,수입,130
+May-26,5008,Peugeot,수입,19
+May-26,5시리즈,BMW,수입,2061
+May-26,750S,McLaren,수입,
+May-26,7시리즈,BMW,수입,373
+May-26,8시리즈,BMW,수입,40
+May-26,911,Porsche,수입,103
+May-26,A3,Audi,수입,56
+May-26,A5,Audi,수입,52
+May-26,A6,Audi,수입,615
+May-26,A6 e-트론,Audi,수입,7
+May-26,A8,Audi,수입,
+May-26,AMG GT,Mercedes-Benz,수입,16
+May-26,A클래스,Mercedes-Benz,수입,23
+May-26,CLA,Mercedes-Benz,수입,8
+May-26,CLE,Mercedes-Benz,수입,211
+May-26,CR-V,Honda,수입,35
+May-26,C클래스,Mercedes-Benz,수입,104
+May-26,DB12,Aston Martin,수입,5
+May-26,DBX,Aston Martin,수입,
+May-26,EQA,Mercedes-Benz,수입,14
+May-26,EQB,Mercedes-Benz,수입,120
+May-26,EQE,Mercedes-Benz,수입,
+May-26,EQE SUV,Mercedes-Benz,수입,42
+May-26,EQS SUV,Mercedes-Benz,수입,
+May-26,ES,Lexus,수입,572
+May-26,EV3,기아,국산,2441
+May-26,EV4,기아,국산,1265
+May-26,EV5,기아,국산,2302
+May-26,EV6,기아,국산,888
+May-26,EV9,기아,국산,251
+May-26,EX30,Volvo,수입,341
+May-26,E클래스,Mercedes-Benz,수입,1285
+May-26,G70,제네시스,국산,36
+May-26,G80,제네시스,국산,1835
+May-26,G90,제네시스,국산,391
+May-26,GLA,Mercedes-Benz,수입,24
+May-26,GLB,Mercedes-Benz,수입,36
+May-26,GLC,Mercedes-Benz,수입,560
+May-26,GLE,Mercedes-Benz,수입,433
+May-26,GLS,Mercedes-Benz,수입,128
+May-26,GR86,Toyota,수입,14
+May-26,GV60,제네시스,국산,126
+May-26,GV70,제네시스,국산,1564
+May-26,GV80,제네시스,국산,1335
+May-26,G클래스,Mercedes-Benz,수입,306
+May-26,i4,BMW,수입,70
+May-26,i5,BMW,수입,234
+May-26,i7,BMW,수입,69
+May-26,ID.4,Volkswagen,수입,209
+May-26,ID.5,Volkswagen,수입,
+May-26,iX,BMW,수입,107
+May-26,iX1,BMW,수입,134
+May-26,iX2,BMW,수입,52
+May-26,K5,기아,국산,2187
+May-26,K8,기아,국산,1738
+May-26,K9,기아,국산,135
+May-26,LS,Lexus,수입,8
+May-26,LX,Lexus,수입,37
+May-26,M2,BMW,수입,26
+May-26,M3,BMW,수입,19
+May-26,M4,BMW,수입,13
+May-26,M5,BMW,수입,42
+May-26,NX,Lexus,수입,420
+May-26,PV5,기아,국산,276
+May-26,Q3,Audi,수입,
+May-26,Q4,Audi,수입,361
+May-26,Q5,Audi,수입,332
+May-26,Q7,Audi,수입,25
+May-26,Q8,Audi,수입,36
+May-26,RAV4,Toyota,수입,22
+May-26,RS3,Audi,수입,9
+May-26,RS6,Audi,수입,
+May-26,RSQ8,Audi,수입,7
+May-26,RX,Lexus,수입,200
+May-26,S e-트론 GT,Audi,수입,
+May-26,S5,Audi,수입,
+May-26,S90,Volvo,수입,109
+May-26,SF90,Ferrari,수입,
+May-26,SL,Mercedes-Benz,수입,11
+May-26,S클래스,Mercedes-Benz,수입,204
+May-26,UX,Lexus,수입,51
+May-26,V60,Volvo,수입,26
+May-26,X1,BMW,수입,177
+May-26,X2,BMW,수입,75
+May-26,X3,BMW,수입,745
+May-26,X4,BMW,수입,130
+May-26,X5,BMW,수입,546
+May-26,X5 M,BMW,수입,
+May-26,X6,BMW,수입,282
+May-26,X6 M,BMW,수입,
+May-26,X7,BMW,수입,356
+May-26,XC40,Volvo,수입,114
+May-26,XC60,Volvo,수입,340
+May-26,XC90,Volvo,수입,135
+May-26,XM,BMW,수입,28
+May-26,Z4,BMW,수입,37
+May-26,고스트,Rolls-Royce,수입,5
+May-26,골프,Volkswagen,수입,136
+May-26,그란카브리오,Maserati,수입,
+May-26,그란투리스모,Maserati,수입,
+May-26,그랜드 체로키,Jeep,수입,
+May-26,그랜저,현대,국산,3876
+May-26,그레나디어,INEOS,수입,8
+May-26,그레칼레,Maserati,수입,11
+May-26,글래디에이터,Jeep,수입,15
+May-26,넥쏘,현대,국산,274
+May-26,노틸러스,Lincoln,수입,11
+May-26,니로,기아,국산,1277
+May-26,돌핀,BYD,수입,150
+May-26,디스커버리 스포츠,Land Rover,수입,6
+May-26,디펜더,Land Rover,수입,128
+May-26,램 1500,RAM,수입,13
+May-26,랭글러,Jeep,수입,35
+May-26,레부엘토,Lamborghini,수입,9
+May-26,레이,기아,국산,3481
+May-26,레인지로버,Land Rover,수입,117
+May-26,레인지로버 벨라,Land Rover,수입,46
+May-26,레인지로버 스포츠,Land Rover,수입,107
+May-26,레인지로버 이보크,Land Rover,수입,20
+May-26,렉스턴,KGM(쌍용),국산,65
+May-26,로마,Ferrari,수입,7
+May-26,마이바흐 GLS,Mercedes-Benz,수입,8
+May-26,마이바흐 S클래스,Mercedes-Benz,수입,15
+May-26,마칸,Porsche,수입,198
+May-26,매버릭,Ford,수입,
+May-26,머스탱,Ford,수입,35
+May-26,모닝,기아,국산,2408
+May-26,Model 3,Tesla,수입,1301
+May-26,Model S,Tesla,수입,170
+May-26,Model X,Tesla,수입,508
+May-26,Model Y,Tesla,수입,8764
+May-26,무쏘,KGM(쌍용),국산,808
+May-26,무쏘 EV,KGM(쌍용),국산,589
+May-26,밴티지,Aston Martin,수입,
+May-26,베뉴,현대,국산,722
+May-26,벤테이가,Bentley,수입,15
+May-26,브롱코,Ford,수입,
+May-26,사이버트럭,Tesla,수입,125
+May-26,센트라,Nissan,수입,
+May-26,셀토스,기아,국산,2788
+May-26,스타리아,현대,국산,435
+May-26,스포티지,기아,국산,4455
+May-26,시에나,Toyota,수입,83
+May-26,시에라,GMC,수입,8
+May-26,싼타페,현대,국산,2769
+May-26,쏘나타,현대,국산,4870
+May-26,쏘렌토,기아,국산,7788
+May-26,Sealion 7,BYD,수입,655
+May-26,Seal,BYD,수입,128
+May-26,아르카나,르노코리아,국산,297
+May-26,아반떼,현대,국산,4652
+May-26,아이오닉 5,현대,국산,2226
+May-26,아이오닉 6,현대,국산,848
+May-26,아이오닉 9,현대,국산,1331
+May-26,아카디아,GMC,수입,18
+May-26,Atto 3,BYD,수입,99
+May-26,아틀라스,Volkswagen,수입,54
+May-26,알파드,Toyota,수입,181
+May-26,액티언,KGM(쌍용),국산,326
+May-26,어코드,Honda,수입,12
+May-26,에미라,Lotus,수입,8
+May-26,에비에이터,Lincoln,수입,75
+May-26,에스컬레이드,Cadillac,수입,51
+May-26,에이스맨,MINI,수입,57
+May-26,오딧세이,Honda,수입,15
+May-26,우루스,Lamborghini,수입,60
+May-26,이스케이프,Ford,수입,
+May-26,익스플로러,Ford,수입,8
+May-26,짐니,Suzuki,수입,
+May-26,체로키,Jeep,수입,
+May-26,카니발,기아,국산,4666
+May-26,카이엔,Porsche,수입,286
+May-26,캐니언,GMC,수입,18
+May-26,캐스퍼,현대,국산,968
+May-26,캠리,Toyota,수입,180
+May-26,컨버터블,MINI,수입,52
+May-26,컨트리맨,MINI,수입,132
+May-26,컨티넨탈,Bentley,수입,10
+May-26,컬리넌,Rolls-Royce,수입,8
+May-26,코나,현대,국산,2368
+May-26,코펜,Daihatsu,수입,
+May-26,콜레오스,르노코리아,국산,1364
+May-26,쿠퍼,MINI,수입,363
+May-26,크라운,Toyota,수입,161
+May-26,킥스,Nissan,수입,
+May-26,타스만,기아,국산,237
+May-26,타오스,Volkswagen,수입,
+May-26,타이칸,Porsche,수입,125
+May-26,토레스,KGM(쌍용),국산,270
+May-26,투싼,현대,국산,2512
+May-26,투아렉,Volkswagen,수입,51
+May-26,트랙스,쉐보레(한국GM),국산,539
+May-26,트레일블레이저,쉐보레(한국GM),국산,166
+May-26,티구안,Volkswagen,수입,
+May-26,티볼리,KGM(쌍용),국산,499
+May-26,파나메라,Porsche,수입,109
+May-26,파일럿,Honda,수입,14
+May-26,팰리세이드,현대,국산,1436
+May-26,폴스타 4,Polestar,수입,350
+May-26,푸로산게,Ferrari,수입,5
+May-26,프리우스,Toyota,수입,144
+May-26,플라잉스퍼,Bentley,수입,5
+May-26,필랑트,르노코리아,국산,1393
+May-26,하이랜더,Toyota,수입,21
+May-26,허머 EV,GMC,수입,10
+May-26,허슬러,Suzuki,수입,
+Jun-26,12칠린드리,Ferrari,수입,8
+Jun-26,1시리즈,BMW,수입,110
+Jun-26,296,Ferrari,수입,
+Jun-26,2시리즈,BMW,수입,
+Jun-26,2시리즈 그란쿠페,BMW,수입,75
+Jun-26,2시리즈 액티브 투어러,BMW,수입,87
+Jun-26,3008,Peugeot,수입,27
+Jun-26,3시리즈,BMW,수입,448
+Jun-26,408,Peugeot,수입,5
+Jun-26,4시리즈,BMW,수입,154
+Jun-26,5008,Peugeot,수입,29
+Jun-26,5시리즈,BMW,수입,2267
+Jun-26,750S,McLaren,수입,5
+Jun-26,7시리즈,BMW,수입,427
+Jun-26,8시리즈,BMW,수입,43
+Jun-26,911,Porsche,수입,102
+Jun-26,A3,Audi,수입,66
+Jun-26,A5,Audi,수입,51
+Jun-26,A6,Audi,수입,455
+Jun-26,A6 e-트론,Audi,수입,20
+Jun-26,A8,Audi,수입,10
+Jun-26,AMG GT,Mercedes-Benz,수입,16
+Jun-26,A클래스,Mercedes-Benz,수입,13
+Jun-26,CLA,Mercedes-Benz,수입,18
+Jun-26,CLE,Mercedes-Benz,수입,242
+Jun-26,CR-V,Honda,수입,15
+Jun-26,CX-5,Mazda,수입,
+Jun-26,C클래스,Mercedes-Benz,수입,206
+Jun-26,DB12,Aston Martin,수입,
+Jun-26,DBX,Aston Martin,수입,5
+Jun-26,EQA,Mercedes-Benz,수입,
+Jun-26,EQB,Mercedes-Benz,수입,111
+Jun-26,EQE,Mercedes-Benz,수입,26
+Jun-26,EQE SUV,Mercedes-Benz,수입,43
+Jun-26,EQS SUV,Mercedes-Benz,수입,7
+Jun-26,ES,Lexus,수입,545
+Jun-26,EV3,기아,국산,3403
+Jun-26,EV4,기아,국산,1166
+Jun-26,EV5,기아,국산,3226
+Jun-26,EV6,기아,국산,868
+Jun-26,EV9,기아,국산,355
+Jun-26,EX30,Volvo,수입,946
+Jun-26,E클래스,Mercedes-Benz,수입,2114
+Jun-26,F-150,Ford,수입,
+Jun-26,G70,제네시스,국산,225
+Jun-26,G80,제네시스,국산,3292
+Jun-26,G90,제네시스,국산,332
+Jun-26,GLA,Mercedes-Benz,수입,18
+Jun-26,GLB,Mercedes-Benz,수입,34
+Jun-26,GLC,Mercedes-Benz,수입,1221
+Jun-26,GLE,Mercedes-Benz,수입,634
+Jun-26,GLS,Mercedes-Benz,수입,145
+Jun-26,GR86,Toyota,수입,24
+Jun-26,GV60,제네시스,국산,122
+Jun-26,GV70,제네시스,국산,2651
+Jun-26,GV80,제네시스,국산,1979
+Jun-26,G클래스,Mercedes-Benz,수입,337
+Jun-26,i4,BMW,수입,80
+Jun-26,i5,BMW,수입,300
+Jun-26,i7,BMW,수입,60
+Jun-26,ID.4,Volkswagen,수입,249
+Jun-26,ID.5,Volkswagen,수입,33
+Jun-26,iX,BMW,수입,111
+Jun-26,iX1,BMW,수입,85
+Jun-26,iX2,BMW,수입,58
+Jun-26,iX3,BMW,수입,58
+Jun-26,K5,기아,국산,2922
+Jun-26,K8,기아,국산,1875
+Jun-26,K9,기아,국산,149
+Jun-26,LM,Lexus,수입,122
+Jun-26,LS,Lexus,수입,12
+Jun-26,LX,Lexus,수입,32
+Jun-26,M2,BMW,수입,63
+Jun-26,M3,BMW,수입,
+Jun-26,M4,BMW,수입,
+Jun-26,M5,BMW,수입,74
+Jun-26,M8,BMW,수입,
+Jun-26,NX,Lexus,수입,531
+Jun-26,PV5,기아,국산,325
+Jun-26,Q3,Audi,수입,99
+Jun-26,Q4,Audi,수입,438
+Jun-26,Q5,Audi,수입,428
+Jun-26,Q6 e-트론,Audi,수입,36
+Jun-26,Q7,Audi,수입,54
+Jun-26,Q8,Audi,수입,40
+Jun-26,Q8 e-트론,Audi,수입,
+Jun-26,RAV4,Toyota,수입,676
+Jun-26,RS3,Audi,수입,18
+Jun-26,RS6,Audi,수입,9
+Jun-26,RSQ8,Audi,수입,13
+Jun-26,RX,Lexus,수입,288
+Jun-26,S e-트론 GT,Audi,수입,
+Jun-26,S5,Audi,수입,10
+Jun-26,S8,Audi,수입,5
+Jun-26,S90,Volvo,수입,117
+Jun-26,SF90,Ferrari,수입,
+Jun-26,SL,Mercedes-Benz,수입,20
+Jun-26,S클래스,Mercedes-Benz,수입,292
+Jun-26,UX,Lexus,수입,166
+Jun-26,V60,Volvo,수입,24
+Jun-26,V클래스,Mercedes-Benz,수입,
+Jun-26,X1,BMW,수입,176
+Jun-26,X2,BMW,수입,63
+Jun-26,X3,BMW,수입,621
+Jun-26,X4,BMW,수입,110
+Jun-26,X5,BMW,수입,498
+Jun-26,X5 M,BMW,수입,
+Jun-26,X6,BMW,수입,222
+Jun-26,X6 M,BMW,수입,
+Jun-26,X7,BMW,수입,305
+Jun-26,XC40,Volvo,수입,116
+Jun-26,XC60,Volvo,수입,372
+Jun-26,XC90,Volvo,수입,117
+Jun-26,XM,BMW,수입,20
+Jun-26,Z4,BMW,수입,46
+Jun-26,고스트,Rolls-Royce,수입,
+Jun-26,골프,Volkswagen,수입,198
+Jun-26,그란카브리오,Maserati,수입,
+Jun-26,그란투리스모,Maserati,수입,
+Jun-26,그랜드 체로키,Jeep,수입,6
+Jun-26,그랜저,현대,국산,9743
+Jun-26,그레나디어,INEOS,수입,7
+Jun-26,그레칼레,Maserati,수입,19
+Jun-26,글래디에이터,Jeep,수입,24
+Jun-26,네온,Dodge,수입,
+Jun-26,넥쏘,현대,국산,450
+Jun-26,노틸러스,Lincoln,수입,8
+Jun-26,니로,기아,국산,1822
+Jun-26,돌핀,BYD,수입,2828
+Jun-26,디펜더,Land Rover,수입,107
+Jun-26,랜서,Mitsubishi,수입,
+Jun-26,램 1500,RAM,수입,5
+Jun-26,랭글러,Jeep,수입,45
+Jun-26,레거시,Subaru,수입,
+Jun-26,레부엘토,Lamborghini,수입,7
+Jun-26,레이,기아,국산,4519
+Jun-26,레인저,Ford,수입,
+Jun-26,레인지로버,Land Rover,수입,122
+Jun-26,레인지로버 벨라,Land Rover,수입,40
+Jun-26,레인지로버 스포츠,Land Rover,수입,138
+Jun-26,레인지로버 이보크,Land Rover,수입,15
+Jun-26,렉스턴,KGM(쌍용),국산,57
+Jun-26,로그,Nissan,수입,
+Jun-26,로마,Ferrari,수입,
+Jun-26,마이바흐 EQS,Mercedes-Benz,수입,8
+Jun-26,마이바흐 GLS,Mercedes-Benz,수입,29
+Jun-26,마이바흐 SL,Mercedes-Benz,수입,
+Jun-26,마이바흐 S클래스,Mercedes-Benz,수입,28
+Jun-26,마칸,Porsche,수입,123
+Jun-26,매버릭,Ford,수입,
+Jun-26,머스탱,Ford,수입,23
+Jun-26,모닝,기아,국산,1863
+Jun-26,Model 3,Tesla,수입,414
+Jun-26,Model S,Tesla,수입,394
+Jun-26,Model X,Tesla,수입,1028
+Jun-26,Model Y,Tesla,수입,9189
+Jun-26,무라노,Nissan,수입,
+Jun-26,무쏘,KGM(쌍용),국산,824
+Jun-26,무쏘 EV,KGM(쌍용),국산,635
+Jun-26,밴티지,Aston Martin,수입,
+Jun-26,베뉴,현대,국산,1278
+Jun-26,벤테이가,Bentley,수입,19
+Jun-26,브롱코,Ford,수입,6
+Jun-26,브롱코 스포츠,Ford,수입,
+Jun-26,사이버트럭,Tesla,수입,96
+Jun-26,서버번,쉐보레(한국GM),국산,
+Jun-26,셀토스,기아,국산,5710
+Jun-26,스타리아,현대,국산,766
+Jun-26,스펙터,Rolls-Royce,수입,
+Jun-26,스포티지,기아,국산,5881
+Jun-26,스프린터,Mercedes-Benz,수입,
+Jun-26,시에나,Toyota,수입,73
+Jun-26,시에라,GMC,수입,12
+Jun-26,싼타페,현대,국산,4303
+Jun-26,쏘나타,현대,국산,4960
+Jun-26,쏘렌토,기아,국산,8986
+Jun-26,Sealion 7,BYD,수입,1118
+Jun-26,Seal,BYD,수입,204
+Jun-26,아르카나,르노코리아,국산,469
+Jun-26,아반떼,현대,국산,4411
+Jun-26,아웃백,Subaru,수입,
+Jun-26,아이오닉 5,현대,국산,2096
+Jun-26,아이오닉 6,현대,국산,965
+Jun-26,아이오닉 9,현대,국산,1485
+Jun-26,아카디아,GMC,수입,25
+Jun-26,Atto 3,BYD,수입,503
+Jun-26,아틀라스,Volkswagen,수입,33
+Jun-26,알파드,Toyota,수입,186
+Jun-26,액티언,KGM(쌍용),국산,558
+Jun-26,어코드,Honda,수입,7
+Jun-26,에미라,Lotus,수입,6
+Jun-26,에비에이터,Lincoln,수입,52
+Jun-26,에스컬레이드,Cadillac,수입,45
+Jun-26,에스컬레이드 IQ,Cadillac,수입,9
+Jun-26,에이스맨,MINI,수입,80
+Jun-26,우루스,Lamborghini,수입,48
+Jun-26,이스케이프,Ford,수입,
+Jun-26,익스페디션,Ford,수입,6
+Jun-26,익스플로러,Ford,수입,46
+Jun-26,제타,Volkswagen,수입,
+Jun-26,줄리아,Alfa Romeo,수입,
+Jun-26,짐니,Suzuki,수입,
+Jun-26,차저,Dodge,수입,
+Jun-26,카니발,기아,국산,6343
+Jun-26,카이엔,Porsche,수입,158
+Jun-26,캐니언,GMC,수입,20
+Jun-26,캐스퍼,현대,국산,1855
+Jun-26,캠리,Toyota,수입,214
+Jun-26,컨버터블,MINI,수입,74
+Jun-26,컨트리맨,MINI,수입,160
+Jun-26,컨티넨탈,Bentley,수입,10
+Jun-26,컬리넌,Rolls-Royce,수입,8
+Jun-26,코나,현대,국산,3059
+Jun-26,콜레오스,르노코리아,국산,1235
+Jun-26,콜로라도,쉐보레(한국GM),국산,
+Jun-26,쿠퍼,MINI,수입,523
+Jun-26,크라운,Toyota,수입,97
+Jun-26,크로스트렉,Subaru,수입,
+Jun-26,타스만,기아,국산,326
+Jun-26,타오스,Volkswagen,수입,
+Jun-26,타이칸,Porsche,수입,196
+Jun-26,테메라리오,Lamborghini,수입,9
+Jun-26,텔루라이드,기아,국산,5
+Jun-26,토레스,KGM(쌍용),국산,624
+Jun-26,투싼,현대,국산,3189
+Jun-26,투아렉,Volkswagen,수입,91
+Jun-26,트랙스,쉐보레(한국GM),국산,828
+Jun-26,트레일블레이저,쉐보레(한국GM),국산,174
+Jun-26,티구안,Volkswagen,수입,
+Jun-26,티볼리,KGM(쌍용),국산,560
+Jun-26,파나메라,Porsche,수입,137
+Jun-26,파일럿,Honda,수입,24
+Jun-26,패스파인더,Nissan,수입,
+Jun-26,팰리세이드,현대,국산,4211
+Jun-26,폴스타 4,Polestar,수입,433
+Jun-26,푸로산게,Ferrari,수입,
+Jun-26,프리우스,Toyota,수입,113
+Jun-26,플라잉스퍼,Bentley,수입,29
+Jun-26,필랑트,르노코리아,국산,1334
+Jun-26,하이랜더,Toyota,수입,24
+Jun-26,허머 EV,GMC,수입,17
+Jul-26,12칠린드리,Ferrari,수입,5
+Jul-26,1시리즈,BMW,수입,93
+Jul-26,296,Ferrari,수입,
+Jul-26,2시리즈,BMW,수입,18
+Jul-26,2시리즈 그란쿠페,BMW,수입,79
+Jul-26,2시리즈 액티브 투어러,BMW,수입,60
+Jul-26,3008,Peugeot,수입,15
+Jul-26,3시리즈,BMW,수입,457
+Jul-26,408,Peugeot,수입,8
+Jul-26,4시리즈,BMW,수입,154
+Jul-26,5008,Peugeot,수입,12
+Jul-26,5시리즈,BMW,수입,1919
+Jul-26,750S,McLaren,수입,
+Jul-26,7시리즈,BMW,수입,443
+Jul-26,8시리즈,BMW,수입,38
+Jul-26,911,Porsche,수입,89
+Jul-26,A3,Audi,수입,53
+Jul-26,A5,Audi,수입,50
+Jul-26,A6,Audi,수입,309
+Jul-26,A6 e-트론,Audi,수입,10
+Jul-26,A8,Audi,수입,7
+Jul-26,AMG GT,Mercedes-Benz,수입,21
+Jul-26,A클래스,Mercedes-Benz,수입,8
+Jul-26,CLA,Mercedes-Benz,수입,16
+Jul-26,CLE,Mercedes-Benz,수입,235
+Jul-26,CR-V,Honda,수입,6
+Jul-26,C클래스,Mercedes-Benz,수입,167
+Jul-26,DB12,Aston Martin,수입,
+Jul-26,DBX,Aston Martin,수입,
+Jul-26,EQA,Mercedes-Benz,수입,52
+Jul-26,EQB,Mercedes-Benz,수입,71
+Jul-26,EQE,Mercedes-Benz,수입,11
+Jul-26,EQE SUV,Mercedes-Benz,수입,22
+Jul-26,EQS SUV,Mercedes-Benz,수입,6
+Jul-26,ES,Lexus,수입,409
+Jul-26,EV3,기아,국산,3533
+Jul-26,EV4,기아,국산,829
+Jul-26,EV5,기아,국산,3574
+Jul-26,EV6,기아,국산,1121
+Jul-26,EV9,기아,국산,476
+Jul-26,EX30,Volvo,수입,60
+Jul-26,E클래스,Mercedes-Benz,수입,1425
+Jul-26,F-150,Ford,수입,
+Jul-26,G70,제네시스,국산,94
+Jul-26,G80,제네시스,국산,2333
+Jul-26,G90,제네시스,국산,328
+Jul-26,GLA,Mercedes-Benz,수입,38
+Jul-26,GLB,Mercedes-Benz,수입,34
+Jul-26,GLC,Mercedes-Benz,수입,658
+Jul-26,GLE,Mercedes-Benz,수입,508
+Jul-26,GLS,Mercedes-Benz,수입,159
+Jul-26,GR86,Toyota,수입,40
+Jul-26,GV60,제네시스,국산,161
+Jul-26,GV70,제네시스,국산,1769
+Jul-26,GV80,제네시스,국산,1492
+Jul-26,G클래스,Mercedes-Benz,수입,320
+Jul-26,i4,BMW,수입,73
+Jul-26,i5,BMW,수입,266
+Jul-26,i7,BMW,수입,67
+Jul-26,ID.4,Volkswagen,수입,146
+Jul-26,ID.5,Volkswagen,수입,118
+Jul-26,iX,BMW,수입,141
+Jul-26,iX1,BMW,수입,140
+Jul-26,iX2,BMW,수입,97
+Jul-26,iX3,BMW,수입,247
+Jul-26,K5,기아,국산,2559
+Jul-26,K8,기아,국산,1350
+Jul-26,K9,기아,국산,68
+Jul-26,LM,Lexus,수입,100
+Jul-26,LX,Lexus,수입,26
+Jul-26,M2,BMW,수입,53
+Jul-26,M3,BMW,수입,35
+Jul-26,M4,BMW,수입,40
+Jul-26,M5,BMW,수입,35
+Jul-26,MX-5,Mazda,수입,
+Jul-26,NX,Lexus,수입,503
+Jul-26,PV5,기아,국산,270
+Jul-26,Q3,Audi,수입,34
+Jul-26,Q4,Audi,수입,164
+Jul-26,Q5,Audi,수입,156
+Jul-26,Q6 e-트론,Audi,수입,62
+Jul-26,Q7,Audi,수입,21
+Jul-26,Q8,Audi,수입,32
+Jul-26,RAV4,Toyota,수입,603
+Jul-26,RS3,Audi,수입,22
+Jul-26,RS6,Audi,수입,
+Jul-26,RSQ8,Audi,수입,
+Jul-26,RX,Lexus,수입,294
+Jul-26,S e-트론 GT,Audi,수입,
+Jul-26,S5,Audi,수입,7
+Jul-26,S8,Audi,수입,
+Jul-26,S90,Volvo,수입,144
+Jul-26,SL,Mercedes-Benz,수입,7
+Jul-26,S클래스,Mercedes-Benz,수입,142
+Jul-26,UX,Lexus,수입,141
+Jul-26,V60,Volvo,수입,47
+Jul-26,X1,BMW,수입,143
+Jul-26,X2,BMW,수입,44
+Jul-26,X3,BMW,수입,633
+Jul-26,X4,BMW,수입,69
+Jul-26,X5,BMW,수입,595
+Jul-26,X5 M,BMW,수입,6
+Jul-26,X6,BMW,수입,242
+Jul-26,X6 M,BMW,수입,
+Jul-26,X7,BMW,수입,293
+Jul-26,XC40,Volvo,수입,119
+Jul-26,XC60,Volvo,수입,451
+Jul-26,XC90,Volvo,수입,145
+Jul-26,XM,BMW,수입,24
+Jul-26,Z4,BMW,수입,43
+Jul-26,고스트,Rolls-Royce,수입,
+Jul-26,골프,Volkswagen,수입,160
+Jul-26,그란카브리오,Maserati,수입,
+Jul-26,그란투리스모,Maserati,수입,
+Jul-26,그랜드 체로키,Jeep,수입,6
+Jul-26,그랜드 하이랜더,Toyota,수입,
+Jul-26,그랜저,현대,국산,10127
+Jul-26,그레나디어,INEOS,수입,5
+Jul-26,그레칼레,Maserati,수입,8
+Jul-26,글래디에이터,Jeep,수입,24
+Jul-26,네비게이터,Lincoln,수입,
+Jul-26,넥쏘,현대,국산,948
+Jul-26,노틸러스,Lincoln,수입,
+Jul-26,니로,기아,국산,1408
+Jul-26,돌핀,BYD,수입,1264
+Jul-26,듀랑고,Dodge,수입,
+Jul-26,듀카토,Fiat,수입,
+Jul-26,디펜더,Land Rover,수입,84
+Jul-26,램 1500,RAM,수입,
+Jul-26,랭글러,Jeep,수입,47
+Jul-26,레이,기아,국산,4766
+Jul-26,레인저,Ford,수입,
+Jul-26,레인지로버,Land Rover,수입,73
+Jul-26,레인지로버 벨라,Land Rover,수입,20
+Jul-26,레인지로버 스포츠,Land Rover,수입,124
+Jul-26,레인지로버 이보크,Land Rover,수입,5
+Jul-26,렉스턴,KGM(쌍용),국산,43
+Jul-26,로마,Ferrari,수입,
+Jul-26,마이바흐 EQS,Mercedes-Benz,수입,16
+Jul-26,마이바흐 GLS,Mercedes-Benz,수입,22
+Jul-26,마이바흐 S클래스,Mercedes-Benz,수입,20
+Jul-26,마칸,Porsche,수입,63
+Jul-26,매버릭,Ford,수입,
+Jul-26,머스탱,Ford,수입,9
+Jul-26,모닝,기아,국산,2960
+Jul-26,Model 3,Tesla,수입,1532
+Jul-26,Model S,Tesla,수입,
+Jul-26,Model X,Tesla,수입,
+Jul-26,Model Y,Tesla,수입,8709
+Jul-26,Model 미상,BMW,수입,
+Jul-26,Model 미상,Honda,수입,
+Jul-26,Model 미상,Lincoln,수입,
+Jul-26,무쏘,KGM(쌍용),국산,636
+Jul-26,무쏘 EV,KGM(쌍용),국산,585
+Jul-26,베뉴,현대,국산,1001
+Jul-26,벤테이가,Bentley,수입,16
+Jul-26,브롱코,Ford,수입,
+Jul-26,브롱코 스포츠,Ford,수입,
+Jul-26,사이버트럭,Tesla,수입,
+Jul-26,셀토스,기아,국산,7604
+Jul-26,스타리아,현대,국산,586
+Jul-26,스포티지,기아,국산,5799
+Jul-26,시에나,Toyota,수입,60
+Jul-26,시에라,GMC,수입,11
+Jul-26,싼타페,현대,국산,3867
+Jul-26,쏘나타,현대,국산,4825
+Jul-26,쏘렌토,기아,국산,6602
+Jul-26,쏘울,기아,국산,
+Jul-26,Sealion 6,BYD,수입,57
+Jul-26,Sealion 7,BYD,수입,1060
+Jul-26,Seal,BYD,수입,132
+Jul-26,아르카나,르노코리아,국산,656
+Jul-26,아말피,Ferrari,수입,
+Jul-26,아반떼,현대,국산,3382
+Jul-26,아이오닉 5,현대,국산,1872
+Jul-26,아이오닉 6,현대,국산,619
+Jul-26,아이오닉 9,현대,국산,1359
+Jul-26,아카디아,GMC,수입,21
+Jul-26,Atto 3,BYD,수입,333
+Jul-26,아틀라스,Volkswagen,수입,5
+Jul-26,알티마,Nissan,수입,
+Jul-26,알파드,Toyota,수입,160
+Jul-26,액티언,KGM(쌍용),국산,471
+Jul-26,어코드,Honda,수입,
+Jul-26,에메야,Lotus,수입,
+Jul-26,에미라,Lotus,수입,
+Jul-26,에비에이터,Lincoln,수입,33
+Jul-26,에스컬레이드,Cadillac,수입,40
+Jul-26,에이스맨,MINI,수입,45
+Jul-26,엘레트라,Lotus,수입,
+Jul-26,오딧세이,Honda,수입,
+Jul-26,우루스,Lamborghini,수입,59
+Jul-26,이스케이프,Ford,수입,
+Jul-26,익스페디션,Ford,수입,
+Jul-26,익스플로러,Ford,수입,23
+Jul-26,짐니,Suzuki,수입,
+Jul-26,카니발,기아,국산,6508
+Jul-26,카이엔,Porsche,수입,228
+Jul-26,캐스퍼,현대,국산,1592
+Jul-26,캠리,Toyota,수입,237
+Jul-26,컨버터블,MINI,수입,40
+Jul-26,컨트리맨,MINI,수입,99
+Jul-26,컨티넨탈,Bentley,수입,6
+Jul-26,컬리넌,Rolls-Royce,수입,6
+Jul-26,코나,현대,국산,2765
+Jul-26,코롤라,Toyota,수입,
+Jul-26,코세어,Lincoln,수입,
+Jul-26,콜레오스,르노코리아,국산,904
+Jul-26,쿠퍼,MINI,수입,448
+Jul-26,크라운,Toyota,수입,120
+Jul-26,타스만,기아,국산,422
+Jul-26,타이칸,Porsche,수입,134
+Jul-26,타코마,Toyota,수입,
+Jul-26,텔루라이드,기아,국산,
+Jul-26,토레스,KGM(쌍용),국산,533
+Jul-26,투싼,현대,국산,1553
+Jul-26,투아렉,Volkswagen,수입,47
+Jul-26,툰드라,Toyota,수입,
+Jul-26,트랙스,쉐보레(한국GM),국산,677
+Jul-26,트레일블레이저,쉐보레(한국GM),국산,156
+Jul-26,티볼리,KGM(쌍용),국산,345
+Jul-26,파나메라,Porsche,수입,124
+Jul-26,파일럿,Honda,수입,
+Jul-26,팬텀,Rolls-Royce,수입,
+Jul-26,팰리세이드,현대,국산,3033
+Jul-26,포러너,Toyota,수입,
+Jul-26,폴스타 4,Polestar,수입,248
+Jul-26,푸로산게,Ferrari,수입,6
+Jul-26,프리우스,Toyota,수입,100
+Jul-26,플라잉스퍼,Bentley,수입,14
+Jul-26,필랑트,르노코리아,국산,775
+Jul-26,하이랜더,Toyota,수입,24
+Jul-26,허머 EV,GMC,수입,11
+Aug-26,12칠린드리,Ferrari,수입,8
+Aug-26,1시리즈,BMW,수입,87
+Aug-26,296,Ferrari,수입,
+Aug-26,2시리즈,BMW,수입,8
+Aug-26,2시리즈 그란쿠페,BMW,수입,114
+Aug-26,2시리즈 액티브 투어러,BMW,수입,101
+Aug-26,3008,Peugeot,수입,12
+Aug-26,3시리즈,BMW,수입,469
+Aug-26,408,Peugeot,수입,14
+Aug-26,4시리즈,BMW,수입,109
+Aug-26,5008,Peugeot,수입,12
+Aug-26,5시리즈,BMW,수입,1903
+Aug-26,750S,McLaren,수입,5
+Aug-26,7시리즈,BMW,수입,414
+Aug-26,8시리즈,BMW,수입,40
+Aug-26,911,Porsche,수입,37
+Aug-26,A3,Audi,수입,61
+Aug-26,A5,Audi,수입,63
+Aug-26,A6,Audi,수입,307
+Aug-26,A6 e-트론,Audi,수입,19
+Aug-26,A8,Audi,수입,21
+Aug-26,AMG GT,Mercedes-Benz,수입,30
+Aug-26,A클래스,Mercedes-Benz,수입,7
+Aug-26,CLA,Mercedes-Benz,수입,13
+Aug-26,CLE,Mercedes-Benz,수입,243
+Aug-26,CR-V,Honda,수입,21
+Aug-26,CX-5,Mazda,수입,
+Aug-26,CX-90,Mazda,수입,
+Aug-26,C클래스,Mercedes-Benz,수입,185
+Aug-26,DB12,Aston Martin,수입,
+Aug-26,DBX,Aston Martin,수입,
+Aug-26,EQA,Mercedes-Benz,수입,58
+Aug-26,EQB,Mercedes-Benz,수입,45
+Aug-26,EQE,Mercedes-Benz,수입,35
+Aug-26,EQE SUV,Mercedes-Benz,수입,68
+Aug-26,EQS SUV,Mercedes-Benz,수입,20
+Aug-26,ES,Lexus,수입,47
+Aug-26,EV3,기아,국산,2705
+Aug-26,EV4,기아,국산,758
+Aug-26,EV5,기아,국산,2695
+Aug-26,EV6,기아,국산,409
+Aug-26,EV9,기아,국산,335
+Aug-26,EX30,Volvo,수입,33
+Aug-26,EX90,Volvo,수입,79
+Aug-26,E클래스,Mercedes-Benz,수입,1419
+Aug-26,F-150,Ford,수입,
+Aug-26,G70,제네시스,국산,77
+Aug-26,G80,제네시스,국산,1404
+Aug-26,G90,제네시스,국산,279
+Aug-26,GLA,Mercedes-Benz,수입,42
+Aug-26,GLC,Mercedes-Benz,수입,591
+Aug-26,GLE,Mercedes-Benz,수입,445
+Aug-26,GLS,Mercedes-Benz,수입,85
+Aug-26,GR86,Toyota,수입,20
+Aug-26,GV60,제네시스,국산,93
+Aug-26,GV70,제네시스,국산,1377
+Aug-26,GV80,제네시스,국산,1202
+Aug-26,G클래스,Mercedes-Benz,수입,188
+Aug-26,i4,BMW,수입,79
+Aug-26,i5,BMW,수입,217
+Aug-26,i7,BMW,수입,91
+Aug-26,ID.4,Volkswagen,수입,59
+Aug-26,ID.5,Volkswagen,수입,71
+Aug-26,iX,BMW,수입,118
+Aug-26,iX1,BMW,수입,137
+Aug-26,iX2,BMW,수입,74
+Aug-26,iX3,BMW,수입,185
+Aug-26,K4,기아,국산,
+Aug-26,K5,기아,국산,1836
+Aug-26,K8,기아,국산,1863
+Aug-26,K9,기아,국산,17
+Aug-26,LM,Lexus,수입,68
+Aug-26,LS,Lexus,수입,5
+Aug-26,LX,Lexus,수입,20
+Aug-26,M2,BMW,수입,46
+Aug-26,M3,BMW,수입,52
+Aug-26,M4,BMW,수입,42
+Aug-26,M5,BMW,수입,32
+Aug-26,M8,BMW,수입,
+Aug-26,NX,Lexus,수입,362
+Aug-26,PV5,기아,국산,184
+Aug-26,Q3,Audi,수입,
+Aug-26,Q4,Audi,수입,22
+Aug-26,Q5,Audi,수입,185
+Aug-26,Q6 e-트론,Audi,수입,29
+Aug-26,Q7,Audi,수입,20
+Aug-26,Q8,Audi,수입,53
+Aug-26,RAV4,Toyota,수입,398
+Aug-26,RS3,Audi,수입,19
+Aug-26,RSQ8,Audi,수입,
+Aug-26,RX,Lexus,수입,239
+Aug-26,S e-트론 GT,Audi,수입,
+Aug-26,S5,Audi,수입,7
+Aug-26,S90,Volvo,수입,123
+Aug-26,SF90,Ferrari,수입,
+Aug-26,SL,Mercedes-Benz,수입,8
+Aug-26,S클래스,Mercedes-Benz,수입,466
+Aug-26,UX,Lexus,수입,102
+Aug-26,V60,Volvo,수입,49
+Aug-26,X1,BMW,수입,132
+Aug-26,X2,BMW,수입,40
+Aug-26,X3,BMW,수입,640
+Aug-26,X4,BMW,수입,49
+Aug-26,X5,BMW,수입,488
+Aug-26,X5 M,BMW,수입,
+Aug-26,X6,BMW,수입,171
+Aug-26,X6 M,BMW,수입,5
+Aug-26,X7,BMW,수입,288
+Aug-26,XC40,Volvo,수입,117
+Aug-26,XC60,Volvo,수입,293
+Aug-26,XC90,Volvo,수입,84
+Aug-26,XM,BMW,수입,25
+Aug-26,Z4,BMW,수입,31
+Aug-26,고스트,Rolls-Royce,수입,5
+Aug-26,골프,Volkswagen,수입,143
+Aug-26,그랜드 체로키,Jeep,수입,
+Aug-26,그랜저,현대,국산,5180
+Aug-26,그레나디어,INEOS,수입,
+Aug-26,그레칼레,Maserati,수입,19
+Aug-26,글래디에이터,Jeep,수입,11
+Aug-26,넥쏘,현대,국산,340
+Aug-26,노틸러스,Lincoln,수입,
+Aug-26,니로,기아,국산,977
+Aug-26,돌핀,BYD,수입,1202
+Aug-26,디스커버리,Land Rover,수입,7
+Aug-26,디펜더,Land Rover,수입,88
+Aug-26,램 1500,RAM,수입,
+Aug-26,랭글러,Jeep,수입,123
+Aug-26,레거시,Subaru,수입,
+Aug-26,레부엘토,Lamborghini,수입,
+Aug-26,레이,기아,국산,3850
+Aug-26,레인저,Ford,수입,
+Aug-26,레인지로버,Land Rover,수입,61
+Aug-26,레인지로버 벨라,Land Rover,수입,10
+Aug-26,레인지로버 스포츠,Land Rover,수입,93
+Aug-26,레인지로버 이보크,Land Rover,수입,12
+Aug-26,렉스턴,KGM(쌍용),국산,36
+Aug-26,로마,Ferrari,수입,
+Aug-26,마이바흐 EQS,Mercedes-Benz,수입,7
+Aug-26,마이바흐 GLS,Mercedes-Benz,수입,13
+Aug-26,마이바흐 S클래스,Mercedes-Benz,수입,71
+Aug-26,마칸,Porsche,수입,173
+Aug-26,매버릭,Ford,수입,
+Aug-26,모닝,기아,국산,1664
+Aug-26,Model 3,Tesla,수입,696
+Aug-26,Model Y,Tesla,수입,9646
+Aug-26,Model 미상,Jeep,수입,
+Aug-26,무쏘,KGM(쌍용),국산,450
+Aug-26,무쏘 EV,KGM(쌍용),국산,269
+Aug-26,미라지,Mitsubishi,수입,
+Aug-26,베뉴,현대,국산,477
+Aug-26,벤테이가,Bentley,수입,9
+Aug-26,보이저,Chrysler,수입,
+Aug-26,브롱코,Ford,수입,
+Aug-26,사이버트럭,Tesla,수입,68
+Aug-26,셀토스,기아,국산,3882
+Aug-26,스타리아,현대,국산,336
+Aug-26,스포티지,기아,국산,4132
+Aug-26,시에나,Toyota,수입,77
+Aug-26,시에라,GMC,수입,14
+Aug-26,싼타페,현대,국산,3564
+Aug-26,쏘나타,현대,국산,3139
+Aug-26,쏘렌토,기아,국산,6104
+Aug-26,Sealion 6,BYD,수입,500
+Aug-26,Sealion 7,BYD,수입,819
+Aug-26,Seal,BYD,수입,154
+Aug-26,아르카나,르노코리아,국산,584
+Aug-26,아반떼,현대,국산,1606
+Aug-26,아웃백,Subaru,수입,
+Aug-26,아이오닉 5,현대,국산,1310
+Aug-26,아이오닉 6,현대,국산,416
+Aug-26,아이오닉 9,현대,국산,694
+Aug-26,아카디아,GMC,수입,35
+Aug-26,Atto 3,BYD,수입,328
+Aug-26,아틀라스,Volkswagen,수입,
+Aug-26,알파드,Toyota,수입,180
+Aug-26,액티언,KGM(쌍용),국산,364
+Aug-26,어코드,Honda,수입,12
+Aug-26,에미라,Lotus,수입,6
+Aug-26,에스컬레이드,Cadillac,수입,25
+Aug-26,에이스맨,MINI,수입,91
+Aug-26,엔비전,Buick,수입,
+Aug-26,오딧세이,Honda,수입,
+Aug-26,우루스,Lamborghini,수입,63
+Aug-26,이스케이프,Ford,수입,
+Aug-26,익스페디션,Ford,수입,
+Aug-26,익스플로러,Ford,수입,15
+Aug-26,짐니,Suzuki,수입,
+Aug-26,체로키,Jeep,수입,
+Aug-26,카니발,기아,국산,4476
+Aug-26,카이엔,Porsche,수입,264
+Aug-26,캐스퍼,현대,국산,838
+Aug-26,캠리,Toyota,수입,197
+Aug-26,컨버터블,MINI,수입,54
+Aug-26,컨트리맨,MINI,수입,156
+Aug-26,컨티넨탈,Bentley,수입,9
+Aug-26,컬리넌,Rolls-Royce,수입,9
+Aug-26,컴패스,Jeep,수입,
+Aug-26,코나,현대,국산,1223
+Aug-26,코세어,Lincoln,수입,
+Aug-26,콜레오스,르노코리아,국산,855
+Aug-26,쿠퍼,MINI,수입,402
+Aug-26,크라운,Toyota,수입,97
+Aug-26,크로스트렉,Subaru,수입,
+Aug-26,타스만,기아,국산,369
+Aug-26,타이칸,Porsche,수입,128
+Aug-26,테메라리오,Lamborghini,수입,
+Aug-26,텔루라이드,기아,국산,
+Aug-26,토레스,KGM(쌍용),국산,383
+Aug-26,투싼,현대,국산,731
+Aug-26,투아렉,Volkswagen,수입,42
+Aug-26,트랙스,쉐보레(한국GM),국산,588
+Aug-26,트레일블레이저,쉐보레(한국GM),국산,133
+Aug-26,티구안,Volkswagen,수입,
+Aug-26,티볼리,KGM(쌍용),국산,519
+Aug-26,파나메라,Porsche,수입,137
+Aug-26,파일럿,Honda,수입,
+Aug-26,패스파인더,Nissan,수입,
+Aug-26,팰리세이드,현대,국산,1844
+Aug-26,퍼시피카,Chrysler,수입,
+Aug-26,폴스타 3,Polestar,수입,28
+Aug-26,폴스타 4,Polestar,수입,262
+Aug-26,푸로산게,Ferrari,수입,9
+Aug-26,프리우스,Toyota,수입,36
+Aug-26,플라잉스퍼,Bentley,수입,16
+Aug-26,필랑트,르노코리아,국산,506
+Aug-26,하이랜더,Toyota,수입,18
+Aug-26,허머 EV,GMC,수입,10
+Sep-26,12칠린드리,Ferrari,수입,6
+Sep-26,1시리즈,BMW,수입,95
+Sep-26,2시리즈,BMW,수입,12
+Sep-26,2시리즈 그란쿠페,BMW,수입,123
+Sep-26,2시리즈 액티브 투어러,BMW,수입,148
+Sep-26,3008,Peugeot,수입,15
+Sep-26,308,Peugeot,수입,7
+Sep-26,3시리즈,BMW,수입,528
+Sep-26,408,Peugeot,수입,14
+Sep-26,4시리즈,BMW,수입,110
+Sep-26,5008,Peugeot,수입,8
+Sep-26,5시리즈,BMW,수입,1781
+Sep-26,7X,Zeekr,수입,49
+Sep-26,7시리즈,BMW,수입,431
+Sep-26,8시리즈,BMW,수입,24
+Sep-26,911,Porsche,수입,97
+Sep-26,A3,Audi,수입,57
+Sep-26,A5,Audi,수입,86
+Sep-26,A6,Audi,수입,447
+Sep-26,A6 e-트론,Audi,수입,9
+Sep-26,A8,Audi,수입,20
+Sep-26,AMG GT,Mercedes-Benz,수입,25
+Sep-26,A클래스,Mercedes-Benz,수입,14
+Sep-26,CLA,Mercedes-Benz,수입,67
+Sep-26,CLE,Mercedes-Benz,수입,134
+Sep-26,CR-V,Honda,수입,11
+Sep-26,C클래스,Mercedes-Benz,수입,95
+Sep-26,DBX,Aston Martin,수입,
+Sep-26,EQA,Mercedes-Benz,수입,47
+Sep-26,EQB,Mercedes-Benz,수입,9
+Sep-26,EQE,Mercedes-Benz,수입,7
+Sep-26,EQE SUV,Mercedes-Benz,수입,17
+Sep-26,EQS,Mercedes-Benz,수입,
+Sep-26,EQS SUV,Mercedes-Benz,수입,17
+Sep-26,ES,Lexus,수입,52
+Sep-26,ES90,Volvo,수입,42
+Sep-26,EV3,기아,국산,1892
+Sep-26,EV4,기아,국산,417
+Sep-26,EV5,기아,국산,2257
+Sep-26,EV6,기아,국산,345
+Sep-26,EV9,기아,국산,250
+Sep-26,EX30,Volvo,수입,552
+Sep-26,EX90,Volvo,수입,273
+Sep-26,E클래스,Mercedes-Benz,수입,2748
+Sep-26,G70,제네시스,국산,96
+Sep-26,G80,제네시스,국산,1928
+Sep-26,G90,제네시스,국산,338
+Sep-26,GLA,Mercedes-Benz,수입,16
+Sep-26,GLB,Mercedes-Benz,수입,34
+Sep-26,GLC,Mercedes-Benz,수입,481
+Sep-26,GLE,Mercedes-Benz,수입,378
+Sep-26,GLS,Mercedes-Benz,수입,67
+Sep-26,GR86,Toyota,수입,10
+Sep-26,GV60,제네시스,국산,84
+Sep-26,GV70,제네시스,국산,2001
+Sep-26,GV80,제네시스,국산,1323
+Sep-26,G클래스,Mercedes-Benz,수입,363
+Sep-26,i4,BMW,수입,55
+Sep-26,i5,BMW,수입,218
+Sep-26,i7,BMW,수입,74
+Sep-26,ID.4,Volkswagen,수입,115
+Sep-26,ID.5,Volkswagen,수입,219
+Sep-26,iX,BMW,수입,66
+Sep-26,iX1,BMW,수입,146
+Sep-26,iX2,BMW,수입,86
+Sep-26,iX3,BMW,수입,141
+Sep-26,K5,기아,국산,2524
+Sep-26,K8,기아,국산,1693
+Sep-26,K9,기아,국산,64
+Sep-26,LM,Lexus,수입,37
+Sep-26,LX,Lexus,수입,27
+Sep-26,M2,BMW,수입,47
+Sep-26,M3,BMW,수입,10
+Sep-26,M4,BMW,수입,13
+Sep-26,M5,BMW,수입,37
+Sep-26,MX-5,Mazda,수입,
+Sep-26,NX,Lexus,수입,394
+Sep-26,PV5,기아,국산,162
+Sep-26,Q5,Audi,수입,223
+Sep-26,Q6 e-트론,Audi,수입,
+Sep-26,Q7,Audi,수입,16
+Sep-26,Q8,Audi,수입,14
+Sep-26,RAV4,Toyota,수입,411
+Sep-26,RS3,Audi,수입,18
+Sep-26,RSQ8,Audi,수입,
+Sep-26,RX,Lexus,수입,427
+Sep-26,S e-트론 GT,Audi,수입,
+Sep-26,S5,Audi,수입,6
+Sep-26,S90,Volvo,수입,91
+Sep-26,SL,Mercedes-Benz,수입,
+Sep-26,S클래스,Mercedes-Benz,수입,879
+Sep-26,UX,Lexus,수입,127
+Sep-26,V60,Volvo,수입,61
+Sep-26,V클래스,Mercedes-Benz,수입,
+Sep-26,X1,BMW,수입,139
+Sep-26,X2,BMW,수입,59
+Sep-26,X3,BMW,수입,738
+Sep-26,X4,BMW,수입,21
+Sep-26,X5,BMW,수입,507
+Sep-26,X5 M,BMW,수입,
+Sep-26,X6,BMW,수입,146
+Sep-26,X6 M,BMW,수입,
+Sep-26,X7,BMW,수입,252
+Sep-26,XC40,Volvo,수입,77
+Sep-26,XC60,Volvo,수입,250
+Sep-26,XC90,Volvo,수입,71
+Sep-26,XM,BMW,수입,26
+Sep-26,Z4,BMW,수입,38
+Sep-26,고스트,Rolls-Royce,수입,7
+Sep-26,골프,Volkswagen,수입,216
+Sep-26,그랜드 체로키,Jeep,수입,18
+Sep-26,그랜저,현대,국산,8917
+Sep-26,그레나디어,INEOS,수입,
+Sep-26,그레칼레,Maserati,수입,20
+Sep-26,글래디에이터,Jeep,수입,
+Sep-26,넥쏘,현대,국산,332
+Sep-26,노틸러스,Lincoln,수입,
+Sep-26,니로,기아,국산,1395
+Sep-26,돌핀,BYD,수입,1221
+Sep-26,디펜더,Land Rover,수입,137
+Sep-26,램 1500,RAM,수입,7
+Sep-26,랭글러,Jeep,수입,100
+Sep-26,레이,기아,국산,3987
+Sep-26,레인지로버,Land Rover,수입,213
+Sep-26,레인지로버 벨라,Land Rover,수입,67
+Sep-26,레인지로버 스포츠,Land Rover,수입,209
+Sep-26,레인지로버 이보크,Land Rover,수입,26
+Sep-26,렉스턴,KGM(쌍용),국산,33
+Sep-26,로그,Nissan,수입,
+Sep-26,마이바흐 EQS,Mercedes-Benz,수입,5
+Sep-26,마이바흐 GLS,Mercedes-Benz,수입,8
+Sep-26,마이바흐 SL,Mercedes-Benz,수입,
+Sep-26,마이바흐 S클래스,Mercedes-Benz,수입,58
+Sep-26,마칸,Porsche,수입,156
+Sep-26,모닝,기아,국산,2355
+Sep-26,Model 3,Tesla,수입,821
+Sep-26,Model Y,Tesla,수입,11429
+Sep-26,무쏘,KGM(쌍용),국산,863
+Sep-26,무쏘 EV,KGM(쌍용),국산,147
+Sep-26,밴티지,Aston Martin,수입,
+Sep-26,버사,Nissan,수입,
+Sep-26,베뉴,현대,국산,265
+Sep-26,벤테이가,Bentley,수입,7
+Sep-26,브롱코 스포츠,Ford,수입,10
+Sep-26,사이버트럭,Tesla,수입,130
+Sep-26,셀토스,기아,국산,4972
+Sep-26,스타리아,현대,국산,487
+Sep-26,스포티지,기아,국산,4577
+Sep-26,스프린터,Mercedes-Benz,수입,
+Sep-26,시에나,Toyota,수입,51
+Sep-26,시에라,GMC,수입,15
+Sep-26,실버라도,쉐보레(한국GM),국산,
+Sep-26,싼타페,현대,국산,3557
+Sep-26,쏘나타,현대,국산,3894
+Sep-26,쏘렌토,기아,국산,6594
+Sep-26,Sealion 6,BYD,수입,311
+Sep-26,Sealion 7,BYD,수입,753
+Sep-26,Seal,BYD,수입,102
+Sep-26,아르카나,르노코리아,국산,580
+Sep-26,아말피,Ferrari,수입,5
+Sep-26,아반떼,현대,국산,5926
+Sep-26,아웃랜더,Mitsubishi,수입,
+Sep-26,아웃백,Subaru,수입,
+Sep-26,아이오닉 5,현대,국산,1314
+Sep-26,아이오닉 6,현대,국산,473
+Sep-26,아이오닉 9,현대,국산,763
+Sep-26,아카디아,GMC,수입,21
+Sep-26,Atto 3,BYD,수입,227
+Sep-26,아투라,McLaren,수입,5
+Sep-26,아틀라스,Volkswagen,수입,
+Sep-26,알파드,Toyota,수입,212
+Sep-26,액티언,KGM(쌍용),국산,360
+Sep-26,어코드,Honda,수입,7
+Sep-26,에미라,Lotus,수입,11
+Sep-26,에스컬레이드,Cadillac,수입,40
+Sep-26,에이스맨,MINI,수입,63
+Sep-26,우루스,Lamborghini,수입,57
+Sep-26,이쿼녹스,쉐보레(한국GM),국산,
+Sep-26,익스플로러,Ford,수입,6
+Sep-26,짐니,Suzuki,수입,
+Sep-26,차저,Dodge,수입,
+Sep-26,카니발,기아,국산,4831
+Sep-26,카이엔,Porsche,수입,313
+Sep-26,캐니언,GMC,수입,31
+Sep-26,캐스퍼,현대,국산,1478
+Sep-26,캠리,Toyota,수입,165
+Sep-26,컨버터블,MINI,수입,51
+Sep-26,컨트리맨,MINI,수입,154
+Sep-26,컨티넨탈,Bentley,수입,12
+Sep-26,컬리넌,Rolls-Royce,수입,7
+Sep-26,컴패스,Jeep,수입,
+Sep-26,코나,현대,국산,1758
+Sep-26,콜레오스,르노코리아,국산,996
+Sep-26,콜벳,쉐보레(한국GM),국산,
+Sep-26,쿠퍼,MINI,수입,374
+Sep-26,크라운,Toyota,수입,105
+Sep-26,크로스트렉,Subaru,수입,
+Sep-26,타스만,기아,국산,381
+Sep-26,타이칸,Porsche,수입,198
+Sep-26,토레스,KGM(쌍용),국산,378
+Sep-26,투싼,현대,국산,985
+Sep-26,투아렉,Volkswagen,수입,59
+Sep-26,트랙스,쉐보레(한국GM),국산,633
+Sep-26,트레일블레이저,쉐보레(한국GM),국산,126
+Sep-26,티구안,Volkswagen,수입,
+Sep-26,티볼리,KGM(쌍용),국산,524
+Sep-26,파나메라,Porsche,수입,115
+Sep-26,파일럿,Honda,수입,7
+Sep-26,팰리세이드,현대,국산,2304
+Sep-26,폴스타 3,Polestar,수입,81
+Sep-26,폴스타 4,Polestar,수입,688
+Sep-26,푸로산게,Ferrari,수입,8
+Sep-26,프리우스,Toyota,수입,6
+Sep-26,플라잉스퍼,Bentley,수입,13
+Sep-26,필랑트,르노코리아,국산,552
+Sep-26,하이랜더,Toyota,수입,22
+Oct-26,12칠린드리,Ferrari,수입,5
+Oct-26,1시리즈,BMW,수입,37
+Oct-26,2시리즈,BMW,수입,9
+Oct-26,2시리즈 그란쿠페,BMW,수입,84
+Oct-26,2시리즈 액티브 투어러,BMW,수입,63
+Oct-26,3008,Peugeot,수입,16
+Oct-26,3시리즈,BMW,수입,504
+Oct-26,408,Peugeot,수입,20
+Oct-26,4시리즈,BMW,수입,116
+Oct-26,5008,Peugeot,수입,9
+Oct-26,5시리즈,BMW,수입,1479
+Oct-26,7X,Zeekr,수입,129
+Oct-26,7시리즈,BMW,수입,356
+Oct-26,8시리즈,BMW,수입,31
+Oct-26,911,Porsche,수입,63
+Oct-26,A3,Audi,수입,17
+Oct-26,A5,Audi,수입,26
+Oct-26,A6,Audi,수입,196
+Oct-26,A6 e-트론,Audi,수입,7
+Oct-26,A8,Audi,수입,14
+Oct-26,AMG GT,Mercedes-Benz,수입,25
+Oct-26,A클래스,Mercedes-Benz,수입,5
+Oct-26,CLA,Mercedes-Benz,수입,6
+Oct-26,CLE,Mercedes-Benz,수입,241
+Oct-26,CR-V,Honda,수입,73
+Oct-26,CX-5,Mazda,수입,
+Oct-26,C클래스,Mercedes-Benz,수입,162
+Oct-26,DB12,Aston Martin,수입,
+Oct-26,EQA,Mercedes-Benz,수입,17
+Oct-26,EQB,Mercedes-Benz,수입,
+Oct-26,EQE,Mercedes-Benz,수입,8
+Oct-26,EQE SUV,Mercedes-Benz,수입,14
+Oct-26,EQS,Mercedes-Benz,수입,
+Oct-26,EQS SUV,Mercedes-Benz,수입,58
+Oct-26,ES,Lexus,수입,519
+Oct-26,ES90,Volvo,수입,431
+Oct-26,EV3,기아,국산,2906
+Oct-26,EV4,기아,국산,820
+Oct-26,EV5,기아,국산,3680
+Oct-26,EV6,기아,국산,599
+Oct-26,EV9,기아,국산,384
+Oct-26,EX30,Volvo,수입,461
+Oct-26,EX90,Volvo,수입,133
+Oct-26,E클래스,Mercedes-Benz,수입,3683
+Oct-26,F-150,Ford,수입,
+Oct-26,G70,제네시스,국산,97
+Oct-26,G80,제네시스,국산,1675
+Oct-26,G90,제네시스,국산,254
+Oct-26,GLA,Mercedes-Benz,수입,50
+Oct-26,GLB,Mercedes-Benz,수입,229
+Oct-26,GLC,Mercedes-Benz,수입,527
+Oct-26,GLE,Mercedes-Benz,수입,494
+Oct-26,GLS,Mercedes-Benz,수입,89
+Oct-26,GR86,Toyota,수입,
+Oct-26,GV60,제네시스,국산,158
+Oct-26,GV70,제네시스,국산,1575
+Oct-26,GV80,제네시스,국산,1296
+Oct-26,GV90,제네시스,국산,5
+Oct-26,G클래스,Mercedes-Benz,수입,367
+Oct-26,i4,BMW,수입,49
+Oct-26,i5,BMW,수입,253
+Oct-26,i7,BMW,수입,29
+Oct-26,ID.4,Volkswagen,수입,136
+Oct-26,ID.5,Volkswagen,수입,221
+Oct-26,iX,BMW,수입,79
+Oct-26,iX1,BMW,수입,165
+Oct-26,iX2,BMW,수입,70
+Oct-26,iX3,BMW,수입,232
+Oct-26,K5,기아,국산,2799
+Oct-26,K8,기아,국산,1532
+Oct-26,K9,기아,국산,63
+Oct-26,LM,Lexus,수입,59
+Oct-26,LS,Lexus,수입,14
+Oct-26,LX,Lexus,수입,17
+Oct-26,M2,BMW,수입,24
+Oct-26,M3,BMW,수입,20
+Oct-26,M4,BMW,수입,14
+Oct-26,M5,BMW,수입,17
+Oct-26,NX,Lexus,수입,376
+Oct-26,PV5,기아,국산,272
+Oct-26,Q3,Audi,수입,37
+Oct-26,Q5,Audi,수입,117
+Oct-26,Q7,Audi,수입,5
+Oct-26,Q8,Audi,수입,23
+Oct-26,RAV4,Toyota,수입,431
+Oct-26,RS3,Audi,수입,6
+Oct-26,RSQ8,Audi,수입,
+Oct-26,RX,Lexus,수입,276
+Oct-26,S e-트론 GT,Audi,수입,
+Oct-26,S5,Audi,수입,9
+Oct-26,S8,Audi,수입,
+Oct-26,S90,Volvo,수입,123
+Oct-26,SL,Mercedes-Benz,수입,8
+Oct-26,S클래스,Mercedes-Benz,수입,579
+Oct-26,UX,Lexus,수입,85
+Oct-26,V60,Volvo,수입,40
+Oct-26,V클래스,Mercedes-Benz,수입,
+Oct-26,X1,BMW,수입,152
+Oct-26,X2,BMW,수입,36
+Oct-26,X3,BMW,수입,766
+Oct-26,X4,BMW,수입,6
+Oct-26,X5,BMW,수입,533
+Oct-26,X5 M,BMW,수입,
+Oct-26,X6,BMW,수입,195
+Oct-26,X6 M,BMW,수입,
+Oct-26,X7,BMW,수입,271
+Oct-26,XC40,Volvo,수입,71
+Oct-26,XC60,Volvo,수입,292
+Oct-26,XC90,Volvo,수입,135
+Oct-26,XM,BMW,수입,16
+Oct-26,Z4,BMW,수입,36
+Oct-26,고스트,Rolls-Royce,수입,
+Oct-26,골프,Volkswagen,수입,268
+Oct-26,그란카브리오,Maserati,수입,
+Oct-26,그란투리스모,Maserati,수입,
+Oct-26,그랜드 체로키,Jeep,수입,7
+Oct-26,그랜저,현대,국산,7445
+Oct-26,그레칼레,Maserati,수입,18
+Oct-26,글래디에이터,Jeep,수입,8
+Oct-26,네비게이터,Lincoln,수입,
+Oct-26,넥쏘,현대,국산,261
+Oct-26,노틸러스,Lincoln,수입,
+Oct-26,니로,기아,국산,1242
+Oct-26,돌핀,BYD,수입,740
+Oct-26,듀랑고,Dodge,수입,
+Oct-26,디스커버리,Land Rover,수입,
+Oct-26,디펜더,Land Rover,수입,65
+Oct-26,램 1500,RAM,수입,
+Oct-26,램 2500,RAM,수입,
+Oct-26,랭글러,Jeep,수입,67
+Oct-26,레이,기아,국산,4634
+Oct-26,레인지로버,Land Rover,수입,64
+Oct-26,레인지로버 벨라,Land Rover,수입,14
+Oct-26,레인지로버 스포츠,Land Rover,수입,82
+Oct-26,레인지로버 이보크,Land Rover,수입,
+Oct-26,렉스턴,KGM(쌍용),국산,187
+Oct-26,마이바흐 EQS,Mercedes-Benz,수입,6
+Oct-26,마이바흐 GLS,Mercedes-Benz,수입,28
+Oct-26,마이바흐 SL,Mercedes-Benz,수입,
+Oct-26,마이바흐 S클래스,Mercedes-Benz,수입,141
+Oct-26,마칸,Porsche,수입,125
+Oct-26,모닝,기아,국산,1688
+Oct-26,Model 3,Tesla,수입,3553
+Oct-26,Model Y,Tesla,수입,5511
+Oct-26,무쏘,KGM(쌍용),국산,752
+Oct-26,무쏘 EV,KGM(쌍용),국산,357
+Oct-26,베뉴,현대,국산,590
+Oct-26,브롱코 스포츠,Ford,수입,
+Oct-26,사이버트럭,Tesla,수입,104
+Oct-26,셀토스,기아,국산,4878
+Oct-26,스타리아,현대,국산,623
+Oct-26,스펙터,Rolls-Royce,수입,
+Oct-26,스포티지,기아,국산,7127
+Oct-26,스프린터,Mercedes-Benz,수입,
+Oct-26,시에나,Toyota,수입,54
+Oct-26,시에라,GMC,수입,17
+Oct-26,싼타페,현대,국산,2734
+Oct-26,쏘나타,현대,국산,3833
+Oct-26,쏘렌토,기아,국산,7002
+Oct-26,Sealion 6,BYD,수입,363
+Oct-26,Sealion 7,BYD,수입,304
+Oct-26,Seal,BYD,수입,69
+Oct-26,아르마다,Nissan,수입,
+Oct-26,아르카나,르노코리아,국산,918
+Oct-26,아말피,Ferrari,수입,10
+Oct-26,아반떼,현대,국산,4917
+Oct-26,아이오닉 5,현대,국산,1678
+Oct-26,아이오닉 6,현대,국산,710
+Oct-26,아이오닉 9,현대,국산,964
+Oct-26,아카디아,GMC,수입,8
+Oct-26,Atto 3,BYD,수입,118
+Oct-26,아투라,McLaren,수입,5
+Oct-26,아틀라스,Volkswagen,수입,269
+Oct-26,알파드,Toyota,수입,167
+Oct-26,액티언,KGM(쌍용),국산,378
+Oct-26,어코드,Honda,수입,11
+Oct-26,에미라,Lotus,수입,
+Oct-26,에비에이터,Lincoln,수입,
+Oct-26,에스컬레이드,Cadillac,수입,44
+Oct-26,에이스맨,MINI,수입,95
+Oct-26,엣지,Ford,수입,
+Oct-26,우루스,Lamborghini,수입,43
+Oct-26,이스케이프,Ford,수입,
+Oct-26,익스페디션,Ford,수입,
+Oct-26,익스플로러,Ford,수입,
+Oct-26,짐니,Suzuki,수입,
+Oct-26,차저,Dodge,수입,
+Oct-26,카니발,기아,국산,5443
+Oct-26,카이엔,Porsche,수입,354
+Oct-26,캐니언,GMC,수입,16
+Oct-26,캐스퍼,현대,국산,1503
+Oct-26,캠리,Toyota,수입,251
+Oct-26,컨버터블,MINI,수입,56
+Oct-26,컨트리맨,MINI,수입,123
+Oct-26,컨티넨탈,Bentley,수입,6
+Oct-26,컬리넌,Rolls-Royce,수입,
+Oct-26,코나,현대,국산,2345
+Oct-26,코롤라,Toyota,수입,
+Oct-26,콜레오스,르노코리아,국산,1014
+Oct-26,쿠퍼,MINI,수입,430
+Oct-26,크라운,Toyota,수입,111
+Oct-26,타스만,기아,국산,427
+Oct-26,타이칸,Porsche,수입,165
+Oct-26,타코마,Toyota,수입,
+Oct-26,토레스,KGM(쌍용),국산,498
+Oct-26,투싼,현대,국산,1113
+Oct-26,투아렉,Volkswagen,수입,60
+Oct-26,트랙스,쉐보레(한국GM),국산,522
+Oct-26,트레일블레이저,쉐보레(한국GM),국산,110
+Oct-26,티볼리,KGM(쌍용),국산,429
+Oct-26,파나메라,Porsche,수입,62
+Oct-26,파일럿,Honda,수입,21
+Oct-26,팬텀,Rolls-Royce,수입,
+Oct-26,팰리세이드,현대,국산,3758
+Oct-26,포러너,Toyota,수입,
+Oct-26,포레스터,Subaru,수입,
+Oct-26,폴스타 3,Polestar,수입,99
+Oct-26,폴스타 4,Polestar,수입,145
+Oct-26,푸로산게,Ferrari,수입,13
+Oct-26,프리우스,Toyota,수입,
+Oct-26,플라잉스퍼,Bentley,수입,15
+Oct-26,필랑트,르노코리아,국산,563
+Oct-26,하이랜더,Toyota,수입,23
+Oct-26,허머 EV,GMC,수입,6

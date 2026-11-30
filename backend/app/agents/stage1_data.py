@@ -1,9 +1,9 @@
 """Stage 1 inputs: the five monthly series each per-model DLinear model reads.
 
-  (1) target         the model's own sales (U.S.) or BEV registrations (Germany, EU proxy)
+  (1) target         the model's own sales (U.S., Korea domestic) or BEV registrations (Germany, EU proxy)
   (2) maker_total    its brand's total sales, EV + ICE (Hyundai and Kia separately)
   (3) maker_ev       its brand's EV sales
-  (4) region_total   the region's total sales (U.S.: Ember; Germany: KBA total)
+  (4) region_total   the region's total sales (U.S. and Korea: Ember; Germany: KBA total)
   (5) region_ev      the region's BEV sales
 
 Plain csv reading only (no torch, no app imports), so the PyTorch training script and the
@@ -28,7 +28,11 @@ CHANNEL_LABELS = {"target": "해당 차종", "maker_total": "제조사 전체(EV
                   "region_total": "지역 전체", "region_ev": "지역 EV(BEV)"}
 INPUT_FILES = ["hyundai_us_model_monthly.csv", "kia_us_model_monthly.csv", "competitor_us_model_monthly.csv",
                "hyundai_us_brand_monthly.csv", "kia_us_brand_monthly.csv", "us_brand_monthly.csv",
-               "us_bev_nameplates_monthly.csv", "region_monthly.csv", "de_kba_bev_model_monthly.csv", "de_kba_brand_monthly.csv"]
+               "us_bev_nameplates_monthly.csv", "region_monthly.csv", "de_kba_bev_model_monthly.csv", "de_kba_brand_monthly.csv",
+               "kr_model_monthly.csv", "kr_competitor_monthly.csv"]
+# Korea: the maker's EVs we have by model from the IR files (Hyundai's Kona/Casper/IONIQ 6 EVs are not added)
+KR_MAKER_EV = {"Hyundai": ["Hyundai_Ioniq5_KR", "Hyundai_Ioniq9_KR"],
+               "Kia": ["Kia_EV6_KR", "Kia_EV9_KR", "Kia_EV3_KR", "Kia_EV4_KR", "Kia_EV5_KR"]}
 
 US_MAKER_EV: dict[str, list[tuple[str, str]] | str] = {
     "Hyundai": [("hyundai_us_model_monthly.csv", "Hyundai_Ioniq5"), ("hyundai_us_model_monthly.csv", "Hyundai_Ioniq6"),
@@ -137,6 +141,22 @@ def assemble() -> dict[str, dict[str, Any]]:
             region_ev = {r["year_month"]: float(r["bev_units"]) for r in region if r["area"] == "US" and r["bev_units"]}
             sources = {"target": "GoodCarBadCar", "maker_total": "GoodCarBadCar 브랜드", "maker_ev": "GoodCarBadCar BEV 차종 합산",
                        "region_total": "Ember (미국 전체 등록)", "region_ev": "Ember (미국 BEV 등록)"}
+        elif t["market"] == "KR":
+            target = _wide(t["sales_file"], t["sales_key"])
+            maker_total = _wide(t["sales_file"], f"{t['brand']}_KR_total")
+            maker_ev: dict[str, float] = {}
+            for col in KR_MAKER_EV.get(t["brand"], []):
+                for m, v in _wide(t["sales_file"], col).items():
+                    maker_ev[m] = maker_ev.get(m, 0.0) + v
+            if t["brand"] in KR_MAKER_EV:
+                notes.append("제조사 EV: IR에 차종별로 나오는 EV만 합산 (현대 아이오닉 5·9, 기아 EV3·4·5·6·9)")
+            else:  # Tesla, BYD, Zeekr sell only EVs in Korea
+                maker_ev = maker_total
+            region_total = {r["year_month"]: float(r["all_units"]) for r in region if r["area"] == "KR" and r["all_units"]}
+            region_ev = {r["year_month"]: float(r["bev_units"]) for r in region if r["area"] == "KR" and r["bev_units"]}
+            own = "IR (국내 판매)" if t["brand"] in KR_MAKER_EV else "국내 등록 (사용자 제공)"
+            sources = {"target": f"{t['brand']} {own}", "maker_total": f"{t['brand']} {own} 합계",
+                       "maker_ev": f"{t['brand']} {own} EV 합계", "region_total": "Ember (한국 전체 등록)", "region_ev": "Ember (한국 BEV 등록)"}
         else:
             target = _kba_target(kba_models, t["sales_key"])
             brand = t["sales_key"].split("|", 1)[0]

@@ -37,3 +37,13 @@ VW_IDBuzz,VW,전기 MPV,BEV,,2024-10,유럽 경쟁차 (아이오닉 9·EV9),segm
 Mercedes_GLBEV,Mercedes,준중형 7인승 전기 SUV,BEV,,미국 판매(대상 아님),유럽 경쟁차 (아이오닉 9·EV9). KBA는 GLB 시리즈로 집계,segment·powertrain: Claude 초안,no
 Volvo_EX30,Volvo,소형 전기 SUV,BEV,,미국 판매(대상 아님),유럽 경쟁차 (Puma Gen-E),segment·powertrain: Claude 초안,no
 Kia_EV3,Kia,소형 전기 SUV,BEV,,미국 미판매,유럽 경쟁차 (Puma Gen-E),segment·powertrain: Claude 초안,no
+Kia_EV4,Kia,준중형 전기 세단·해치백,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+Kia_EV5,Kia,준중형 전기 SUV,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+Tesla_Model3,Tesla,중형 전기 세단,BEV,프리몬트(캘리포니아),2017-07,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+Tesla_ModelX,Tesla,대형 전기 SUV,BEV,프리몬트(캘리포니아),2015-09,한국 경쟁차 (아이오닉 9·EV9),segment·powertrain: Claude 초안,no
+BYD_Atto3,BYD,소형 전기 SUV,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+BYD_Seal,BYD,중형 전기 세단,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+BYD_Sealion6,BYD,준중형 SUV,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+BYD_Sealion7,BYD,중형 전기 SUV,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+BYD_Dolphin,BYD,소형 전기 해치백,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no
+Zeekr_7X,Zeekr,중형 전기 SUV,BEV,,미국 미판매,한국 경쟁차 (아이오닉 5·EV6),segment·powertrain: Claude 초안,no

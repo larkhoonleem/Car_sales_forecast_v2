@@ -21,7 +21,9 @@ from typing import Any
 from app.agents import persona
 from app.agents.persona import shift
 
-MARKET_WORDS = {"US": r"미국|북미|\bus\b|u\.s\.|america", "EU": r"유럽|독일|\beu\b|europe|germany"}
+MARKET_WORDS = {"US": r"미국|북미|\bus\b|u\.s\.|america", "EU": r"유럽|독일|\beu\b|europe|germany",
+                "KR": r"한국|국내|내수|\bkr\b|korea"}
+MARKET_NAMES = {"US": "미국", "EU": "유럽", "KR": "한국"}
 DEFAULT_MONTHS = 3
 MAX_FORECAST = 24
 SKILLS = [("turning-point-diagnosis", r"왜|원인|변곡|why"),
@@ -96,15 +98,15 @@ GROUP_WORDS = r"주\s*대상|타\s*[겟깃]|대상\s*차종|모든|전체|전\s*
 
 def clarification(markets: list[str], rows: list[dict[str, str]]) -> str:
     """The answer when no car could be found in the question: ask again, listing the cars that can be asked about."""
-    names = {"US": "미국", "EU": "유럽"}
+    names = MARKET_NAMES
     lines = ["질문에서 어느 차종인지 찾지 못했습니다. 차종 이름을 넣어 다시 물어 주세요.", ""]
     for m in markets:
-        prim = [re.sub(r"\s*\((미국|유럽)\)$", "", t["label"]) for t in rows if t["market"] == m and t["role"] == "primary"]
-        comp = [re.sub(r"\s*\((미국|유럽)\)$", "", t["label"]) for t in rows if t["market"] == m and t["role"] != "primary"]
+        prim = [re.sub(r"\s*\((미국|유럽|한국)\)$", "", t["label"]) for t in rows if t["market"] == m and t["role"] == "primary"]
+        comp = [re.sub(r"\s*\((미국|유럽|한국)\)$", "", t["label"]) for t in rows if t["market"] == m and t["role"] != "primary"]
         lines.append(f"- {names.get(m, m)} SK On 대상 차종: {', '.join(prim)}")
         if comp:
             lines.append(f"- {names.get(m, m)} 경쟁 차종: {', '.join(comp)}")
-    lines += ["", "예: \"아이오닉 5 미국 판매 향후 3개월 전망은?\", \"Ford Puma 유럽 판매 향후 3개월 전망은?\". "
+    lines += ["", "예: \"아이오닉 5 미국 판매 향후 3개월 전망은?\", \"Ford Puma 유럽 판매 향후 3개월 전망은?\", \"EV9 한국 판매 전망\". "
               "여러 차종을 한꺼번에 보려면 \"유럽 주 대상 차종 전망\"처럼 물어 주세요."]
     return "\n".join(lines)
 

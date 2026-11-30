@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEST = ROOT / "data" / "sales"
 SOURCES = DEST / "sources.csv"
 EMBER_URL = "https://files.ember-energy.org/public-downloads/transport/outputs/monthly_ev_sales.csv"
-EMBER_AREAS = {"United States": "US", "Germany": "DE", "EU": "EU"}
+EMBER_AREAS = {"United States": "US", "Germany": "DE", "EU": "EU", "South Korea": "KR"}
 # Europe as the target market: EU members + EFTA (Norway, Switzerland, Iceland) + United Kingdom (ACEA's EU+EFTA+UK)
 EUROPE_EXTRA = {"United Kingdom", "Norway", "Switzerland", "Iceland"}
 
