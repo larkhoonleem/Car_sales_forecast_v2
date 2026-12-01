@@ -1,0 +1,862 @@
+{
+ "data_version": "1cc2535b4c48",
+ "folder": "1cc2535b4c48-uni",
+ "code_version": "d11bd24d79c9",
+ "trained_at": "2026-12-01T05:47:40+00:00",
+ "torch": "2.8.0",
+ "settings": {
+  "kind": "univariate",
+  "inputs": "target only",
+  "normalisation": "none",
+  "method": "ridge least squares",
+  "lookback": "12 (6 or 3 if too few examples)",
+  "alpha": 0.0,
+  "min_examples": 8,
+  "backtest": "none",
+  "band": "final model training residuals (10%/90%) × √(months ahead)",
+  "path_months": 24,
+  "abnormal": "excluded as answers, inputs replaced by the 3 months before the run"
+ },
+ "targets": {
+  "Hyundai_Ioniq5": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.02,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 38,
+   "rmse": 692.4,
+   "next6": [
+    3083,
+    4025,
+    3154,
+    3204,
+    3175,
+    4162
+   ]
+  },
+  "Kia_EV6": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 35,
+   "rmse": 353.6,
+   "next6": [
+    1194,
+    1144,
+    943,
+    1052,
+    1035,
+    1024
+   ]
+  },
+  "Hyundai_Ioniq9": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 6개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 10,
+   "rmse": 117.0,
+   "next6": [
+    0,
+    0,
+    136,
+    395,
+    783,
+    1255
+   ]
+  },
+  "Kia_EV9": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 18,
+   "rmse": 144.3,
+   "next6": [
+    1413,
+    1446,
+    1490,
+    1229,
+    981,
+    715
+   ]
+  },
+  "Tesla_ModelY": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 63,
+   "rmse": 3545.6,
+   "next6": [
+    35578,
+    34904,
+    35687,
+    32122,
+    31176,
+    33517
+   ]
+  },
+  "Toyota_bZ4X": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 35,
+   "rmse": 821.6,
+   "next6": [
+    2738,
+    4226,
+    4661,
+    5769,
+    4890,
+    4659
+   ]
+  },
+  "Ford_MustangMachE": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 52,
+   "rmse": 1163.0,
+   "next6": [
+    2483,
+    3119,
+    2678,
+    2640,
+    2555,
+    2860
+   ]
+  },
+  "Chevrolet_EquinoxEV": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 12,
+   "rmse": 0.0,
+   "next6": [
+    0,
+    300,
+    0,
+    0,
+    394,
+    0
+   ]
+  },
+  "Honda_Prologue": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 13,
+   "rmse": 0.0,
+   "next6": [
+    1727,
+    1936,
+    2089,
+    2144,
+    1744,
+    1733
+   ]
+  },
+  "Cadillac_Lyriq": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 31,
+   "rmse": 244.5,
+   "next6": [
+    1314,
+    1219,
+    999,
+    990,
+    1228,
+    1375
+   ]
+  },
+  "Rivian_R1S": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 30,
+   "rmse": 229.4,
+   "next6": [
+    1643,
+    1621,
+    1687,
+    1926,
+    1960,
+    1895
+   ]
+  },
+  "Hyundai_Ioniq5_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 41,
+   "rmse": 284.2,
+   "next6": [
+    565,
+    468,
+    514,
+    523,
+    439,
+    550
+   ]
+  },
+  "Kia_EV6_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 37,
+   "rmse": 287.7,
+   "next6": [
+    215,
+    252,
+    250,
+    325,
+    351,
+    307
+   ]
+  },
+  "Hyundai_Ioniq9_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 6개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 9,
+   "rmse": 16.4,
+   "next6": [
+    127,
+    98,
+    104,
+    113,
+    104,
+    108
+   ]
+  },
+  "Kia_EV9_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 23,
+   "rmse": 26.0,
+   "next6": [
+    103,
+    128,
+    99,
+    80,
+    98,
+    109
+   ]
+  },
+  "Ford_Puma_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 6개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 13,
+   "rmse": 200.5,
+   "next6": [
+    559,
+    505,
+    453,
+    477,
+    504,
+    526
+   ]
+  },
+  "Tesla_ModelY_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 40,
+   "rmse": 1341.6,
+   "next6": [
+    3268,
+    10916,
+    1247,
+    1380,
+    10292,
+    0
+   ]
+  },
+  "VW_ID4_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 47,
+   "rmse": 794.2,
+   "next6": [
+    3216,
+    2757,
+    2294,
+    1986,
+    1911,
+    1715
+   ]
+  },
+  "Skoda_Enyaq_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 45,
+   "rmse": 533.8,
+   "next6": [
+    2448,
+    2365,
+    2739,
+    2460,
+    2355,
+    2442
+   ]
+  },
+  "Audi_Q4etron_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 44,
+   "rmse": 334.7,
+   "next6": [
+    1700,
+    1555,
+    1121,
+    1231,
+    1664,
+    1715
+   ]
+  },
+  "Ford_ExplorerEV_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 16,
+   "rmse": 87.6,
+   "next6": [
+    637,
+    1147,
+    0,
+    222,
+    1428,
+    1860
+   ]
+  },
+  "VW_IDBuzz_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 37,
+   "rmse": 199.5,
+   "next6": [
+    994,
+    888,
+    1173,
+    870,
+    475,
+    1185
+   ]
+  },
+  "Mercedes_GLBEV_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 39,
+   "rmse": 173.3,
+   "next6": [
+    1135,
+    681,
+    64,
+    0,
+    362,
+    470
+   ]
+  },
+  "Volvo_EX30_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 21,
+   "rmse": 77.6,
+   "next6": [
+    1625,
+    1992,
+    2822,
+    3415,
+    4222,
+    5363
+   ]
+  },
+  "Kia_EV3_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 11,
+   "rmse": 0.0,
+   "next6": [
+    968,
+    1371,
+    575,
+    1291,
+    1822,
+    0
+   ]
+  },
+  "Hyundai_KonaEV_EU": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-10",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 47,
+   "rmse": 349.8,
+   "next6": [
+    578,
+    622,
+    736,
+    738,
+    663,
+    579
+   ]
+  },
+  "Hyundai_Ioniq5_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 54,
+   "rmse": 561.7,
+   "next6": [
+    1249,
+    954,
+    822,
+    1065,
+    1919,
+    1798
+   ]
+  },
+  "Kia_EV6_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 50,
+   "rmse": 367.7,
+   "next6": [
+    551,
+    519,
+    369,
+    346,
+    838,
+    905
+   ]
+  },
+  "Hyundai_Ioniq9_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 8,
+   "rmse": 0.0,
+   "next6": [
+    1322,
+    1614,
+    1960,
+    2050,
+    1774,
+    1936
+   ]
+  },
+  "Kia_EV9_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 28,
+   "rmse": 68.2,
+   "next6": [
+    326,
+    312,
+    243,
+    234,
+    246,
+    227
+   ]
+  },
+  "Kia_EV3_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 15,
+   "rmse": 355.9,
+   "next6": [
+    483,
+    0,
+    1339,
+    3933,
+    6915,
+    8758
+   ]
+  },
+  "Kia_EV4_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 6개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 12,
+   "rmse": 302.5,
+   "next6": [
+    660,
+    1023,
+    1302,
+    1356,
+    1204,
+    1043
+   ]
+  },
+  "Kia_EV5_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    3,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 3개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 10,
+   "rmse": 412.0,
+   "next6": [
+    1880,
+    2542,
+    3268,
+    3307,
+    2834,
+    2523
+   ]
+  },
+  "Tesla_ModelY_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 54,
+   "rmse": 1753.3,
+   "next6": [
+    10058,
+    11725,
+    11483,
+    12176,
+    13483,
+    14563
+   ]
+  },
+  "Tesla_Model3_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 73,
+   "rmse": 781.4,
+   "next6": [
+    816,
+    958,
+    934,
+    247,
+    316,
+    1482
+   ]
+  },
+  "BYD_Atto3_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    12,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 12개월, 벌점 없음",
+   "examples": 9,
+   "rmse": 0.0,
+   "next6": [
+    283,
+    0,
+    315,
+    651,
+    0,
+    865
+   ]
+  },
+  "BYD_Seal_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 6개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 10,
+   "rmse": 27.5,
+   "next6": [
+    188,
+    114,
+    202,
+    142,
+    215,
+    119
+   ]
+  },
+  "BYD_Sealion6_KR": {
+   "status": "insufficient",
+   "reason": "이력 3개월 — 학습 예제 8개 미만",
+   "window": null,
+   "last": null,
+   "seconds": null
+  },
+  "BYD_Sealion7_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    6,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 6개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 8,
+   "rmse": 111.0,
+   "next6": [
+    1467,
+    2762,
+    2001,
+    11,
+    1925,
+    7409
+   ]
+  },
+  "BYD_Dolphin_KR": {
+   "status": "insufficient",
+   "reason": "이력 9개월 — 학습 예제 8개 미만",
+   "window": null,
+   "last": null,
+   "seconds": null
+  },
+  "Zeekr_7X_KR": {
+   "status": "insufficient",
+   "reason": "이력 1개월 — 학습 예제 8개 미만",
+   "window": null,
+   "last": null,
+   "seconds": null
+  },
+  "Tesla_ModelX_KR": {
+   "status": "ok",
+   "reason": null,
+   "window": [
+    3,
+    1
+   ],
+   "last": "2026-09",
+   "seconds": 0.0,
+   "setting": "고정: 입력 3개월, 벌점 없음 (이력이 짧아 12개월 대신)",
+   "examples": 8,
+   "rmse": 332.8,
+   "next6": [
+    385,
+    433,
+    401,
+    296,
+    274,
+    290
+   ]
+  }
+ }
+}

@@ -337,12 +337,14 @@ def check(kb: dict, rule: dict, t: dict, cutoff: str, horizon: int, base: dict) 
     return out
 
 
-DATA_START = {"de_kba_bev_model_monthly.csv": "2021-01", "kr_model_monthly.csv": "2021-01", "kr_competitor_monthly.csv": "2025-11"}
+DATA_START = {"de_kba_bev_model_monthly.csv": "2021-01", "kr_model_monthly.csv": "2021-01", "kr_competitor_monthly.csv": "2019-09",
+              # cars whose history starts with the user's v1 file (2025-11), not with their launch
+              "Tesla_ModelX_KR": "2025-11"}
 
 
 def is_launch(t: dict, s: dict[str, int]) -> bool:
     """True when the series starts after its source's first month, i.e. the first month is a real launch."""
-    return bool(s) and min(s) > DATA_START.get(t["sales_file"], "2015-01")
+    return bool(s) and min(s) > DATA_START.get(t["target"], DATA_START.get(t["sales_file"], "2015-01"))
 
 
 def launch_maturity(kb: dict, t: dict, cutoff: str, horizon: int, p: dict) -> dict[str, Any]:
